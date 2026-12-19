@@ -1,0 +1,489 @@
+{
+  "version": "2.0",
+  "note": "全院 11 大临床科室，依据专业与轮转动态排序。",
+  "specialties": [
+    {
+      "id": "endo",
+      "name": "内分泌与代谢病科",
+      "shortName": "内分泌",
+      "icon": "🧬",
+      "color": "#1d4ed8",
+      "summary": "按《实用内科学》下丘脑-垂体、甲状腺、甲状旁腺、肾上腺、性腺/MEN 与糖脂尿酸骨盐代谢全系编排",
+      "subgroups": [
+        "下丘脑-垂体",
+        "甲状腺疾病",
+        "甲状旁腺与钙磷",
+        "肾上腺疾病",
+        "性腺与MEN",
+        "糖代谢与低血糖",
+        "血脂肥胖与痛风",
+        "骨松与水盐代谢"
+      ],
+      "relatedOrder": [
+        "cardio",
+        "nephro",
+        "emergency",
+        "gastro",
+        "neuro",
+        "pulm",
+        "onco",
+        "rheum",
+        "infect",
+        "heme"
+      ],
+      "defaultLabPackages": [
+        "admission",
+        "diabetes",
+        "thyroid",
+        "secondary-htn"
+      ],
+      "defaultDrugChapters": [
+        "ch04",
+        "ch06",
+        "ch02"
+      ],
+      "defaultCalcs": [
+        "tdd",
+        "corrNa",
+        "osm",
+        "corrCa"
+      ]
+    },
+    {
+      "id": "cardio",
+      "name": "心血管内科",
+      "shortName": "心内",
+      "icon": "❤️",
+      "color": "#be123c",
+      "summary": "高血压急症、冠脉综合征、心力衰竭、房颤抗凝及恶性心律失常",
+      "subgroups": [
+        "高血压与主动脉",
+        "冠心病与胸痛",
+        "心力衰竭",
+        "心律失常与电生理",
+        "瓣膜与心肌病"
+      ],
+      "relatedOrder": [
+        "emergency",
+        "nephro",
+        "pulm",
+        "endo",
+        "neuro",
+        "gastro",
+        "infect",
+        "rheum",
+        "heme",
+        "onco"
+      ],
+      "defaultLabPackages": [
+        "admission",
+        "cardiac",
+        "er-abg"
+      ],
+      "defaultDrugChapters": [
+        "ch02",
+        "ch03",
+        "ch01",
+        "ch06"
+      ],
+      "defaultCalcs": [
+        "cha2ds2",
+        "hasbled",
+        "pump",
+        "egfr"
+      ]
+    },
+    {
+      "id": "nephro",
+      "name": "肾脏内科",
+      "shortName": "肾内",
+      "icon": "🫘",
+      "color": "#0f766e",
+      "summary": "急性肾损伤、慢性肾脏病管理、肾小球疾病、透析及按 eGFR 调量",
+      "subgroups": [
+        "急性肾损伤",
+        "慢性肾脏病",
+        "肾小球疾病",
+        "小管间质与尿感",
+        "水电解质与酸碱"
+      ],
+      "relatedOrder": [
+        "cardio",
+        "endo",
+        "rheum",
+        "emergency",
+        "infect",
+        "heme",
+        "gastro",
+        "pulm",
+        "onco",
+        "neuro"
+      ],
+      "defaultLabPackages": [
+        "admission",
+        "nephrology",
+        "er-abg"
+      ],
+      "defaultDrugChapters": [
+        "ch06",
+        "ch05",
+        "ch02",
+        "ch04"
+      ],
+      "defaultCalcs": [
+        "egfr",
+        "corrNa",
+        "ag",
+        "corrCa"
+      ]
+    },
+    {
+      "id": "emergency",
+      "name": "急诊与重症医学科",
+      "shortName": "急诊ICU",
+      "icon": "🚨",
+      "color": "#b91c1c",
+      "summary": "急诊主诉分流、休克与脓毒症复苏、心脏骤停、中毒及气道支持",
+      "subgroups": [
+        "急诊分流与危象",
+        "休克与血流动力学",
+        "呼吸支持与气道",
+        "中毒与物理损伤",
+        "重症代谢与营养"
+      ],
+      "relatedOrder": [
+        "cardio",
+        "pulm",
+        "neuro",
+        "infect",
+        "nephro",
+        "gastro",
+        "endo",
+        "heme",
+        "rheum",
+        "onco"
+      ],
+      "defaultLabPackages": [
+        "er-abg",
+        "cardiac",
+        "infection",
+        "admission"
+      ],
+      "defaultDrugChapters": [
+        "ch01",
+        "ch11",
+        "ch05",
+        "ch12"
+      ],
+      "defaultCalcs": [
+        "qsofa",
+        "gcs",
+        "pump",
+        "ag"
+      ]
+    },
+    {
+      "id": "gastro",
+      "name": "消化内科",
+      "shortName": "消化",
+      "icon": "🩺",
+      "color": "#b45309",
+      "summary": "上消化道大出血、肝硬化腹水与肝性脑病、急性胰腺炎及胆道感染",
+      "subgroups": [
+        "消化道出血与溃疡",
+        "肝胆胰急重症",
+        "慢性肝病与腹水",
+        "炎症性肠病与功能性"
+      ],
+      "relatedOrder": [
+        "emergency",
+        "infect",
+        "endo",
+        "nephro",
+        "cardio",
+        "heme",
+        "onco",
+        "rheum",
+        "neuro",
+        "pulm"
+      ],
+      "defaultLabPackages": [
+        "admission",
+        "er-abg",
+        "infection"
+      ],
+      "defaultDrugChapters": [
+        "ch08",
+        "ch05",
+        "ch12",
+        "ch06"
+      ],
+      "defaultCalcs": [
+        "childPugh",
+        "freeWater",
+        "corrCa",
+        "pump"
+      ]
+    },
+    {
+      "id": "neuro",
+      "name": "神经内科",
+      "shortName": "神内",
+      "icon": "🧠",
+      "color": "#6d28d9",
+      "summary": "急性缺血性卒中溶栓取栓、脑出血血压控制、癫痫持续状态与中枢感染",
+      "subgroups": [
+        "脑血管病",
+        "癫痫与意识障碍",
+        "中枢感染与脱髓鞘",
+        "眩晕、头痛与肌无力"
+      ],
+      "relatedOrder": [
+        "emergency",
+        "cardio",
+        "endo",
+        "infect",
+        "pulm",
+        "nephro",
+        "rheum",
+        "heme",
+        "gastro",
+        "onco"
+      ],
+      "defaultLabPackages": [
+        "admission",
+        "er-abg",
+        "cardiac"
+      ],
+      "defaultDrugChapters": [
+        "ch09",
+        "ch03",
+        "ch02",
+        "ch06"
+      ],
+      "defaultCalcs": [
+        "gcs",
+        "cha2ds2",
+        "corrNa",
+        "osm"
+      ]
+    },
+    {
+      "id": "pulm",
+      "name": "呼吸与危重症医学科",
+      "shortName": "呼吸",
+      "icon": "🫁",
+      "color": "#0284c7",
+      "summary": "肺部感染抗感染、慢阻肺急性加重、肺栓塞、呼衰通气与胸腔积液",
+      "subgroups": [
+        "肺部感染",
+        "慢阻肺与哮喘",
+        "呼吸衰竭与通气",
+        "胸膜与肺血管"
+      ],
+      "relatedOrder": [
+        "emergency",
+        "infect",
+        "cardio",
+        "onco",
+        "rheum",
+        "nephro",
+        "neuro",
+        "endo",
+        "heme",
+        "gastro"
+      ],
+      "defaultLabPackages": [
+        "er-abg",
+        "infection",
+        "admission"
+      ],
+      "defaultDrugChapters": [
+        "ch07",
+        "ch05",
+        "ch03",
+        "ch04"
+      ],
+      "defaultCalcs": [
+        "curb65",
+        "qsofa",
+        "egfr",
+        "ag"
+      ]
+    },
+    {
+      "id": "rheum",
+      "name": "风湿免疫科",
+      "shortName": "风湿",
+      "icon": "🦴",
+      "color": "#7c3aed",
+      "summary": "自身抗体判读、红斑狼疮、血管炎、类风湿关节炎及痛风管理",
+      "subgroups": [
+        "自身抗体与免疫基线",
+        "结缔组织病",
+        "系统性血管炎",
+        "关节炎与晶体病",
+        "激素与免疫抑制剂"
+      ],
+      "relatedOrder": [
+        "nephro",
+        "infect",
+        "pulm",
+        "heme",
+        "endo",
+        "cardio",
+        "gastro",
+        "neuro",
+        "onco",
+        "emergency"
+      ],
+      "defaultLabPackages": [
+        "admission",
+        "nephrology",
+        "infection"
+      ],
+      "defaultDrugChapters": [
+        "ch10",
+        "ch04",
+        "ch05",
+        "ch09"
+      ],
+      "defaultCalcs": [
+        "egfr",
+        "corrCa",
+        "childPugh",
+        "corrNa"
+      ]
+    },
+    {
+      "id": "infect",
+      "name": "感染科",
+      "shortName": "感染",
+      "icon": "🦠",
+      "color": "#059669",
+      "summary": "脓毒症与发热待查、耐药菌抗菌药物降阶梯、病毒性肝炎及结核真菌",
+      "subgroups": [
+        "脓毒症与发热待查",
+        "抗菌药物精用",
+        "病毒性肝炎与肝衰竭",
+        "真菌与结核感染"
+      ],
+      "relatedOrder": [
+        "emergency",
+        "pulm",
+        "heme",
+        "nephro",
+        "gastro",
+        "rheum",
+        "cardio",
+        "endo",
+        "neuro",
+        "onco"
+      ],
+      "defaultLabPackages": [
+        "infection",
+        "admission",
+        "er-abg"
+      ],
+      "defaultDrugChapters": [
+        "ch05",
+        "ch08",
+        "ch11",
+        "ch12"
+      ],
+      "defaultCalcs": [
+        "qsofa",
+        "egfr",
+        "curb65",
+        "childPugh"
+      ]
+    },
+    {
+      "id": "heme",
+      "name": "血液内科",
+      "shortName": "血液",
+      "icon": "🩸",
+      "color": "#9f1239",
+      "summary": "贫血鉴别、出凝血障碍与弥散性血管内凝血、粒缺发热及输血安全",
+      "subgroups": [
+        "红细胞与贫血",
+        "血小板与出凝血",
+        "白血病与骨髓瘤",
+        "血液肿瘤急症"
+      ],
+      "relatedOrder": [
+        "infect",
+        "onco",
+        "nephro",
+        "emergency",
+        "rheum",
+        "gastro",
+        "cardio",
+        "pulm",
+        "neuro",
+        "endo"
+      ],
+      "defaultLabPackages": [
+        "admission",
+        "infection",
+        "nephrology"
+      ],
+      "defaultDrugChapters": [
+        "ch03",
+        "ch05",
+        "ch10",
+        "ch12"
+      ],
+      "defaultCalcs": [
+        "egfr",
+        "ag",
+        "corrCa",
+        "qsofa"
+      ]
+    },
+    {
+      "id": "onco",
+      "name": "肿瘤内科",
+      "shortName": "肿瘤",
+      "icon": "🎗️",
+      "color": "#4338ca",
+      "summary": "癌痛三阶梯滴定、止吐与骨髓抑制支持、肿瘤急症及免疫治疗毒性",
+      "subgroups": [
+        "癌痛与姑息支持",
+        "骨髓抑制与止吐",
+        "肿瘤急症",
+        "免疫治疗不良反应",
+        "常见实体瘤原则"
+      ],
+      "relatedOrder": [
+        "heme",
+        "endo",
+        "pulm",
+        "infect",
+        "gastro",
+        "emergency",
+        "nephro",
+        "neuro",
+        "cardio",
+        "rheum"
+      ],
+      "defaultLabPackages": [
+        "admission",
+        "infection",
+        "thyroid"
+      ],
+      "defaultDrugChapters": [
+        "ch10",
+        "ch09",
+        "ch04",
+        "ch05"
+      ],
+      "defaultCalcs": [
+        "corrCa",
+        "egfr",
+        "childPugh",
+        "tdd"
+      ]
+    }
+  ]
+}

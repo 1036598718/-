@@ -1,0 +1,455 @@
+{
+  "id": "endo-hypothyroidism",
+  "title": "甲状腺功能减退症",
+  "kindLabel": "内分泌 · 甲状腺疾病",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "ata-endo",
+    "williams-endo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "ata-endo": "2023–2025",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "pump"
+  ],
+  "relatedDrugs": [
+    "levothyroxine",
+    "hydrocortisone_steroids"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>同步测定 TSH + FT4</strong>：原发性甲减呈 <strong>TSH 升高 + FT4 降低</strong>；<strong>中枢性（垂体/下丘脑）甲减呈 FT4 降低而 TSH 偏低、正常或轻升</strong>——绝不能单查 TSH 漏诊中枢病变。",
+        "<strong>合并症逆向筛查</strong>：遇到不明原因 <strong>高 LDL-C、血清 CK 轻中度升高、低钠血症、心包积液或心动过缓</strong> 时先查甲功，避免未排甲减直接上大剂量他汀诱发横纹肌溶解。",
+        "<strong>危象急救识别</strong>：低体温（<code>&lt;35℃</code>）、低通气 CO₂ 潴留、低钠伴意识障碍提示 <strong>黏液性水肿昏迷</strong>，死亡率极高需即刻 ICU 抢救。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "患者分层",
+        "左甲状腺素 (L-T4) 起始策略",
+        "随访指标与达标区间"
+      ],
+      "rows": [
+        [
+          "<strong>年轻无心脏病临床甲减</strong>",
+          "全替代量 <strong><code>1.6 μg/kg/d</code></strong>（常见 <code>50–100 μg po qd</code>）",
+          "调量每 <code>4–6 周</code> 复查 TSH，目标 <code>0.5–2.5 mIU/L</code>"
+        ],
+        [
+          "<strong>高龄 (&gt;65 岁) 或冠心病/心绞痛</strong>",
+          "极低起始 <strong><code>12.5–25 μg po qd</code></strong>，每 <code>2–4 周</code> 缓慢加 <code>12.5–25 μg</code>",
+          "老年目标放宽至 <code>4–6 mIU/L</code>，防心绞痛房颤与骨松"
+        ],
+        [
+          "<strong>已患甲减刚确认妊娠</strong>",
+          "<strong>当周先将原有 L-T4 总量直接提高 <code>20–30%</code></strong>（如原 daily 1 片改每周 9 片）",
+          "孕早期 TSH 目标 <code>&lt;2.5 mIU/L</code>，每 <code>4 周</code> 复查甲功"
+        ],
+        [
+          "<strong>中枢性 / 垂体性甲减</strong>",
+          "<strong>确认已先补足氢化可的松后再启动</strong> L-T4 <code>25–50 μg/d</code>",
+          "<strong>只看 FT4 维持在正常中上 1/2</strong>，绝不能看 TSH 调量"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>服药标准细节</strong>：清晨早餐前 <code>30–60 分钟</code> 单用温水送服（睡前空腹 <code>≥3–4 小时</code> 亦可），与 <strong>钙片、铁剂、质子泵抑制剂 (PPI)、铝镁制剂、豆浆牛奶</strong> 至少间隔 <strong><code>4 小时</code></strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高龄亚临床甲减去过度医疗（2023–2025 最新共识）</strong>：多项大型随机对照试验证明，<code>≥65–70 岁</code> 无明显症状的轻度亚临床甲减（<code>TSH 4.5–9.9 mIU/L</code> 且 FT4 正常）服用 L-T4 并无生活质量或心血管获益且增加心律失常风险；<strong>新指南普遍建议 <code>TSH &lt;10</code> 的无症状高龄老人随访观察为主，不常规给药</strong>。",
+        "<strong>成人 TSH ≥10 mIU/L</strong> 或 <strong>备孕/妊娠期、<code>TPOAb(+)</code> 伴进行性升高</strong> 仍推荐积极启用 L-T4。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "甲减临床五大致命误区",
+      "bodyHtml": "- 怀疑垂体减退时直接先开左甲状腺素却未先补足糖皮质激素，会立刻加速皮质醇代谢诱发致命急性肾上腺危象。<br>- 冠心病老人一次性 <code>100 μg/d</code> 起步足量替代，陡增心肌耗氧诱发急性心肌梗死或恶性心律失常。<br>- 中枢性甲减看到 TSH 很低甚至测不出就误以为“过量甲亢”而停用 L-T4。<br>- 对未排查甲减的“高血脂 + 肌酶轻升”患者直接大剂量予他汀降脂，极易触发重度肌病甚至横纹肌溶解。<br>- 抢救黏液性水肿昏迷时使用电热毯或热水袋猛烈主动复温，可致外周血管急骤扩张引发难治性休克。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状腺功能减退症是由各种原因导致的低甲状腺激素血症或甲状腺激素抵抗引发的全身性低代谢综合征。按病变部位分为三类："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>原发性甲减（占 <code>&gt;95%</code>，甲状腺腺体本身病变）</strong>：国内非缺碘区最主要病因为 <strong>慢性自身免疫性甲状腺炎（桥本氏病）</strong>；其次为甲状腺手术、¹³¹I 放射治疗或颈部外放疗后破坏；以及药物诱发——包括 <strong>胺碘酮（高碘负荷 Wolff-Chaikoff 抑制）、碳酸锂、酪氨酸激酶抑制剂 (TKI)、ICI 免疫治疗</strong> 及抗甲状腺药物过量。",
+        "<strong>中枢性甲减（继发或三发性）</strong>：下丘脑或垂体病变（大腺瘤、手术放疗、席汉综合征、ICI 垂体炎）导致 TRH 或 TSH 分泌不足或其糖基化生物活性降低。",
+        "<strong>外周组织对甲状腺激素抵抗</strong>：极罕见 <em>THRA / THRB</em> 受体突变所致。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>低代谢多系统浸润</strong>：早期隐匿，逐渐出现畏寒少汗、反应迟钝、记忆力减退、嗜睡、食欲减退而体重增加、顽固便秘；特征体征为糖胺聚糖（黏多糖）真皮与心肌/声带浸润导致的 <strong>非凹陷性黏液性水肿</strong>、毛发稀疏眉毛外 1/3 脱落、声音嘶哑、女性月经过多与不孕、正细胞/大细胞性贫血。",
+        "<strong>心血管与代谢隐匿伪装</strong>：心排血量减低、窦性心动过缓、外周血管阻力增高引起的 <strong>舒张期高血压</strong>、进展缓慢而极少发生心包压塞的 <strong>大量心包积液</strong>，以及 LDL 受体表达下调导致的高胆固醇血症。",
+        "<strong>黏液性水肿昏迷</strong>：多发生于高龄未规律替代的患者在冬季受凉、感染、使用镇静麻醉药后，表现为深度昏迷、严重低体温、心动过缓、低通气伴Ⅱ型呼衰及重度稀释性低钠。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "分型",
+        "血清 TSH",
+        "血清 FT4",
+        "核心病因与吸收排查"
+      ],
+      "rows": [
+        [
+          "<strong>临床原发性甲减</strong>",
+          "明显升高",
+          "降低",
+          "查 <strong>TPOAb / TgAb</strong> 确诊桥本；评估血脂、CK、心包超与贫血"
+        ],
+        [
+          "<strong>亚临床甲减</strong>",
+          "轻中度升高",
+          "正常",
+          "<strong>务必间隔 <code>1–3 月</code> 复测确认</strong>，排除一过性甲功恢复期波动"
+        ],
+        [
+          "<strong>中枢性甲减</strong>",
+          "<strong>偏低、正常或轻升</strong>",
+          "<strong>降低</strong>",
+          "必须同步查 <code>08:00 皮质醇/ACTH</code> + 鞍区动态增强 MRI"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>难治性 TSH 居高不下（看似抵抗）常见原因</strong>：首选核实患者是否真正空腹吞服、有无与含钙/铁/铝制剂及 PPI 同服，其次排查萎缩性胃炎、乳糜泻或合并使用增强肝酶代谢的药物（利福平、卡马西平、苯妥英）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"TSH正常或偏低 但 FT4明确降低\"] --> B[\"首先结合临床排除重症非甲状腺疾病 ESS\"]\n  B -- \"非重症急性期 / 伴垂体病史\" --> C[\"确诊中枢性甲减<br>必先查 08:00 皮质醇排除合并肾上腺减退\"]\n  C --> D[\"先补氢化可的松 → 再加 L-T4 (只盯 FT4 调量)\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别诊断关键：正常甲状腺病态综合征 (ESS / NTIS)</strong>：ICU 危重感染、大手术、严重营养不良患者机体为降低能耗会抑制脱碘酶致 <strong>T3 显著下降</strong>，危重晚期甚至出现 <strong>FT4 与 TSH 一过性轻降</strong>。此属代偿保护而非真性甲减，<strong>绝不可盲目予高剂量 L-T4</strong>，随原发重病好转 <code>2–4 周</code> 后自然回升。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>终生替代与平稳复查节奏</strong>：由于 L-T4 半衰期长达约 <code>7 天</code>，每次调量后必须等 <strong><code>4–6 周</code></strong> 达到新药代稳态再抽血微调；稳定期每 <code>6–12 个月</code> 复查一次。合并胃旁路术后吸收障碍或极难纠患者可评估改用液剂/软胶囊型 L-T4。",
+        "<strong>跨科联动</strong>：<strong>心内科</strong>协同评估老年冠心病起始滴定节奏与慢性甲减心包积液（多数随足程替代数月内自行吸收，非压塞不轻易反复穿刺）；<strong>产科</strong>协同管理全孕期甲状腺激素需求上浮与产后恢复基线剂量的下调。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>同步测定 TSH + FT4</strong>：原发性甲减呈 <strong>TSH 升高 + FT4 降低</strong>；<strong>中枢性（垂体/下丘脑）甲减呈 FT4 降低而 TSH 偏低、正常或轻升</strong>——绝不能单查 TSH 漏诊中枢病变。",
+        "<strong>合并症逆向筛查</strong>：遇到不明原因 <strong>高 LDL-C、血清 CK 轻中度升高、低钠血症、心包积液或心动过缓</strong> 时先查甲功，避免未排甲减直接上大剂量他汀诱发横纹肌溶解。",
+        "<strong>危象急救识别</strong>：低体温（<code>&lt;35℃</code>）、低通气 CO₂ 潴留、低钠伴意识障碍提示 <strong>黏液性水肿昏迷</strong>，死亡率极高需即刻 ICU 抢救。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "患者分层",
+        "左甲状腺素 (L-T4) 起始策略",
+        "随访指标与达标区间"
+      ],
+      "rows": [
+        [
+          "<strong>年轻无心脏病临床甲减</strong>",
+          "全替代量 <strong><code>1.6 μg/kg/d</code></strong>（常见 <code>50–100 μg po qd</code>）",
+          "调量每 <code>4–6 周</code> 复查 TSH，目标 <code>0.5–2.5 mIU/L</code>"
+        ],
+        [
+          "<strong>高龄 (&gt;65 岁) 或冠心病/心绞痛</strong>",
+          "极低起始 <strong><code>12.5–25 μg po qd</code></strong>，每 <code>2–4 周</code> 缓慢加 <code>12.5–25 μg</code>",
+          "老年目标放宽至 <code>4–6 mIU/L</code>，防心绞痛房颤与骨松"
+        ],
+        [
+          "<strong>已患甲减刚确认妊娠</strong>",
+          "<strong>当周先将原有 L-T4 总量直接提高 <code>20–30%</code></strong>（如原 daily 1 片改每周 9 片）",
+          "孕早期 TSH 目标 <code>&lt;2.5 mIU/L</code>，每 <code>4 周</code> 复查甲功"
+        ],
+        [
+          "<strong>中枢性 / 垂体性甲减</strong>",
+          "<strong>确认已先补足氢化可的松后再启动</strong> L-T4 <code>25–50 μg/d</code>",
+          "<strong>只看 FT4 维持在正常中上 1/2</strong>，绝不能看 TSH 调量"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>服药标准细节</strong>：清晨早餐前 <code>30–60 分钟</code> 单用温水送服（睡前空腹 <code>≥3–4 小时</code> 亦可），与 <strong>钙片、铁剂、质子泵抑制剂 (PPI)、铝镁制剂、豆浆牛奶</strong> 至少间隔 <strong><code>4 小时</code></strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高龄亚临床甲减去过度医疗（2023–2025 最新共识）</strong>：多项大型随机对照试验证明，<code>≥65–70 岁</code> 无明显症状的轻度亚临床甲减（<code>TSH 4.5–9.9 mIU/L</code> 且 FT4 正常）服用 L-T4 并无生活质量或心血管获益且增加心律失常风险；<strong>新指南普遍建议 <code>TSH &lt;10</code> 的无症状高龄老人随访观察为主，不常规给药</strong>。",
+        "<strong>成人 TSH ≥10 mIU/L</strong> 或 <strong>备孕/妊娠期、<code>TPOAb(+)</code> 伴进行性升高</strong> 仍推荐积极启用 L-T4。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "甲减临床五大致命误区",
+      "bodyHtml": "- 怀疑垂体减退时直接先开左甲状腺素却未先补足糖皮质激素，会立刻加速皮质醇代谢诱发致命急性肾上腺危象。<br>- 冠心病老人一次性 <code>100 μg/d</code> 起步足量替代，陡增心肌耗氧诱发急性心肌梗死或恶性心律失常。<br>- 中枢性甲减看到 TSH 很低甚至测不出就误以为“过量甲亢”而停用 L-T4。<br>- 对未排查甲减的“高血脂 + 肌酶轻升”患者直接大剂量予他汀降脂，极易触发重度肌病甚至横纹肌溶解。<br>- 抢救黏液性水肿昏迷时使用电热毯或热水袋猛烈主动复温，可致外周血管急骤扩张引发难治性休克。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状腺功能减退症是由各种原因导致的低甲状腺激素血症或甲状腺激素抵抗引发的全身性低代谢综合征。按病变部位分为三类："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>原发性甲减（占 <code>&gt;95%</code>，甲状腺腺体本身病变）</strong>：国内非缺碘区最主要病因为 <strong>慢性自身免疫性甲状腺炎（桥本氏病）</strong>；其次为甲状腺手术、¹³¹I 放射治疗或颈部外放疗后破坏；以及药物诱发——包括 <strong>胺碘酮（高碘负荷 Wolff-Chaikoff 抑制）、碳酸锂、酪氨酸激酶抑制剂 (TKI)、ICI 免疫治疗</strong> 及抗甲状腺药物过量。",
+        "<strong>中枢性甲减（继发或三发性）</strong>：下丘脑或垂体病变（大腺瘤、手术放疗、席汉综合征、ICI 垂体炎）导致 TRH 或 TSH 分泌不足或其糖基化生物活性降低。",
+        "<strong>外周组织对甲状腺激素抵抗</strong>：极罕见 <em>THRA / THRB</em> 受体突变所致。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>低代谢多系统浸润</strong>：早期隐匿，逐渐出现畏寒少汗、反应迟钝、记忆力减退、嗜睡、食欲减退而体重增加、顽固便秘；特征体征为糖胺聚糖（黏多糖）真皮与心肌/声带浸润导致的 <strong>非凹陷性黏液性水肿</strong>、毛发稀疏眉毛外 1/3 脱落、声音嘶哑、女性月经过多与不孕、正细胞/大细胞性贫血。",
+        "<strong>心血管与代谢隐匿伪装</strong>：心排血量减低、窦性心动过缓、外周血管阻力增高引起的 <strong>舒张期高血压</strong>、进展缓慢而极少发生心包压塞的 <strong>大量心包积液</strong>，以及 LDL 受体表达下调导致的高胆固醇血症。",
+        "<strong>黏液性水肿昏迷</strong>：多发生于高龄未规律替代的患者在冬季受凉、感染、使用镇静麻醉药后，表现为深度昏迷、严重低体温、心动过缓、低通气伴Ⅱ型呼衰及重度稀释性低钠。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "分型",
+        "血清 TSH",
+        "血清 FT4",
+        "核心病因与吸收排查"
+      ],
+      "rows": [
+        [
+          "<strong>临床原发性甲减</strong>",
+          "明显升高",
+          "降低",
+          "查 <strong>TPOAb / TgAb</strong> 确诊桥本；评估血脂、CK、心包超与贫血"
+        ],
+        [
+          "<strong>亚临床甲减</strong>",
+          "轻中度升高",
+          "正常",
+          "<strong>务必间隔 <code>1–3 月</code> 复测确认</strong>，排除一过性甲功恢复期波动"
+        ],
+        [
+          "<strong>中枢性甲减</strong>",
+          "<strong>偏低、正常或轻升</strong>",
+          "<strong>降低</strong>",
+          "必须同步查 <code>08:00 皮质醇/ACTH</code> + 鞍区动态增强 MRI"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>难治性 TSH 居高不下（看似抵抗）常见原因</strong>：首选核实患者是否真正空腹吞服、有无与含钙/铁/铝制剂及 PPI 同服，其次排查萎缩性胃炎、乳糜泻或合并使用增强肝酶代谢的药物（利福平、卡马西平、苯妥英）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"TSH正常或偏低 但 FT4明确降低\"] --> B[\"首先结合临床排除重症非甲状腺疾病 ESS\"]\n  B -- \"非重症急性期 / 伴垂体病史\" --> C[\"确诊中枢性甲减<br>必先查 08:00 皮质醇排除合并肾上腺减退\"]\n  C --> D[\"先补氢化可的松 → 再加 L-T4 (只盯 FT4 调量)\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别诊断关键：正常甲状腺病态综合征 (ESS / NTIS)</strong>：ICU 危重感染、大手术、严重营养不良患者机体为降低能耗会抑制脱碘酶致 <strong>T3 显著下降</strong>，危重晚期甚至出现 <strong>FT4 与 TSH 一过性轻降</strong>。此属代偿保护而非真性甲减，<strong>绝不可盲目予高剂量 L-T4</strong>，随原发重病好转 <code>2–4 周</code> 后自然回升。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>终生替代与平稳复查节奏</strong>：由于 L-T4 半衰期长达约 <code>7 天</code>，每次调量后必须等 <strong><code>4–6 周</code></strong> 达到新药代稳态再抽血微调；稳定期每 <code>6–12 个月</code> 复查一次。合并胃旁路术后吸收障碍或极难纠患者可评估改用液剂/软胶囊型 L-T4。",
+        "<strong>跨科联动</strong>：<strong>心内科</strong>协同评估老年冠心病起始滴定节奏与慢性甲减心包积液（多数随足程替代数月内自行吸收，非压塞不轻易反复穿刺）；<strong>产科</strong>协同管理全孕期甲状腺激素需求上浮与产后恢复基线剂量的下调。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "scripts": [
+    {
+      "topicId": "script-acls",
+      "id": "acls",
+      "title": "心脏骤停",
+      "category": "极危抢救",
+      "summary": "第 10 秒确认 ：拍肩大喊无反应 + 无正常呼吸（喘息=无呼吸）+ 颈动脉搏动消失 (5–10s) → 立刻高呼团队 + 推除颤仪 + 开始胸",
+      "timerMinutes": 2,
+      "timerLoop": true,
+      "relatedSpecialties": [
+        "emergency",
+        "cardio"
+      ]
+    },
+    {
+      "topicId": "script-acute-heart-failure",
+      "id": "acute-heart-failure",
+      "title": "急性左心衰",
+      "category": "心肺危象",
+      "summary": "第 1 分钟体位与氧合（比药更快！） ：立刻 高半卧位/双下肢下垂床边 减少回心血量 → 面罩吸氧 / 立刻上无创正压通气 (NIV) （正压呼",
+      "timerMinutes": 30,
+      "timerLoop": false,
+      "relatedSpecialties": [
+        "cardio",
+        "emergency",
+        "nephro"
+      ]
+    },
+    {
+      "topicId": "script-adrenal-thyroid-crisis",
+      "id": "adrenal-thyroid-crisis",
+      "title": "内分泌危象",
+      "category": "内分泌危象",
+      "summary": "",
+      "timerMinutes": 60,
+      "timerLoop": false,
+      "relatedSpecialties": [
+        "endo",
+        "emergency",
+        "onco"
+      ]
+    },
+    {
+      "topicId": "script-dka-hhs",
+      "id": "dka-hhs",
+      "title": "高血糖危象",
+      "category": "内分泌危象",
+      "summary": "K⁺ <3.5 mmol/L ： 严禁启胰岛素！ 立刻先每小时补钾 10–20 mmol/h 至 ≥3.5 ；",
+      "timerMinutes": 60,
+      "timerLoop": false,
+      "relatedSpecialties": [
+        "endo",
+        "emergency",
+        "nephro"
+      ]
+    },
+    {
+      "topicId": "script-hyperkalemia",
+      "id": "hyperkalemia",
+      "title": "重度高钾血症",
+      "category": "电解质危象",
+      "summary": "第 10 秒 ：一边喊护士推抢救车拉 12 导联 ECG （看高尖 T 波 → PR 延长 → QRS 增宽正弦波），一边核实标本未溶血且停用一",
+      "timerMinutes": 60,
+      "timerLoop": false,
+      "relatedSpecialties": [
+        "nephro",
+        "cardio",
+        "emergency",
+        "endo"
+      ]
+    },
+    {
+      "topicId": "script-hypertensive-emergency",
+      "id": "hypertensive-emergency",
+      "title": "高血压急症",
+      "category": "心肺危象",
+      "summary": "第一步 30 秒分清生死 ：不是数字 ≥180/120 就全都狂降压！关键看 有无急性靶器官进行性损害 ：",
+      "timerMinutes": 30,
+      "timerLoop": false,
+      "relatedSpecialties": [
+        "cardio",
+        "neuro",
+        "emergency"
+      ]
+    },
+    {
+      "topicId": "script-hypoglycemia",
+      "id": "hypoglycemia",
+      "title": "严重低血糖",
+      "category": "内分泌危象",
+      "summary": "清醒可吞咽 (<3.9 mmol/L) ：立刻口服 15–20 g 速效葡萄糖（约 3–4 块葡萄糖片/半杯纯果汁/含糖水， 勿先吃巧克力油脂或",
+      "timerMinutes": 15,
+      "timerLoop": false,
+      "relatedSpecialties": [
+        "endo",
+        "emergency",
+        "neuro"
+      ]
+    },
+    {
+      "topicId": "script-shock-sepsis",
+      "id": "shock-sepsis",
+      "title": "休克与脓毒症",
+      "category": "极危抢救",
+      "summary": "30 秒鉴别四大休克 （别全当感染灌水致死！）：",
+      "timerMinutes": 60,
+      "timerLoop": false,
+      "relatedSpecialties": [
+        "emergency",
+        "infect",
+        "cardio",
+        "nephro"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "topicId": "sym-abdominal-pain",
+      "id": "sym-abdominal-pain",
+      "title": "急性腹痛",
+      "subtitle": "外科穿孔 · 胰腺炎 · 缺血 · 危象",
+      "icon": "🩺"
+    },
+    {
+      "topicId": "sym-ams",
+      "id": "sym-ams",
+      "title": "意识障碍 · 晕厥 · 抽搐分流",
+      "subtitle": "先测血糖 · 排卒中 · 查血氨电解质",
+      "icon": "🧠"
+    },
+    {
+      "topicId": "sym-chest-pain",
+      "id": "sym-chest-pain",
+      "title": "急性胸痛 / 胸闷分流",
+      "subtitle": "先排五大致命性胸痛",
+      "icon": "🫀"
+    },
+    {
+      "topicId": "sym-dyspnea",
+      "id": "sym-dyspnea",
+      "title": "急性呼吸困难 / 喘憋分流",
+      "subtitle": "气道 · 肺心 · 栓塞 · 酸中毒",
+      "icon": "🫁"
+    },
+    {
+      "topicId": "sym-fever-sepsis",
+      "id": "sym-fever-sepsis",
+      "title": "急性发热与寒战高热分流",
+      "subtitle": "粒缺排雷 · 血培养 · 感染源头控制",
+      "icon": "🌡️"
+    },
+    {
+      "topicId": "sym-oliguria",
+      "id": "sym-oliguria",
+      "title": "急性少尿 / 无尿处理流程",
+      "subtitle": "尿管导尿 · 肾前/肾性/肾后三分法",
+      "icon": "💧"
+    }
+  ]
+}

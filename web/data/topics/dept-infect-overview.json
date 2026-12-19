@@ -1,0 +1,87 @@
+{
+  "id": "dept-infect-overview",
+  "title": "感染科",
+  "kindLabel": "感染 · 入科生存包",
+  "deptTitle": "感染",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "idsa-abx",
+    "ssc-sepsis",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "idsa-abx": "2024 AMR / IDSA",
+    "ssc-sepsis": "2021 (Latest Full Edition)",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>病原学优先</strong>：高热寒战先在用抗菌药前采双套需氧厌氧血培养，视感染灶留取中段尿、深部痰、胸腹水或脑脊液培养。",
+        "<strong>宿主与炎症</strong>：血常规中性粒与淋巴细胞绝对值、CRP、PCT、血乳酸、IL-6、肝肾功、凝血。",
+        "<strong>特殊病原排查</strong>：T-SPOT、血清 G 与 GM 试验、病毒性肝炎标志物、HIV/梅毒、肥达/布氏杆菌及胸部腹盆影像。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "追踪已送检血培养、宏基因组或痰培养药敏报告，及时将广谱经验用药降阶梯为窄谱精准方案",
+          "html": "追踪已送检血培养、宏基因组或痰培养药敏报告，及时将广谱经验用药降阶梯为窄谱精准方案"
+        },
+        {
+          "raw": "核查万古霉素、伏立康唑、美罗培南等药物血药浓度或按最新 eGFR 调整频次",
+          "html": "核查万古霉素、伏立康唑、美罗培南等药物血药浓度或按最新 eGFR 调整频次"
+        },
+        {
+          "raw": "评估热退持续时间与感染灶引流，排查导管相关血流感染及深部脓肿",
+          "html": "评估热退持续时间与感染灶引流，排查导管相关血流感染及深部脓肿"
+        },
+        {
+          "raw": "慢性乙肝应用激素、生物制剂或化疗前核实预防性抗病毒医嘱",
+          "html": "慢性乙肝应用激素、生物制剂或化疗前核实预防性抗病毒医嘱"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>发热待查思路</strong>：完整停用非必要可疑致敏药物，仔细体格检查排查心内膜炎杂音、皮疹、淋巴结与肝脾肿大。",
+        "<strong>PK/PD 精准给药</strong>：β-内酰胺类属时间依赖性，重症患者延长输注至 3 小时可显著提升达标率。"
+      ]
+    }
+  ]
+}

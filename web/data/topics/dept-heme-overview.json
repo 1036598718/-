@@ -1,0 +1,87 @@
+{
+  "id": "dept-heme-overview",
+  "title": "血液内科",
+  "kindLabel": "血液 · 入科生存包",
+  "deptTitle": "血液",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "csco-heme-onco",
+    "nccn-esmo",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "csco-heme-onco": "2025 版",
+    "nccn-esmo": "2025 v1/v2",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>血象与涂片</strong>：血常规五分类、中性粒细胞绝对值 ANC、网织红细胞绝对值及比例、外周血涂片形态学。",
+        "<strong>贫血与溶血</strong>：铁蛋白、血清铁、总铁结合力、叶酸、维生素 B12、LDH、直接抗人球蛋白试验 Coombs、游离血红蛋白。",
+        "<strong>凝血与肿瘤</strong>：PT/APTT/FIB/D-二聚体、血清蛋白电泳与免疫固定电泳、β2 微球蛋白、尿酸、肝肾功钙磷。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "粒缺 ANC <0.5 者执行保护性隔离与口腔肛周护理，单次体温 ≥38.3℃ 即刻抽血培养并 60 分钟内上抗假单胞菌广谱抗菌药",
+          "html": "粒缺 ANC &lt;0.5 者执行保护性隔离与口腔肛周护理，单次体温 ≥38.3℃ 即刻抽血培养并 60 分钟内上抗假单胞菌广谱抗菌药"
+        },
+        {
+          "raw": "血小板小于 20×10⁹/L 患者嘱绝对卧床、软食、禁肌注及用力排便，警惕颅内出血头痛征兆",
+          "html": "血小板小于 20×10⁹/L 患者嘱绝对卧床、软食、禁肌注及用力排便，警惕颅内出血头痛征兆"
+        },
+        {
+          "raw": "高白细胞或高肿瘤负荷化疗前充分水化、碱化及使用拉布立酶或别嘌醇防肿瘤溶解",
+          "html": "高白细胞或高肿瘤负荷化疗前充分水化、碱化及使用拉布立酶或别嘌醇防肿瘤溶解"
+        },
+        {
+          "raw": "输血前双人核对交叉配血，输注后警惕发热、过敏与急性溶血反应",
+          "html": "输血前双人核对交叉配血，输注后警惕发热、过敏与急性溶血反应"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>骨髓穿刺与活检</strong>：避开感染部位，严重出血倾向术前补充血小板或凝血因子，术后加压包扎防血肿。",
+        "<strong>DIC 动态评分</strong>：每 6–12 小时动态追踪血小板、纤维蛋白原、PT 与 D-二聚体趋势，先治原发病再抗凝或替代。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "dept-nephro-overview",
+  "title": "肾脏内科",
+  "kindLabel": "肾内 · 入科生存包",
+  "deptTitle": "肾内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "brenner-kidney",
+    "cma-ckd",
+    "kdigo-ckd"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "brenner-kidney": "11e (2020)",
+    "cma-ckd": "2023 版",
+    "kdigo-ckd": "2024–2025"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>肾脏评估</strong>：血肌酐、尿素氮、胱抑素 C、尿酸、eGFR、尿常规加沉渣镜检与红细胞畸形率、UACR、24 小时尿蛋白定量。",
+        "<strong>并发症</strong>：电解质钙磷、全段甲状旁腺激素、铁蛋白与转铁蛋白饱和度、动脉血气、泌尿系超声与残余尿。",
+        "<strong>免疫筛查</strong>：肾炎或肾病综合征患者查抗核抗体谱、ANCA、抗基底膜抗体、补体 C3/C4 及血清免疫固定电泳。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "停用非甾体抗炎药、氨基糖苷类等肾毒性药物，对照 eGFR 核对全部长期用药剂量",
+          "html": "停用非甾体抗炎药、氨基糖苷类等肾毒性药物，对照 eGFR 核对全部长期用药剂量"
+        },
+        {
+          "raw": "记录 24 小时精准尿量与体重变化，警惕少尿小于 400 mL/d 及高钾血症",
+          "html": "记录 24 小时精准尿量与体重变化，警惕少尿小于 400 mL/d 及高钾血症"
+        },
+        {
+          "raw": "造影检查前核实水化方案并按规范暂停二甲双胍",
+          "html": "造影检查前核实水化方案并按规范暂停二甲双胍"
+        },
+        {
+          "raw": "激素或免疫抑制剂治疗者监测血压、血糖与隐匿感染征兆",
+          "html": "激素或免疫抑制剂治疗者监测血压、血糖与隐匿感染征兆"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>肾穿刺活检</strong>：术前停用抗凝抗板药物至安全窗口，核对凝血、血小板及血压小于 140/90 mmHg，术后严格平卧制动 24 小时并查尿色。",
+        "<strong>急诊透析指征</strong>：难治性高钾血症、严重酸中毒 pH &lt;7.15、利尿无效的急性肺水肿及尿毒症脑病。"
+      ]
+    }
+  ]
+}

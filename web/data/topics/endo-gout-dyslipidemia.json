@@ -1,0 +1,376 @@
+{
+  "id": "endo-gout-dyslipidemia",
+  "title": "高尿酸血症、痛风与血脂异常",
+  "kindLabel": "内分泌 · 血脂肥胖与痛风",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "cma-rheum",
+    "eular-acr",
+    "esc-guidelines",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "cma-rheum": "2024 版",
+    "eular-acr": 2024,
+    "esc-guidelines": "2024–2025",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "febuxostat",
+    "atorvastatin",
+    "fenofibrate"
+  ],
+  "relatedScripts": [
+    "hyperkalemia"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>痛风急性发作控药两不原则</strong>：① 急性红肿剧痛期 <strong>绝对不新启动降尿酸药（别嘌醇/非布司他/苯溴马隆）</strong>；② 原本正在规律吃的降尿酸药 <strong>也不要擅自停药</strong>；待疼痛完全缓解 <code>≥2 周</code> 后从小剂量启动降尿酸。",
+        "<strong>开别嘌醇前必查 <code>HLA-B*5801</code> 基因</strong>：中国汉族携带率 <code>10%–15%</code>，阳性用别嘌醇极易诱发致死性 <strong>剥脱性皮炎 (SJS/TEN)</strong>；未测或阳性者改选 <strong>非布司他</strong>。",
+        "<strong>血脂双主线紧急分流</strong>：<strong>LDL-C</strong> 决定心脑血管梗死风险（超高/极高危压至 <code>&lt;1.4 mmol/L</code>，高危糖尿病 <code>&lt;1.8 mmol/L</code>）；<strong>甘油三酯 <code>TG ≥5.6 mmol/L</code></strong> 首先威胁生命的是 <strong>急性高脂血症性胰腺炎</strong>，立刻上 <strong>非诺贝特 + 严禁饮酒低脂</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床任务",
+        "床旁标准化处方",
+        "关键注意与禁忌"
+      ],
+      "rows": [
+        [
+          "<strong>痛风急性抗炎（24h 内尽早给）</strong>",
+          "① <strong>秋水仙碱小剂量法</strong>：<code>1.0 mg</code> 首剂，1h 后 <code>0.5 mg</code>，12h 后改 <code>0.5 mg qd/bid</code><br>② <strong>NSAID</strong>（依托考昔/塞来昔布）或 <strong>泼尼松 <code>30–35 mg/d × 3–5d</code></strong>",
+          "CKD/消化溃疡/心衰 <strong>禁 NSAID 与秋水仙碱 (<code>CrCl &lt;30</code>)</strong>，优选短程激素"
+        ],
+        [
+          "<strong>痛风慢性降尿酸 (ULT)</strong>",
+          "<code>HLA-B*5801(-)</code> 选 <strong>别嘌醇 <code>50–100 mg qd</code></strong> 起；或 <strong>非布司他 <code>20 mg qd</code></strong> 起",
+          "头 <code>3–6 个月</code> 联用 <strong>秋水仙碱 <code>0.5 mg qd</code></strong> 防溶晶反弹发作；靶标 <code>&lt;360</code>（痛风石/CKD <code>&lt;300 μmol/L</code>）"
+        ],
+        [
+          "<strong>高胆固醇 ASCVD 降脂</strong>",
+          "中高强度 <strong>阿托伐他汀 <code>20–40 mg</code></strong> 等，4–6w 不达标联 <strong>依折麦布 <code>10 mg</code></strong> / PCSK9i",
+          "开他汀前必查基线 <strong>ALT/AST、CK 及 FT4/TSH（先排甲减!）</strong>"
+        ],
+        [
+          "<strong>重度高 TG (<code>≥5.6 mmol/L</code>)</strong>",
+          "<strong>非诺贝特 <code>160–200 mg po qd</code></strong> + 高纯度 EPA/ω-3 + 严控高糖与戒酒",
+          "<code>eGFR &lt;30</code> 禁用贝特；<strong>严禁吉非贝齐与任何他汀联用</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>非他汀联合与长效 siRNA 降脂（2024–2025 ESC / 中国血脂指南）</strong>：不主张死磕把他汀盲目翻倍到极量增加肌病风险，推荐尽早 <strong>联合依折麦布</strong>、<strong>PCSK9 单抗</strong> 或半年一针的 <strong>英克司兰 (<code>Inclisiran</code>)</strong> 达标；真性他汀不耐受者国际指南推荐使用 <strong>贝派地酸 (<code>Bempedoic acid</code>)</strong>（注意可轻微升血尿酸）。",
+        "<strong>难治痛风与高 TG 胰腺炎</strong>：传统三药无效的痛风急性发作可用 <strong>IL-1β 单抗</strong>；高脂血症性胰腺炎伴严重乳糜血 (<code>TG &gt;11.3–20+</code>) 可予 <strong>小剂量静脉胰岛素泵</strong> 快速激活 LPL 清脂。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "尿酸与血脂管理五大临床死线",
+      "bodyHtml": "- 别嘌醇或非布司他与 <strong>硫唑嘌呤 / 6-巯基嘌呤</strong> 合用，阻断黄嘌呤氧化酶致致命性全血细胞骨髓抑制。<br>- 未查 <code>HLA-B*5801</code> 基因就给中国汉族患者大剂量直接开别嘌醇，高发致死性 SJS/TEN 剥脱性皮炎。<br>- 痛风红肿剧痛当天新开大剂量非布司他或别嘌醇，引发关节结晶溶晶脱落致疼痛剧烈迁延反弹。<br>- <strong>吉非贝齐联用他汀</strong> 或未排除甲减即猛上高强度他汀，大幅诱发横纹肌溶解与急性肾衰。<br>- 仅因急性痛风发作当日测血尿酸“只有 350 正常”就轻易推翻痛风诊断（约 30% 急性期受应激促排血尿酸呈假正常！）。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>高尿酸血症与痛风</strong>：嘌呤核苷酸代谢终产物尿酸因内源合成过多（占约 <code>10%</code>：高嘌呤、果糖、酒精及肿瘤溶解）或 <strong>肾脏及肠道尿酸排泄障碍（占 <code>90%</code>：URAT1/GLUT9 转运体调控，受 CKD、利尿剂、环孢素、吡嗪酰胺、小剂量阿司匹林显著抑制）</strong>，当血尿酸超越 <code>~420 μmol/L</code> 饱和度时在关节滑膜及肾小管析出 <strong>单钠尿酸盐 (MSU) 晶体</strong>，激活巨噬细胞 NLRP3 炎性小体释放海量 IL-1β 引爆无菌性剧痛炎症。",
+        "<strong>血脂异常</strong>：分为原发性（单基因家族性高胆固醇血症 <em>LDLR/APOB/PCSK9</em> 突变、高乳糜微粒血症、多基因饮食累加）及 <strong>继发性血脂异常</strong>（未控糖尿病/代谢综合征突出呈 <strong>高 TG + 低 HDL-C</strong>；<strong>甲状腺功能减退突出升高 LDL-C</strong>；肾病综合征呈混合显著升高；胆汁淤积、长期大量饮酒与糖皮质激素）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>痛风四期进展</strong>：无症状高尿酸血症 → <strong>急性痛风性关节炎</strong>（午夜骤起、第一跖趾关节最常见，红肿热剧痛难耐、24h 达峰） → 间歇期 → <strong>慢性痛风石性关节炎</strong>（耳廓、指跖关节旁黄白赘生物破溃排豆腐渣样物、骨质穿凿样缺损及尿酸盐肾结石、尿酸性肾病）。",
+        "<strong>血脂异常与家族性高胆固醇体征</strong>：早发角膜老年环 (<code>&lt;45 岁</code>)、眼睑黄色瘤及跟腱增厚黄色瘤高度指向 <strong>家族性高胆固醇血症 (FH)</strong>；重度高甘油三酯血症抽血可见牛奶样 <strong>乳糜血</strong>，躯干四肢见发疹性黄瘤并伴急性腹痛警示 <strong>急性高脂血症性胰腺炎</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>痛风精准检查</strong>：血尿酸应在痛风急性缓解 <code>2–4 周</code> 后复测才真实反映基线负荷；关节超声见软骨表面典型 <strong>“双轨征”</strong> 或双能 CT 显示绿色尿酸盐沉积；合并高热寒战单关节剧痛务必行关节穿刺抽液做偏振光显微镜（负性双折光针状晶体）及细菌培养 <strong>排除化脓性关节炎</strong>。",
+        "<strong>血脂必测组合</strong>：空腹 TC、TG、HDL-C、LDL-C（当 <strong><code>TG &gt;4.5 mmol/L</code></strong> 时传统 Friedewald 公式计算的 LDL-C 失效，必须看 <strong>直测 LDL-C + 非 HDL-C + ApoB</strong>！）、终身至少测 1 次 <strong>Lp(a)</strong> 评估遗传残余风险，并同步查肝功、CK 与甲功。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"急性红肿热痛关节炎 / 重度高血脂\"] --> B{\"是否伴高热寒战 / 单大关节化脓疑点?\"}\n  B -- \"有感染疑点\" --> C[\"穿刺抽关节液镜检 + 细菌培养排化脓炎\"]\n  B -- \"典型 MSU / 痛风\" --> D[\"24h内抗炎 (小剂量秋水仙/NSAID/短程激素)<br>缓解 ≥2w 再据 HLA-B*5801 慢启降尿酸\"]\n  A -- \"LDL-C↑ 或 TG ≥5.6\" --> E[\"先查 FT4/TSH 排甲减<br>LDL按ASCVD分层达标; TG≥5.6先防胰腺炎\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高危鉴别</strong>：老年急性单膝/腕关节炎同样可呈极剧烈红肿疼痛但尿酸正常、X 线见软骨钙化点，应鉴别 <strong>假性痛风（二水焦磷酸钙结晶沉积病 CPPD）</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>长期降尿酸达标护肾与血管</strong>：坚持达标 (<code>&lt;360</code> / <code>&lt;300 μmol/L</code>) 并保持每日饮水 <code>&gt;2000 mL</code> 有助于溶解痛风石、延缓 CKD 进展并降低结石梗阻风险；如合并高血压可选兼有促排尿酸效应的 <strong>氯沙坦</strong>，合并 T2DM 可选 <strong>SGLT2i</strong>。",
+        "<strong>跨科联动</strong>：<strong>风湿免疫科</strong> 联合处理顽固痛风石；<strong>心血管内科</strong> 共管极高危 ASCVD 联合调脂；<strong>消化内科</strong> 协同高甘油三酯性胰腺炎急诊水化降脂复苏。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>痛风急性发作控药两不原则</strong>：① 急性红肿剧痛期 <strong>绝对不新启动降尿酸药（别嘌醇/非布司他/苯溴马隆）</strong>；② 原本正在规律吃的降尿酸药 <strong>也不要擅自停药</strong>；待疼痛完全缓解 <code>≥2 周</code> 后从小剂量启动降尿酸。",
+        "<strong>开别嘌醇前必查 <code>HLA-B*5801</code> 基因</strong>：中国汉族携带率 <code>10%–15%</code>，阳性用别嘌醇极易诱发致死性 <strong>剥脱性皮炎 (SJS/TEN)</strong>；未测或阳性者改选 <strong>非布司他</strong>。",
+        "<strong>血脂双主线紧急分流</strong>：<strong>LDL-C</strong> 决定心脑血管梗死风险（超高/极高危压至 <code>&lt;1.4 mmol/L</code>，高危糖尿病 <code>&lt;1.8 mmol/L</code>）；<strong>甘油三酯 <code>TG ≥5.6 mmol/L</code></strong> 首先威胁生命的是 <strong>急性高脂血症性胰腺炎</strong>，立刻上 <strong>非诺贝特 + 严禁饮酒低脂</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床任务",
+        "床旁标准化处方",
+        "关键注意与禁忌"
+      ],
+      "rows": [
+        [
+          "<strong>痛风急性抗炎（24h 内尽早给）</strong>",
+          "① <strong>秋水仙碱小剂量法</strong>：<code>1.0 mg</code> 首剂，1h 后 <code>0.5 mg</code>，12h 后改 <code>0.5 mg qd/bid</code><br>② <strong>NSAID</strong>（依托考昔/塞来昔布）或 <strong>泼尼松 <code>30–35 mg/d × 3–5d</code></strong>",
+          "CKD/消化溃疡/心衰 <strong>禁 NSAID 与秋水仙碱 (<code>CrCl &lt;30</code>)</strong>，优选短程激素"
+        ],
+        [
+          "<strong>痛风慢性降尿酸 (ULT)</strong>",
+          "<code>HLA-B*5801(-)</code> 选 <strong>别嘌醇 <code>50–100 mg qd</code></strong> 起；或 <strong>非布司他 <code>20 mg qd</code></strong> 起",
+          "头 <code>3–6 个月</code> 联用 <strong>秋水仙碱 <code>0.5 mg qd</code></strong> 防溶晶反弹发作；靶标 <code>&lt;360</code>（痛风石/CKD <code>&lt;300 μmol/L</code>）"
+        ],
+        [
+          "<strong>高胆固醇 ASCVD 降脂</strong>",
+          "中高强度 <strong>阿托伐他汀 <code>20–40 mg</code></strong> 等，4–6w 不达标联 <strong>依折麦布 <code>10 mg</code></strong> / PCSK9i",
+          "开他汀前必查基线 <strong>ALT/AST、CK 及 FT4/TSH（先排甲减!）</strong>"
+        ],
+        [
+          "<strong>重度高 TG (<code>≥5.6 mmol/L</code>)</strong>",
+          "<strong>非诺贝特 <code>160–200 mg po qd</code></strong> + 高纯度 EPA/ω-3 + 严控高糖与戒酒",
+          "<code>eGFR &lt;30</code> 禁用贝特；<strong>严禁吉非贝齐与任何他汀联用</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>非他汀联合与长效 siRNA 降脂（2024–2025 ESC / 中国血脂指南）</strong>：不主张死磕把他汀盲目翻倍到极量增加肌病风险，推荐尽早 <strong>联合依折麦布</strong>、<strong>PCSK9 单抗</strong> 或半年一针的 <strong>英克司兰 (<code>Inclisiran</code>)</strong> 达标；真性他汀不耐受者国际指南推荐使用 <strong>贝派地酸 (<code>Bempedoic acid</code>)</strong>（注意可轻微升血尿酸）。",
+        "<strong>难治痛风与高 TG 胰腺炎</strong>：传统三药无效的痛风急性发作可用 <strong>IL-1β 单抗</strong>；高脂血症性胰腺炎伴严重乳糜血 (<code>TG &gt;11.3–20+</code>) 可予 <strong>小剂量静脉胰岛素泵</strong> 快速激活 LPL 清脂。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "尿酸与血脂管理五大临床死线",
+      "bodyHtml": "- 别嘌醇或非布司他与 <strong>硫唑嘌呤 / 6-巯基嘌呤</strong> 合用，阻断黄嘌呤氧化酶致致命性全血细胞骨髓抑制。<br>- 未查 <code>HLA-B*5801</code> 基因就给中国汉族患者大剂量直接开别嘌醇，高发致死性 SJS/TEN 剥脱性皮炎。<br>- 痛风红肿剧痛当天新开大剂量非布司他或别嘌醇，引发关节结晶溶晶脱落致疼痛剧烈迁延反弹。<br>- <strong>吉非贝齐联用他汀</strong> 或未排除甲减即猛上高强度他汀，大幅诱发横纹肌溶解与急性肾衰。<br>- 仅因急性痛风发作当日测血尿酸“只有 350 正常”就轻易推翻痛风诊断（约 30% 急性期受应激促排血尿酸呈假正常！）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>高尿酸血症与痛风</strong>：嘌呤核苷酸代谢终产物尿酸因内源合成过多（占约 <code>10%</code>：高嘌呤、果糖、酒精及肿瘤溶解）或 <strong>肾脏及肠道尿酸排泄障碍（占 <code>90%</code>：URAT1/GLUT9 转运体调控，受 CKD、利尿剂、环孢素、吡嗪酰胺、小剂量阿司匹林显著抑制）</strong>，当血尿酸超越 <code>~420 μmol/L</code> 饱和度时在关节滑膜及肾小管析出 <strong>单钠尿酸盐 (MSU) 晶体</strong>，激活巨噬细胞 NLRP3 炎性小体释放海量 IL-1β 引爆无菌性剧痛炎症。",
+        "<strong>血脂异常</strong>：分为原发性（单基因家族性高胆固醇血症 <em>LDLR/APOB/PCSK9</em> 突变、高乳糜微粒血症、多基因饮食累加）及 <strong>继发性血脂异常</strong>（未控糖尿病/代谢综合征突出呈 <strong>高 TG + 低 HDL-C</strong>；<strong>甲状腺功能减退突出升高 LDL-C</strong>；肾病综合征呈混合显著升高；胆汁淤积、长期大量饮酒与糖皮质激素）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>痛风四期进展</strong>：无症状高尿酸血症 → <strong>急性痛风性关节炎</strong>（午夜骤起、第一跖趾关节最常见，红肿热剧痛难耐、24h 达峰） → 间歇期 → <strong>慢性痛风石性关节炎</strong>（耳廓、指跖关节旁黄白赘生物破溃排豆腐渣样物、骨质穿凿样缺损及尿酸盐肾结石、尿酸性肾病）。",
+        "<strong>血脂异常与家族性高胆固醇体征</strong>：早发角膜老年环 (<code>&lt;45 岁</code>)、眼睑黄色瘤及跟腱增厚黄色瘤高度指向 <strong>家族性高胆固醇血症 (FH)</strong>；重度高甘油三酯血症抽血可见牛奶样 <strong>乳糜血</strong>，躯干四肢见发疹性黄瘤并伴急性腹痛警示 <strong>急性高脂血症性胰腺炎</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>痛风精准检查</strong>：血尿酸应在痛风急性缓解 <code>2–4 周</code> 后复测才真实反映基线负荷；关节超声见软骨表面典型 <strong>“双轨征”</strong> 或双能 CT 显示绿色尿酸盐沉积；合并高热寒战单关节剧痛务必行关节穿刺抽液做偏振光显微镜（负性双折光针状晶体）及细菌培养 <strong>排除化脓性关节炎</strong>。",
+        "<strong>血脂必测组合</strong>：空腹 TC、TG、HDL-C、LDL-C（当 <strong><code>TG &gt;4.5 mmol/L</code></strong> 时传统 Friedewald 公式计算的 LDL-C 失效，必须看 <strong>直测 LDL-C + 非 HDL-C + ApoB</strong>！）、终身至少测 1 次 <strong>Lp(a)</strong> 评估遗传残余风险，并同步查肝功、CK 与甲功。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"急性红肿热痛关节炎 / 重度高血脂\"] --> B{\"是否伴高热寒战 / 单大关节化脓疑点?\"}\n  B -- \"有感染疑点\" --> C[\"穿刺抽关节液镜检 + 细菌培养排化脓炎\"]\n  B -- \"典型 MSU / 痛风\" --> D[\"24h内抗炎 (小剂量秋水仙/NSAID/短程激素)<br>缓解 ≥2w 再据 HLA-B*5801 慢启降尿酸\"]\n  A -- \"LDL-C↑ 或 TG ≥5.6\" --> E[\"先查 FT4/TSH 排甲减<br>LDL按ASCVD分层达标; TG≥5.6先防胰腺炎\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高危鉴别</strong>：老年急性单膝/腕关节炎同样可呈极剧烈红肿疼痛但尿酸正常、X 线见软骨钙化点，应鉴别 <strong>假性痛风（二水焦磷酸钙结晶沉积病 CPPD）</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>长期降尿酸达标护肾与血管</strong>：坚持达标 (<code>&lt;360</code> / <code>&lt;300 μmol/L</code>) 并保持每日饮水 <code>&gt;2000 mL</code> 有助于溶解痛风石、延缓 CKD 进展并降低结石梗阻风险；如合并高血压可选兼有促排尿酸效应的 <strong>氯沙坦</strong>，合并 T2DM 可选 <strong>SGLT2i</strong>。",
+        "<strong>跨科联动</strong>：<strong>风湿免疫科</strong> 联合处理顽固痛风石；<strong>心血管内科</strong> 共管极高危 ASCVD 联合调脂；<strong>消化内科</strong> 协同高甘油三酯性胰腺炎急诊水化降脂复苏。"
+      ]
+    }
+  ]
+}

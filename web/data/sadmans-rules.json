@@ -1,0 +1,62 @@
+{
+  "version": "2.0",
+  "title": "SADMANS 病假 / 禁食 / 造影 / 围术期停药防雷清单",
+  "mnemonic": [
+    {
+      "letter": "S",
+      "class": "SGLT2i 抑制剂 / 磺脲类",
+      "examples": "达格列净、恩格列净 / 格列美脲",
+      "risk": "正常血糖酮症酸中毒 (eDKA) / 致命低血糖",
+      "action": "吐泻发热禁食即停；择期大手术前 3–4 天停 SGLT2i"
+    },
+    {
+      "letter": "A",
+      "class": "ACEI 类降压护肾药",
+      "examples": "培哚普利、依那普利、贝那普利",
+      "risk": "有效容量低时舒张出球小动脉促发 AKI 与高钾",
+      "action": "急性脱水休克/吐泻进食差/造影(eGFR<45)暂停"
+    },
+    {
+      "letter": "D",
+      "class": "Diuretics 利尿剂",
+      "examples": "呋塞米、氢氯噻嗪、螺内酯",
+      "risk": "加重脱水低血压与肾前性 AKI",
+      "action": "呕吐腹泻、进食水骤减或休克时暂停"
+    },
+    {
+      "letter": "M",
+      "class": "Metformin 二甲双胍",
+      "examples": "二甲双胍普通/缓释片",
+      "risk": "肾前 AKI/缺氧时蓄积致乳酸性酸中毒 (MALA)",
+      "action": "吐泻/休克/缺氧即停；碘造影 CT/冠造当日及后 48h 暂停"
+    },
+    {
+      "letter": "A",
+      "class": "ARB / ARNI 类",
+      "examples": "厄贝沙坦、缬沙坦、沙库巴曲缬沙坦",
+      "risk": "同 ACEI 降低肾小球滤过压并增高钾风险",
+      "action": "同 ACEI，容量恢复后及时重启护心肾"
+    },
+    {
+      "letter": "N",
+      "class": "NSAIDs 非甾体抗炎药",
+      "examples": "布洛芬、双氯芬酸、塞来昔布、依托考昔",
+      "risk": "缩入球小动脉直击 AKI + 胃出血",
+      "action": "发热脱水、CKD、心衰或用 RASi 者严格忌用"
+    },
+    {
+      "letter": "S",
+      "class": "Sulfonylureas / 肾排药物复核",
+      "examples": "格列齐特/格列美脲 + DOAC/万古",
+      "risk": "进食少不减停必发严重低血糖",
+      "action": "禁食期间停用所有口服降糖促泌剂改静脉或小剂基础微调"
+    }
+  ],
+  "contrastPrep": "eGFR <30 (或 <45 伴 DM/HF) 行碘造影增强 CT / 冠造前：停二甲双胍与 NSAIDs；予 0.9% NS 1 mL/kg/h 水化（术前 3–4h 至术后 4–6h，心衰减半）；选用等渗/低渗最小剂量；术后 48–72h 复查 SCr。",
+  "sources": [
+    "kdigo-ckd",
+    "cn-consensus-crs-aki",
+    "cma-dm",
+    "ucsf-hospitalist"
+  ]
+}

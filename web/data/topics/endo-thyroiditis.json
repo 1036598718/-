@@ -1,0 +1,440 @@
+{
+  "id": "endo-thyroiditis",
+  "title": "甲状腺炎",
+  "kindLabel": "内分泌 · 甲状腺疾病",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "ata-endo",
+    "cn-consensus-irae",
+    "williams-endo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "ata-endo": "2023–2025",
+    "cn-consensus-irae": "2024 共识",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "pump"
+  ],
+  "relatedDrugs": [
+    "metoprolol_succinate",
+    "hydrocortisone_steroids",
+    "levothyroxine"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>亚甲炎三联指纹</strong>：上感前驱史 + 颈前明显触痛放散耳颌 + <strong>ESR 显著增快（多 <code>&gt;50 mm/h</code>）</strong> + <strong>甲功分离现象</strong>（FT3/FT4↑ 而摄碘率 RAIU 极低 <code>&lt;2%</code>，超声呈低回声且内部血流稀疏）。",
+        "<strong>先排化脓炎再考虑用激素</strong>：颈前红肿热痛伴高热寒战、WBC 与 <strong>PCT 显著升高</strong> 或超声见液性暗区脓肿（多见左侧叶）时，属急性化脓性甲状腺炎，<strong>严禁使用糖皮质激素</strong>。",
+        "<strong>破坏性甲亢一律禁开 ATD</strong>：亚甲炎、无痛性/产后甲状腺炎及 ICI 免疫相关甲状腺炎早期表现为滤泡破坏漏出激素，甲巯咪唑/PTU 完全无效。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "疾病分期 / 类型",
+        "床旁首选处方",
+        "撤药节奏与停药节点"
+      ],
+      "rows": [
+        [
+          "<strong>所有破坏性甲状腺炎 · 甲亢期</strong>",
+          "<strong>普萘洛尔 <code>10–20 mg tid</code></strong> 或美托洛尔缓释片控制心悸",
+          "<strong>严禁使用 MMI / PTU</strong>；症状消退即可停药"
+        ],
+        [
+          "<strong>亚甲炎 · 轻症疼痛</strong>",
+          "塞来昔布 <code>200 mg po bid</code> 或布洛芬等 NSAIDs 对症",
+          "疗程 <code>1–2 周</code>，无效则转短程激素"
+        ],
+        [
+          "<strong>亚甲炎 · 中重度痛 / 高热</strong>",
+          "<strong>泼尼松 <code>20–40 mg po qd</code></strong> 晨服（常 <code>24–48h</code> 内痛热立退）",
+          "症状与 ESR 稳定 <code>1–2 周</code> 后每 <code>5–7 天</code> 减 <code>5 mg</code>，<strong>总疗程 <code>6–8 周</code></strong>"
+        ],
+        [
+          "<strong>一过性或永久甲减期</strong>",
+          "短期 <code>L-T4 25–50 μg/d</code>（亚甲炎半年复查试撤；桥本/ICI 多需长期替代）",
+          "桥本无须盲目大剂量补高碘"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>ICI 免疫检查点抑制剂相关甲状腺炎（中国 2024 irAE 共识）</strong>：PD-1 / PD-L1 / CTLA-4 治疗后常在数周至数月出现“先无痛一过性甲亢 → 迅速转为永久性甲减”，<strong>轻中度一般无需停用抗肿瘤免疫治疗</strong>；仅需每周期前复查甲功，进入甲减期及时启动 L-T4 并同步警惕并发 <strong>ICI 垂体炎</strong>。",
+        "<strong>难治颈痛诊断性试验警惕</strong>：口服泼尼松 <code>48–72 小时</code> 颈部剧痛与发热毫无缓解者，指南建议立刻安排细针穿刺 (FNA) 排除 <strong>甲状腺未分化癌、淋巴瘤或囊肿内出血</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "甲状腺炎床旁五大禁忌",
+      "bodyHtml": "- 将亚甲炎、产后炎或 ICI 甲状腺炎的一过性甲亢当成 Graves 病开具甲巯咪唑/PTU。<br>- 亚甲炎服用泼尼松 <code>3–7 天</code> 不痛了就断崖停药，极易引发反跳复发（复发率超半数）。<br>- 把急性化脓性甲状腺炎误当亚甲炎给予大剂量泼尼松，可迅速诱发颈深部脓肿扩散或致命纵隔炎。<br>- 激素治疗 <code>72 小时</code> 疼痛丝毫不缓解仍盲目加倍剂量而不行穿刺活检排除恶性肿瘤。<br>- 桥本患者长期盲目大量摄入海带紫菜或碘剂“消肿”，反而加速自身免疫滤泡破坏。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状腺炎是一组病因、临床表现和转归差异显著的甲状腺炎症性疾病总称："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>亚急性肉芽肿性甲状腺炎 (De Quervain)</strong>：最常继发于柯萨奇、腺病毒、流感及 SARS-CoV-2 等上呼吸道病毒感染后引发的免疫炎症反应，甲状腺滤泡上皮广泛崩解形成多核巨细胞肉芽肿，大量预存甲状腺激素一次性倾泻入血引发短暂甲亢，随后因贮存耗竭进入一过性甲减直至滤泡再生修复。",
+        "<strong>自身免疫性甲状腺炎</strong>：包含 <strong>慢性淋巴细胞性甲状腺炎（桥本氏病）</strong> 与 <strong>无痛性/产后甲状腺炎</strong>，由细胞免疫与高滴度 <strong>TPOAb / TgAb</strong> 持续损伤滤泡导致纤维化及永久甲减。",
+        "<strong>感染、医源性与纤维化型</strong>：<strong>急性化脓性甲状腺炎</strong> 多因细菌通过先天未闭 <strong>梨状窝瘘</strong> 侵入左侧叶所致；<strong>ICI 相关性甲状腺炎</strong> 系 T 细胞过度激活破坏滤泡；<strong>Riedel 甲状腺炎</strong> 现多归属 IgG4 相关硬化性疾病谱，表现为侵袭周边肌群木样硬块。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "类型",
+        "疼痛与体征特点",
+        "经典自然病程",
+        "远期永久甲减比例"
+      ],
+      "rows": [
+        [
+          "<strong>亚急性甲状腺炎</strong>",
+          "发热、颈前剧痛放散耳枕、质硬触痛可 <strong>左右叶“游走”</strong>",
+          "<strong>三相典型过程</strong>：甲亢期 (<code>4–6w</code>) → 过渡甲减期 → 恢复期",
+          "约 <code>10%–15%</code>"
+        ],
+        [
+          "<strong>桥本氏甲状腺炎</strong>",
+          "无痛、弥漫对称韧如橡皮伴峡部明显增大",
+          "隐匿起病，偶早期一过「桥本毒症」，渐进展为甲减",
+          "多数终身替代"
+        ],
+        [
+          "<strong>产后 / 无痛性炎</strong>",
+          "无痛无热、甲状腺轻度肿大无触痛",
+          "产后 <code>1 年</code> 内发生双向转归（先一过甲亢后甲减）",
+          "<code>20%–50%</code>，再孕易复发"
+        ],
+        [
+          "<strong>急性化脓性炎</strong>",
+          "高热寒战、<strong>红肿热痛伴波动感（多左侧）</strong>、吞咽剧痛",
+          "快速化脓形成脓肿，延误可破溃入纵隔气管",
+          "较少（局限破坏）"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>炎症与免疫标志</strong>：亚甲炎见 <strong>ESR 显著增快（常 <code>&gt;40–80 mm/h</code>）</strong>、CRP 升高，而白细胞多正常或仅轻度升高、<strong>PCT 不高</strong>；血清甲状腺球蛋白 (Tg) 因破坏显著飙升，TRAb 阴性；桥本及产后炎见高滴度 <strong>TPOAb / TgAb</strong>。",
+        "<strong>超声与摄碘核素分离现象</strong>：亚甲炎超声显示境界不清地图样低回声区，CDFI 病灶内部血流信号显著减少或缺失；¹³¹I 摄碘率 (<code>RAIU</code>) 与血清激素呈典型 <strong>“高激素、低摄取”分离</strong>。怀疑化脓者超声见混杂液性暗区，应立即抽脓送细菌涂片及厌氧需氧培养。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"甲状腺区疼痛或一过性甲亢\"] --> B{\"是否有高热寒战 / WBC+PCT↑↑ / 超声脓肿?\"}\n  B -- \"是\" --> C[\"急性化脓性甲状腺炎<br>禁激素，立即抗感染+引流\"]\n  B -- \"否, 触痛游走 + ESR↑↑ + 甲功分离\" --> D[\"亚急性甲状腺炎<br>NSAID 或短程泼尼松缓撤\"]\n  B -- \"无痛, TRAb阴性 + TPOAb阳性或用药史\" --> E[\"无痛/产后/ICI 甲状腺炎<br>禁ATD，对症随访防永久甲减\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：必须将亚甲炎早期与 <strong>Graves 病</strong>（无颈痛、TRAb 阳性、超声火海征）、<strong>急性化脓性甲状腺炎</strong> 及 <strong>甲状腺肿瘤囊内出血 / 未分化癌</strong> 精准区分。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>亚甲炎随访及防复发</strong>：绝大多数亚甲炎具有自限性，规范 <code>6–8 周</code> 阶梯减停激素复发率低；无论是否使用激素均不影响远期永久甲减发生率，治愈后 <code>6–12 个月</code> 建议复查一次 TSH 确认无遗留甲减。",
+        "<strong>跨科联动</strong>：<strong>耳鼻喉 / 甲乳外科</strong> 针对左侧急性化脓性甲状腺炎患儿/成人，在急性炎症控制后常规行吞钡或电子喉镜定位切除 <strong>先天性梨状窝瘘</strong> 防止反复化脓；<strong>肿瘤内科</strong> 对 ICI 免疫治疗患者每周期前联合随访甲功并鉴别中枢垂体炎。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>亚甲炎三联指纹</strong>：上感前驱史 + 颈前明显触痛放散耳颌 + <strong>ESR 显著增快（多 <code>&gt;50 mm/h</code>）</strong> + <strong>甲功分离现象</strong>（FT3/FT4↑ 而摄碘率 RAIU 极低 <code>&lt;2%</code>，超声呈低回声且内部血流稀疏）。",
+        "<strong>先排化脓炎再考虑用激素</strong>：颈前红肿热痛伴高热寒战、WBC 与 <strong>PCT 显著升高</strong> 或超声见液性暗区脓肿（多见左侧叶）时，属急性化脓性甲状腺炎，<strong>严禁使用糖皮质激素</strong>。",
+        "<strong>破坏性甲亢一律禁开 ATD</strong>：亚甲炎、无痛性/产后甲状腺炎及 ICI 免疫相关甲状腺炎早期表现为滤泡破坏漏出激素，甲巯咪唑/PTU 完全无效。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "疾病分期 / 类型",
+        "床旁首选处方",
+        "撤药节奏与停药节点"
+      ],
+      "rows": [
+        [
+          "<strong>所有破坏性甲状腺炎 · 甲亢期</strong>",
+          "<strong>普萘洛尔 <code>10–20 mg tid</code></strong> 或美托洛尔缓释片控制心悸",
+          "<strong>严禁使用 MMI / PTU</strong>；症状消退即可停药"
+        ],
+        [
+          "<strong>亚甲炎 · 轻症疼痛</strong>",
+          "塞来昔布 <code>200 mg po bid</code> 或布洛芬等 NSAIDs 对症",
+          "疗程 <code>1–2 周</code>，无效则转短程激素"
+        ],
+        [
+          "<strong>亚甲炎 · 中重度痛 / 高热</strong>",
+          "<strong>泼尼松 <code>20–40 mg po qd</code></strong> 晨服（常 <code>24–48h</code> 内痛热立退）",
+          "症状与 ESR 稳定 <code>1–2 周</code> 后每 <code>5–7 天</code> 减 <code>5 mg</code>，<strong>总疗程 <code>6–8 周</code></strong>"
+        ],
+        [
+          "<strong>一过性或永久甲减期</strong>",
+          "短期 <code>L-T4 25–50 μg/d</code>（亚甲炎半年复查试撤；桥本/ICI 多需长期替代）",
+          "桥本无须盲目大剂量补高碘"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>ICI 免疫检查点抑制剂相关甲状腺炎（中国 2024 irAE 共识）</strong>：PD-1 / PD-L1 / CTLA-4 治疗后常在数周至数月出现“先无痛一过性甲亢 → 迅速转为永久性甲减”，<strong>轻中度一般无需停用抗肿瘤免疫治疗</strong>；仅需每周期前复查甲功，进入甲减期及时启动 L-T4 并同步警惕并发 <strong>ICI 垂体炎</strong>。",
+        "<strong>难治颈痛诊断性试验警惕</strong>：口服泼尼松 <code>48–72 小时</code> 颈部剧痛与发热毫无缓解者，指南建议立刻安排细针穿刺 (FNA) 排除 <strong>甲状腺未分化癌、淋巴瘤或囊肿内出血</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "甲状腺炎床旁五大禁忌",
+      "bodyHtml": "- 将亚甲炎、产后炎或 ICI 甲状腺炎的一过性甲亢当成 Graves 病开具甲巯咪唑/PTU。<br>- 亚甲炎服用泼尼松 <code>3–7 天</code> 不痛了就断崖停药，极易引发反跳复发（复发率超半数）。<br>- 把急性化脓性甲状腺炎误当亚甲炎给予大剂量泼尼松，可迅速诱发颈深部脓肿扩散或致命纵隔炎。<br>- 激素治疗 <code>72 小时</code> 疼痛丝毫不缓解仍盲目加倍剂量而不行穿刺活检排除恶性肿瘤。<br>- 桥本患者长期盲目大量摄入海带紫菜或碘剂“消肿”，反而加速自身免疫滤泡破坏。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状腺炎是一组病因、临床表现和转归差异显著的甲状腺炎症性疾病总称："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>亚急性肉芽肿性甲状腺炎 (De Quervain)</strong>：最常继发于柯萨奇、腺病毒、流感及 SARS-CoV-2 等上呼吸道病毒感染后引发的免疫炎症反应，甲状腺滤泡上皮广泛崩解形成多核巨细胞肉芽肿，大量预存甲状腺激素一次性倾泻入血引发短暂甲亢，随后因贮存耗竭进入一过性甲减直至滤泡再生修复。",
+        "<strong>自身免疫性甲状腺炎</strong>：包含 <strong>慢性淋巴细胞性甲状腺炎（桥本氏病）</strong> 与 <strong>无痛性/产后甲状腺炎</strong>，由细胞免疫与高滴度 <strong>TPOAb / TgAb</strong> 持续损伤滤泡导致纤维化及永久甲减。",
+        "<strong>感染、医源性与纤维化型</strong>：<strong>急性化脓性甲状腺炎</strong> 多因细菌通过先天未闭 <strong>梨状窝瘘</strong> 侵入左侧叶所致；<strong>ICI 相关性甲状腺炎</strong> 系 T 细胞过度激活破坏滤泡；<strong>Riedel 甲状腺炎</strong> 现多归属 IgG4 相关硬化性疾病谱，表现为侵袭周边肌群木样硬块。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "类型",
+        "疼痛与体征特点",
+        "经典自然病程",
+        "远期永久甲减比例"
+      ],
+      "rows": [
+        [
+          "<strong>亚急性甲状腺炎</strong>",
+          "发热、颈前剧痛放散耳枕、质硬触痛可 <strong>左右叶“游走”</strong>",
+          "<strong>三相典型过程</strong>：甲亢期 (<code>4–6w</code>) → 过渡甲减期 → 恢复期",
+          "约 <code>10%–15%</code>"
+        ],
+        [
+          "<strong>桥本氏甲状腺炎</strong>",
+          "无痛、弥漫对称韧如橡皮伴峡部明显增大",
+          "隐匿起病，偶早期一过「桥本毒症」，渐进展为甲减",
+          "多数终身替代"
+        ],
+        [
+          "<strong>产后 / 无痛性炎</strong>",
+          "无痛无热、甲状腺轻度肿大无触痛",
+          "产后 <code>1 年</code> 内发生双向转归（先一过甲亢后甲减）",
+          "<code>20%–50%</code>，再孕易复发"
+        ],
+        [
+          "<strong>急性化脓性炎</strong>",
+          "高热寒战、<strong>红肿热痛伴波动感（多左侧）</strong>、吞咽剧痛",
+          "快速化脓形成脓肿，延误可破溃入纵隔气管",
+          "较少（局限破坏）"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>炎症与免疫标志</strong>：亚甲炎见 <strong>ESR 显著增快（常 <code>&gt;40–80 mm/h</code>）</strong>、CRP 升高，而白细胞多正常或仅轻度升高、<strong>PCT 不高</strong>；血清甲状腺球蛋白 (Tg) 因破坏显著飙升，TRAb 阴性；桥本及产后炎见高滴度 <strong>TPOAb / TgAb</strong>。",
+        "<strong>超声与摄碘核素分离现象</strong>：亚甲炎超声显示境界不清地图样低回声区，CDFI 病灶内部血流信号显著减少或缺失；¹³¹I 摄碘率 (<code>RAIU</code>) 与血清激素呈典型 <strong>“高激素、低摄取”分离</strong>。怀疑化脓者超声见混杂液性暗区，应立即抽脓送细菌涂片及厌氧需氧培养。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"甲状腺区疼痛或一过性甲亢\"] --> B{\"是否有高热寒战 / WBC+PCT↑↑ / 超声脓肿?\"}\n  B -- \"是\" --> C[\"急性化脓性甲状腺炎<br>禁激素，立即抗感染+引流\"]\n  B -- \"否, 触痛游走 + ESR↑↑ + 甲功分离\" --> D[\"亚急性甲状腺炎<br>NSAID 或短程泼尼松缓撤\"]\n  B -- \"无痛, TRAb阴性 + TPOAb阳性或用药史\" --> E[\"无痛/产后/ICI 甲状腺炎<br>禁ATD，对症随访防永久甲减\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：必须将亚甲炎早期与 <strong>Graves 病</strong>（无颈痛、TRAb 阳性、超声火海征）、<strong>急性化脓性甲状腺炎</strong> 及 <strong>甲状腺肿瘤囊内出血 / 未分化癌</strong> 精准区分。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>亚甲炎随访及防复发</strong>：绝大多数亚甲炎具有自限性，规范 <code>6–8 周</code> 阶梯减停激素复发率低；无论是否使用激素均不影响远期永久甲减发生率，治愈后 <code>6–12 个月</code> 建议复查一次 TSH 确认无遗留甲减。",
+        "<strong>跨科联动</strong>：<strong>耳鼻喉 / 甲乳外科</strong> 针对左侧急性化脓性甲状腺炎患儿/成人，在急性炎症控制后常规行吞钡或电子喉镜定位切除 <strong>先天性梨状窝瘘</strong> 防止反复化脓；<strong>肿瘤内科</strong> 对 ICI 免疫治疗患者每周期前联合随访甲功并鉴别中枢垂体炎。"
+      ]
+    }
+  ]
+}

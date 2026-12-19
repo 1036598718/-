@@ -1,0 +1,72 @@
+{
+  "id": "gastro-pancreatitis",
+  "title": "急性胰腺炎",
+  "kindLabel": "消化 · 肝胆胰急重症",
+  "deptTitle": "消化",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-gi",
+    "sleisenger-gi",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "cma-gi": "2023–2024 版",
+    "sleisenger-gi": "11e (2021)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "corrCa",
+    "freeWater"
+  ],
+  "relatedDrugs": [
+    "insulin_regular",
+    "omeprazole"
+  ],
+  "relatedScripts": [
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>确诊三选二</strong>：持续中上腹剧痛向腰背部放射 + 血淀粉酶/脂肪酶 ≥3 倍正常上限 + 典型胰腺影像改变。",
+        "<strong>黄金 24 小时管理</strong>：<strong>早期目标导向乳酸林格液复苏</strong>（5–10 mL/kg/h 监测尿量与红细胞压积，防过量液体超负荷肺水肿）+ 充分镇痛 + <strong>高甘油三酯性（TG ≥11.3 mmol/L）加胰岛素泵</strong>降脂至 &lt;5.6 mmol/L + 能耐受时尽早开放经口或鼻空肠营养。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>病因必查</strong>：入院即查血脂甘油三酯 TG、血钙（排高钙危象）与肝胆超声（排胆源性梗阻）。",
+        "<strong>重症预警</strong>：48 小时后仍存在持续器官衰竭、白细胞飙升、CRP &gt;150、红细胞压积未下降或低钙提示重症可能。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "急性胰腺炎避坑铁律",
+      "bodyHtml": "1. 轻症无胆管炎或坏死感染证据 <strong>不常规预防性使用广谱抗菌药</strong>。<br>2. 首选 <strong>乳酸林格液</strong>（高钙性胰腺炎改用 0.9% NS 除外），控制 48h 液体正平衡防腹腔高压与呼吸衰竭。<br>3. 胆源性合并急性梗阻性化脓性胆管炎须 24 小时内急诊 ERCP 减压引流。"
+    }
+  ]
+}

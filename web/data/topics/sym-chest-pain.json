@@ -1,0 +1,57 @@
+{
+  "id": "sym-chest-pain",
+  "title": "急性胸痛 / 胸闷分流",
+  "kindLabel": "急诊主诉分流 SOP",
+  "isScript": false,
+  "isSymptom": true,
+  "sources": [
+    "esc-guidelines",
+    "acc-aha",
+    "cn-consensus-er-shock"
+  ],
+  "verifiedEditions": {
+    "esc-guidelines": "2024–2025",
+    "acc-aha": "2025 Update",
+    "cn-consensus-er-shock": "2024 共识"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 10 分钟内必须排查五大致命胸痛",
+      "anchorLabel": "10 分钟内必须排查五大致命胸痛",
+      "html": "⚡ 10 分钟内必须排查五大致命胸痛"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>急性冠脉综合征 (ACS)</strong> → <strong>10 min 内拉 12 导联 ECG</strong>（下壁加 V3R–V5R、后壁 V7–V9）+ <code>hs-cTn (0h/1h)</code>；",
+        "<strong>主动脉夹层 (AD)</strong> → 突发撕裂痛、<strong>双臂血压压差 &gt;20 mmHg</strong>、D-二聚体飙高 → <strong>禁抗栓！立刻主动脉 CTA</strong>；",
+        "<strong>急性肺栓塞 (PE)</strong> → 胸痛+呼吸困难+低氧+心动过速 → 低危按年龄校正 D-二聚体，中高危直接 <strong>CTPA</strong>；",
+        "<strong>张力性气胸</strong> → 单侧呼吸音消失+叩诊鼓音+休克 → <strong>不等胸片直接 2 肋间/5 肋间穿刺减压</strong>；",
+        "<strong>心脏压塞 / 食管破裂</strong> → Beck 三联征（低血压+颈静脉怒张+心音遥远）→ <strong>床旁心超 POCUS</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "💊 首诊开单与确诊处理红线",
+      "anchorLabel": "首诊开单与确诊处理红线",
+      "html": "💊 首诊开单与确诊处理红线"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>开单套餐</strong>：MOVE + <strong>12导联 ECG + 双上肢血压 + hs-cTn + D-二聚体 + 血气 + 床旁胸片/心超</strong>。",
+        "<strong>致命红线</strong>：在尚未询问疼痛性质、双臂压差排除主动脉夹层前，<strong>切勿盲目直接嚼服阿司匹林 300mg + 替格瑞洛 + 肝素！</strong>"
+      ]
+    }
+  ]
+}

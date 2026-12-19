@@ -1,0 +1,56 @@
+{
+  "id": "sym-abdominal-pain",
+  "title": "急性腹痛",
+  "kindLabel": "急诊主诉分流 SOP",
+  "isScript": false,
+  "isSymptom": true,
+  "sources": [
+    "cma-gi",
+    "williams-endo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "cma-gi": "2023–2024 版",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "急诊必排四大重症",
+      "anchorLabel": "急诊必排四大重症",
+      "html": "急诊必排四大重症"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>育龄女性下腹痛必查血/尿 β-hCG</strong>（排异位妊娠破裂大出血）；",
+        "<strong>中老年上腹痛必拉 12导联 ECG + hs-cTn</strong>（下壁心梗常伪装成『急性胃痛』!）；",
+        "<strong>不明强烈全腹痛+呕吐但腹肌不硬（假性急腹症）</strong>：立刻测 <strong>指尖血糖 + 血酮/血气 + 电解质 + 皮质醇</strong>（<strong>DKA</strong> 与 <strong>肾上腺危象</strong> 极易模拟急腹症，切忌错推外科开腹!）；",
+        "<strong>腹痛伴大汗休克/腰背痛</strong>：急诊超声排 <strong>腹主动脉瘤破裂 / 肠系膜缺血 (高乳酸与剧痛症状不符!)</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "💊 首诊开单",
+      "anchorLabel": "首诊开单",
+      "html": "💊 首诊开单"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>常规</strong>：血尿常规 + 血脂肪酶/淀粉酶 + 肝肾功电解质 + 血糖血酮 + 乳酸 + <strong>β-hCG (育龄女)</strong> + <strong>ECG</strong> + 立位腹平片 / 全腹 CT / 肝胆胰彩超。",
+        "<strong>禁食禁水</strong>：疑外科急腹症或急性胰腺炎明确前严禁随意大推强效止痛药掩盖腹膜炎体征及先禁食水。"
+      ]
+    }
+  ]
+}

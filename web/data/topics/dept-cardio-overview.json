@@ -1,0 +1,87 @@
+{
+  "id": "dept-cardio-overview",
+  "title": "心血管内科",
+  "kindLabel": "心内 · 入科生存包",
+  "deptTitle": "心内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "braunwald",
+    "cma-hf",
+    "esc-guidelines"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "braunwald": "12e (2022)",
+    "cma-hf": "2024 版",
+    "esc-guidelines": "2024–2025"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>急诊必查</strong>：入院 10 分钟内完成 12 导联心电图、高敏肌钙蛋白、BNP 或 NT-proBNP、D-二聚体与床旁双侧血压。",
+        "<strong>基础检验</strong>：血尿便常规、肝肾功、血钾血镁血钙、空腹血脂与血糖、凝血功能、甲状腺功能。",
+        "<strong>器械影像</strong>：经胸心脏超声、胸片、动态心电图与颈动脉超声，胸痛撕裂感先做主动脉 CTA。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "核对心衰患者每日晨起空腹体重及 24 小时出入量，关注血钾与肾功能动态趋势",
+          "html": "核对心衰患者每日晨起空腹体重及 24 小时出入量，关注血钾与肾功能动态趋势"
+        },
+        {
+          "raw": "检查双联抗血小板或口服抗凝患者有无黑便、牙龈出血或血红蛋白进行性下降",
+          "html": "检查双联抗血小板或口服抗凝患者有无黑便、牙龈出血或血红蛋白进行性下降"
+        },
+        {
+          "raw": "应用胺碘酮、β 受体阻滞剂或地高辛者复核心率、PR 间期及 QTc 间期",
+          "html": "应用胺碘酮、β 受体阻滞剂或地高辛者复核心率、PR 间期及 QTc 间期"
+        },
+        {
+          "raw": "确认阿司匹林以外高危出血患者已加用质子泵抑制剂护胃",
+          "html": "确认阿司匹林以外高危出血患者已加用质子泵抑制剂护胃"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>电复律与除颤</strong>：室颤或无脉室速行非同步电除颤；血流动力学不稳的室上速、房颤选用同步电复律。",
+        "<strong>微泵升压与扩血管</strong>：硝普钠、硝酸甘油与去甲肾上腺素严密监测有创或袖带血压，防骤降诱发冠脉低灌注。"
+      ]
+    }
+  ]
+}

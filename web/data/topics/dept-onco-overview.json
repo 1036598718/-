@@ -1,0 +1,87 @@
+{
+  "id": "dept-onco-overview",
+  "title": "肿瘤内科",
+  "kindLabel": "肿瘤 · 入科生存包",
+  "deptTitle": "肿瘤",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "csco-heme-onco",
+    "nccn-esmo",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "csco-heme-onco": "2025 版",
+    "nccn-esmo": "2025 v1/v2",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>基线评估</strong>：血常规、肝肾功、电解质、LDH、凝血、心电图、心脏超声、肺部与腹部增强 CT、体力状态 PS 评分。",
+        "<strong>靶向与免疫基线</strong>：甲状腺功能全套、清晨皮质醇与 ACTH、心肌酶与肌钙蛋白、乙肝两对半、空腹血糖及肺功能。",
+        "<strong>症状评估</strong>：常规记录数字疼痛评分 NRS 及营养风险筛查。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "肿瘤患者服用阿片类止痛药常规同步开具通便药物，备足即释阿片处理爆发痛",
+          "html": "肿瘤患者服用阿片类止痛药常规同步开具通便药物，备足即释阿片处理爆发痛"
+        },
+        {
+          "raw": "免疫检查点抑制剂治疗者新发乏力、腹泻、呼吸困难或肝酶升高第一时间排查 irAE 毒性",
+          "html": "免疫检查点抑制剂治疗者新发乏力、腹泻、呼吸困难或肝酶升高第一时间排查 irAE 毒性"
+        },
+        {
+          "raw": "化疗后 7–14 天密切复查血常规中性粒与血小板，评估集落刺激因子预防指征",
+          "html": "化疗后 7–14 天密切复查血常规中性粒与血小板，评估集落刺激因子预防指征"
+        },
+        {
+          "raw": "骨转移应用地舒单抗或唑来膦酸前核对血钙正常并关注下颌骨坏死与肾功能",
+          "html": "骨转移应用地舒单抗或唑来膦酸前核对血钙正常并关注下颌骨坏死与肾功能"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>阿片换算与滴定</strong>：记录每日即释解救总剂量并在 24 小时后并入次日缓释基础量，严防阿片过量呼吸抑制。",
+        "<strong>肿瘤急症识别</strong>：背痛伴下肢无力或尿潴留急查全脊柱 MRI 排脊髓压迫；头颈颜面水肿警惕上腔静脉综合征。"
+      ]
+    }
+  ]
+}

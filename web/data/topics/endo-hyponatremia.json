@@ -1,0 +1,422 @@
+{
+  "id": "endo-hyponatremia",
+  "title": "低钠血症与水盐代谢紊乱",
+  "kindLabel": "内分泌 · 骨松与水盐代谢",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "cn-consensus-lytes",
+    "williams-endo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "cn-consensus-lytes": "2024 共识",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "corrNa",
+    "osm",
+    "freeWater"
+  ],
+  "relatedDrugs": [
+    "tolvaptan",
+    "desmopressin",
+    "furosemide"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>纠钠速率死亡警线（防脑桥中央髓鞘溶解 ODS！）</strong>：慢性（<code>≥48h</code>）或起病不明低钠，<strong>24 小时内血钠上升上限 <code>≤6–8 mmol/L</code></strong>（低钾、长期酗酒、营养不良、肝硬化、<code>Na⁺ &lt;105</code> 极高危人群更应严格压在 <strong><code>≤6 mmol/L / 24h</code></strong>）。",
+        "<strong>急性重度脑水肿症状（癫痫、昏迷、中枢呕吐）先保命</strong>：立即推注 <strong><code>3% 高渗盐水 100–150 mL</code>（20 分钟滴完）</strong>，快速拉升 <code>4–6 mmol/L</code> 挽救脑疝，随后立刻停推记账。",
+        "<strong>确诊 SIADH 前必排两项“内分泌伪装”</strong>：任何等容量低渗低钠均须先查 <strong><code>08:00 皮质醇/ACTH</code>（排肾上腺减退！）</strong> 与 <strong><code>FT4/TSH</code>（排重度甲减！）</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床分型 / 危机",
+        "床旁标准化处理与处方",
+        "安全上限与核心监控"
+      ],
+      "rows": [
+        [
+          "<strong>急性重度脑水肿症状性低钠</strong>",
+          "<strong><code>3% NaCl 100–150 mL ivgtt</code>（<code>20 min</code>）</strong>，必要时间隔 <code>20–30 min</code> 复查可最多再重复 1–2 次",
+          "达升幅 <code>4–6 mmol/L</code> 即刹车；确保全天 <strong><code>24h 总升幅仍 ≤8 mmol/L</code></strong>"
+        ],
+        [
+          "<strong>慢性轻中度 SIADH 基础方案</strong>",
+          "停诱药（SSRI/卡马西平/噻嗪类）+ 严格 <strong>总入液限制 <code>500–800 mL/d</code></strong>（保证盐及蛋白溶质）",
+          "必须排查胸部 CT 排除 <strong>小细胞肺癌</strong> 等隐匿肿瘤"
+        ],
+        [
+          "<strong>顽固等/高容量低钠药物方案</strong>",
+          "院内起始 <strong>托伐普坦 <code>7.5–15 mg po qd</code></strong>",
+          "<strong>服药当天切勿同时严厉限水</strong>，每 <code>4–6h</code> 测血钠防尿量大增血钠飙升"
+        ],
+        [
+          "<strong>纠钠过快过矫急救刹车</strong>",
+          "立刻停所有含钠高渗液 → <strong><code>去氨加压素 (DDAVP) 2 μg iv q6–8h</code></strong> + 适量 <code>5% GS</code> 回拉",
+          "当 <code>12h</code> 血钠升超 <code>5–6</code> 且突发海量稀尿 (<code>&gt;100–150 mL/h</code>) 立刻用"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>固定小袋冲击法替代繁琐估算（2024 国内外电解质共识）</strong>：急性重度症状性低钠无需耗费时间套复杂公式估算滴速，强烈推荐直接 <strong><code>3% NaCl 100–150 mL</code> 20 分钟固定袋推注法</strong>，迅速且安全性最高。",
+        "<strong>DDAVP 主动钳闭救援 (Clamp Strategy)</strong>：成为纠正低血容量或激素替代后突然汹涌排尿致血钠暴升的一线标准抢救常规——及时锁水回拉甚至能在出现过矫早期挽救原本可能暴发的 ODS。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "低钠血症五大临床死线",
+      "bodyHtml": "- 对无重度脑症状的慢性 <code>116 mmol/L</code> 低钠持续大量挂高渗盐水，24 小时拉升 <code>14 mmol/L</code> 可在 <code>3–6 天</code> 后致不可逆 <strong>渗透性脱髓鞘综合征 (ODS)</strong> 四肢瘫死亡。<br>- 开托伐普坦的同时要求患者严格一口水不喝，又不每 <code>4–6h</code> 查血钠，极易使血钠飙破上限。<br>- 未查 <code>08:00 皮质醇</code> 排除 Addison/垂体炎直接诊断 SIADH 并限制入液或上托伐普坦，加重肾上腺危象休克。<br>- 低容量呕吐/噻嗪停药患者补液恢复血容量瞬间 ADH 撤退，放任每小时排几百毫升稀释尿不打 DDAVP 刹车（院内引发 ODS 最常见隐蔽陷阱！）。<br>- 把蛛网膜下腔出血后脱水多尿的 <strong>脑耗盐综合征 (CSWS)</strong> 当成 SIADH 严格限水，诱发严重脑血管痉挛与大面积脑梗死。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "低钠血症 (<code>血钠 &lt;135 mmol/L</code>) 本质绝大多数属于 <strong>体内水相对多于钠（水排泄障碍或水摄入过载）</strong>。依据有效渗透压与细胞外液容量状态分四类："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>假性与高渗性低钠</strong>：严重高脂血症/高球蛋白血症（离子电极直接测定法已规避误差）；显著高血糖等渗透活性物质将细胞内水吸至细胞外稀释血钠（<strong>血糖每高出正常 <code>5.6 mmol/L</code>，实测血钠下降约 <code>1.6–2.4 mmol/L</code></strong> → 必须用校正血钠还原真实水平）。",
+        "<strong>低容量性低渗低钠</strong>（既缺水又缺钠，且缺钠为主）：肾外途径（呕吐、腹泻、烧伤、腹水引流，尿钠 <code>&lt;20 mmol/L</code>） vs 肾性失钠（<strong>噻嗪类利尿剂住院最常见</strong>、原发肾上腺减退缺醛固酮、<strong>脑耗盐综合征 CSWS</strong>，尿钠 <code>&gt;30</code>）。",
+        "<strong>高容量水肿性低渗低钠</strong>：慢性心衰、失代偿肝硬化、肾病综合征，有效动脉血容量不足刺激交感与非渗透性 AVP 持续释放潴留自由水。",
+        "<strong>等容量性低渗低钠</strong>：以 <strong>抗利尿激素分泌不当综合征 (SIADH)</strong> 最经典——由 <strong>小细胞肺癌</strong> 异位合成、肺炎/结核/颅脑疾患刺激、或住院药物（<strong>SSRI/SNRI 抗抑郁药、卡马西平/奥卡西平、环磷酰胺、长春新碱、PPI</strong>）诱发；亦常见于 <strong>继发 ACTH/皮质醇缺乏</strong> 及严重甲减。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>急性 (<code>&lt;48h</code>) vs 慢性 (<code>≥48h</code>) 脑适应机制</strong>：急性骤跌时脑细胞来不及调节渗压，水分子涌入致急性脑水肿（剧烈头痛、恶心呕吐、癫痫、昏迷及脑疝）；而持续 <code>&gt;48 小时</code> 的慢性低钠，脑星形胶质细胞已主动排出大量细胞内钾及有机渗透溶质（谷氨酰胺、牛磺酸等）使脑体积恢复平衡——<strong>正因如此，慢性患者往往仅仅表现轻度步态不稳、跌倒风险增加、注意力减退或看似完全无症状</strong>！此时若快速猛拉高血钠，细胞来不及重新合成保护性有机溶质，血浆渗透压猛高于脑内导致胶质细胞骤然脱水破裂溶解，发生致命的 <strong>渗透性脱髓鞘综合征 (ODS)</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>五项同步采集原则</strong>：诊断低钠病因切勿只看单一血清电解质，应 <strong>同一次同时采血及留随机点尿</strong>：<strong>血渗透压</strong> + <strong>血糖/血脂</strong> + <strong>尿渗透压 ($U_{osm}$)</strong> + <strong>随机尿钠 ($U_{Na}$)</strong> + <strong><code>08:00 皮质醇</code> 与 <code>FT4/TSH</code></strong> + 血尿酸、BUN 与血钾。",
+        "<strong>SIADH 核心确诊画像</strong>：真实低渗 (<code>&lt;275 mOsm/kg</code>) + 尿液未能相应最大稀释 (<code>U_osm &gt;100</code>, 常 <code>&gt;300</code>) + 尿钠升高 (<code>U_Na &gt;30 mmol/L</code>) + 低血尿酸 (<code>&lt;240 μmol/L</code>) + 临床等容量且排除皮质减退、甲减与利尿剂。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"血钠 <135 mmol/L\"] --> B[\"计算校正 Na+ 与测血渗透压\"]\n  B -- \"真性低渗 <275 mOsm/kg\" --> C[\"查随机尿渗透压 Uosm\"]\n  C -- \"Uosm ≤100\" --> D[\"原发性多饮 / 啤酒嗜饮者低溶质摄入<br>严密防自主猛排尿过矫\"]\n  C -- \"Uosm >100\" --> E[\"评估细胞外液容量 + 查随机尿钠 UNa\"]\n  E -- \"低容量 & UNa<20\" --> F[\"肾外失液: 补 0.9% NS 扩容<br>容稳后防尿崩样过快升温\"]\n  E -- \"高容量水肿\" --> G[\"心衰 / 肝硬化 / 肾病 (限水+利尿/托伐普坦)\"]\n  E -- \"等容量 & UNa>30\" --> H[\"先查 08:00皮质醇 + FT4/TSH → 确诊 SIADH\"]"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "鉴别特征（神经科会诊高频）",
+        "SIADH",
+        "脑耗盐综合征 (CSWS)"
+      ],
+      "rows": [
+        [
+          "<strong>细胞外液容量状态</strong>",
+          "<strong>等容量或轻度偏高</strong>（无脱水、中心静脉压正常/偏高）",
+          "<strong>真正低容量脱水</strong>（眼窝凹、直立低血压、HCT↑、CVP 低）"
+        ],
+        [
+          "<strong>尿量与血尿酸 / BUN</strong>",
+          "尿量偏少或正常；血尿酸与 BUN 常降低",
+          "<strong>显著多尿伴尿钠极高 (<code>&gt;40–80+</code>)</strong>；BUN/Cr 上升"
+        ],
+        [
+          "<strong>本质治疗方向（完全相反!）</strong>",
+          "<strong>严格限水 (<code>&lt;800–1000 mL/d</code>) ± 高盐 / 托伐普坦</strong>",
+          "<strong>积极 NS / 高渗盐水补液扩容，禁止限水！</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>特殊低溶质摄入低钠（“啤酒嗜饮者 / 茶与烤面包综合征”）</strong>：老年人长期营养差饮水多或大量饮酒导致肾脏缺乏尿素/钠离子等排泄溶质，日常尿渗透压极低且一入院喝点汤吃点盐就立刻猛排海量稀释尿，<strong>极其容易发生医源性血钠飙升和 ODS</strong>，入院补液必须极其保守并高频监测血钠！",
+        "<strong>跨科联动</strong>：<strong>神经内外科</strong> 精准甄别颅脑术后/蛛网膜下腔出血后 CSWS vs SIADH；<strong>心血管与消化内科</strong> 管控心衰/肝硬化高容量顽固低钠；<strong>肿瘤科</strong> 积极筛查伴小细胞肺癌或 ICI 免疫相关性垂体炎诱发的 SIADH 样表现。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>纠钠速率死亡警线（防脑桥中央髓鞘溶解 ODS！）</strong>：慢性（<code>≥48h</code>）或起病不明低钠，<strong>24 小时内血钠上升上限 <code>≤6–8 mmol/L</code></strong>（低钾、长期酗酒、营养不良、肝硬化、<code>Na⁺ &lt;105</code> 极高危人群更应严格压在 <strong><code>≤6 mmol/L / 24h</code></strong>）。",
+        "<strong>急性重度脑水肿症状（癫痫、昏迷、中枢呕吐）先保命</strong>：立即推注 <strong><code>3% 高渗盐水 100–150 mL</code>（20 分钟滴完）</strong>，快速拉升 <code>4–6 mmol/L</code> 挽救脑疝，随后立刻停推记账。",
+        "<strong>确诊 SIADH 前必排两项“内分泌伪装”</strong>：任何等容量低渗低钠均须先查 <strong><code>08:00 皮质醇/ACTH</code>（排肾上腺减退！）</strong> 与 <strong><code>FT4/TSH</code>（排重度甲减！）</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床分型 / 危机",
+        "床旁标准化处理与处方",
+        "安全上限与核心监控"
+      ],
+      "rows": [
+        [
+          "<strong>急性重度脑水肿症状性低钠</strong>",
+          "<strong><code>3% NaCl 100–150 mL ivgtt</code>（<code>20 min</code>）</strong>，必要时间隔 <code>20–30 min</code> 复查可最多再重复 1–2 次",
+          "达升幅 <code>4–6 mmol/L</code> 即刹车；确保全天 <strong><code>24h 总升幅仍 ≤8 mmol/L</code></strong>"
+        ],
+        [
+          "<strong>慢性轻中度 SIADH 基础方案</strong>",
+          "停诱药（SSRI/卡马西平/噻嗪类）+ 严格 <strong>总入液限制 <code>500–800 mL/d</code></strong>（保证盐及蛋白溶质）",
+          "必须排查胸部 CT 排除 <strong>小细胞肺癌</strong> 等隐匿肿瘤"
+        ],
+        [
+          "<strong>顽固等/高容量低钠药物方案</strong>",
+          "院内起始 <strong>托伐普坦 <code>7.5–15 mg po qd</code></strong>",
+          "<strong>服药当天切勿同时严厉限水</strong>，每 <code>4–6h</code> 测血钠防尿量大增血钠飙升"
+        ],
+        [
+          "<strong>纠钠过快过矫急救刹车</strong>",
+          "立刻停所有含钠高渗液 → <strong><code>去氨加压素 (DDAVP) 2 μg iv q6–8h</code></strong> + 适量 <code>5% GS</code> 回拉",
+          "当 <code>12h</code> 血钠升超 <code>5–6</code> 且突发海量稀尿 (<code>&gt;100–150 mL/h</code>) 立刻用"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>固定小袋冲击法替代繁琐估算（2024 国内外电解质共识）</strong>：急性重度症状性低钠无需耗费时间套复杂公式估算滴速，强烈推荐直接 <strong><code>3% NaCl 100–150 mL</code> 20 分钟固定袋推注法</strong>，迅速且安全性最高。",
+        "<strong>DDAVP 主动钳闭救援 (Clamp Strategy)</strong>：成为纠正低血容量或激素替代后突然汹涌排尿致血钠暴升的一线标准抢救常规——及时锁水回拉甚至能在出现过矫早期挽救原本可能暴发的 ODS。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "低钠血症五大临床死线",
+      "bodyHtml": "- 对无重度脑症状的慢性 <code>116 mmol/L</code> 低钠持续大量挂高渗盐水，24 小时拉升 <code>14 mmol/L</code> 可在 <code>3–6 天</code> 后致不可逆 <strong>渗透性脱髓鞘综合征 (ODS)</strong> 四肢瘫死亡。<br>- 开托伐普坦的同时要求患者严格一口水不喝，又不每 <code>4–6h</code> 查血钠，极易使血钠飙破上限。<br>- 未查 <code>08:00 皮质醇</code> 排除 Addison/垂体炎直接诊断 SIADH 并限制入液或上托伐普坦，加重肾上腺危象休克。<br>- 低容量呕吐/噻嗪停药患者补液恢复血容量瞬间 ADH 撤退，放任每小时排几百毫升稀释尿不打 DDAVP 刹车（院内引发 ODS 最常见隐蔽陷阱！）。<br>- 把蛛网膜下腔出血后脱水多尿的 <strong>脑耗盐综合征 (CSWS)</strong> 当成 SIADH 严格限水，诱发严重脑血管痉挛与大面积脑梗死。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "低钠血症 (<code>血钠 &lt;135 mmol/L</code>) 本质绝大多数属于 <strong>体内水相对多于钠（水排泄障碍或水摄入过载）</strong>。依据有效渗透压与细胞外液容量状态分四类："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>假性与高渗性低钠</strong>：严重高脂血症/高球蛋白血症（离子电极直接测定法已规避误差）；显著高血糖等渗透活性物质将细胞内水吸至细胞外稀释血钠（<strong>血糖每高出正常 <code>5.6 mmol/L</code>，实测血钠下降约 <code>1.6–2.4 mmol/L</code></strong> → 必须用校正血钠还原真实水平）。",
+        "<strong>低容量性低渗低钠</strong>（既缺水又缺钠，且缺钠为主）：肾外途径（呕吐、腹泻、烧伤、腹水引流，尿钠 <code>&lt;20 mmol/L</code>） vs 肾性失钠（<strong>噻嗪类利尿剂住院最常见</strong>、原发肾上腺减退缺醛固酮、<strong>脑耗盐综合征 CSWS</strong>，尿钠 <code>&gt;30</code>）。",
+        "<strong>高容量水肿性低渗低钠</strong>：慢性心衰、失代偿肝硬化、肾病综合征，有效动脉血容量不足刺激交感与非渗透性 AVP 持续释放潴留自由水。",
+        "<strong>等容量性低渗低钠</strong>：以 <strong>抗利尿激素分泌不当综合征 (SIADH)</strong> 最经典——由 <strong>小细胞肺癌</strong> 异位合成、肺炎/结核/颅脑疾患刺激、或住院药物（<strong>SSRI/SNRI 抗抑郁药、卡马西平/奥卡西平、环磷酰胺、长春新碱、PPI</strong>）诱发；亦常见于 <strong>继发 ACTH/皮质醇缺乏</strong> 及严重甲减。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>急性 (<code>&lt;48h</code>) vs 慢性 (<code>≥48h</code>) 脑适应机制</strong>：急性骤跌时脑细胞来不及调节渗压，水分子涌入致急性脑水肿（剧烈头痛、恶心呕吐、癫痫、昏迷及脑疝）；而持续 <code>&gt;48 小时</code> 的慢性低钠，脑星形胶质细胞已主动排出大量细胞内钾及有机渗透溶质（谷氨酰胺、牛磺酸等）使脑体积恢复平衡——<strong>正因如此，慢性患者往往仅仅表现轻度步态不稳、跌倒风险增加、注意力减退或看似完全无症状</strong>！此时若快速猛拉高血钠，细胞来不及重新合成保护性有机溶质，血浆渗透压猛高于脑内导致胶质细胞骤然脱水破裂溶解，发生致命的 <strong>渗透性脱髓鞘综合征 (ODS)</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>五项同步采集原则</strong>：诊断低钠病因切勿只看单一血清电解质，应 <strong>同一次同时采血及留随机点尿</strong>：<strong>血渗透压</strong> + <strong>血糖/血脂</strong> + <strong>尿渗透压 ($U_{osm}$)</strong> + <strong>随机尿钠 ($U_{Na}$)</strong> + <strong><code>08:00 皮质醇</code> 与 <code>FT4/TSH</code></strong> + 血尿酸、BUN 与血钾。",
+        "<strong>SIADH 核心确诊画像</strong>：真实低渗 (<code>&lt;275 mOsm/kg</code>) + 尿液未能相应最大稀释 (<code>U_osm &gt;100</code>, 常 <code>&gt;300</code>) + 尿钠升高 (<code>U_Na &gt;30 mmol/L</code>) + 低血尿酸 (<code>&lt;240 μmol/L</code>) + 临床等容量且排除皮质减退、甲减与利尿剂。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"血钠 <135 mmol/L\"] --> B[\"计算校正 Na+ 与测血渗透压\"]\n  B -- \"真性低渗 <275 mOsm/kg\" --> C[\"查随机尿渗透压 Uosm\"]\n  C -- \"Uosm ≤100\" --> D[\"原发性多饮 / 啤酒嗜饮者低溶质摄入<br>严密防自主猛排尿过矫\"]\n  C -- \"Uosm >100\" --> E[\"评估细胞外液容量 + 查随机尿钠 UNa\"]\n  E -- \"低容量 & UNa<20\" --> F[\"肾外失液: 补 0.9% NS 扩容<br>容稳后防尿崩样过快升温\"]\n  E -- \"高容量水肿\" --> G[\"心衰 / 肝硬化 / 肾病 (限水+利尿/托伐普坦)\"]\n  E -- \"等容量 & UNa>30\" --> H[\"先查 08:00皮质醇 + FT4/TSH → 确诊 SIADH\"]"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "鉴别特征（神经科会诊高频）",
+        "SIADH",
+        "脑耗盐综合征 (CSWS)"
+      ],
+      "rows": [
+        [
+          "<strong>细胞外液容量状态</strong>",
+          "<strong>等容量或轻度偏高</strong>（无脱水、中心静脉压正常/偏高）",
+          "<strong>真正低容量脱水</strong>（眼窝凹、直立低血压、HCT↑、CVP 低）"
+        ],
+        [
+          "<strong>尿量与血尿酸 / BUN</strong>",
+          "尿量偏少或正常；血尿酸与 BUN 常降低",
+          "<strong>显著多尿伴尿钠极高 (<code>&gt;40–80+</code>)</strong>；BUN/Cr 上升"
+        ],
+        [
+          "<strong>本质治疗方向（完全相反!）</strong>",
+          "<strong>严格限水 (<code>&lt;800–1000 mL/d</code>) ± 高盐 / 托伐普坦</strong>",
+          "<strong>积极 NS / 高渗盐水补液扩容，禁止限水！</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>特殊低溶质摄入低钠（“啤酒嗜饮者 / 茶与烤面包综合征”）</strong>：老年人长期营养差饮水多或大量饮酒导致肾脏缺乏尿素/钠离子等排泄溶质，日常尿渗透压极低且一入院喝点汤吃点盐就立刻猛排海量稀释尿，<strong>极其容易发生医源性血钠飙升和 ODS</strong>，入院补液必须极其保守并高频监测血钠！",
+        "<strong>跨科联动</strong>：<strong>神经内外科</strong> 精准甄别颅脑术后/蛛网膜下腔出血后 CSWS vs SIADH；<strong>心血管与消化内科</strong> 管控心衰/肝硬化高容量顽固低钠；<strong>肿瘤科</strong> 积极筛查伴小细胞肺癌或 ICI 免疫相关性垂体炎诱发的 SIADH 样表现。"
+      ]
+    }
+  ]
+}

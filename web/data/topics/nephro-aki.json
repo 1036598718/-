@@ -1,0 +1,139 @@
+{
+  "id": "nephro-aki",
+  "title": "急性肾损伤",
+  "kindLabel": "肾内 · 急性肾损伤 (AKI)",
+  "deptTitle": "肾内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "kdigo-ckd",
+    "cma-ckd",
+    "cn-consensus-crs-aki",
+    "brenner-kidney"
+  ],
+  "verifiedEditions": {
+    "kdigo-ckd": "2024–2025",
+    "cma-ckd": "2023 版",
+    "cn-consensus-crs-aki": "2024 共识",
+    "brenner-kidney": "11e (2020)"
+  },
+  "relatedCalcs": [
+    "egfr",
+    "freeWater"
+  ],
+  "relatedDrugs": [
+    "furosemide",
+    "kcl_szc",
+    "crystalloids_ns_rl",
+    "vancomycin",
+    "meropenem"
+  ],
+  "relatedScripts": [
+    "hyperkalemia",
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>KDIGO 诊断标准</strong>（任满足 1 项）：① <code>48h</code> 内 SCr 升 <code>≥26.5 μmol/L</code>；② <code>7d</code> 内 SCr 升 <code>≥1.5 倍</code> 基线；③ 尿量 <code>&lt;0.5 mL/kg/h</code> 持续 <code>≥6h</code>。",
+        "<strong>床旁三分法第一步</strong>：先<strong>摸下腹/扫膀胱超声排梗阻</strong>（尿管堵塞/尿潴留！）→ 看容量与近期<strong>用药清单 (SADMANS + 造影 + 万古/NSAIDs)</strong> 区分<strong>肾前性</strong> vs <strong>肾实质 (ATN/RPGN/AIN)</strong>！",
+        "<strong>通用保肾三板斧</strong>：① <strong>立刻停一切肾毒药与 SADMANS</strong>；② 精准记 <strong>24h 出入量</strong> 与每日 SCr/电解质；③ 维持 <strong>MAP ≥65 mmHg</strong>（抗感染/DOAC 按当前肾功重核剂量！）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "📖 诊断与评估"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "指标",
+        "肾前性氮质血症 (容量缺)",
+        "急性肾小管坏死 (ATN)",
+        "急进性肾炎 (RPGN) / AIN"
+      ],
+      "rows": [
+        [
+          "<strong>尿沉渣</strong>",
+          "正常或少许透明管型",
+          "<strong>泥棕色颗粒管型</strong>、肾小管上皮细胞",
+          "<strong>畸形红细胞 / RBC 管型</strong> (RPGN) 或嗜酸粒细胞/WBC 管型 (AIN)"
+        ],
+        [
+          "<strong>尿钠 / FENa</strong>",
+          "尿钠 <code>&lt;20 mmol/L</code> ｜ FENa <code>&lt;1%</code>",
+          "尿钠 <code>&gt;40</code> ｜ FENa <code>&gt;2%</code>",
+          "多变（合并皮疹发热用药史警惕药物性 AIN！）"
+        ],
+        [
+          "<strong>补液试验反应</strong>",
+          "补等渗液 <code>24–48h</code> SCr 迅速回落",
+          "盲目猛补反而致肺水肿无尿",
+          "需立刻停致敏药 / 急查 ANCA+GBM+dsDNA+肾穿！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "💊 治疗与临床防护方案",
+      "anchorLabel": "治疗与临床防护方案",
+      "html": "💊 治疗与临床防护方案"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>心衰/脱水期 SCr 轻微波动鉴别</strong>：急性失代偿心衰充分利尿期间若患者喘憋水肿显著减轻、血压灌注稳定且 SCr 升幅 <code>≤30%</code>，多为血液动力学变化（<strong>勿贸然停光利尿剂致淤血恶化！</strong>）。",
+        "<strong>造影剂肾病 (CA-AKI) 预防</strong>：<code>eGFR &lt;30</code>（或 <code>&lt;45</code> 伴糖尿病/心衰）做增强 CT/冠造前停二甲双胍与 NSAIDs + 予 <strong><code>0.9% NS 1 mL/kg/h</code></strong> 术前 3–4h 至术后 4–6h 水化（心衰减半），术后 48–72h 复查 SCr！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "AKI 病房五大致命失误",
+      "bodyHtml": "- <strong>少尿未排除尿潴留/尿管堵管就先推 40–80 mg 呋塞米</strong> → 膀胱胀破或加重低容量！<br>- <strong>AKI 急性升肌酐期继续套用静态 eGFR 算正常量打万古霉素/头孢他啶/低分子肝素/二甲双胍</strong> → 极速蓄积致抗生素脑病、大出血或 MALA！<br>- <strong>K⁺ ≥6.0 / 无尿伴肺水肿 (<code>AEIOU</code>) 拖延不叫肾内科血透/CRRT</strong> → 随时心跳骤停！<br>- <strong>高磷高钙溶解/横纹肌溶解 (<code>CK &gt;5000</code>) 未尽早足量 NS 碱化水化扩容</strong>！"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-4",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动心内科（心肾综合征）、内分泌科（SADMANS 停用 SGLT2i/二甲双胍及 eGFR 调整降糖药）与感染科（AKI 脓毒症 24h 后按 CrCl 调整美罗培南/万古霉素）。"
+      ]
+    }
+  ]
+}

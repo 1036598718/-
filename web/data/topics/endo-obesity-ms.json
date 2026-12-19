@@ -1,0 +1,364 @@
+{
+  "id": "endo-obesity-ms",
+  "title": "肥胖症与代谢综合征",
+  "kindLabel": "内分泌 · 血脂肥胖与痛风",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "cma-dm",
+    "ada-soc",
+    "williams-endo"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "cma-dm": "2024 年版",
+    "ada-soc": "2026",
+    "williams-endo": "15e (2024)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "semaglutide_glp1",
+    "metformin",
+    "empagliflozin_sglt2i"
+  ],
+  "relatedScripts": [
+    "hypoglycemia"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>中国成人切点（显著低于欧美！）</strong>：<strong>超重 <code>BMI 24.0–27.9 kg/m²</code></strong>，<strong>肥胖 <code>BMI ≥28.0 kg/m²</code></strong>；中心性肥胖腰围标准：<strong>男性 <code>≥90 cm</code>、女性 <code>≥85 cm</code></strong>。",
+        "<strong>开减重药/定方案前必排四大“继发肥胖”</strong>：<strong>库欣综合征</strong>（1mg 地米）、<strong>甲状腺功能减退</strong>（FT4/TSH）、<strong>下丘脑性肥胖</strong>（鞍区占位史）及 <strong>增重药源清单</strong>（胰岛素、磺脲/TZD、糖皮质激素、奥氮平/氯氮平、丙戊酸）。",
+        "<strong>代谢综合征 (<code>≥3/5</code> 项即确诊)</strong>：腹型肥胖（男 <code>≥90</code> / 女 <code>≥85</code>）、高血糖 (<code>≥6.1</code> 或已治)、血压 <code>≥130/85</code>、<code>TG ≥1.70 mmol/L</code>、<code>HDL-C &lt;1.04 mmol/L</code>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "干预阶梯",
+        "适用界值与方案",
+        "用药安全与监测重点"
+      ],
+      "rows": [
+        [
+          "<strong>生活方式基石（全员）</strong>",
+          "制造热量缺口 <code>500–750 kcal/d</code> + 有氧加 <strong>抗阻训练 <code>≥150–300 min/周</code></strong>",
+          "忌长期极低热卡 <code>&lt;800 kcal/d</code> 致胆石与肌少症；先替换增重类降糖药"
+        ],
+        [
+          "<strong>药物减重（<code>BMI ≥28</code>，或 <code>≥24</code> 伴合并症）</strong>",
+          "一线优选 <strong>司美格鲁肽</strong>（减重可达 <code>2.4 mg qw</code>）或 <strong>替尔泊肽 (<code>5–15 mg qw</code>)</strong>；备选奥利司他",
+          "每 <code>4 周</code> 缓慢爬坡；<strong>MTC/MEN2 史禁用</strong>；妊娠前停药 <code>≥2 月</code>"
+        ],
+        [
+          "<strong>减重代谢手术（MDT 评估）</strong>",
+          "<code>BMI ≥32.5</code>（合并难控 T2DM 等 <code>BMI 27.5–32.4</code> 亦可评估）行 <strong>袖状胃 (SG) 或胃旁路 (RYGB)</strong>",
+          "术后必须 <strong>终身补铁、Vit B12、钙、Vit D 及复合维生素</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>GLP-1 / GIP-GLP-1 靶点减重获重磅心肾睡眠新适应证（2024–2026 国际及中国《肥胖症诊疗指南》）</strong>：大型临床试验证实 <strong>司美格鲁肽与替尔泊肽</strong> 不仅带来 <code>15%–20%+</code> 体重降幅，更显著减少无糖尿病单纯肥胖伴 <strong>ASCVD</strong> 患者心血管事件、改善 <strong>HFpEF 射血分数保留心衰症状</strong>、逆转 <strong>MASH 代谢相关脂肪性肝炎</strong> 与中重度 <strong>阻塞性睡眠呼吸暂停 (OSAHS)</strong>。",
+        "<strong>围术期与内镜胃潴留新警告</strong>：由于 GLP-1RA / 双靶点药物明显延迟胃排空，接受 <strong>全麻手术或无痛胃肠镜前务必会诊麻醉科遵循现行停药与延长清流质/超声胃评估规范</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "肥胖症临床五大红线",
+      "bodyHtml": "- 未排查库欣综合征或重度甲减就直接对向心性胖患者开强效减重药或送去切胃，漏诊肿瘤性病因。<br>- 将司美格鲁肽、替尔泊肽用于有 <strong>甲状腺髓样癌 (MTC) 或 MEN2 个人/家族史</strong>、或急性胰腺炎高危者。<br>- 使用 GLP-1RA 类制剂患者行全身麻醉或无痛胃肠镜前未评估停药与胃排空，可引发术中致命 <strong>反流与误吸性肺炎</strong>。<br>- 减重手术（尤胃旁路术后）失访未补充铁剂、维生素 B12、钙和维生素 D，数年内暴发重度贫血、骨软化骨折与神经损伤。<br>- 纵容患者网购三无“减肥茶/瘦身胶囊”（常暗掺违禁西布曲明、甲状腺素片与强效利尿剂），诱发心梗卒中及致命低钾。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "肥胖症是指体内脂肪总含量过多和（或）局部异常分布（尤其内脏与异位脂肪沉积）引起的慢性复发性疾病。核心病理生理在于长期能量正平衡叠加神经-内分泌调控失衡（瘦素抵抗、下丘脑弓状核 NPY/POMC 通路异常、肠促胰素分泌削弱）。"
+    },
+    {
+      "type": "paragraph",
+      "html": "大量蓄积的内脏脂肪细胞发生肥大坏死并招募巨噬细胞浸润，持续释放游离脂肪酸 (FFA) 与炎性细胞因子（TNF-α、IL-6），阻断胰岛素受体后信号传导引爆全身 <strong>胰岛素抵抗</strong>，由此将 <strong>中心性肥胖、高血糖、致动脉粥样硬化血脂谱（高 TG + 低 HDL + 小而密 LDL）、高血压、高尿酸血症与代谢相关脂肪性肝病 (MASLD)</strong> 串联成高度致心脑肾损害的 <strong>代谢综合征</strong>。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>单纯性（原发性）vs 继发性肥胖</strong>：原发性多为全身均匀或向心伴随遗传倾向；继发性则各具内分泌特征体征（库欣四肢细弱伴紫纹、甲减非凹陷黏液水肿畏寒、PCOS 多毛闭经、下丘脑肿瘤术后伴暴食与垂体减退）。",
+        "<strong>“BMI 正常但内脏肥胖”隐匿表型</strong>：亚裔人群常见总 BMI 尚在正常高限但腰围显著超标（内脏脂肪高，俗称“瘦胖子”），同样具备极高 T2DM、MASLD 与心血管发生率——因此 <strong>腰围与腰高比比单看 BMI 更具临床预警力</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>全面靶器官筛查包</strong>：75g OGTT + 胰岛素（评估 HOMA-IR）+ HbA1c；血脂全套、血尿酸、肝肾功；<strong>FT4 + TSH</strong> 及必要时 <strong>1 mg 过夜地米抑制试验</strong>。",
+        "<strong>MASLD 肝纤维化无创初筛</strong>：所有合并 T2DM 或肥胖/代谢综合征成人建议常规测肝功+肝脏超声，并计算 <strong>FIB-4 评分</strong>（<code>年龄×AST ÷ (PLT × √ALT)</code>：<code>&gt;1.3–2.67</code> 进一步行肝脏瞬时弹性成像 FibroScan 或消化科评估防肝硬化进展！）；夜间重度鼾症憋醒者安排 <strong>多导睡眠监测 (PSG)</strong> 确诊 OSAHS。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"中国成人 BMI ≥24 或腰围 ≥90/85 cm\"] --> B[\"先排继发内分泌病变与增重药<br>FT4/TSH + 1mg地米(疑库欣) + 停药核查\"]\n  B -- \"原发性肥胖/代谢综合征\" --> C[\"全面筛查靶器官并发症<br>OGTT + 血脂 + FIB-4脂肪肝 + PSG呼吸暂停\"]\n  C --> D[\"多学科阶梯管理<br>营养抗阻运动 → GLP-1/GIP-GLP1 → 减重手术\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点：库欣综合征 vs 合并糖代谢异常的单纯肥胖</strong>：单纯性肥胖亦可有轻度 24h UFC 轻微上升及白色陈旧萎缩纹，但多保留正常昼夜节律、无近端肌无力/皮肤菲薄，且 <code>1 mg</code> 过夜地塞米松能将其皮质醇充分压低至 <code>&lt;50 nmol/L</code>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>全周期复胖防控与去脂肌肉保留</strong>：减重过程中不仅看体重秤数字下降，更应预防过度损失骨骼肌（因此 <strong>高蛋白适量饮食 + 抗阻训练</strong> 不可或缺）。停用 GLP-1RA 类药物后若缺乏持续生活方式支撑极易体重反弹，需长期随访制定维持策略。",
+        "<strong>跨科联动</strong>：<strong>临床营养科、减重代谢外科、呼吸科（OSAHS 夜间无创通气）及消化肝病科</strong> 共建体重管理多学科门诊，显著改善远期心血管与全因预后。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>中国成人切点（显著低于欧美！）</strong>：<strong>超重 <code>BMI 24.0–27.9 kg/m²</code></strong>，<strong>肥胖 <code>BMI ≥28.0 kg/m²</code></strong>；中心性肥胖腰围标准：<strong>男性 <code>≥90 cm</code>、女性 <code>≥85 cm</code></strong>。",
+        "<strong>开减重药/定方案前必排四大“继发肥胖”</strong>：<strong>库欣综合征</strong>（1mg 地米）、<strong>甲状腺功能减退</strong>（FT4/TSH）、<strong>下丘脑性肥胖</strong>（鞍区占位史）及 <strong>增重药源清单</strong>（胰岛素、磺脲/TZD、糖皮质激素、奥氮平/氯氮平、丙戊酸）。",
+        "<strong>代谢综合征 (<code>≥3/5</code> 项即确诊)</strong>：腹型肥胖（男 <code>≥90</code> / 女 <code>≥85</code>）、高血糖 (<code>≥6.1</code> 或已治)、血压 <code>≥130/85</code>、<code>TG ≥1.70 mmol/L</code>、<code>HDL-C &lt;1.04 mmol/L</code>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "干预阶梯",
+        "适用界值与方案",
+        "用药安全与监测重点"
+      ],
+      "rows": [
+        [
+          "<strong>生活方式基石（全员）</strong>",
+          "制造热量缺口 <code>500–750 kcal/d</code> + 有氧加 <strong>抗阻训练 <code>≥150–300 min/周</code></strong>",
+          "忌长期极低热卡 <code>&lt;800 kcal/d</code> 致胆石与肌少症；先替换增重类降糖药"
+        ],
+        [
+          "<strong>药物减重（<code>BMI ≥28</code>，或 <code>≥24</code> 伴合并症）</strong>",
+          "一线优选 <strong>司美格鲁肽</strong>（减重可达 <code>2.4 mg qw</code>）或 <strong>替尔泊肽 (<code>5–15 mg qw</code>)</strong>；备选奥利司他",
+          "每 <code>4 周</code> 缓慢爬坡；<strong>MTC/MEN2 史禁用</strong>；妊娠前停药 <code>≥2 月</code>"
+        ],
+        [
+          "<strong>减重代谢手术（MDT 评估）</strong>",
+          "<code>BMI ≥32.5</code>（合并难控 T2DM 等 <code>BMI 27.5–32.4</code> 亦可评估）行 <strong>袖状胃 (SG) 或胃旁路 (RYGB)</strong>",
+          "术后必须 <strong>终身补铁、Vit B12、钙、Vit D 及复合维生素</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>GLP-1 / GIP-GLP-1 靶点减重获重磅心肾睡眠新适应证（2024–2026 国际及中国《肥胖症诊疗指南》）</strong>：大型临床试验证实 <strong>司美格鲁肽与替尔泊肽</strong> 不仅带来 <code>15%–20%+</code> 体重降幅，更显著减少无糖尿病单纯肥胖伴 <strong>ASCVD</strong> 患者心血管事件、改善 <strong>HFpEF 射血分数保留心衰症状</strong>、逆转 <strong>MASH 代谢相关脂肪性肝炎</strong> 与中重度 <strong>阻塞性睡眠呼吸暂停 (OSAHS)</strong>。",
+        "<strong>围术期与内镜胃潴留新警告</strong>：由于 GLP-1RA / 双靶点药物明显延迟胃排空，接受 <strong>全麻手术或无痛胃肠镜前务必会诊麻醉科遵循现行停药与延长清流质/超声胃评估规范</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "肥胖症临床五大红线",
+      "bodyHtml": "- 未排查库欣综合征或重度甲减就直接对向心性胖患者开强效减重药或送去切胃，漏诊肿瘤性病因。<br>- 将司美格鲁肽、替尔泊肽用于有 <strong>甲状腺髓样癌 (MTC) 或 MEN2 个人/家族史</strong>、或急性胰腺炎高危者。<br>- 使用 GLP-1RA 类制剂患者行全身麻醉或无痛胃肠镜前未评估停药与胃排空，可引发术中致命 <strong>反流与误吸性肺炎</strong>。<br>- 减重手术（尤胃旁路术后）失访未补充铁剂、维生素 B12、钙和维生素 D，数年内暴发重度贫血、骨软化骨折与神经损伤。<br>- 纵容患者网购三无“减肥茶/瘦身胶囊”（常暗掺违禁西布曲明、甲状腺素片与强效利尿剂），诱发心梗卒中及致命低钾。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "肥胖症是指体内脂肪总含量过多和（或）局部异常分布（尤其内脏与异位脂肪沉积）引起的慢性复发性疾病。核心病理生理在于长期能量正平衡叠加神经-内分泌调控失衡（瘦素抵抗、下丘脑弓状核 NPY/POMC 通路异常、肠促胰素分泌削弱）。"
+    },
+    {
+      "type": "paragraph",
+      "html": "大量蓄积的内脏脂肪细胞发生肥大坏死并招募巨噬细胞浸润，持续释放游离脂肪酸 (FFA) 与炎性细胞因子（TNF-α、IL-6），阻断胰岛素受体后信号传导引爆全身 <strong>胰岛素抵抗</strong>，由此将 <strong>中心性肥胖、高血糖、致动脉粥样硬化血脂谱（高 TG + 低 HDL + 小而密 LDL）、高血压、高尿酸血症与代谢相关脂肪性肝病 (MASLD)</strong> 串联成高度致心脑肾损害的 <strong>代谢综合征</strong>。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>单纯性（原发性）vs 继发性肥胖</strong>：原发性多为全身均匀或向心伴随遗传倾向；继发性则各具内分泌特征体征（库欣四肢细弱伴紫纹、甲减非凹陷黏液水肿畏寒、PCOS 多毛闭经、下丘脑肿瘤术后伴暴食与垂体减退）。",
+        "<strong>“BMI 正常但内脏肥胖”隐匿表型</strong>：亚裔人群常见总 BMI 尚在正常高限但腰围显著超标（内脏脂肪高，俗称“瘦胖子”），同样具备极高 T2DM、MASLD 与心血管发生率——因此 <strong>腰围与腰高比比单看 BMI 更具临床预警力</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>全面靶器官筛查包</strong>：75g OGTT + 胰岛素（评估 HOMA-IR）+ HbA1c；血脂全套、血尿酸、肝肾功；<strong>FT4 + TSH</strong> 及必要时 <strong>1 mg 过夜地米抑制试验</strong>。",
+        "<strong>MASLD 肝纤维化无创初筛</strong>：所有合并 T2DM 或肥胖/代谢综合征成人建议常规测肝功+肝脏超声，并计算 <strong>FIB-4 评分</strong>（<code>年龄×AST ÷ (PLT × √ALT)</code>：<code>&gt;1.3–2.67</code> 进一步行肝脏瞬时弹性成像 FibroScan 或消化科评估防肝硬化进展！）；夜间重度鼾症憋醒者安排 <strong>多导睡眠监测 (PSG)</strong> 确诊 OSAHS。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"中国成人 BMI ≥24 或腰围 ≥90/85 cm\"] --> B[\"先排继发内分泌病变与增重药<br>FT4/TSH + 1mg地米(疑库欣) + 停药核查\"]\n  B -- \"原发性肥胖/代谢综合征\" --> C[\"全面筛查靶器官并发症<br>OGTT + 血脂 + FIB-4脂肪肝 + PSG呼吸暂停\"]\n  C --> D[\"多学科阶梯管理<br>营养抗阻运动 → GLP-1/GIP-GLP1 → 减重手术\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点：库欣综合征 vs 合并糖代谢异常的单纯肥胖</strong>：单纯性肥胖亦可有轻度 24h UFC 轻微上升及白色陈旧萎缩纹，但多保留正常昼夜节律、无近端肌无力/皮肤菲薄，且 <code>1 mg</code> 过夜地塞米松能将其皮质醇充分压低至 <code>&lt;50 nmol/L</code>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>全周期复胖防控与去脂肌肉保留</strong>：减重过程中不仅看体重秤数字下降，更应预防过度损失骨骼肌（因此 <strong>高蛋白适量饮食 + 抗阻训练</strong> 不可或缺）。停用 GLP-1RA 类药物后若缺乏持续生活方式支撑极易体重反弹，需长期随访制定维持策略。",
+        "<strong>跨科联动</strong>：<strong>临床营养科、减重代谢外科、呼吸科（OSAHS 夜间无创通气）及消化肝病科</strong> 共建体重管理多学科门诊，显著改善远期心血管与全因预后。"
+      ]
+    }
+  ]
+}

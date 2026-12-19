@@ -1,0 +1,3525 @@
+{
+  "id": "endo-dm-dka",
+  "title": "糖尿病",
+  "kindLabel": "内分泌 · 糖代谢与低血糖",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "cma-dm",
+    "ada-soc",
+    "intl-consensus-hgc",
+    "cn-consensus-hgc-bg",
+    "kdigo-ckd",
+    "williams-endo"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "cma-dm": "2024 年版",
+    "ada-soc": "2026",
+    "intl-consensus-hgc": "2024 International Consensus",
+    "cn-consensus-hgc-bg": "2024 共识",
+    "kdigo-ckd": "2024–2025",
+    "williams-endo": "15e (2024)"
+  },
+  "relatedCalcs": [
+    "tdd",
+    "corrNa",
+    "osm",
+    "ag"
+  ],
+  "relatedDrugs": [
+    "insulin_regular",
+    "insulin_aspart",
+    "insulin_nph",
+    "insulin_glargine",
+    "insulin_premix_coform",
+    "metformin",
+    "empagliflozin_sglt2i",
+    "semaglutide_glp1",
+    "tirzepatide",
+    "linagliptin_dpp4i",
+    "acarbose",
+    "glimepiride_su",
+    "repaglinide",
+    "pioglitazone"
+  ],
+  "relatedScripts": [
+    "dka-hhs",
+    "hypoglycemia"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点、分级与控糖目标",
+      "anchorLabel": "诊断切点、分级与控糖目标",
+      "html": "诊断切点、分级与控糖目标"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-1",
+      "raw": "成人糖代谢诊断切点（中国 2024 vs ADA 2026）",
+      "anchorLabel": "成人糖代谢诊断切点",
+      "html": "成人糖代谢诊断切点（中国 2024 vs ADA 2026）"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "维度",
+        "正常糖代谢",
+        "糖调节受损 · 糖尿病前期",
+        "糖尿病确诊标准",
+        "临床核查陷阱"
+      ],
+      "rows": [
+        [
+          "<strong>FPG 空腹静脉血糖</strong>",
+          "<code>&lt;6.1</code> / ADA <code>&lt;5.6</code>",
+          "IFG 中国 <code>6.1–6.9</code> / ADA <code>5.6–6.9 mmol/L</code>",
+          "<code>≥7.0 mmol/L</code>",
+          "空腹至少 <code>8–12h</code>；无典型症状须改日复测确认"
+        ],
+        [
+          "<strong>75g OGTT 2h 血糖</strong>",
+          "<code>&lt;7.8 mmol/L</code>",
+          "IGT <code>7.8–11.0 mmol/L</code>",
+          "<code>≥11.1 mmol/L</code>",
+          "禁单纯以末梢指血诊断；应激/激素期暂延确诊"
+        ],
+        [
+          "<strong>HbA1c 糖化血红蛋白</strong>",
+          "<code>&lt;5.7%</code>",
+          "<code>5.7%–6.4%</code>",
+          "<code>≥6.5%</code>",
+          "贫血/溶血/透析/血红蛋白病/中晚孕失真，改测 <strong>糖化白蛋白 (GA)</strong>"
+        ],
+        [
+          "<strong>随机静脉血糖</strong>",
+          "—",
+          "—",
+          "<code>≥11.1 mmol/L</code> + 典型三多一少或高血糖危象",
+          "暴发性 T1DM 起病极急，HbA1c 常接近正常！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-2",
+      "raw": "分层控糖目标（门诊长期 vs 住院期间）",
+      "anchorLabel": "分层控糖目标",
+      "html": "分层控糖目标（门诊长期 vs 住院期间）"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>门诊非孕成人长期目标</strong>：多数一般患者 <strong><code>HbA1c &lt;7.0%</code></strong>（FPG <code>4.4–7.0</code>、非空腹 <code>&lt;10.0 mmol/L</code>）；年轻病程短无合并症且无低血糖风险者可更严 <strong><code>&lt;6.5%</code></strong>；高龄衰弱、预期寿命短或反复重度低血糖史放宽至 <strong><code>&lt;8.0%–8.5%</code></strong>。CGM 达标：<strong><code>TIR (3.9–10.0) &gt;70%</code></strong>，<strong><code>TBR (&lt;3.9) &lt;4%</code></strong>，<strong><code>CV ≤36%</code></strong>。",
+        "<strong>住院控糖黄金靶区（非重症 vs 重症）</strong>：非危重一般病房维持 <strong><code>7.8–10.0 mmol/L</code></strong>（稳定进食且无高危因素可 <code>6.1–7.8</code>）；ICU 危重静泵维持 <strong><code>7.8–10.0 mmol/L</code></strong>（<code>&gt;10.0</code> 才启动静脉胰岛素，严禁激进压至 <code>4.4–6.1</code> 诱发致命低血糖）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2024 高血糖危象核心切点</strong>：<strong>DKA</strong> 须血糖 <code>≥11.1</code>（SGLT2i eDKA 可更低）+ <code>β-羟丁酸 ≥3.0</code> + <code>pH &lt;7.30</code> 或 <code>HCO₃⁻ &lt;18</code>（<strong>已取消 AG 为硬门槛</strong>，无合并症轻中度可选皮下速效胰岛素）；<strong>HHS</strong> 须血糖 <code>≥33.3</code> + <strong>有效渗透压 <code>&gt;300 mOsm/kg</code></strong>（或总 <code>&gt;320</code>）+ <code>pH ≥7.30</code> / <code>HCO₃⁻ ≥15</code>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-3",
+      "raw": "高血糖危象分度与高危红旗评估",
+      "anchorLabel": "高血糖危象分度与高危红旗评估",
+      "html": "高血糖危象分度与高危红旗评估"
+    },
+    {
+      "type": "scorecard",
+      "data": {
+        "id": "dka-hhs-2024",
+        "shortTitle": "DKA/HHS 危重分度",
+        "title": "DKA / HHS 危重分度与救治途径点选评估",
+        "source": "ADA / EASD / JBDS 2024 高血糖危象国际共识",
+        "unit": "分",
+        "maxTotal": 14,
+        "items": [
+          {
+            "label": "动脉 / 静脉 pH 与血碳酸氢根 (HCO₃⁻)",
+            "options": [
+              {
+                "label": "pH ≥7.30 且 HCO₃⁻ ≥18（或仅单纯高血糖）",
+                "points": 0
+              },
+              {
+                "label": "轻度酸中毒：pH 7.25–7.30 或 HCO₃⁻ 15–18",
+                "points": 2,
+                "tone": "warn"
+              },
+              {
+                "label": "中度酸中毒：pH 7.00–7.24 或 HCO₃⁻ 10–14.9",
+                "points": 4,
+                "tone": "warn"
+              },
+              {
+                "label": "重度酸中毒：pH <7.00 或 HCO₃⁻ <10 mmol/L",
+                "points": 6,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "血 β-羟丁酸 / 尿酮体",
+            "options": [
+              {
+                "label": "<0.6 mmol/L（阴性）",
+                "points": 0
+              },
+              {
+                "label": "0.6–2.9 mmol/L（轻中度升高 / 疑似 eDKA）",
+                "points": 1,
+                "tone": "warn"
+              },
+              {
+                "label": "≥3.0 mmol/L 或尿酮强阳性 (++–+++)",
+                "points": 3,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "血清有效渗透压 (2×Na⁺ + 血糖 mmol/L)",
+            "options": [
+              {
+                "label": "≤300 mOsm/kg",
+                "points": 0
+              },
+              {
+                "label": "301–320 mOsm/kg（显著脱水）",
+                "points": 2,
+                "tone": "warn"
+              },
+              {
+                "label": ">320 mOsm/kg 或血糖 ≥33.3 mmol/L",
+                "points": 4,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "意识状态",
+            "options": [
+              {
+                "label": "清醒配合口服",
+                "points": 0
+              },
+              {
+                "label": "嗜睡 / 反应迟钝",
+                "points": 1,
+                "tone": "warn"
+              },
+              {
+                "label": "木僵 / 昏迷",
+                "points": 2,
+                "tone": "danger"
+              }
+            ]
+          }
+        ],
+        "redFlags": [
+          {
+            "label": "危险红旗：伴血钾 <3.5 mmol/L 或无尿（严防低钾室颤！先补钾再启胰岛素）",
+            "tone": "danger",
+            "badge": "高危红线 · 先补钾延后胰岛素",
+            "title": "绝对禁止先开胰岛素泵！立刻高速中心/外周补钾至 ≥3.5",
+            "summary": "先足量 0.9% NS 扩容同时补钾 20–40 mmol/L（KCl 1.5–3 g/L），每 1–2h 复查血钾并确认有尿；待 K⁺ 升至 ≥3.5 mmol/L 后再以 0.1 U/kg/h 开启 RI 静泵！",
+            "actions": [
+              {
+                "label": "高血糖危象剧本",
+                "kind": "script",
+                "id": "dka-hhs"
+              },
+              {
+                "label": "核算校正血钠",
+                "kind": "calc",
+                "id": "corrNa"
+              },
+              {
+                "label": "核算渗透压",
+                "kind": "calc",
+                "id": "osm"
+              }
+            ]
+          },
+          {
+            "label": "符合 HHS / 混合型高渗主导（血糖 ≥33.3 + 有效渗透压 >300 mOsm/kg）",
+            "tone": "danger",
+            "badge": "HHS 高渗危机 · 缓降渗防脑水肿",
+            "title": "先 0.9% NS 扩容 1–2L 再上低速 RI 0.05 U/kg/h（忌降糖过快）",
+            "summary": "HHS 脱水达 100–220 mL/kg！前 1–2h 纯补液即可显著拉低血糖，切忌过早上大剂量胰岛素令有效渗透压每小时骤降 >3–8 mOsm/kg 诱发脑水肿；纠正血钠后决定是否换 0.45% NS，血糖降到 13.9–16.7 时即加含糖液。",
+            "actions": [
+              {
+                "label": "计算有效渗透压",
+                "kind": "calc",
+                "id": "osm"
+              },
+              {
+                "label": "计算校正血钠",
+                "kind": "calc",
+                "id": "corrNa"
+              },
+              {
+                "label": "DKA/HHS 急救剧本",
+                "kind": "script",
+                "id": "dka-hhs"
+              }
+            ]
+          }
+        ],
+        "tiers": [
+          {
+            "min": 0,
+            "max": 2,
+            "tone": "teal",
+            "badge": "0–2 分 · 非危象高糖 / 酮症临界",
+            "title": "暂不达危象阈值：排查应激与 SGLT2i eDKA 后病房调糖",
+            "summary": "补足水化、排查感染及近 4 天是否服 SGLT2i；若单纯应激高糖可按住院 TDD 与 ISF 补打表平稳滴定，每 2–4h 复测指血及尿/血酮。",
+            "actions": [
+              {
+                "label": "计算住院 TDD",
+                "kind": "calc",
+                "id": "tdd"
+              },
+              {
+                "label": "开具常规补液医嘱",
+                "kind": "order",
+                "orderType": "stat",
+                "text": "0.9% NS 500 mL ivgtt st（补液水化，每 2h 复测指血及血酮）"
+              }
+            ]
+          },
+          {
+            "min": 3,
+            "max": 6,
+            "tone": "amber",
+            "badge": "3–6 分 · 轻中度 DKA",
+            "title": "补液补钾 + 2024 共识：可选皮下速效每 1–2h 或 RI 静泵",
+            "summary": "神志清醒且无休克/重度合并症的轻中度 DKA，可予 0.9% NS 扩容+见尿补钾，配合皮下速效胰岛素 0.1–0.2 U/kg q1–2h 或小剂量 RI 0.1 U/kg/h 静泵，每 2h 复查静脉血气与 β-羟丁酸。",
+            "actions": [
+              {
+                "label": "DKA/HHS 急救剧本",
+                "kind": "script",
+                "id": "dka-hhs"
+              },
+              {
+                "label": "计算校正血钠",
+                "kind": "calc",
+                "id": "corrNa"
+              },
+              {
+                "label": "常规胰岛素 RI",
+                "kind": "drug",
+                "id": "insulin_regular"
+              }
+            ]
+          },
+          {
+            "min": 7,
+            "max": 14,
+            "tone": "danger",
+            "badge": "≥7 分 · 重度 DKA / 高危危象",
+            "title": "立即收入 ICU：持续 RI 0.1 U/kg/h 静泵 + 严格见尿补钾",
+            "summary": "双通道静补 0.9% NS (15–20 mL/kg 首小时) + K⁺ 3.5–5.3 时每升加 KCl 1.5–2 g + RI 0.1 U/kg/h 静泵；仅 pH <6.9–7.0 才审慎补碱；血糖降至 ≤11.1–13.9 时加 5% GS 并减半泵速防低糖脑损。",
+            "actions": [
+              {
+                "label": "高血糖危象剧本",
+                "kind": "script",
+                "id": "dka-hhs"
+              },
+              {
+                "label": "核算校正血钠",
+                "kind": "calc",
+                "id": "corrNa"
+              },
+              {
+                "label": "核算阴离子间隙",
+                "kind": "calc",
+                "id": "ag"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-4",
+      "raw": "糖尿病足 Wagner 分级与保肢感染评估",
+      "anchorLabel": "糖尿病足 Wagner 分级与保肢感染评估",
+      "html": "糖尿病足 Wagner 分级与保肢感染评估"
+    },
+    {
+      "type": "scorecard",
+      "data": {
+        "id": "dfu-wagner",
+        "shortTitle": "糖尿病足 Wagner",
+        "title": "糖尿病足 Wagner 0–5 级与缺血感染风险快速定级",
+        "source": "IWGDF 糖尿病足指南 · 实用内科学第 16 版",
+        "unit": "分",
+        "maxTotal": 12,
+        "items": [
+          {
+            "label": "足部溃疡深度与坏疽分级（Wagner 基线）",
+            "options": [
+              {
+                "label": "0 级：无开放性溃疡，仅足畸形/胼胝/干燥高危足",
+                "points": 0
+              },
+              {
+                "label": "1 级：表浅溃疡，仅累及皮肤全层未侵皮下",
+                "points": 1,
+                "tone": "warn"
+              },
+              {
+                "label": "2 级：深层溃疡侵及肌腱/关节囊/韧带（无骨髓炎或脓肿）",
+                "points": 2,
+                "tone": "warn"
+              },
+              {
+                "label": "3 级：深部脓肿、蜂窝织炎或骨髓炎（探针触骨实验阳性）",
+                "points": 3,
+                "tone": "danger"
+              },
+              {
+                "label": "4 级：前足或足趾局限性干/湿性坏疽",
+                "points": 4,
+                "tone": "danger"
+              },
+              {
+                "label": "5 级：全足弥漫性坏疽",
+                "points": 5,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "type": "check",
+            "label": "合并下肢缺血表现（足背/胫后动脉消失、ABI <0.9 或钙化 >1.3）",
+            "points": 2
+          },
+          {
+            "type": "check",
+            "label": "溃疡周围红肿扩展 >2 cm、恶臭流脓或探针直接触及骨面",
+            "points": 2
+          },
+          {
+            "type": "check",
+            "label": "伴全身感染中毒症状（发热 >38℃、白细胞 >12 或血压偏低）",
+            "points": 3
+          }
+        ],
+        "redFlags": [
+          {
+            "label": "危险红旗：湿性坏疽伴高热寒战 / 脓毒症休克 / 急性肢体缺血发紫发凉",
+            "tone": "danger",
+            "badge": "截肢/生命高危 · 血管外科急会诊",
+            "title": "即刻深部组织培养 + 经验广谱抗菌 + 血管外科/足病组急诊清创血运重建",
+            "summary": "切勿只做床旁涂抹药膏掩盖深部脓腔！立即留取清创后深部组织细菌培养（禁仅拭子涂表层），查下肢动脉 CTA/彩超，24h 内联合血管外科急行切开引流与介入开通血运保肢。",
+            "actions": [
+              {
+                "label": "开具足部急诊查CTA",
+                "kind": "order",
+                "orderType": "stat",
+                "text": "急诊双下肢动脉 CTA + 骨 X 线平片 + 深部清创组织需氧厌氧菌培养及药敏"
+              }
+            ]
+          }
+        ],
+        "tiers": [
+          {
+            "min": 0,
+            "max": 1,
+            "tone": "teal",
+            "badge": "0–1 级 · 高危足或浅溃疡",
+            "title": "严禁热水泡脚/自行剪趾甲，全面减压鞋垫 + 表浅护理",
+            "summary": "检查双足感觉（10g 单丝）及搏动；去除角化胼胝并选用透湿敷料及减压支具，同时平稳控糖（HbA1c <7.0%–7.5%）并予阿司匹林+他汀。",
+            "actions": [
+              {
+                "label": "计算 TDD 控糖",
+                "kind": "calc",
+                "id": "tdd"
+              }
+            ]
+          },
+          {
+            "min": 2,
+            "max": 4,
+            "tone": "amber",
+            "badge": "2–3 级 · 深层溃疡 / 合并缺血或感染",
+            "title": "深部清创减压 + X 线/MRI 排骨髓炎 + 查下肢动脉 ABI/彩超",
+            "summary": "评估是否合并下肢动脉病变决定介入开通时机（无血运则创口永远不愈！）；经验抗感染覆盖金葡菌与厌氧菌，深部骨髓炎通常需抗感染 4–6 周。",
+            "actions": [
+              {
+                "label": "胰岛素强控血糖",
+                "kind": "drug",
+                "id": "insulin_glargine"
+              },
+              {
+                "label": "速效四针方案",
+                "kind": "drug",
+                "id": "insulin_aspart"
+              }
+            ]
+          },
+          {
+            "min": 5,
+            "max": 12,
+            "tone": "danger",
+            "badge": "4–5 级 / 重度感染缺血 · 高度危肢",
+            "title": "多学科保肢抢救：静脉胰岛素改泵 + 血运重建 + 外科清创截趾",
+            "summary": "坏疽合并感染必然伴随剧烈高糖或酮症，住院期停二甲双胍与 SGLT2i 改三餐前速效+长效基础胰岛素稳糖；尽早行血管内血运重建联合局限清创或截除。",
+            "actions": [
+              {
+                "label": "计算住院 TDD",
+                "kind": "calc",
+                "id": "tdd"
+              },
+              {
+                "label": "排查 DKA 危象",
+                "kind": "script",
+                "id": "dka-hhs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-5",
+      "raw": "指南互动决策流程",
+      "anchorLabel": "指南互动决策流程",
+      "html": "指南互动决策流程"
+    },
+    {
+      "type": "pathway",
+      "data": {
+        "id": "t2dm-ckm-choice",
+        "shortTitle": "CKM 心肾选药",
+        "title": "2 型糖尿病心肾代谢 (CKM) 选药决策流程",
+        "source": "ADA Standards of Care 2026 · 中国糖尿病防治指南 2024",
+        "start": "q1",
+        "nodes": {
+          "q1": {
+            "kind": "question",
+            "title": "是否存在高血糖急性危象或极重度代谢失代偿?",
+            "detail": "如血酮 ≥3.0 / 酸中毒 / 高渗脱水、随机血糖 >16.7 mmol/L 伴明显体重骤降、或可疑新发 T1DM/暴发 T1DM。",
+            "options": [
+              {
+                "label": "是 · 疑似 DKA/HHS 或极重度失代偿",
+                "sub": "酮症、渗透压升高、pH<7.3 或明显多饮消瘦",
+                "tone": "danger",
+                "next": "res_crisis"
+              },
+              {
+                "label": "否 · 病情平稳，进入长期精准选药评估",
+                "sub": "优先评估 ASCVD、心衰与 CKD 终末器官风险",
+                "tone": "teal",
+                "next": "q2"
+              }
+            ]
+          },
+          "res_crisis": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "急性危机优先 · 立即处置",
+            "title": "先停口服药 · 启动补液/补钾与胰岛素方案",
+            "summary": "满足 DKA/HHS 切点立刻按危象剧本救治；若非危象仅重度高糖失代偿，先行短程基础-餐时胰岛素解糖毒后再过渡口服药。",
+            "bullets": [
+              "确认 K⁺ ≥3.5 mmol/L 方可启动常规胰岛素 0.1 U/kg/h（HHS 减半 0.05 U/kg/h）静泵。",
+              "立即停用二甲双胍、SGLT2i 与磺脲类（SADMANS 停药原则）；注意排查 eDKA。",
+              "非危象极高糖患者按 TDD = 体重(kg) × 0.4 U/kg/d 拆分基础 50% + 三餐前速效 50%。"
+            ],
+            "actions": [
+              {
+                "label": "打开 DKA/HHS 抢救剧本",
+                "kind": "script",
+                "id": "dka-hhs",
+                "tone": "danger"
+              },
+              {
+                "label": "计算胰岛素 TDD",
+                "kind": "calc",
+                "id": "tdd"
+              },
+              {
+                "label": "常规胰岛素 RI",
+                "kind": "drug",
+                "id": "insulin_regular"
+              }
+            ]
+          },
+          "q2": {
+            "kind": "question",
+            "title": "是否合并 ASCVD/高危、心衰或蛋白尿 CKD?",
+            "detail": "不依赖基线 HbA1c，亦不要求先单用二甲双胍失败才加药（ADA 2026 & 中国 2024 共识）。",
+            "options": [
+              {
+                "label": "合并心衰 (HFrEF/HFpEF) 或蛋白尿 CKD (eGFR ≥20)",
+                "sub": "心肾终点获益优先级最高",
+                "tone": "blue",
+                "next": "res_hf_ckd"
+              },
+              {
+                "label": "合并 ASCVD 或多危险因素极高危",
+                "sub": "需证实减少 MACE 心血管事件药物",
+                "tone": "blue",
+                "next": "res_ascvd"
+              },
+              {
+                "label": "无心肾血管合并症 · 按核心临床诉求分层",
+                "sub": "评估显著减重/MASH、或高龄 CKD 避低血糖",
+                "tone": "teal",
+                "next": "q3"
+              }
+            ]
+          },
+          "res_hf_ckd": {
+            "kind": "result",
+            "tone": "teal",
+            "kicker": "心衰 & DKD 护靶一线",
+            "title": "首选 SGLT2i（eGFR ≥20 可新启）+ DKD 四支柱共管",
+            "summary": "达格列净或恩格列净 10 mg qd 兼具心衰全射血分数谱与 CKD 保护；蛋白尿 DKD 按四支柱同步联用并考虑 FLOW 证据药物。",
+            "bullets": [
+              "SGLT2i（达格/恩格列净 10 mg qd）启用 2–4w 可见 eGFR 轻降 ≤30% 属保护性机制，勿误停。",
+              "蛋白尿型 T2DM-CKD 四支柱：最大耐受 RASi + SGLT2i + 非奈利酮（eGFR ≥25 且 K⁺ ≤4.8）+ 司美格鲁肽。",
+              "若 eGFR <30 必须停用二甲双胍；若需降糖兼顾透析前安全可选利格列汀或瑞格列奈。"
+            ],
+            "actions": [
+              {
+                "label": "达格/恩格列净",
+                "kind": "drug",
+                "id": "empagliflozin_sglt2i"
+              },
+              {
+                "label": "司美格鲁肽",
+                "kind": "drug",
+                "id": "semaglutide_glp1"
+              },
+              {
+                "label": "测算 eGFR 分档",
+                "kind": "calc",
+                "id": "egfr"
+              }
+            ]
+          },
+          "res_ascvd": {
+            "kind": "result",
+            "tone": "blue",
+            "kicker": "ASCVD / 极高危护靶一线",
+            "title": "优先 GLP-1RA（司美格鲁肽）与/或 SGLT2i，合用二甲双胍基石",
+            "summary": "不依赖基线 HbA1c，首选具有 MACE 获益确凿证据的 GLP-1RA 或 SGLT2i（两者可联合获得叠加心肾获益）。",
+            "bullets": [
+              "司美格鲁肽需 0.25 mg qw ×4w 缓慢爬坡至 0.5–1.0 mg qw；排除 MTC/MEN2 及胰腺炎病史。",
+              "严禁将 GLP-1RA 与 DPP-4i（利格/西格列汀）联用。",
+              "无肾功/缺氧禁忌者继续或联合二甲双胍缓释片 1.5–2.0 g/d；同步强化他汀控制 LDL-C <1.4。"
+            ],
+            "actions": [
+              {
+                "label": "司美格鲁肽",
+                "kind": "drug",
+                "id": "semaglutide_glp1"
+              },
+              {
+                "label": "达格/恩格列净",
+                "kind": "drug",
+                "id": "empagliflozin_sglt2i"
+              },
+              {
+                "label": "二甲双胍",
+                "kind": "drug",
+                "id": "metformin"
+              }
+            ]
+          },
+          "q3": {
+            "kind": "question",
+            "title": "无心肾血管合并症时，患者首要临床优先级是什么?",
+            "detail": "依据 ADA 2026『减重/MASH』与『规避低血糖』并行决策双翼。",
+            "options": [
+              {
+                "label": "超重肥胖、MASH 脂肪肝炎或伴 OSA 呼吸暂停",
+                "sub": "需要强效减重 (10%–20%+) 与强效降 HbA1c",
+                "tone": "blue",
+                "next": "res_weight"
+              },
+              {
+                "label": "高龄衰弱或合并重度肾损 (eGFR <30–45)",
+                "sub": "首要防低血糖昏迷并兼顾肾功安全性",
+                "tone": "warn",
+                "next": "res_elderly"
+              },
+              {
+                "label": "常规代谢平稳、以高性价比平稳达标为主",
+                "sub": "基石联用或单纯餐后高血糖突出",
+                "tone": "teal",
+                "next": "res_std"
+              }
+            ]
+          },
+          "res_weight": {
+            "kind": "result",
+            "tone": "blue",
+            "kicker": "高减重 & MASH/OSA 优选",
+            "title": "优选替尔泊肽或司美格鲁肽（联合二甲双胍/SGLT2i）",
+            "summary": "替尔泊肽 (GIP/GLP-1 双靶) 降糖与减重幅度居首，兼顾 OSA 与 MASH 获益；若合并 MASH 亦可考虑吡格列酮 15mg（无心衰者）。",
+            "bullets": [
+              "替尔泊肽 2.5 mg qw ×4w 起，每 ≥4w 增 2.5 mg；启药或增量后 4 周影响口服避孕药吸收需加屏障避孕。",
+              "无痛胃肠镜/全麻前按麻醉科规范评估停用周制剂防胃排空延迟返流误吸。",
+              "若合用胰岛素/磺脲，启动周制剂当周下调促泌或减基础胰岛素 15%–20%。"
+            ],
+            "actions": [
+              {
+                "label": "替尔泊肽",
+                "kind": "drug",
+                "id": "tirzepatide"
+              },
+              {
+                "label": "司美格鲁肽",
+                "kind": "drug",
+                "id": "semaglutide_glp1"
+              },
+              {
+                "label": "吡格列酮",
+                "kind": "drug",
+                "id": "pioglitazone"
+              }
+            ]
+          },
+          "res_elderly": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "低血糖零容忍 & CKD 安全翼",
+            "title": "首选利格列汀 (全肾功免调)，餐后突出慎配瑞格列奈 0.5mg",
+            "summary": "高龄/CKD4–5 禁用磺脲及 eGFR<30 禁用二甲双胍，选不致低血糖且主要肝胆清除药最安全。",
+            "bullets": [
+              "利格列汀 5 mg po qd 全肾功含透析免调量，极低低血糖风险。",
+              "需口服强降餐后时选瑞格列奈 0.5 mg 随餐前（严格不进餐不服药；绝对禁联吉非贝齐！）。",
+              "若仍不达标加用平稳超长效基础胰岛素（德谷或甘精 0.1 U/kg 谨慎起步，测 03:00 血糖）。"
+            ],
+            "actions": [
+              {
+                "label": "利格列汀",
+                "kind": "drug",
+                "id": "linagliptin_dpp4i"
+              },
+              {
+                "label": "瑞格列奈",
+                "kind": "drug",
+                "id": "repaglinide"
+              },
+              {
+                "label": "甘精/德谷胰岛素",
+                "kind": "drug",
+                "id": "insulin_glargine"
+              }
+            ]
+          },
+          "res_std": {
+            "kind": "result",
+            "tone": "teal",
+            "kicker": "基石平稳方案",
+            "title": "二甲双胍缓释片 1.5–2.0 g/d 基石 + 按餐后/空腹特征精准联合",
+            "summary": "国人碳水为主餐后血糖突出者联用阿卡波糖 50 mg tid 随第一口主食嚼服；仍未达标依禁忌加 DPP-4i、SGLT2i 或基础胰岛素。",
+            "bullets": [
+              "阿卡波糖必须随第一口主食嚼服；如联用促泌剂低血糖仅能喂纯葡萄糖，禁喂蔗糖馒头。",
+              "长服二甲双胍 >4 年定期复查血清维生素 B12；择期增强 CT/冠造当日及后 48h 暂停。",
+              "联合基础胰岛素或德谷门冬双胰岛素时及时评估简化方案与低血糖宣教。"
+            ],
+            "actions": [
+              {
+                "label": "二甲双胍",
+                "kind": "drug",
+                "id": "metformin"
+              },
+              {
+                "label": "阿卡波糖",
+                "kind": "drug",
+                "id": "acarbose"
+              },
+              {
+                "label": "德谷门冬/预混",
+                "kind": "drug",
+                "id": "insulin_premix_coform"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "pathway",
+      "data": {
+        "id": "inpatient-bg-titration",
+        "shortTitle": "住院 7 点调糖",
+        "title": "住院 7 点血糖异常床旁调量流程",
+        "source": "中国住院血糖管理共识 2024 · ADA 2026",
+        "start": "s1",
+        "nodes": {
+          "s1": {
+            "kind": "question",
+            "title": "当前住院患者最突出的血糖波动模式是什么?",
+            "detail": "住院一般靶区维持 7.8–10.0 mmol/L；严禁低血糖 <3.9 mmol/L。",
+            "options": [
+              {
+                "label": "空腹血糖 >7.8 mmol/L（早晨空腹偏高）",
+                "sub": "必须先排查黎明现象 vs 夜间低血糖反跳",
+                "tone": "blue",
+                "next": "q_fast"
+              },
+              {
+                "label": "早空腹尚可，午餐后至晚餐前一路飙高 (>13–18)",
+                "sub": "常见于晨起服用泼尼松/甲泼尼龙等糖皮质激素",
+                "tone": "warn",
+                "next": "res_steroid"
+              },
+              {
+                "label": "餐后 2h 高 (>11.1) 但空腹基本达标",
+                "sub": "三餐前短/速效或碳水吸收过快",
+                "tone": "teal",
+                "next": "res_ppg"
+              },
+              {
+                "label": "即将禁食检查 / 择期手术 / 发生院内低血糖 <3.9",
+                "sub": "需要立即调整防 DKA 或低血糖急救",
+                "tone": "danger",
+                "next": "q_special"
+              }
+            ]
+          },
+          "q_fast": {
+            "kind": "question",
+            "title": "先查昨晚睡前与凌晨 03:00 末梢血糖!",
+            "detail": "切勿未查凌晨血糖就直接盲目上调睡前基础胰岛素。",
+            "options": [
+              {
+                "label": "03:00 血糖 <3.9 mmol/L（出现过夜间低血糖）",
+                "sub": "系『苏木杰反跳效应』引起晨起高糖",
+                "tone": "danger",
+                "next": "res_somogyi"
+              },
+              {
+                "label": "03:00 血糖 ≥3.9 mmol/L 且一路走高",
+                "sub": "系『黎明现象』或基础量不足",
+                "tone": "blue",
+                "next": "res_dawn"
+              }
+            ]
+          },
+          "res_somogyi": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "苏木杰反跳 · 立即减量",
+            "title": "立即减少睡前基础胰岛素 2–4 U（或减量 20%）!",
+            "summary": "夜间低血糖刺激肾上腺素/胰高血糖素代偿分泌导致晨空腹反跳飙高；此时加量可能致命!",
+            "bullets": [
+              "核查晚餐前餐时注射是否过量或晚餐进食过少。",
+              "若使用德谷或甘精，也可于睡前监测 <5.6 mmol/L 时加少许复合碳水点心。",
+              "连续 2 晚复查 03:00 确认 ≥4.4 mmol/L 后再微调。"
+            ],
+            "actions": [
+              {
+                "label": "甘精/德谷胰岛素",
+                "kind": "drug",
+                "id": "insulin_glargine"
+              },
+              {
+                "label": "一键开减量睡前基础医嘱",
+                "kind": "order",
+                "text": "甘精胰岛素下调 2–4 U ih qn 22:00（防苏木杰反跳，连测 03:00 血糖）"
+              }
+            ]
+          },
+          "res_dawn": {
+            "kind": "result",
+            "tone": "blue",
+            "kicker": "基础量不足 / 黎明现象",
+            "title": "每 2–3 天稳步上调睡前基础胰岛素 1–2 U（或增 10%）",
+            "summary": "以连续 2–3 天空腹降至 6.1–7.8 mmol/L 为目标，切忌每日逐天猛加（尤其德谷需 3–4 天达稳态）。",
+            "bullets": [
+              "如住院新启全套强化按 TDD = 体重 × 0.4 U/kg/d，50% 基础 + 50% 三餐前分配。",
+              "如睡前正常而仅 05:00–08:00 明显飙升且反复难调，考虑 CSII 胰岛素泵抬高黎明基础率。"
+            ],
+            "actions": [
+              {
+                "label": "计算 TDD 总量",
+                "kind": "calc",
+                "id": "tdd"
+              },
+              {
+                "label": "甘精/德谷胰岛素",
+                "kind": "drug",
+                "id": "insulin_glargine"
+              }
+            ]
+          },
+          "res_steroid": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "晨用糖皮质激素精准对位",
+            "title": "晨 08:00 加打中效 NPH 0.1–0.4 U/kg（按激素量），勿猛加甘精!",
+            "summary": "泼尼松/甲泼尼龙药代高峰正落在用药后 4–10 小时（午餐后至晚餐前），而中效 NPH 达峰同样在 4–8 小时，两者完美同步且不压低夜间。",
+            "bullets": [
+              "估算参考：泼尼松 10 mg → NPH 0.1 U/kg；20 mg → 0.2 U/kg；≥40 mg → 0.4 U/kg 晨单次皮下。",
+              "每次注射前务必轻柔滚转混匀乳白 NPH。",
+              "硬红线：激素减量或停药当日起，必须同步等比例下调 NPH！"
+            ],
+            "actions": [
+              {
+                "label": "中效 NPH 详情",
+                "kind": "drug",
+                "id": "insulin_nph"
+              },
+              {
+                "label": "套用晨 NPH 医嘱",
+                "kind": "order",
+                "text": "中效胰岛素 (NPH) ___ U ih qd 08:00（对位晨服激素午后高糖；激素减停同步下调）"
+              }
+            ]
+          },
+          "res_ppg": {
+            "kind": "result",
+            "tone": "teal",
+            "kicker": "餐后高峰精细修饰",
+            "title": "按餐调增对应餐前速效 1–2 U，或联合阿卡波糖 50 mg 随主食嚼服",
+            "summary": "进食量不稳定老年人推荐用门冬/赖脯胰岛素按实际吃下的比例在『餐后即刻补打』，同时保留基础平稳。",
+            "bullets": [
+              "单餐前临时偏高依 ISF = 100 / TDD 仅追加对应校正量，不要套加进次日固定基础量。",
+              "若用常规人胰岛素 RI 须提前餐前 30 min，否则峰值错后导致下餐前低血糖。"
+            ],
+            "actions": [
+              {
+                "label": "门冬/赖脯速效",
+                "kind": "drug",
+                "id": "insulin_aspart"
+              },
+              {
+                "label": "阿卡波糖",
+                "kind": "drug",
+                "id": "acarbose"
+              }
+            ]
+          },
+          "q_special": {
+            "kind": "question",
+            "title": "选择紧急/围术场景",
+            "options": [
+              {
+                "label": "择期手术或胃肠镜禁食",
+                "sub": "防 eDKA 与 T1DM 断针酮症",
+                "tone": "warn",
+                "next": "res_npo"
+              },
+              {
+                "label": "院内发生低血糖 <3.9 mmol/L",
+                "sub": "清醒 15-15 法则或昏迷静推",
+                "tone": "danger",
+                "next": "res_hypo"
+              }
+            ]
+          },
+          "res_npo": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "围术期与禁食红线",
+            "title": "停餐时短效与口服药 · 保留 60–80% 基础 · 停 SGLT2i 3–4 天",
+            "summary": "1 型糖尿病禁食绝对不可停光基础胰岛素；口服预混患者住院查胃镜禁食当日改分拆基础+按 ISF 校正。",
+            "bullets": [
+              "大手术前 3–4 天停 SGLT2i 防 eDKA；增强碘造影当日及后 48h 停二甲双胍。",
+              "术前清晨测指尖血糖每 2–4h 一次，偏高予少量速效 ISF 校正，偏低直接静滴含糖维持液。"
+            ],
+            "actions": [
+              {
+                "label": "门冬速效校正",
+                "kind": "drug",
+                "id": "insulin_aspart"
+              },
+              {
+                "label": "常规胰岛素泵",
+                "kind": "drug",
+                "id": "insulin_regular"
+              }
+            ]
+          },
+          "res_hypo": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "院内低血糖 15-15 急救",
+            "title": "清醒服纯葡萄糖 15 g (15 min 复测)；意识障碍静推 50% GS 20–40 mL",
+            "summary": "同服阿卡波糖者喂白糖/馒头无效且延误抢救，必须纯葡萄糖！磺脲低血糖清醒后仍须连续留观输糖 24–48h。",
+            "bullets": [
+              "每 15 分钟复查一次直至 ≥3.9 mmol/L，再查清诱因并立刻下调下一顿责任降糖药。",
+              "急危重神志不清者启动低血糖抢救剧本，排查无症状肾上腺减退或败血症。"
+            ],
+            "actions": [
+              {
+                "label": "打开低血糖抢救剧本",
+                "kind": "script",
+                "id": "hypoglycemia",
+                "tone": "danger"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-6",
+      "raw": "非胰岛素降糖药全谱实战矩阵",
+      "anchorLabel": "非胰岛素降糖药全谱实战矩阵",
+      "html": "非胰岛素降糖药全谱实战矩阵"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "药物类别",
+        "代表药与常规规格",
+        "起始 · 递增 · 极量",
+        "时机与 HbA1c 降幅",
+        "心肾获益 · 体重 · 低血糖",
+        "肝肾禁忌与不良反应分级处理"
+      ],
+      "rows": [
+        [
+          "<strong>双胍类</strong>",
+          "二甲双胍 <code>0.5 g</code>（普通 / 缓释 XR）",
+          "<code>0.5 g qd/bid</code> 起，每 <code>1–2w</code> 加 <code>0.5 g</code>；常规 <code>1.5–2.0 g/d</code>；缓释极量 <code>2.0 g</code>（普通 <code>2.55 g</code>）",
+          "随餐或餐后即服；降 HbA1c <strong><code>1.0%–1.5%</code></strong>",
+          "中性略减重；单药 <strong>不致低血糖</strong>",
+          "<code>eGFR 30–44</code> 减半上限 <code>≤1.0 g</code> 且禁新启；<strong><code>&lt;30</code> 禁用</strong>；胃肠不适换缓释片；<strong>造影停 48h</strong>；服 <code>&gt;4</code> 年查 Vit B12"
+        ],
+        [
+          "<strong>SGLT2i</strong>",
+          "达格列净 <code>10 mg</code>、恩格列净 <code>10/25 mg</code>",
+          "固定 <strong><code>10 mg po qd</code></strong>（恩格降糖可用 <code>25 mg</code>，护心肾 <code>10 mg</code> 已达顶效）",
+          "晨服；降 HbA1c <code>0.6%–0.9%</code>（<code>eGFR &lt;45</code> 降糖转弱）",
+          "<strong>心衰全谱 + CKD 强获益</strong>；减重 <code>2–3 kg</code>；低血糖极低",
+          "<strong><code>eGFR ≥20</code> 可新启护心肾</strong>；启药 2–4w eGFR 降 <code>≤30%</code> 勿停；防真菌感染；<strong>大手术前停 <code>3–4</code> 天、禁食呕吐立刻停防 eDKA</strong>"
+        ],
+        [
+          "<strong>GLP-1RA</strong>",
+          "司美格鲁肽 <code>0.25/0.5/1.0 mg</code> 笔或 <code>3/7/14 mg</code> 片；度拉糖肽 <code>1.5 mg</code> 周笔",
+          "司美皮下 <code>0.25 qw×4w → 0.5 → 1.0 mg</code>；口服 <code>3→7→14 mg</code>",
+          "皮下任意固定周日；口服晨绝对空腹干水吞等 <code>30m</code>；降 <strong><code>1.2%–1.8%</code></strong>",
+          "<strong>ASCVD + FLOW 护肾硬终点</strong>；显著减重；单药不低血糖",
+          "<strong>eGFR 免调</strong>；禁与 DPP-4i 联用；<strong>MTC/MEN2、胰腺炎史禁</strong>；吐泻脱水防 AKI；全麻胃镜前评估停药防误吸"
+        ],
+        [
+          "<strong>双靶激动剂</strong>",
+          "替尔泊肽 <code>2.5/5/7.5/10 mg</code> 笔",
+          "<code>2.5 mg qw×4w → 5 mg qw</code>，每 <code>≥4w</code> 加 <code>2.5 mg</code>，极量 <code>15 mg qw</code>",
+          "固定周日注射不受进餐影响；降 <strong><code>1.8%–2.4%</code></strong>（最强）",
+          "MASH 脂肪肝炎 + OSA + 强效减重（<code>15–20%+</code>）",
+          "肾功免调；<strong>MTC/MEN2 禁用</strong>；启药/增量后 <code>4w</code> 内影响口服避孕药吸收须加屏障避孕；禁用 DPP-4i"
+        ],
+        [
+          "<strong>DPP-4i</strong>",
+          "利格列汀 <code>5 mg</code>、西格列汀 <code>100 mg</code>、维格 <code>50 mg</code>",
+          "利格 <strong><code>5 mg qd</code></strong>；西格 <code>100 mg qd</code>；维格 <code>50 mg bid</code>",
+          "随时段免受进餐影响；降 <code>0.5%–0.8%</code>",
+          "心肾结局中性；体重中性；<strong>低血糖极低</strong>（住院/高龄友）",
+          "<strong>利格全肾功（含透析）免调</strong>；西格 <code>CrCl 30–45</code> 用 <code>50 mg</code>、<code>&lt;30</code> 用 <code>25 mg</code>；心衰避沙格列汀；防大疱性类天疱疮"
+        ],
+        [
+          "<strong>α-糖苷酶抑制剂</strong>",
+          "阿卡波糖 <code>50/100 mg</code>、伏格列波糖 <code>0.2/0.3 mg</code>",
+          "阿卡 <strong><code>50 mg qd–bid</code></strong> 起，渐至 <code>50–100 mg tid</code>；极量 <code>300 mg/d</code>",
+          "<strong>随第一口主食嚼服</strong>；主降餐后血糖；降 <code>0.5%–0.8%</code>",
+          "体重中性；单药不低血糖",
+          "<strong><code>SCr &gt;177 μmol/L</code> (<code>eGFR &lt;25</code>) 禁用</strong>；肠梗阻/IBD 禁；腹胀排气缓爬；<strong>低血糖时禁喂蔗糖，必须纯葡萄糖</strong>"
+        ],
+        [
+          "<strong>磺脲类</strong>",
+          "格列美脲 <code>1/2 mg</code>、格列齐特缓释 <code>30/60 mg</code>",
+          "格列美脲 <code>1 mg qd</code> 起（常 <code>2–4 mg</code>，极 <code>6–8 mg</code>）；格列齐特缓释 <code>30 mg qd</code> 起（极 <code>120 mg</code>）",
+          "早餐前即刻 / 早餐时整片；降 <strong><code>1.0%–1.5%</code></strong>",
+          "增重 <code>1–3 kg</code>；<strong>中重度且迁延低血糖高危</strong>",
+          "<strong><code>eGFR &lt;30</code> 禁用，<code>&lt;45</code> 减停</strong>；避氟康唑/SMZ/克拉霉素 DDI；低血糖恢复后仍需留观输糖 <code>24–48h</code>；禁联格列奈"
+        ],
+        [
+          "<strong>格列奈类</strong>",
+          "瑞格列奈 <code>0.5/1/2 mg</code>、那格列奈 <code>120 mg</code>",
+          "瑞格 <code>0.5–1 mg</code> 餐前起（常 <code>0.5–2 mg tid</code>），极量单次 <code>4 mg</code>/日 <code>16 mg</code>",
+          "<strong>餐前 0–15 min，不进餐不服药</strong>；降 <code>0.8%–1.2%</code>",
+          "轻度增重；较磺脲低血糖短且轻",
+          "<strong>主要肝胆清除，CKD 4–5 期可用</strong>；<strong>绝对禁联吉非贝齐</strong>（血药浓度暴增 8 倍！）；慎查氯吡格雷 DDI"
+        ],
+        [
+          "<strong>TZD</strong>",
+          "吡格列酮 <code>15/30 mg</code>",
+          "<code>15 mg po qd</code> 起，等 <strong><code>4–12</code> 周</strong>充分显效再评升 <code>30 mg</code>（极量 <code>45 mg</code>）",
+          "任意时间不受餐影响；降 <code>0.8%–1.2%</code>",
+          "强胰岛素增敏；改善 MASH；增重及水钠潴留",
+          "肾衰免调但极易液体潴留；<strong>NYHA II–IV 心衰绝对禁用</strong>；活动性膀胱癌禁；警惕绝经后骨折与黄斑水肿"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-7",
+      "raw": "临床配伍与停药 4 条铁律",
+      "anchorLabel": "临床配伍与停药 4 条铁律",
+      "html": "临床配伍与停药 4 条铁律"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>绝不重叠同轴联用</strong>：<strong>DPP-4i 严禁与 GLP-1RA/替尔泊肽同服</strong>；<strong>磺脲类严禁与格列奈类同服</strong>（仅增低血糖不增效）。",
+        "<strong>保护心肾不受 HbA1c 束缚</strong>：合并 <strong>ASCVD/极高危、心衰或蛋白尿 CKD (<code>eGFR ≥20</code>)</strong>，即使基线 <code>HbA1c</code> 已 <code>&lt;7.0%</code>，仍应加用或保留有循证获益的 <strong>SGLT2i 和/或 GLP-1RA</strong>；T2DM 伴白蛋白尿 CKD 确立 <strong>最大耐受 RASi + SGLT2i + 非奈利酮 (<code>eGFR ≥25, K⁺ ≤4.8</code>) + 司美格鲁肽</strong> 四支柱。",
+        "<strong>急性住院期口服药停留规则</strong>：急性危象/休克/大手术/禁食期遵循 <strong>SADMANS 停药原则</strong>（立刻停 <strong>二甲双胍、SGLT2i、磺脲类</strong>）；老年轻中度高糖平稳进食患者可保留 <strong>DPP-4i</strong> 辅助平稳调糖。",
+        "<strong>出院简化与减负</strong>：联用 SGLT2i、GLP-1RA 或替尔泊肽后若患者现低血糖趋势，优先 <strong>砍掉磺脲或等比下调 15%–20% 胰岛素</strong>，保心肾核心药。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-8",
+      "raw": "胰岛素全品系与病房调糖实战",
+      "anchorLabel": "胰岛素全品系与病房调糖实战",
+      "html": "胰岛素全品系与病房调糖实战"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-9",
+      "raw": "胰岛素 7 大品系药代与实战用法表",
+      "anchorLabel": "胰岛素 7 大品系药代与实战用法表",
+      "html": "胰岛素 7 大品系药代与实战用法表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "胰岛素类型",
+        "代表制剂与外观",
+        "起效时间",
+        "达峰时间",
+        "持续时间",
+        "注射时机与病房核心用途"
+      ],
+      "rows": [
+        [
+          "<strong>超短效（速效餐时）</strong>",
+          "门冬 / 赖脯 / 谷赖（澄清）",
+          "<code>10–15 min</code>",
+          "<code>1–2 h</code>",
+          "<code>3–5 h</code>",
+          "<strong>餐前即刻</strong>（吃不准可餐后即刻补打）；CSII 胰岛素泵与 ISF 校正补打首选"
+        ],
+        [
+          "<strong>短效（常规人胰岛素）</strong>",
+          "RI 普通人胰岛素（澄清）",
+          "皮下 <code>30–60m</code>；静注即刻",
+          "<code>2–4 h</code>",
+          "<code>6–8 h</code>",
+          "皮下须 <strong>餐前 <code>30 min</code></strong>；<strong>唯一可静脉静泵制剂</strong>（DKA/HHS/高钾移钾/围术静滴）"
+        ],
+        [
+          "<strong>中效（NPH）</strong>",
+          "低精蛋白锌人胰岛素（混悬）",
+          "<code>1.5–2 h</code>",
+          "<code>4–8 h</code>",
+          "<code>12–16 h</code>",
+          "须摇匀；<strong>晨打 <code>0.1–0.4 U/kg</code> 对位晨起激素（泼尼松）午后飙糖王牌</strong>；GDM 常用"
+        ],
+        [
+          "<strong>长效基础</strong>",
+          "甘精 U100 / 地特（澄清）",
+          "<code>2–4 h</code>",
+          "无明显峰",
+          "<code>20–24 h</code>",
+          "固定睡前 <code>22:00</code> 或固定时间 <code>qd</code>；禁静推及混抽；甘精 U300 适合大剂量抵抗"
+        ],
+        [
+          "<strong>超长效基础</strong>",
+          "德谷胰岛素（澄清）",
+          "<code>1–2 h</code>",
+          "平稳无峰",
+          "<strong><code>&gt;42 h</code></strong>",
+          "<code>qd</code> 弹性注射窗；达稳态需 <code>3–4</code> 天（切勿天天加量）；夜间低血糖最少"
+        ],
+        [
+          "<strong>传统预混</strong>",
+          "门冬 30 / 赖脯 25 / 30R（混悬）",
+          "<code>10–30 min</code>",
+          "双峰",
+          "<code>14–24 h</code>",
+          "<strong>注射前务必轻柔摇匀</strong>；早晚餐前 <code>bid</code>；禁食/检查多时易叠加中效峰低血糖"
+        ],
+        [
+          "<strong>双胰岛素复方</strong>",
+          "德谷门冬 70/30（澄清）",
+          "<code>10–15 min</code>",
+          "仅餐时单峰",
+          "基础 <code>&gt;24h</code>",
+          "<strong>澄清免摇匀</strong>；主餐前 <code>qd/bid</code>；含 30% 门冬 + 70% 德谷无中效叠加低血糖"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-10",
+      "raw": "病房调糖实操四步法（7 点监测与 ISF 校正）",
+      "anchorLabel": "病房调糖实操四步法",
+      "html": "病房调糖实操四步法（7 点监测与 ISF 校正）"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>住院起始 TDD 估算与分配</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "一般非危重患者 <strong><code>TDD = 体重(kg) × 0.4 U/kg/d</code></strong>（高龄/虚弱/<code>eGFR &lt;45</code> 取 <code>0.25–0.3</code>；重度肥胖/高糖/大剂量激素/感染取 <code>0.5–0.6</code>）。",
+        "<strong>基-餐各半方案（四针强化首选）</strong>：<strong><code>50% TDD</code></strong> 作为基础胰岛素（甘精/德谷），剩余 <strong><code>50% TDD</code></strong> 均分三餐前即刻注射速效餐时胰岛素（各约 <code>1/6 TDD</code>）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>基础量（空腹决定）防误调死规律</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "遇 <strong>空腹血糖 <code>&gt;7.8 mmol/L</code> 先查夜间 <code>03:00</code> 血糖</strong>！",
+        "若 <code>03:00 ≥3.9</code> 且空腹高（黎明现象）：每 <code>2–3</code> 天增基础 <strong><code>1–2 U</code></strong>（或增 <code>10%</code>）；若 <strong><code>03:00 &lt;3.9</code></strong>（苏木杰反跳）：<strong>立刻减基础 <code>2–4 U</code></strong>！"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>餐前追加校正计算（<code>ISF = 100 / TDD</code> 法则）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "胰岛素敏感系数 <code>ISF (mmol/L per 1 U) = 100 ÷ 全日总胰岛素 TDD</code>（如 <code>TDD = 40 U</code> 时 <code>ISF = 2.5</code>，即多打 <code>1 U</code> 速效可降 <code>2.5 mmol/L</code>；亦可选简化分层补打表，目标均压至 <code>7.8–10.0 mmol/L</code>）："
+      ]
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "场景 / 餐前血糖",
+        "低敏患者 (<code>TDD &lt;30</code> 或高龄肾衰)",
+        "常规住院患者 (<code>TDD 30–60</code>)",
+        "高抵抗/肥胖/激素 (<code>TDD &gt;60</code>)",
+        "注意事项"
+      ],
+      "rows": [
+        [
+          "<strong><code>8.5–11.0 mmol/L</code></strong>",
+          "暂不追加 (<code>0 U</code>)",
+          "<code>0–1 U</code> 速效",
+          "<code>2 U</code> 速效",
+          "仅在下一餐前按主餐量加打；睡前从严防夜低"
+        ],
+        [
+          "<strong><code>11.1–13.9 mmol/L</code></strong>",
+          "<code>+1 U</code> 速效",
+          "<code>+2 U</code> 速效",
+          "<code>+3 U</code> 速效",
+          "不进食仅打校正量，不可套打正常餐时量"
+        ],
+        [
+          "<strong><code>14.0–16.7 mmol/L</code></strong>",
+          "<code>+2 U</code> 速效",
+          "<code>+3–4 U</code> 速效",
+          "<code>+5 U</code> 速效",
+          "同日同步排查饮食偷吃、导管堵塞或隐性感染"
+        ],
+        [
+          "<strong><code>&gt;16.7 mmol/L</code></strong>",
+          "<code>+3 U</code> + 急查血酮",
+          "<code>+4–6 U</code> + 急查血酮",
+          "<code>+6–8 U</code> + 急查血酮",
+          "若伴恶心呕吐血酮 <code>≥1.5–3.0</code> 转入 DKA 评估"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 4,
+      "items": [
+        "<strong>住院核心方案互换与 4 大特殊场景</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>院外预混转住院四针</strong>：将院外预混总量的 <code>70%</code> 转为基础（<code>×0.8</code> 安全起步），<code>30%</code> 拆为三餐前速效（或总预混 <code>1:1</code> 对半拆分基/餐），避免做检查禁食时中效峰压出低血糖。",
+        "<strong>基-餐四针转胰岛素泵 (CSII)</strong>：原皮下 <code>TDD × 0.75–0.8</code> 为泵每日总量，<code>50%</code> 设为 24h 基础率（初期平分或微抬凌晨 <code>04:00–08:00</code> 防黎明现象），<code>50%</code> 分三餐大剂量；改用泵后 <strong><code>2–4 小时</code> 拔除旧长效干扰窗口</strong>。",
+        "<strong>糖皮质激素诱导高血糖</strong>：晨服泼尼松/甲泼尼龙典型呈 <strong>“早空腹尚可，午餐后至睡前一路飙升”</strong>。<strong>晨起 <code>08:00</code> 加打单针中效 <code>NPH 0.1–0.4 U/kg</code></strong>（泼尼松 <code>10/20/≥40 mg</code> 对应 <code>0.1/0.2/0.4 U/kg</code>）完美匹配激素达峰窗口；<strong>激素减停同日必须同步下调 NPH</strong>！",
+        "<strong>肠内/肠外营养与禁食围术期</strong>：持续鼻饲或 TPN 时切勿沿用“三餐前打针+夜间空腹”；鼻饲泵可改 <code>NPH q8–12h</code> 或短效 <code>RI q6h</code> + 停泵即给 <code>5% GS</code>；全 TPN 可按每 <strong><code>4–6 g</code> 葡萄糖加 <code>1 U RI</code></strong> 入袋内。择期手术禁食当晨 <strong>停一切餐时短效及口服降糖药，保留原基础胰岛素的 <code>60%–80%</code></strong>（T1DM 绝不可停光基础），大手术改 RI 微泵 <code>0.5–2 U/h</code> 维持 <code>7.8–10.0</code>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-11",
+      "raw": "5. 高频病房场景：出院降阶梯、短期强化逆转、血透日调量与痛性神经病变",
+      "anchorLabel": "5. 高频病房场景：出院降阶梯、短期强化逆转、血透日调量与痛性神经病变",
+      "html": "5. 高频病房场景：出院降阶梯、短期强化逆转、血透日调量与痛性神经病变"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床高频场景",
+        "触发条件与评估核心",
+        "指南与临床精准处方"
+      ],
+      "rows": [
+        [
+          "<strong>按入院 HbA1c 定制出院方案</strong>",
+          "住院四针控稳准备出院简化交接（ADA 2026）",
+          "<strong><code>HbA1c &lt;8%</code></strong>：恢复或升级口服药（保留/加 SGLT2i 或 GLP-1RA）即可；<strong><code>8%–10%</code></strong>：口服药联合 <strong>单针基础胰岛素 (或基础+GLP-1RA)</strong>；<strong><code>&gt;10%</code></strong>：继续四针强化或精简为 <strong>德谷门冬 70/30</strong>，预约 2 周内随访降阶梯"
+        ],
+        [
+          "<strong>初诊重度 T2DM 短期强化逆转</strong>",
+          "初诊 <code>FPG ≥11.1</code> 或 <code>HbA1c ≥9.0%</code> 伴明显糖毒性",
+          "排除 T1DM 后予 <strong>CSII 胰岛素泵或每日四针强化 <code>2–4 周</code></strong> 彻底解除葡萄糖毒性与脂毒性，常可使约半数患者停用胰岛素恢复内源 β 细胞反应进入无药/单口服缓解期"
+        ],
+        [
+          "<strong>CKD 4–5 期 / 血透日调量</strong>",
+          "<code>eGFR &lt;30</code> 或规律血液透析日胰岛素极易半衰期延长",
+          "胰岛素经肾灭活显著减少，总需量下调 <strong><code>25%–50%</code></strong>；<strong>血透当日极易诱发透析中/后低血糖</strong>，血透日将基础与透析前餐时胰岛素 <strong>预先减量 <code>25%–50%</code></strong> 并首选利格列汀/瑞格列奈等肝清除口服药"
+        ],
+        [
+          "<strong>急性心梗 / 脑卒中急症窗</strong>",
+          "合并 ACS 或急性缺血性/出血性脑卒中收住监护",
+          "均取稳健靶区 <strong><code>7.8–10.0 mmol/L</code></strong>（严格避 <code>&lt;3.9</code> 加重缺血梗死区神经元坏死与恶性心律失常）；禁二甲双胍（防造影/休克 MALA）与高潴留吡格列酮"
+        ],
+        [
+          "<strong>痛性糖尿病神经病变 (pDPN)</strong>",
+          "夜间双足灼痛、刀割样电击痛致重度失眠",
+          "常规止痛药多无效！一线单药选 <strong>普瑞巴林 (<code>75 mg bid</code> 起渐增至 <code>150 mg bid</code>)</strong>、<strong>度洛西汀 (<code>30→60 mg qd</code>)</strong> 或 <strong>加巴喷丁 (<code>300 mg qn→tid</code>)</strong>；辅用 <strong>α-硫辛酸 (<code>600 mg ivgtt qd × 2w</code>) + 甲钴胺</strong>；顽固者避免单纯长期依赖阿片类"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-12",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>CKM 心-肾-代谢终末器官获益为核心（ADA 2026 &amp; 中国 2024 指南）</strong>：治疗路线彻底从单纯降 HbA1c 跃迁为以脏器结局为先——确诊 ASCVD、高危心血管风险、各型心衰或 CKD 者，<strong>不依赖基线 HbA1c 亦不论是否已用二甲双胍</strong>，一线优先启动证实获益的 <strong>SGLT2i</strong> 与/或 <strong>GLP-1RA</strong>。",
+        "<strong>FLOW 试验重塑 DKD 四支柱标准</strong>：FLOW 试验确证司美格鲁肽降低蛋白尿糖尿病肾病肾衰进展与心血管死亡风险，正式确立 <strong>最大耐受 RASi + SGLT2i + 非奈利酮 (<code>eGFR ≥25, K⁺ ≤4.8</code>) + GLP-1RA</strong> 四支柱共管路径。",
+        "<strong>肥胖、MASH 与睡眠呼吸暂停精准扩展</strong>：ADA 2026 明确对合并代谢相关性脂肪性肝炎 (MASH) 伴显著肝纤维化患者优先推荐 GLP-1RA、替尔泊肽或吡格列酮；伴中重度 OSA 的肥胖 T2DM 优选替尔泊肽减重改善呼吸暂停指数。",
+        "<strong>全员 15-15 低血糖急救（含阿卡波糖红线）</strong>：<code>Glu &lt;3.9 mmol/L</code> 且清醒立即口服 <strong><code>15 g</code> 速效碳水（纯葡萄糖片/糖水）</strong>，<code>15 min</code> 后复测未达 <code>≥3.9</code> 再补 <code>15 g</code>；<strong>联用 α-糖苷酶抑制剂者严禁喂蔗糖、果汁或馒头，必须口服纯葡萄糖</strong>；重度昏迷立即 <strong><code>50% GS 20–40 mL iv</code></strong>（避用外渗）或肌注 <strong>胰高血糖素 <code>1 mg</code></strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-13",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "糖代谢临床六大铁律",
+      "bodyHtml": "- 血钾 <code>&lt;3.5 mmol/L</code> 未补就先开启静脉胰岛素泵，可急速压低血钾触发致命性室颤骤停（必先补钾至 <code>≥3.5</code>）。<br>- 服 SGLT2 抑制剂患者遇住院禁食、大手术前未停足 <strong><code>3–4 天</code></strong>、或伴发热呕吐腹泻，即使血糖仅 <code>8–13 mmol/L</code> 也必须急查血酮与血气排查 <strong>eDKA</strong>。<br>- <code>eGFR &lt;30 mL/min</code>、急性休克缺氧或静脉碘造影前后 <strong><code>48 小时</code></strong> 仍继续给予二甲双胍，可诱发致死率极高的 <strong>乳酸性酸中毒 (MALA)</strong>。<br>- 服用阿卡波糖期间联用胰岛素或磺脲发生低血糖时喂馒头、饼干或白糖水，蔗糖被阻分解无法吸收，<strong>必须给纯葡萄糖或静脉推高糖</strong>。<br>- 高龄老人或 CKD 患者使用磺脲类（格列美脲/格列齐特）出现低血糖昏迷后，切不可推完一针高糖清醒即放离院——磺脲药效长达 <code>24h+</code>，极易数小时后再次昏迷！<br>- 1 型糖尿病患者住院禁食或准备手术时被医嘱“停全部胰岛素”，数小时内必然医源性诱发重度 <strong>DKA</strong>（任何禁食期必保基础胰岛素）。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与病理生理机制",
+      "anchorLabel": "病因与病理生理机制",
+      "html": "病因与病理生理机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "糖尿病是由遗传易感性与环境因素长期共同作用导致的以慢性高血糖为共同特征的代谢性疾病群，核心病理生理改变为 <strong>胰岛 β 细胞分泌绝对或相对不足</strong> 与 <strong>外周组织（肝脏、骨骼肌、脂肪）胰岛素抵抗</strong>："
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>胰岛素信号转导障碍与 DKA 生酮分子开关</strong>：正常生理状态下胰岛素结合靶细胞胰岛素受体后激活酪氨酸激酶并磷酸化 <strong>IRS-1/2 → PI3K → Akt</strong>，推动细胞内 <strong>GLUT4 囊泡易位至肌/脂肪细胞膜</strong> 摄取葡萄糖，同时在肝脏抑制糖原分解与糖异生关键酶；当发生胰岛素抵抗（过量游离脂肪酸 FFA 通过 PKC 诱导 IRS 丝氨酸异常磷酸化）或绝对缺乏并叠加 <strong>胰高血糖素、儿茶酚胺与皮质醇反调激素激增</strong> 时，脂肪组织激素敏感性脂肪酶 (HSL) 失控大量水解产生 FFA，肝内 <strong>乙酰辅酶 A 羧化酶被抑制 → 丙二酰辅酶 A (<code>Malonyl-CoA</code>) 骤降 → 解除对肉碱棕榈酰转移酶-1 (<code>CPT-1</code>) 的变构抑制</strong>，大量脂酰 CoA 涌入线粒体经 β-氧化爆量合成 <strong>β-羟丁酸与乙酰乙酸</strong> 诱发致命酮症酸中毒 (DKA)。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>1 型糖尿病 (T1DM) 与 LADA</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>经典 T1DM</strong>：多为儿童青少年起病，胰岛 β 细胞遭受 T 细胞介导的自身免疫破坏，外周血可检出 <strong>谷氨酸脱羧酶抗体 (GADA)、胰岛素瘤相关蛋白-2 抗体 (IA-2A)、锌转运体 8 抗体 (ZnT8A) 与胰岛素自身抗体 (IAA)</strong>。ADA 2026 按免疫与糖代谢演进划分为 <strong>1 期</strong>（≥2 项抗体阳性+血糖正常）、<strong>2 期</strong>（≥2 项抗体+糖调节受损，此时高危人群可使用 <strong>替利珠单抗 Teplizumab</strong> 延缓临床发病）及 <strong>3 期</strong>（临床确诊高血糖期）。",
+        "<strong>成人隐匿性自身免疫糖尿病 (LADA)</strong>：属缓进型免疫介导 1 型，起病 <code>≥30 岁</code>、多非肥胖，病初 <code>≥6 个月</code> 尚不依赖胰岛素常被误诊为 T2DM，但 GADA 多呈强阳性，β 细胞功能将在数年内快速耗竭，严禁长期用磺脲加速 β 细胞衰竭。",
+        "<strong>特发性与免疫检查点抑制剂 (ICI) 暴发性 T1DM</strong>：PD-1/PD-L1 单抗可急性破坏全部胰岛导致突发极重度 DKA，特征为 <strong>高血糖伴极其显著 C 肽近零，但病程太急以致 HbA1c 常仅 <code>6%–7%</code></strong>。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>2 型糖尿病（占 <code>&gt;90%</code>，“八重奏”病理网络）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "从最初的肌肉摄取糖下降、内脏脂肪过度脂解产生高游离脂肪酸 (FFA) 与慢性炎症因子、肝脏无序持续糖异生，进展至 <strong>β 细胞代偿失效</strong>；",
+        "同时叠加 <strong>α 细胞胰高血糖素异常高分泌</strong>、<strong>肠道 GLP-1/GIP 肠促胰素效应大幅减弱</strong>、<strong>近端肾小管 SGLT2 葡萄糖重吸收阈代偿性上调</strong>（把本来该排掉的糖再吸回血里），以及 <strong>下丘脑饱食与神经递质调控失衡</strong>，共同推高全天血糖。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>特殊类型糖尿病（临床常被漏诊的精准分型）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>单基因糖尿病 MODY</strong>（常染色体显性遗传、三代早发非肥胖家族史、抗体阴性）：如 <strong><em>GCK</em>-MODY（MODY2）</strong> 因葡萄糖激酶阈值上调表现为终身轻度稳定空腹高糖（<code>5.5–8.0</code>），几乎不发生微血管并发症，<strong>除孕期按胎儿基因型评估外通常无需吃降糖药</strong>！<strong><em>HNF1A</em>-MODY（MODY3）</strong> 则对极小剂量磺脲（格列美脲 <code>0.5–1 mg</code>）呈戏剧性特效敏感。",
+        "<strong>胰源性糖尿病 (T3cDM)</strong>：见于慢性胰腺炎、胰管结石、胰腺大部分切除或囊性纤维化——因同步破坏分泌胰岛素的 β 细胞与分泌胰高血糖素的 α 细胞，血糖波动极大（<strong>脆性糖尿病</strong>），极易在常规剂量胰岛素下突发严重低血糖。"
+      ]
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart TD\n  A[\"生理对照：胰岛素 → IRS-1/2 → PI3K → Akt\"] --> B[\"GLUT4 上膜摄糖 + 抑肝糖输出与脂解\"]\n  B -. \"失衡反转：胰岛素极缺或重度抵抗 + 胰高血糖素↑\" .-> C[\"脂肪 HSL 失控激活 → 大量释放游离脂肪酸 FFA\"]\n  C --> D[\"肝 Malonyl-CoA ↓↓ → 解除 CPT-1 抑制\"]\n  D --> E[\"脂酰CoA 涌入线粒体 β-氧化 → β-羟丁酸爆增 (DKA)\"]"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-1",
+      "raw": "2 型糖尿病“八重奏”机制与降糖药靶点汇总表",
+      "anchorLabel": "2 型糖尿病“八重奏”机制与降糖药靶点汇总表",
+      "html": "2 型糖尿病“八重奏”机制与降糖药靶点汇总表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "病变靶器官",
+        "核心病理异常",
+        "精准对应降糖药",
+        "核心作用环节"
+      ],
+      "rows": [
+        [
+          "<strong>胰岛 β 细胞</strong>",
+          "第一时相分泌缺失与 β 细胞凋亡衰竭",
+          "磺脲类、格列奈类、GLP-1RA/替尔泊肽、DPP-4i、外源胰岛素",
+          "促分泌或外源补充（LADA 禁长用磺脲）"
+        ],
+        [
+          "<strong>胰岛 α 细胞</strong>",
+          "餐后胰高血糖素反常高分泌不降",
+          "GLP-1RA、替尔泊肽、DPP-4i",
+          "葡萄糖依赖性抑制胰高血糖素释放"
+        ],
+        [
+          "<strong>肝脏</strong>",
+          "空腹及夜间持续糖异生与肝糖输出失控",
+          "<strong>二甲双胍</strong>、吡格列酮、GLP-1RA",
+          "激活 AMPK 强力抑制肝糖异生"
+        ],
+        [
+          "<strong>骨骼肌</strong>",
+          "IRS-PI3K-Akt-GLUT4 转运障碍摄糖下降",
+          "吡格列酮、二甲双胍、运动抗阻",
+          "改善外周胰岛素抵抗增加 GLUT4 摄糖"
+        ],
+        [
+          "<strong>脂肪组织</strong>",
+          "HSL 失控高脂解致 FFA↑ 与慢性炎症",
+          "吡格列酮、替尔泊肽、GLP-1RA",
+          "抑制脂肪过度脂解减轻脂毒性"
+        ],
+        [
+          "<strong>肠道</strong>",
+          "肠促胰素效应减弱与碳水快吸收",
+          "GLP-1RA、替尔泊肽、DPP-4i、<strong>α-糖苷酶抑制剂</strong>",
+          "放大肠促胰素信号或延缓碳水酶解"
+        ],
+        [
+          "<strong>肾脏近端小管</strong>",
+          "SGLT2 重吸收阈病理性上调排糖受阻",
+          "<strong>SGLT2 抑制剂</strong>（达格/恩格列净）",
+          "阻断肾小管葡萄糖重吸收促尿糖排出"
+        ],
+        [
+          "<strong>中枢下丘脑</strong>",
+          "饱食中枢调控钝化与食欲亢进",
+          "GLP-1RA（司美）、双靶点（替尔泊肽）",
+          "延缓胃排空并中枢抑食欲减重 <code>10%–20%+</code>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "临床表现、分型与慢性并发症",
+      "anchorLabel": "临床表现、分型与慢性并发症",
+      "html": "临床表现、分型与慢性并发症"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-3",
+      "raw": "1. 典型临床症状与起病特征",
+      "anchorLabel": "1. 典型临床症状与起病特征",
+      "html": "1. 典型临床症状与起病特征"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>典型“三多一少”代谢紊乱症候群</strong>：渗透性利尿致 <strong>多尿、口渴多饮</strong>，外周葡萄糖利用障碍致 <strong>多食易饥、短期体重下降与明显乏力</strong>；1 型糖尿病多呈急性明显“三多一少”甚至直接以酮症酸中毒首诊。",
+        "<strong>隐匿及不典型就诊线索</strong>：绝大多数 2 型糖尿病早期无明显三多一少，常因 <strong>体检偶然高血糖、一过性视物模糊（晶状体屈光度随血糖骤变）、反复外阴/尿路念珠菌感染、皮肤疖痈或术后切口难愈、双足对称性麻木蚁走感</strong> 首诊；高龄患者因肾糖阈升高兼口渴中枢迟钝，极易在未大量饮水的情况下悄然滑向严重高渗脱水。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-4",
+      "raw": "2. 急性代谢并发症",
+      "anchorLabel": "2. 急性代谢并发症",
+      "html": "2. 急性代谢并发症"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>糖尿病酮症酸中毒 (DKA)</strong>：多见于 1 型中断胰岛素或 2 型重度感染/SGLT2i 诱发，早期表现为原有三多一少加重与极度乏力、恶心呕吐、<strong>突出腹痛（儿童与青少年尤易误诊为急腹症）</strong>，继而出现 <strong>呼吸深快（Kussmaul 呼吸）伴烂苹果酮味</strong>、眼眶下陷脱水、血压下降乃至昏迷。",
+        "<strong>高渗性高血糖状态 (HHS)</strong>：多见于高龄 2 型糖尿病患者，起病较缓（常迁延数日），核心突出表现为 <strong>极严重脱水（皮肤弹性差、休克、少尿）与进行性神经精神障碍</strong>（烦躁、嗜睡、偏瘫/抽搐等局灶体征及昏迷），但多无明显深大呼吸与酮臭味。",
+        "<strong>医源性低血糖</strong>：交感神经兴奋症状（心悸、冷汗、手抖、饥饿感）与中枢神经缺糖症状（反应迟钝、精神异常、抽搐昏迷）；需高度警惕反复低血糖或伴自主神经病变者发生 <strong>无症状性低血糖</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-5",
+      "raw": "3. 慢性并发症",
+      "anchorLabel": "3. 慢性并发症",
+      "html": "3. 慢性并发症"
+    },
+    {
+      "type": "paragraph",
+      "html": "持续高血糖通过 <strong>① 多元醇（山梨醇）通路激活</strong>、<strong>② 晚期糖基化终末产物 (<code>AGEs-RAGE</code>) 交联</strong>、<strong>③ 二酰甘油-蛋白激酶 C (<code>DAG-PKC-β</code>) 激活引发 VEGF 渗漏</strong> 及 <strong>④ 己糖胺通路异常修饰</strong> 共同破坏全身微血管与靶器官："
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>微血管慢性并发症体系（《实用内科学》重点）</strong>：",
+        "<strong>糖尿病视网膜病变 (DR)</strong>：微血管瘤、硬性渗出、棉絮斑直至 <strong>新生血管增生期 (PDR)</strong> 与黄斑水肿 (DME)，是成人致盲首要原因（T2DM 确诊即查散瞳眼底；<strong>血糖长期极高者切忌几周内猛降 3%–4% HbA1c，反触发 DR 一过性恶化</strong>）。",
+        "<strong>糖尿病肾脏病 (DKD)</strong>：经典分五期（Mogensen 分期）：Ⅰ 高滤过肾肥大 → Ⅱ 静息病理改变 → Ⅲ <strong>微量白蛋白尿 (<code>UACR 30–300 mg/g</code>，此期尿常规试纸依然阴性！)</strong> → Ⅳ 显性大量蛋白尿 (<code>UACR &gt;300</code>) → Ⅴ 尿毒症；另须警惕部分缺血型/肾小管型表现为 <strong>正常白蛋白尿但 eGFR 持续下降</strong>。",
+        "<strong>糖尿病神经病变</strong>：最常见 <strong>远端对称性多发性神经病变 (DSPN)</strong> 呈“手套-袜套样”夜间加重痛温觉/震动觉减退；<strong>心脏自主神经病变 (CAN)</strong> 表现为 <strong>静息心动过速、体位性低血压与无痛性急性心梗</strong>；胃肠自主病变致 <strong>糖尿病胃轻瘫</strong>（餐后早饱、血糖骤高骤低难以预测）。",
+        "<strong>大血管并发症与糖尿病足</strong>：冠心病（多支弥漫钙化且症状隐蔽）、缺血性脑卒中与外周动脉疾病 (PAD)；叠加神经病变后足底受压形成胼胝破溃、缺血与多菌种深部感染，依 <strong>Wagner 0–5 级</strong>评估清创保肢。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-6",
+      "raw": "微血管与大血管慢性并发症演进及干预汇总表",
+      "anchorLabel": "微血管与大血管慢性并发症演进及干预汇总表",
+      "html": "微血管与大血管慢性并发症演进及干预汇总表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "并发症类别",
+        "核心病理与分期演进",
+        "筛查时机与漏诊红旗",
+        "一线干预支柱"
+      ],
+      "rows": [
+        [
+          "<strong>糖尿病视网膜病变 DR</strong>",
+          "微血管瘤/硬渗/棉絮斑 → 增殖期新生血管 PDR / 黄斑水肿 DME",
+          "<strong>T2DM 确诊即查散瞳眼底；T1DM 病程 5 年起每年查</strong>；视力良好仍可已生 PDR",
+          "稳步控糖（<strong>禁数周内暴降 3%–4% HbA1c 防眼底加重</strong>）+ 控压 + 眼科抗 VEGF/光凝"
+        ],
+        [
+          "<strong>糖尿病肾脏病 DKD</strong>",
+          "Mogensen I 高滤过 → II 静息 → <strong>III 微量蛋白尿</strong> → IV 显性 → V 尿毒症",
+          "测 <strong>UACR + 血肌酐算 eGFR</strong>；III 期试纸 PRO 常阴性，且部分仅表现为低 eGFR",
+          "<strong>四支柱：最大耐受 RASi + SGLT2i + 非奈利酮 (<code>eGFR ≥25, K⁺ ≤4.8</code>) + 司美格鲁肽</strong>"
+        ],
+        [
+          "<strong>神经病变 DSPN &amp; CAN</strong>",
+          "对称手套-袜套痛温震动减退；CAN 静息心速、直立低血压与无痛心梗",
+          "<strong>10 g 尼龙单丝 + 128 Hz 音叉</strong> + 躺立位血压/心率差",
+          "平稳控糖 + <strong>痛性单选普瑞巴林 / 度洛西汀</strong> + 胃轻瘫少食多餐"
+        ],
+        [
+          "<strong>大血管 ASCVD / 糖足</strong>",
+          "多支弥漫冠脉钙化、脑梗、下肢动脉 PAD 与 <strong>Wagner 0–5 级</strong> 足坏疽",
+          "查心电图/下肢动脉彩超/<strong>ABI</strong>；<strong>ABI <code>&gt;1.3</code> 为血管钙化假正常</strong>",
+          "<strong>ABCDE 达标</strong>：<code>BP &lt;130/80</code> + 中高强度 <strong>他汀</strong> + 阿司匹林 + <strong>24h 血管清创保肢</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-7",
+      "raw": "实验室与胰岛功能检查实操",
+      "anchorLabel": "实验室与胰岛功能检查实操",
+      "html": "实验室与胰岛功能检查实操"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-8",
+      "raw": "标准化 75g OGTT 与 C 肽释放试验操作规程",
+      "anchorLabel": "标准化 75g OGTT 与 C 肽释放试验操作规程",
+      "html": "标准化 75g OGTT 与 C 肽释放试验操作规程"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>检查前准备</strong>：试验前 <code>3 天</code> 每日碳水化合物摄入不少于 <code>150–250 g</code>，停用影响糖耐量干扰药（噻嗪类、大剂量激素等如可停）至少 3 天；试验前夜禁食 <code>8–12 h</code>（可少量饮白水），<strong>抽血当晨停早降糖药、禁烟、避免剧烈奔跑情绪应激</strong>。",
+        "<strong>标准配液与采血点</strong>：抽取空腹静脉血（0 min）测血糖 + 胰岛素 + <strong>C 肽</strong>；将 <strong>75 g 无水葡萄糖粉</strong>（或 82.5 g 一水合葡萄糖）溶于 <code>250–300 mL</code> 温水中，<strong>5 分钟内匀速饮完</strong>（从喝第一口开始计时！）；分别于 <strong>30 min、60 min、120 min（必要时加 180 min）</strong> 静坐采静脉血。",
+        "<strong>结果判读与 C 肽优势</strong>：<strong>C 肽</strong>与胰岛素呈 <code>1:1</code> 等摩尔从 β 细胞裂解分泌，不经肝脏首过灭活且 <strong>完全不受外源注射胰岛素或胰岛素抗体的交叉干扰</strong>——因此凡已打胰岛素的患者评价自身储备必须测 <strong>空腹及餐后 2h（或 100g 馒头餐）C 肽</strong>（空腹 <code>&lt;0.2 nmol/L / &lt;0.6 ng/mL</code> 且刺激峰值 <code>&lt;0.6 nmol/L</code> 高度提示内源胰岛功能近乎枯竭，必须终生依赖基础-餐时胰岛素方案）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-9",
+      "raw": "住院糖尿病并发症基线筛查清单（《实用内科学》规范）",
+      "anchorLabel": "住院糖尿病并发症基线筛查清单",
+      "html": "住院糖尿病并发症基线筛查清单（《实用内科学》规范）"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "靶器官",
+        "必查项目与操作要点",
+        "常见漏诊陷阱"
+      ],
+      "rows": [
+        [
+          "<strong>肾脏与水盐</strong>",
+          "<strong>尿白蛋白/肌酐比值 (UACR) + 血肌酐算 eGFR</strong>（间隔 3–6 月复核 2/3 次）",
+          "仅看尿常规试纸 PRO(-) 会直接漏诊极可逆转的 G3a/A2 期微量白蛋白尿"
+        ],
+        [
+          "<strong>眼底视网膜</strong>",
+          "<strong>散瞳眼底照相或眼科裂隙灯直接检眼镜</strong>（T2DM 确诊即查；T1DM 病程 5 年起）",
+          "仅凭患者自我感觉“视力挺好”不查眼底（周边大量新生血管可全无视力改变）"
+        ],
+        [
+          "<strong>周围神经与足</strong>",
+          "<strong>10 g 尼龙单丝触觉 + 128 Hz 音叉震动觉 + 针刺痛温觉 + 踝反射</strong>",
+          "每日脱鞋袜检查趾间真菌破溃、骨突畸形与足背/胫后动脉搏动"
+        ],
+        [
+          "<strong>大血管动脉</strong>",
+          "心电图、颈动脉及下肢动脉彩超、<strong>踝肱指数 (ABI)</strong>",
+          "ABI <strong><code>&gt;1.3–1.4</code></strong> 在糖尿病人中反常偏高并非畅通，而是 <strong>血管壁严重钙化压不瘪（假正常）</strong>！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-10",
+      "raw": "诊断思路与系统鉴别诊断",
+      "anchorLabel": "诊断思路与系统鉴别诊断",
+      "html": "诊断思路与系统鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart TD\n  A[\"静脉血糖 / OGTT / HbA1c 跨切点确立糖尿病\"] --> B{\"合并急症危机?\"}\n  B -- \"血糖≥11.1 + 酮体≥3.0 / 酸中毒 / 高渗\" --> C[\"先按 DKA / HHS 急救补液补钾+RI静泵<br>排查 SGLT2i eDKA 与感染诱因\"]\n  B -- \"无急性危象\" --> D[\"精确分型: 查 GADA+IA-2A + 空腹/餐后 C肽<br>结合年龄、BMI 与三代家族史\"]\n  D --> E[\"抗体阳性或 C肽枯竭: T1DM / LADA<br>终身规范胰岛素方案 + 禁长用磺脲\"]\n  D --> F[\"T2DM: 评估 ASCVD / 心衰 / CKD / MASH\"]\n  F -- \"合并心肾靶器官风险\" --> G[\"优先 SGLT2i + GLP-1RA / 非奈利酮四支柱\"]\n  F -- \"无明确心肾合并症\" --> H[\"二甲双胍基石 + 个体化联合控 HbA1c & 体重\"]"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-11",
+      "raw": "主要糖尿病亚型系统鉴别对比表",
+      "anchorLabel": "主要糖尿病亚型系统鉴别对比表",
+      "html": "主要糖尿病亚型系统鉴别对比表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "维度",
+        "经典 1 型糖尿病",
+        "成人隐匿自身免疫 LADA",
+        "经典 2 型糖尿病",
+        "<em>HNF1A</em>-MODY (MODY3)",
+        "胰源性 T3cDM"
+      ],
+      "rows": [
+        [
+          "<strong>起病年龄与体型</strong>",
+          "多 <code>&lt;30</code> 岁，消瘦",
+          "<code>≥30</code> 岁，多非肥胖 (<code>BMI &lt;25</code>)",
+          "多 <code>&gt;35–40</code> 岁，多超重/腹胖",
+          "<code>&lt;25–35</code> 岁，非肥胖，<strong>三代常显家族史</strong>",
+          "任意年龄，<strong>慢性胰腺炎/胰切史</strong>"
+        ],
+        [
+          "<strong>起病方式与酮症</strong>",
+          "急骤，酮症/DKA 倾向极高",
+          "缓进，初诊 <code>≥6</code> 月不依赖胰岛素",
+          "隐匿起病，极少自发酮症（重应激可发）",
+          "无明显自发酮症，轻中度血糖升",
+          "极脆性血糖剧烈波动，<strong>极易低血糖</strong>"
+        ],
+        [
+          "<strong>胰岛自身抗体</strong>",
+          "<strong>阳性（GADA 等高滴度）</strong>",
+          "<strong>阳性（GADA 常阳性）</strong>",
+          "<strong>阴性</strong>",
+          "阴性",
+          "阴性"
+        ],
+        [
+          "<strong>内源 C 肽水平</strong>",
+          "<strong>极低或测不出</strong>",
+          "早期可留存，数年内逐年耗竭",
+          "正常或偏高（抵抗），晚期可降",
+          "保留但呈葡萄糖阈值上移/分泌迟钝",
+          "显著低下（伴胰高血糖素同步缺）"
+        ],
+        [
+          "<strong>核心治疗策略</strong>",
+          "<strong>自诊断起即终身基础-餐时胰岛素</strong>",
+          "尽早启用胰岛素护残余功能，<strong>忌长服磺脲</strong>",
+          "生活方式 + 二甲双胍 + CKM 心肾保护药",
+          "<strong>极小剂量磺脲类特效敏感</strong>",
+          "胰岛素极谨慎小量滴定 + 补胰酶"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-12",
+      "raw": "综合治疗原则、预后与跨科联动",
+      "anchorLabel": "综合治疗原则、预后与跨科联动",
+      "html": "综合治疗原则、预后与跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>大内科 ABCDE 综合达标管理（降糖只是冰山一角）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>A (A1c &amp; 抗血小板)</strong>：分层控制 <code>HbA1c</code>；已合并 ASCVD 者长期阿司匹林 <code>75–100 mg/d</code>（极高危一级预防经出血评估后个体化）。",
+        "<strong>B (Blood Pressure)</strong>：一般糖尿病患者血压控至 <strong><code>&lt;130/80 mmHg</code></strong>（伴蛋白尿或高血压首选 <strong>ACEI / ARB</strong>，严禁 ACEI 与 ARB 联用）。",
+        "<strong>C (Cholesterol)</strong>：无论基线胆固醇多高，合并糖尿病伴多危险因素或靶器官损害按极高危/高危予以中高强度 <strong>他汀</strong> 压 <code>LDL-C &lt;1.4 / &lt;1.8 mmol/L</code>（不达标尽早联合依折麦布/PCSK9i）。",
+        "<strong>D/E (生活方式、教育与体重)</strong>：超重肥胖 T2DM 减重 <strong><code>5%–15%</code></strong> 可明显逆转早期高血糖（部分短期缓解）；每周 <code>≥150 分钟</code> 中等强度有氧+每周 <code>2–3</code> 次抗阻训练，严格戒烟。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>DKA / HHS 停泵闭环交接与跨科联动</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>停泵金标准（2024 ADA/EASD 国际共识）</strong>：必须满足 <strong>血糖平稳 (<code>&lt;11.1–13.9 mmol/L</code>)、血 β-羟丁酸 <code>&lt;0.6 mmol/L</code>、静脉 <code>pH ≥7.3</code>（且/或 <code>HCO₃⁻ ≥18 mmol/L</code>）且患者能正常进食</strong>（2024 共识不再强求阴离子间隙完全正常作为唯一停泵阈值，因大量生理盐水输注常并存一过性高氯性代谢性酸中毒）——停泵前务必先皮下注射 <strong>基础+餐时胰岛素并保持静脉泵重叠运行 <code>1–2 小时</code></strong>，再关掉静脉泵，切防半小时后酮体反跳！",
+        "<strong>多学科跨科闭环</strong>：联合 <strong>肾内科</strong> 管理 DKD 四支柱与 UACR/eGFR 追踪；联合 <strong>心内科</strong> 共管心衰/ASCVD SGLT2i+GLP-1RA 路径；联合 <strong>眼科与血管外科/足病组</strong> 抢救增殖期眼底与缺血感染糖尿病足，大幅压低失明、透析与截肢致残率。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点、分级与控糖目标",
+      "anchorLabel": "诊断切点、分级与控糖目标",
+      "html": "诊断切点、分级与控糖目标"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-1",
+      "raw": "成人糖代谢诊断切点（中国 2024 vs ADA 2026）",
+      "anchorLabel": "成人糖代谢诊断切点",
+      "html": "成人糖代谢诊断切点（中国 2024 vs ADA 2026）"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "维度",
+        "正常糖代谢",
+        "糖调节受损 · 糖尿病前期",
+        "糖尿病确诊标准",
+        "临床核查陷阱"
+      ],
+      "rows": [
+        [
+          "<strong>FPG 空腹静脉血糖</strong>",
+          "<code>&lt;6.1</code> / ADA <code>&lt;5.6</code>",
+          "IFG 中国 <code>6.1–6.9</code> / ADA <code>5.6–6.9 mmol/L</code>",
+          "<code>≥7.0 mmol/L</code>",
+          "空腹至少 <code>8–12h</code>；无典型症状须改日复测确认"
+        ],
+        [
+          "<strong>75g OGTT 2h 血糖</strong>",
+          "<code>&lt;7.8 mmol/L</code>",
+          "IGT <code>7.8–11.0 mmol/L</code>",
+          "<code>≥11.1 mmol/L</code>",
+          "禁单纯以末梢指血诊断；应激/激素期暂延确诊"
+        ],
+        [
+          "<strong>HbA1c 糖化血红蛋白</strong>",
+          "<code>&lt;5.7%</code>",
+          "<code>5.7%–6.4%</code>",
+          "<code>≥6.5%</code>",
+          "贫血/溶血/透析/血红蛋白病/中晚孕失真，改测 <strong>糖化白蛋白 (GA)</strong>"
+        ],
+        [
+          "<strong>随机静脉血糖</strong>",
+          "—",
+          "—",
+          "<code>≥11.1 mmol/L</code> + 典型三多一少或高血糖危象",
+          "暴发性 T1DM 起病极急，HbA1c 常接近正常！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-2",
+      "raw": "分层控糖目标（门诊长期 vs 住院期间）",
+      "anchorLabel": "分层控糖目标",
+      "html": "分层控糖目标（门诊长期 vs 住院期间）"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>门诊非孕成人长期目标</strong>：多数一般患者 <strong><code>HbA1c &lt;7.0%</code></strong>（FPG <code>4.4–7.0</code>、非空腹 <code>&lt;10.0 mmol/L</code>）；年轻病程短无合并症且无低血糖风险者可更严 <strong><code>&lt;6.5%</code></strong>；高龄衰弱、预期寿命短或反复重度低血糖史放宽至 <strong><code>&lt;8.0%–8.5%</code></strong>。CGM 达标：<strong><code>TIR (3.9–10.0) &gt;70%</code></strong>，<strong><code>TBR (&lt;3.9) &lt;4%</code></strong>，<strong><code>CV ≤36%</code></strong>。",
+        "<strong>住院控糖黄金靶区（非重症 vs 重症）</strong>：非危重一般病房维持 <strong><code>7.8–10.0 mmol/L</code></strong>（稳定进食且无高危因素可 <code>6.1–7.8</code>）；ICU 危重静泵维持 <strong><code>7.8–10.0 mmol/L</code></strong>（<code>&gt;10.0</code> 才启动静脉胰岛素，严禁激进压至 <code>4.4–6.1</code> 诱发致命低血糖）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2024 高血糖危象核心切点</strong>：<strong>DKA</strong> 须血糖 <code>≥11.1</code>（SGLT2i eDKA 可更低）+ <code>β-羟丁酸 ≥3.0</code> + <code>pH &lt;7.30</code> 或 <code>HCO₃⁻ &lt;18</code>（<strong>已取消 AG 为硬门槛</strong>，无合并症轻中度可选皮下速效胰岛素）；<strong>HHS</strong> 须血糖 <code>≥33.3</code> + <strong>有效渗透压 <code>&gt;300 mOsm/kg</code></strong>（或总 <code>&gt;320</code>）+ <code>pH ≥7.30</code> / <code>HCO₃⁻ ≥15</code>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-3",
+      "raw": "高血糖危象分度与高危红旗评估",
+      "anchorLabel": "高血糖危象分度与高危红旗评估",
+      "html": "高血糖危象分度与高危红旗评估"
+    },
+    {
+      "type": "scorecard",
+      "data": {
+        "id": "dka-hhs-2024",
+        "shortTitle": "DKA/HHS 危重分度",
+        "title": "DKA / HHS 危重分度与救治途径点选评估",
+        "source": "ADA / EASD / JBDS 2024 高血糖危象国际共识",
+        "unit": "分",
+        "maxTotal": 14,
+        "items": [
+          {
+            "label": "动脉 / 静脉 pH 与血碳酸氢根 (HCO₃⁻)",
+            "options": [
+              {
+                "label": "pH ≥7.30 且 HCO₃⁻ ≥18（或仅单纯高血糖）",
+                "points": 0
+              },
+              {
+                "label": "轻度酸中毒：pH 7.25–7.30 或 HCO₃⁻ 15–18",
+                "points": 2,
+                "tone": "warn"
+              },
+              {
+                "label": "中度酸中毒：pH 7.00–7.24 或 HCO₃⁻ 10–14.9",
+                "points": 4,
+                "tone": "warn"
+              },
+              {
+                "label": "重度酸中毒：pH <7.00 或 HCO₃⁻ <10 mmol/L",
+                "points": 6,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "血 β-羟丁酸 / 尿酮体",
+            "options": [
+              {
+                "label": "<0.6 mmol/L（阴性）",
+                "points": 0
+              },
+              {
+                "label": "0.6–2.9 mmol/L（轻中度升高 / 疑似 eDKA）",
+                "points": 1,
+                "tone": "warn"
+              },
+              {
+                "label": "≥3.0 mmol/L 或尿酮强阳性 (++–+++)",
+                "points": 3,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "血清有效渗透压 (2×Na⁺ + 血糖 mmol/L)",
+            "options": [
+              {
+                "label": "≤300 mOsm/kg",
+                "points": 0
+              },
+              {
+                "label": "301–320 mOsm/kg（显著脱水）",
+                "points": 2,
+                "tone": "warn"
+              },
+              {
+                "label": ">320 mOsm/kg 或血糖 ≥33.3 mmol/L",
+                "points": 4,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "意识状态",
+            "options": [
+              {
+                "label": "清醒配合口服",
+                "points": 0
+              },
+              {
+                "label": "嗜睡 / 反应迟钝",
+                "points": 1,
+                "tone": "warn"
+              },
+              {
+                "label": "木僵 / 昏迷",
+                "points": 2,
+                "tone": "danger"
+              }
+            ]
+          }
+        ],
+        "redFlags": [
+          {
+            "label": "危险红旗：伴血钾 <3.5 mmol/L 或无尿（严防低钾室颤！先补钾再启胰岛素）",
+            "tone": "danger",
+            "badge": "高危红线 · 先补钾延后胰岛素",
+            "title": "绝对禁止先开胰岛素泵！立刻高速中心/外周补钾至 ≥3.5",
+            "summary": "先足量 0.9% NS 扩容同时补钾 20–40 mmol/L（KCl 1.5–3 g/L），每 1–2h 复查血钾并确认有尿；待 K⁺ 升至 ≥3.5 mmol/L 后再以 0.1 U/kg/h 开启 RI 静泵！",
+            "actions": [
+              {
+                "label": "高血糖危象剧本",
+                "kind": "script",
+                "id": "dka-hhs"
+              },
+              {
+                "label": "核算校正血钠",
+                "kind": "calc",
+                "id": "corrNa"
+              },
+              {
+                "label": "核算渗透压",
+                "kind": "calc",
+                "id": "osm"
+              }
+            ]
+          },
+          {
+            "label": "符合 HHS / 混合型高渗主导（血糖 ≥33.3 + 有效渗透压 >300 mOsm/kg）",
+            "tone": "danger",
+            "badge": "HHS 高渗危机 · 缓降渗防脑水肿",
+            "title": "先 0.9% NS 扩容 1–2L 再上低速 RI 0.05 U/kg/h（忌降糖过快）",
+            "summary": "HHS 脱水达 100–220 mL/kg！前 1–2h 纯补液即可显著拉低血糖，切忌过早上大剂量胰岛素令有效渗透压每小时骤降 >3–8 mOsm/kg 诱发脑水肿；纠正血钠后决定是否换 0.45% NS，血糖降到 13.9–16.7 时即加含糖液。",
+            "actions": [
+              {
+                "label": "计算有效渗透压",
+                "kind": "calc",
+                "id": "osm"
+              },
+              {
+                "label": "计算校正血钠",
+                "kind": "calc",
+                "id": "corrNa"
+              },
+              {
+                "label": "DKA/HHS 急救剧本",
+                "kind": "script",
+                "id": "dka-hhs"
+              }
+            ]
+          }
+        ],
+        "tiers": [
+          {
+            "min": 0,
+            "max": 2,
+            "tone": "teal",
+            "badge": "0–2 分 · 非危象高糖 / 酮症临界",
+            "title": "暂不达危象阈值：排查应激与 SGLT2i eDKA 后病房调糖",
+            "summary": "补足水化、排查感染及近 4 天是否服 SGLT2i；若单纯应激高糖可按住院 TDD 与 ISF 补打表平稳滴定，每 2–4h 复测指血及尿/血酮。",
+            "actions": [
+              {
+                "label": "计算住院 TDD",
+                "kind": "calc",
+                "id": "tdd"
+              },
+              {
+                "label": "开具常规补液医嘱",
+                "kind": "order",
+                "orderType": "stat",
+                "text": "0.9% NS 500 mL ivgtt st（补液水化，每 2h 复测指血及血酮）"
+              }
+            ]
+          },
+          {
+            "min": 3,
+            "max": 6,
+            "tone": "amber",
+            "badge": "3–6 分 · 轻中度 DKA",
+            "title": "补液补钾 + 2024 共识：可选皮下速效每 1–2h 或 RI 静泵",
+            "summary": "神志清醒且无休克/重度合并症的轻中度 DKA，可予 0.9% NS 扩容+见尿补钾，配合皮下速效胰岛素 0.1–0.2 U/kg q1–2h 或小剂量 RI 0.1 U/kg/h 静泵，每 2h 复查静脉血气与 β-羟丁酸。",
+            "actions": [
+              {
+                "label": "DKA/HHS 急救剧本",
+                "kind": "script",
+                "id": "dka-hhs"
+              },
+              {
+                "label": "计算校正血钠",
+                "kind": "calc",
+                "id": "corrNa"
+              },
+              {
+                "label": "常规胰岛素 RI",
+                "kind": "drug",
+                "id": "insulin_regular"
+              }
+            ]
+          },
+          {
+            "min": 7,
+            "max": 14,
+            "tone": "danger",
+            "badge": "≥7 分 · 重度 DKA / 高危危象",
+            "title": "立即收入 ICU：持续 RI 0.1 U/kg/h 静泵 + 严格见尿补钾",
+            "summary": "双通道静补 0.9% NS (15–20 mL/kg 首小时) + K⁺ 3.5–5.3 时每升加 KCl 1.5–2 g + RI 0.1 U/kg/h 静泵；仅 pH <6.9–7.0 才审慎补碱；血糖降至 ≤11.1–13.9 时加 5% GS 并减半泵速防低糖脑损。",
+            "actions": [
+              {
+                "label": "高血糖危象剧本",
+                "kind": "script",
+                "id": "dka-hhs"
+              },
+              {
+                "label": "核算校正血钠",
+                "kind": "calc",
+                "id": "corrNa"
+              },
+              {
+                "label": "核算阴离子间隙",
+                "kind": "calc",
+                "id": "ag"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-4",
+      "raw": "糖尿病足 Wagner 分级与保肢感染评估",
+      "anchorLabel": "糖尿病足 Wagner 分级与保肢感染评估",
+      "html": "糖尿病足 Wagner 分级与保肢感染评估"
+    },
+    {
+      "type": "scorecard",
+      "data": {
+        "id": "dfu-wagner",
+        "shortTitle": "糖尿病足 Wagner",
+        "title": "糖尿病足 Wagner 0–5 级与缺血感染风险快速定级",
+        "source": "IWGDF 糖尿病足指南 · 实用内科学第 16 版",
+        "unit": "分",
+        "maxTotal": 12,
+        "items": [
+          {
+            "label": "足部溃疡深度与坏疽分级（Wagner 基线）",
+            "options": [
+              {
+                "label": "0 级：无开放性溃疡，仅足畸形/胼胝/干燥高危足",
+                "points": 0
+              },
+              {
+                "label": "1 级：表浅溃疡，仅累及皮肤全层未侵皮下",
+                "points": 1,
+                "tone": "warn"
+              },
+              {
+                "label": "2 级：深层溃疡侵及肌腱/关节囊/韧带（无骨髓炎或脓肿）",
+                "points": 2,
+                "tone": "warn"
+              },
+              {
+                "label": "3 级：深部脓肿、蜂窝织炎或骨髓炎（探针触骨实验阳性）",
+                "points": 3,
+                "tone": "danger"
+              },
+              {
+                "label": "4 级：前足或足趾局限性干/湿性坏疽",
+                "points": 4,
+                "tone": "danger"
+              },
+              {
+                "label": "5 级：全足弥漫性坏疽",
+                "points": 5,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "type": "check",
+            "label": "合并下肢缺血表现（足背/胫后动脉消失、ABI <0.9 或钙化 >1.3）",
+            "points": 2
+          },
+          {
+            "type": "check",
+            "label": "溃疡周围红肿扩展 >2 cm、恶臭流脓或探针直接触及骨面",
+            "points": 2
+          },
+          {
+            "type": "check",
+            "label": "伴全身感染中毒症状（发热 >38℃、白细胞 >12 或血压偏低）",
+            "points": 3
+          }
+        ],
+        "redFlags": [
+          {
+            "label": "危险红旗：湿性坏疽伴高热寒战 / 脓毒症休克 / 急性肢体缺血发紫发凉",
+            "tone": "danger",
+            "badge": "截肢/生命高危 · 血管外科急会诊",
+            "title": "即刻深部组织培养 + 经验广谱抗菌 + 血管外科/足病组急诊清创血运重建",
+            "summary": "切勿只做床旁涂抹药膏掩盖深部脓腔！立即留取清创后深部组织细菌培养（禁仅拭子涂表层），查下肢动脉 CTA/彩超，24h 内联合血管外科急行切开引流与介入开通血运保肢。",
+            "actions": [
+              {
+                "label": "开具足部急诊查CTA",
+                "kind": "order",
+                "orderType": "stat",
+                "text": "急诊双下肢动脉 CTA + 骨 X 线平片 + 深部清创组织需氧厌氧菌培养及药敏"
+              }
+            ]
+          }
+        ],
+        "tiers": [
+          {
+            "min": 0,
+            "max": 1,
+            "tone": "teal",
+            "badge": "0–1 级 · 高危足或浅溃疡",
+            "title": "严禁热水泡脚/自行剪趾甲，全面减压鞋垫 + 表浅护理",
+            "summary": "检查双足感觉（10g 单丝）及搏动；去除角化胼胝并选用透湿敷料及减压支具，同时平稳控糖（HbA1c <7.0%–7.5%）并予阿司匹林+他汀。",
+            "actions": [
+              {
+                "label": "计算 TDD 控糖",
+                "kind": "calc",
+                "id": "tdd"
+              }
+            ]
+          },
+          {
+            "min": 2,
+            "max": 4,
+            "tone": "amber",
+            "badge": "2–3 级 · 深层溃疡 / 合并缺血或感染",
+            "title": "深部清创减压 + X 线/MRI 排骨髓炎 + 查下肢动脉 ABI/彩超",
+            "summary": "评估是否合并下肢动脉病变决定介入开通时机（无血运则创口永远不愈！）；经验抗感染覆盖金葡菌与厌氧菌，深部骨髓炎通常需抗感染 4–6 周。",
+            "actions": [
+              {
+                "label": "胰岛素强控血糖",
+                "kind": "drug",
+                "id": "insulin_glargine"
+              },
+              {
+                "label": "速效四针方案",
+                "kind": "drug",
+                "id": "insulin_aspart"
+              }
+            ]
+          },
+          {
+            "min": 5,
+            "max": 12,
+            "tone": "danger",
+            "badge": "4–5 级 / 重度感染缺血 · 高度危肢",
+            "title": "多学科保肢抢救：静脉胰岛素改泵 + 血运重建 + 外科清创截趾",
+            "summary": "坏疽合并感染必然伴随剧烈高糖或酮症，住院期停二甲双胍与 SGLT2i 改三餐前速效+长效基础胰岛素稳糖；尽早行血管内血运重建联合局限清创或截除。",
+            "actions": [
+              {
+                "label": "计算住院 TDD",
+                "kind": "calc",
+                "id": "tdd"
+              },
+              {
+                "label": "排查 DKA 危象",
+                "kind": "script",
+                "id": "dka-hhs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-5",
+      "raw": "指南互动决策流程",
+      "anchorLabel": "指南互动决策流程",
+      "html": "指南互动决策流程"
+    },
+    {
+      "type": "pathway",
+      "data": {
+        "id": "t2dm-ckm-choice",
+        "shortTitle": "CKM 心肾选药",
+        "title": "2 型糖尿病心肾代谢 (CKM) 选药决策流程",
+        "source": "ADA Standards of Care 2026 · 中国糖尿病防治指南 2024",
+        "start": "q1",
+        "nodes": {
+          "q1": {
+            "kind": "question",
+            "title": "是否存在高血糖急性危象或极重度代谢失代偿?",
+            "detail": "如血酮 ≥3.0 / 酸中毒 / 高渗脱水、随机血糖 >16.7 mmol/L 伴明显体重骤降、或可疑新发 T1DM/暴发 T1DM。",
+            "options": [
+              {
+                "label": "是 · 疑似 DKA/HHS 或极重度失代偿",
+                "sub": "酮症、渗透压升高、pH<7.3 或明显多饮消瘦",
+                "tone": "danger",
+                "next": "res_crisis"
+              },
+              {
+                "label": "否 · 病情平稳，进入长期精准选药评估",
+                "sub": "优先评估 ASCVD、心衰与 CKD 终末器官风险",
+                "tone": "teal",
+                "next": "q2"
+              }
+            ]
+          },
+          "res_crisis": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "急性危机优先 · 立即处置",
+            "title": "先停口服药 · 启动补液/补钾与胰岛素方案",
+            "summary": "满足 DKA/HHS 切点立刻按危象剧本救治；若非危象仅重度高糖失代偿，先行短程基础-餐时胰岛素解糖毒后再过渡口服药。",
+            "bullets": [
+              "确认 K⁺ ≥3.5 mmol/L 方可启动常规胰岛素 0.1 U/kg/h（HHS 减半 0.05 U/kg/h）静泵。",
+              "立即停用二甲双胍、SGLT2i 与磺脲类（SADMANS 停药原则）；注意排查 eDKA。",
+              "非危象极高糖患者按 TDD = 体重(kg) × 0.4 U/kg/d 拆分基础 50% + 三餐前速效 50%。"
+            ],
+            "actions": [
+              {
+                "label": "打开 DKA/HHS 抢救剧本",
+                "kind": "script",
+                "id": "dka-hhs",
+                "tone": "danger"
+              },
+              {
+                "label": "计算胰岛素 TDD",
+                "kind": "calc",
+                "id": "tdd"
+              },
+              {
+                "label": "常规胰岛素 RI",
+                "kind": "drug",
+                "id": "insulin_regular"
+              }
+            ]
+          },
+          "q2": {
+            "kind": "question",
+            "title": "是否合并 ASCVD/高危、心衰或蛋白尿 CKD?",
+            "detail": "不依赖基线 HbA1c，亦不要求先单用二甲双胍失败才加药（ADA 2026 & 中国 2024 共识）。",
+            "options": [
+              {
+                "label": "合并心衰 (HFrEF/HFpEF) 或蛋白尿 CKD (eGFR ≥20)",
+                "sub": "心肾终点获益优先级最高",
+                "tone": "blue",
+                "next": "res_hf_ckd"
+              },
+              {
+                "label": "合并 ASCVD 或多危险因素极高危",
+                "sub": "需证实减少 MACE 心血管事件药物",
+                "tone": "blue",
+                "next": "res_ascvd"
+              },
+              {
+                "label": "无心肾血管合并症 · 按核心临床诉求分层",
+                "sub": "评估显著减重/MASH、或高龄 CKD 避低血糖",
+                "tone": "teal",
+                "next": "q3"
+              }
+            ]
+          },
+          "res_hf_ckd": {
+            "kind": "result",
+            "tone": "teal",
+            "kicker": "心衰 & DKD 护靶一线",
+            "title": "首选 SGLT2i（eGFR ≥20 可新启）+ DKD 四支柱共管",
+            "summary": "达格列净或恩格列净 10 mg qd 兼具心衰全射血分数谱与 CKD 保护；蛋白尿 DKD 按四支柱同步联用并考虑 FLOW 证据药物。",
+            "bullets": [
+              "SGLT2i（达格/恩格列净 10 mg qd）启用 2–4w 可见 eGFR 轻降 ≤30% 属保护性机制，勿误停。",
+              "蛋白尿型 T2DM-CKD 四支柱：最大耐受 RASi + SGLT2i + 非奈利酮（eGFR ≥25 且 K⁺ ≤4.8）+ 司美格鲁肽。",
+              "若 eGFR <30 必须停用二甲双胍；若需降糖兼顾透析前安全可选利格列汀或瑞格列奈。"
+            ],
+            "actions": [
+              {
+                "label": "达格/恩格列净",
+                "kind": "drug",
+                "id": "empagliflozin_sglt2i"
+              },
+              {
+                "label": "司美格鲁肽",
+                "kind": "drug",
+                "id": "semaglutide_glp1"
+              },
+              {
+                "label": "测算 eGFR 分档",
+                "kind": "calc",
+                "id": "egfr"
+              }
+            ]
+          },
+          "res_ascvd": {
+            "kind": "result",
+            "tone": "blue",
+            "kicker": "ASCVD / 极高危护靶一线",
+            "title": "优先 GLP-1RA（司美格鲁肽）与/或 SGLT2i，合用二甲双胍基石",
+            "summary": "不依赖基线 HbA1c，首选具有 MACE 获益确凿证据的 GLP-1RA 或 SGLT2i（两者可联合获得叠加心肾获益）。",
+            "bullets": [
+              "司美格鲁肽需 0.25 mg qw ×4w 缓慢爬坡至 0.5–1.0 mg qw；排除 MTC/MEN2 及胰腺炎病史。",
+              "严禁将 GLP-1RA 与 DPP-4i（利格/西格列汀）联用。",
+              "无肾功/缺氧禁忌者继续或联合二甲双胍缓释片 1.5–2.0 g/d；同步强化他汀控制 LDL-C <1.4。"
+            ],
+            "actions": [
+              {
+                "label": "司美格鲁肽",
+                "kind": "drug",
+                "id": "semaglutide_glp1"
+              },
+              {
+                "label": "达格/恩格列净",
+                "kind": "drug",
+                "id": "empagliflozin_sglt2i"
+              },
+              {
+                "label": "二甲双胍",
+                "kind": "drug",
+                "id": "metformin"
+              }
+            ]
+          },
+          "q3": {
+            "kind": "question",
+            "title": "无心肾血管合并症时，患者首要临床优先级是什么?",
+            "detail": "依据 ADA 2026『减重/MASH』与『规避低血糖』并行决策双翼。",
+            "options": [
+              {
+                "label": "超重肥胖、MASH 脂肪肝炎或伴 OSA 呼吸暂停",
+                "sub": "需要强效减重 (10%–20%+) 与强效降 HbA1c",
+                "tone": "blue",
+                "next": "res_weight"
+              },
+              {
+                "label": "高龄衰弱或合并重度肾损 (eGFR <30–45)",
+                "sub": "首要防低血糖昏迷并兼顾肾功安全性",
+                "tone": "warn",
+                "next": "res_elderly"
+              },
+              {
+                "label": "常规代谢平稳、以高性价比平稳达标为主",
+                "sub": "基石联用或单纯餐后高血糖突出",
+                "tone": "teal",
+                "next": "res_std"
+              }
+            ]
+          },
+          "res_weight": {
+            "kind": "result",
+            "tone": "blue",
+            "kicker": "高减重 & MASH/OSA 优选",
+            "title": "优选替尔泊肽或司美格鲁肽（联合二甲双胍/SGLT2i）",
+            "summary": "替尔泊肽 (GIP/GLP-1 双靶) 降糖与减重幅度居首，兼顾 OSA 与 MASH 获益；若合并 MASH 亦可考虑吡格列酮 15mg（无心衰者）。",
+            "bullets": [
+              "替尔泊肽 2.5 mg qw ×4w 起，每 ≥4w 增 2.5 mg；启药或增量后 4 周影响口服避孕药吸收需加屏障避孕。",
+              "无痛胃肠镜/全麻前按麻醉科规范评估停用周制剂防胃排空延迟返流误吸。",
+              "若合用胰岛素/磺脲，启动周制剂当周下调促泌或减基础胰岛素 15%–20%。"
+            ],
+            "actions": [
+              {
+                "label": "替尔泊肽",
+                "kind": "drug",
+                "id": "tirzepatide"
+              },
+              {
+                "label": "司美格鲁肽",
+                "kind": "drug",
+                "id": "semaglutide_glp1"
+              },
+              {
+                "label": "吡格列酮",
+                "kind": "drug",
+                "id": "pioglitazone"
+              }
+            ]
+          },
+          "res_elderly": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "低血糖零容忍 & CKD 安全翼",
+            "title": "首选利格列汀 (全肾功免调)，餐后突出慎配瑞格列奈 0.5mg",
+            "summary": "高龄/CKD4–5 禁用磺脲及 eGFR<30 禁用二甲双胍，选不致低血糖且主要肝胆清除药最安全。",
+            "bullets": [
+              "利格列汀 5 mg po qd 全肾功含透析免调量，极低低血糖风险。",
+              "需口服强降餐后时选瑞格列奈 0.5 mg 随餐前（严格不进餐不服药；绝对禁联吉非贝齐！）。",
+              "若仍不达标加用平稳超长效基础胰岛素（德谷或甘精 0.1 U/kg 谨慎起步，测 03:00 血糖）。"
+            ],
+            "actions": [
+              {
+                "label": "利格列汀",
+                "kind": "drug",
+                "id": "linagliptin_dpp4i"
+              },
+              {
+                "label": "瑞格列奈",
+                "kind": "drug",
+                "id": "repaglinide"
+              },
+              {
+                "label": "甘精/德谷胰岛素",
+                "kind": "drug",
+                "id": "insulin_glargine"
+              }
+            ]
+          },
+          "res_std": {
+            "kind": "result",
+            "tone": "teal",
+            "kicker": "基石平稳方案",
+            "title": "二甲双胍缓释片 1.5–2.0 g/d 基石 + 按餐后/空腹特征精准联合",
+            "summary": "国人碳水为主餐后血糖突出者联用阿卡波糖 50 mg tid 随第一口主食嚼服；仍未达标依禁忌加 DPP-4i、SGLT2i 或基础胰岛素。",
+            "bullets": [
+              "阿卡波糖必须随第一口主食嚼服；如联用促泌剂低血糖仅能喂纯葡萄糖，禁喂蔗糖馒头。",
+              "长服二甲双胍 >4 年定期复查血清维生素 B12；择期增强 CT/冠造当日及后 48h 暂停。",
+              "联合基础胰岛素或德谷门冬双胰岛素时及时评估简化方案与低血糖宣教。"
+            ],
+            "actions": [
+              {
+                "label": "二甲双胍",
+                "kind": "drug",
+                "id": "metformin"
+              },
+              {
+                "label": "阿卡波糖",
+                "kind": "drug",
+                "id": "acarbose"
+              },
+              {
+                "label": "德谷门冬/预混",
+                "kind": "drug",
+                "id": "insulin_premix_coform"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "pathway",
+      "data": {
+        "id": "inpatient-bg-titration",
+        "shortTitle": "住院 7 点调糖",
+        "title": "住院 7 点血糖异常床旁调量流程",
+        "source": "中国住院血糖管理共识 2024 · ADA 2026",
+        "start": "s1",
+        "nodes": {
+          "s1": {
+            "kind": "question",
+            "title": "当前住院患者最突出的血糖波动模式是什么?",
+            "detail": "住院一般靶区维持 7.8–10.0 mmol/L；严禁低血糖 <3.9 mmol/L。",
+            "options": [
+              {
+                "label": "空腹血糖 >7.8 mmol/L（早晨空腹偏高）",
+                "sub": "必须先排查黎明现象 vs 夜间低血糖反跳",
+                "tone": "blue",
+                "next": "q_fast"
+              },
+              {
+                "label": "早空腹尚可，午餐后至晚餐前一路飙高 (>13–18)",
+                "sub": "常见于晨起服用泼尼松/甲泼尼龙等糖皮质激素",
+                "tone": "warn",
+                "next": "res_steroid"
+              },
+              {
+                "label": "餐后 2h 高 (>11.1) 但空腹基本达标",
+                "sub": "三餐前短/速效或碳水吸收过快",
+                "tone": "teal",
+                "next": "res_ppg"
+              },
+              {
+                "label": "即将禁食检查 / 择期手术 / 发生院内低血糖 <3.9",
+                "sub": "需要立即调整防 DKA 或低血糖急救",
+                "tone": "danger",
+                "next": "q_special"
+              }
+            ]
+          },
+          "q_fast": {
+            "kind": "question",
+            "title": "先查昨晚睡前与凌晨 03:00 末梢血糖!",
+            "detail": "切勿未查凌晨血糖就直接盲目上调睡前基础胰岛素。",
+            "options": [
+              {
+                "label": "03:00 血糖 <3.9 mmol/L（出现过夜间低血糖）",
+                "sub": "系『苏木杰反跳效应』引起晨起高糖",
+                "tone": "danger",
+                "next": "res_somogyi"
+              },
+              {
+                "label": "03:00 血糖 ≥3.9 mmol/L 且一路走高",
+                "sub": "系『黎明现象』或基础量不足",
+                "tone": "blue",
+                "next": "res_dawn"
+              }
+            ]
+          },
+          "res_somogyi": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "苏木杰反跳 · 立即减量",
+            "title": "立即减少睡前基础胰岛素 2–4 U（或减量 20%）!",
+            "summary": "夜间低血糖刺激肾上腺素/胰高血糖素代偿分泌导致晨空腹反跳飙高；此时加量可能致命!",
+            "bullets": [
+              "核查晚餐前餐时注射是否过量或晚餐进食过少。",
+              "若使用德谷或甘精，也可于睡前监测 <5.6 mmol/L 时加少许复合碳水点心。",
+              "连续 2 晚复查 03:00 确认 ≥4.4 mmol/L 后再微调。"
+            ],
+            "actions": [
+              {
+                "label": "甘精/德谷胰岛素",
+                "kind": "drug",
+                "id": "insulin_glargine"
+              },
+              {
+                "label": "一键开减量睡前基础医嘱",
+                "kind": "order",
+                "text": "甘精胰岛素下调 2–4 U ih qn 22:00（防苏木杰反跳，连测 03:00 血糖）"
+              }
+            ]
+          },
+          "res_dawn": {
+            "kind": "result",
+            "tone": "blue",
+            "kicker": "基础量不足 / 黎明现象",
+            "title": "每 2–3 天稳步上调睡前基础胰岛素 1–2 U（或增 10%）",
+            "summary": "以连续 2–3 天空腹降至 6.1–7.8 mmol/L 为目标，切忌每日逐天猛加（尤其德谷需 3–4 天达稳态）。",
+            "bullets": [
+              "如住院新启全套强化按 TDD = 体重 × 0.4 U/kg/d，50% 基础 + 50% 三餐前分配。",
+              "如睡前正常而仅 05:00–08:00 明显飙升且反复难调，考虑 CSII 胰岛素泵抬高黎明基础率。"
+            ],
+            "actions": [
+              {
+                "label": "计算 TDD 总量",
+                "kind": "calc",
+                "id": "tdd"
+              },
+              {
+                "label": "甘精/德谷胰岛素",
+                "kind": "drug",
+                "id": "insulin_glargine"
+              }
+            ]
+          },
+          "res_steroid": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "晨用糖皮质激素精准对位",
+            "title": "晨 08:00 加打中效 NPH 0.1–0.4 U/kg（按激素量），勿猛加甘精!",
+            "summary": "泼尼松/甲泼尼龙药代高峰正落在用药后 4–10 小时（午餐后至晚餐前），而中效 NPH 达峰同样在 4–8 小时，两者完美同步且不压低夜间。",
+            "bullets": [
+              "估算参考：泼尼松 10 mg → NPH 0.1 U/kg；20 mg → 0.2 U/kg；≥40 mg → 0.4 U/kg 晨单次皮下。",
+              "每次注射前务必轻柔滚转混匀乳白 NPH。",
+              "硬红线：激素减量或停药当日起，必须同步等比例下调 NPH！"
+            ],
+            "actions": [
+              {
+                "label": "中效 NPH 详情",
+                "kind": "drug",
+                "id": "insulin_nph"
+              },
+              {
+                "label": "套用晨 NPH 医嘱",
+                "kind": "order",
+                "text": "中效胰岛素 (NPH) ___ U ih qd 08:00（对位晨服激素午后高糖；激素减停同步下调）"
+              }
+            ]
+          },
+          "res_ppg": {
+            "kind": "result",
+            "tone": "teal",
+            "kicker": "餐后高峰精细修饰",
+            "title": "按餐调增对应餐前速效 1–2 U，或联合阿卡波糖 50 mg 随主食嚼服",
+            "summary": "进食量不稳定老年人推荐用门冬/赖脯胰岛素按实际吃下的比例在『餐后即刻补打』，同时保留基础平稳。",
+            "bullets": [
+              "单餐前临时偏高依 ISF = 100 / TDD 仅追加对应校正量，不要套加进次日固定基础量。",
+              "若用常规人胰岛素 RI 须提前餐前 30 min，否则峰值错后导致下餐前低血糖。"
+            ],
+            "actions": [
+              {
+                "label": "门冬/赖脯速效",
+                "kind": "drug",
+                "id": "insulin_aspart"
+              },
+              {
+                "label": "阿卡波糖",
+                "kind": "drug",
+                "id": "acarbose"
+              }
+            ]
+          },
+          "q_special": {
+            "kind": "question",
+            "title": "选择紧急/围术场景",
+            "options": [
+              {
+                "label": "择期手术或胃肠镜禁食",
+                "sub": "防 eDKA 与 T1DM 断针酮症",
+                "tone": "warn",
+                "next": "res_npo"
+              },
+              {
+                "label": "院内发生低血糖 <3.9 mmol/L",
+                "sub": "清醒 15-15 法则或昏迷静推",
+                "tone": "danger",
+                "next": "res_hypo"
+              }
+            ]
+          },
+          "res_npo": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "围术期与禁食红线",
+            "title": "停餐时短效与口服药 · 保留 60–80% 基础 · 停 SGLT2i 3–4 天",
+            "summary": "1 型糖尿病禁食绝对不可停光基础胰岛素；口服预混患者住院查胃镜禁食当日改分拆基础+按 ISF 校正。",
+            "bullets": [
+              "大手术前 3–4 天停 SGLT2i 防 eDKA；增强碘造影当日及后 48h 停二甲双胍。",
+              "术前清晨测指尖血糖每 2–4h 一次，偏高予少量速效 ISF 校正，偏低直接静滴含糖维持液。"
+            ],
+            "actions": [
+              {
+                "label": "门冬速效校正",
+                "kind": "drug",
+                "id": "insulin_aspart"
+              },
+              {
+                "label": "常规胰岛素泵",
+                "kind": "drug",
+                "id": "insulin_regular"
+              }
+            ]
+          },
+          "res_hypo": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "院内低血糖 15-15 急救",
+            "title": "清醒服纯葡萄糖 15 g (15 min 复测)；意识障碍静推 50% GS 20–40 mL",
+            "summary": "同服阿卡波糖者喂白糖/馒头无效且延误抢救，必须纯葡萄糖！磺脲低血糖清醒后仍须连续留观输糖 24–48h。",
+            "bullets": [
+              "每 15 分钟复查一次直至 ≥3.9 mmol/L，再查清诱因并立刻下调下一顿责任降糖药。",
+              "急危重神志不清者启动低血糖抢救剧本，排查无症状肾上腺减退或败血症。"
+            ],
+            "actions": [
+              {
+                "label": "打开低血糖抢救剧本",
+                "kind": "script",
+                "id": "hypoglycemia",
+                "tone": "danger"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-6",
+      "raw": "非胰岛素降糖药全谱实战矩阵",
+      "anchorLabel": "非胰岛素降糖药全谱实战矩阵",
+      "html": "非胰岛素降糖药全谱实战矩阵"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "药物类别",
+        "代表药与常规规格",
+        "起始 · 递增 · 极量",
+        "时机与 HbA1c 降幅",
+        "心肾获益 · 体重 · 低血糖",
+        "肝肾禁忌与不良反应分级处理"
+      ],
+      "rows": [
+        [
+          "<strong>双胍类</strong>",
+          "二甲双胍 <code>0.5 g</code>（普通 / 缓释 XR）",
+          "<code>0.5 g qd/bid</code> 起，每 <code>1–2w</code> 加 <code>0.5 g</code>；常规 <code>1.5–2.0 g/d</code>；缓释极量 <code>2.0 g</code>（普通 <code>2.55 g</code>）",
+          "随餐或餐后即服；降 HbA1c <strong><code>1.0%–1.5%</code></strong>",
+          "中性略减重；单药 <strong>不致低血糖</strong>",
+          "<code>eGFR 30–44</code> 减半上限 <code>≤1.0 g</code> 且禁新启；<strong><code>&lt;30</code> 禁用</strong>；胃肠不适换缓释片；<strong>造影停 48h</strong>；服 <code>&gt;4</code> 年查 Vit B12"
+        ],
+        [
+          "<strong>SGLT2i</strong>",
+          "达格列净 <code>10 mg</code>、恩格列净 <code>10/25 mg</code>",
+          "固定 <strong><code>10 mg po qd</code></strong>（恩格降糖可用 <code>25 mg</code>，护心肾 <code>10 mg</code> 已达顶效）",
+          "晨服；降 HbA1c <code>0.6%–0.9%</code>（<code>eGFR &lt;45</code> 降糖转弱）",
+          "<strong>心衰全谱 + CKD 强获益</strong>；减重 <code>2–3 kg</code>；低血糖极低",
+          "<strong><code>eGFR ≥20</code> 可新启护心肾</strong>；启药 2–4w eGFR 降 <code>≤30%</code> 勿停；防真菌感染；<strong>大手术前停 <code>3–4</code> 天、禁食呕吐立刻停防 eDKA</strong>"
+        ],
+        [
+          "<strong>GLP-1RA</strong>",
+          "司美格鲁肽 <code>0.25/0.5/1.0 mg</code> 笔或 <code>3/7/14 mg</code> 片；度拉糖肽 <code>1.5 mg</code> 周笔",
+          "司美皮下 <code>0.25 qw×4w → 0.5 → 1.0 mg</code>；口服 <code>3→7→14 mg</code>",
+          "皮下任意固定周日；口服晨绝对空腹干水吞等 <code>30m</code>；降 <strong><code>1.2%–1.8%</code></strong>",
+          "<strong>ASCVD + FLOW 护肾硬终点</strong>；显著减重；单药不低血糖",
+          "<strong>eGFR 免调</strong>；禁与 DPP-4i 联用；<strong>MTC/MEN2、胰腺炎史禁</strong>；吐泻脱水防 AKI；全麻胃镜前评估停药防误吸"
+        ],
+        [
+          "<strong>双靶激动剂</strong>",
+          "替尔泊肽 <code>2.5/5/7.5/10 mg</code> 笔",
+          "<code>2.5 mg qw×4w → 5 mg qw</code>，每 <code>≥4w</code> 加 <code>2.5 mg</code>，极量 <code>15 mg qw</code>",
+          "固定周日注射不受进餐影响；降 <strong><code>1.8%–2.4%</code></strong>（最强）",
+          "MASH 脂肪肝炎 + OSA + 强效减重（<code>15–20%+</code>）",
+          "肾功免调；<strong>MTC/MEN2 禁用</strong>；启药/增量后 <code>4w</code> 内影响口服避孕药吸收须加屏障避孕；禁用 DPP-4i"
+        ],
+        [
+          "<strong>DPP-4i</strong>",
+          "利格列汀 <code>5 mg</code>、西格列汀 <code>100 mg</code>、维格 <code>50 mg</code>",
+          "利格 <strong><code>5 mg qd</code></strong>；西格 <code>100 mg qd</code>；维格 <code>50 mg bid</code>",
+          "随时段免受进餐影响；降 <code>0.5%–0.8%</code>",
+          "心肾结局中性；体重中性；<strong>低血糖极低</strong>（住院/高龄友）",
+          "<strong>利格全肾功（含透析）免调</strong>；西格 <code>CrCl 30–45</code> 用 <code>50 mg</code>、<code>&lt;30</code> 用 <code>25 mg</code>；心衰避沙格列汀；防大疱性类天疱疮"
+        ],
+        [
+          "<strong>α-糖苷酶抑制剂</strong>",
+          "阿卡波糖 <code>50/100 mg</code>、伏格列波糖 <code>0.2/0.3 mg</code>",
+          "阿卡 <strong><code>50 mg qd–bid</code></strong> 起，渐至 <code>50–100 mg tid</code>；极量 <code>300 mg/d</code>",
+          "<strong>随第一口主食嚼服</strong>；主降餐后血糖；降 <code>0.5%–0.8%</code>",
+          "体重中性；单药不低血糖",
+          "<strong><code>SCr &gt;177 μmol/L</code> (<code>eGFR &lt;25</code>) 禁用</strong>；肠梗阻/IBD 禁；腹胀排气缓爬；<strong>低血糖时禁喂蔗糖，必须纯葡萄糖</strong>"
+        ],
+        [
+          "<strong>磺脲类</strong>",
+          "格列美脲 <code>1/2 mg</code>、格列齐特缓释 <code>30/60 mg</code>",
+          "格列美脲 <code>1 mg qd</code> 起（常 <code>2–4 mg</code>，极 <code>6–8 mg</code>）；格列齐特缓释 <code>30 mg qd</code> 起（极 <code>120 mg</code>）",
+          "早餐前即刻 / 早餐时整片；降 <strong><code>1.0%–1.5%</code></strong>",
+          "增重 <code>1–3 kg</code>；<strong>中重度且迁延低血糖高危</strong>",
+          "<strong><code>eGFR &lt;30</code> 禁用，<code>&lt;45</code> 减停</strong>；避氟康唑/SMZ/克拉霉素 DDI；低血糖恢复后仍需留观输糖 <code>24–48h</code>；禁联格列奈"
+        ],
+        [
+          "<strong>格列奈类</strong>",
+          "瑞格列奈 <code>0.5/1/2 mg</code>、那格列奈 <code>120 mg</code>",
+          "瑞格 <code>0.5–1 mg</code> 餐前起（常 <code>0.5–2 mg tid</code>），极量单次 <code>4 mg</code>/日 <code>16 mg</code>",
+          "<strong>餐前 0–15 min，不进餐不服药</strong>；降 <code>0.8%–1.2%</code>",
+          "轻度增重；较磺脲低血糖短且轻",
+          "<strong>主要肝胆清除，CKD 4–5 期可用</strong>；<strong>绝对禁联吉非贝齐</strong>（血药浓度暴增 8 倍！）；慎查氯吡格雷 DDI"
+        ],
+        [
+          "<strong>TZD</strong>",
+          "吡格列酮 <code>15/30 mg</code>",
+          "<code>15 mg po qd</code> 起，等 <strong><code>4–12</code> 周</strong>充分显效再评升 <code>30 mg</code>（极量 <code>45 mg</code>）",
+          "任意时间不受餐影响；降 <code>0.8%–1.2%</code>",
+          "强胰岛素增敏；改善 MASH；增重及水钠潴留",
+          "肾衰免调但极易液体潴留；<strong>NYHA II–IV 心衰绝对禁用</strong>；活动性膀胱癌禁；警惕绝经后骨折与黄斑水肿"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-7",
+      "raw": "临床配伍与停药 4 条铁律",
+      "anchorLabel": "临床配伍与停药 4 条铁律",
+      "html": "临床配伍与停药 4 条铁律"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>绝不重叠同轴联用</strong>：<strong>DPP-4i 严禁与 GLP-1RA/替尔泊肽同服</strong>；<strong>磺脲类严禁与格列奈类同服</strong>（仅增低血糖不增效）。",
+        "<strong>保护心肾不受 HbA1c 束缚</strong>：合并 <strong>ASCVD/极高危、心衰或蛋白尿 CKD (<code>eGFR ≥20</code>)</strong>，即使基线 <code>HbA1c</code> 已 <code>&lt;7.0%</code>，仍应加用或保留有循证获益的 <strong>SGLT2i 和/或 GLP-1RA</strong>；T2DM 伴白蛋白尿 CKD 确立 <strong>最大耐受 RASi + SGLT2i + 非奈利酮 (<code>eGFR ≥25, K⁺ ≤4.8</code>) + 司美格鲁肽</strong> 四支柱。",
+        "<strong>急性住院期口服药停留规则</strong>：急性危象/休克/大手术/禁食期遵循 <strong>SADMANS 停药原则</strong>（立刻停 <strong>二甲双胍、SGLT2i、磺脲类</strong>）；老年轻中度高糖平稳进食患者可保留 <strong>DPP-4i</strong> 辅助平稳调糖。",
+        "<strong>出院简化与减负</strong>：联用 SGLT2i、GLP-1RA 或替尔泊肽后若患者现低血糖趋势，优先 <strong>砍掉磺脲或等比下调 15%–20% 胰岛素</strong>，保心肾核心药。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-8",
+      "raw": "胰岛素全品系与病房调糖实战",
+      "anchorLabel": "胰岛素全品系与病房调糖实战",
+      "html": "胰岛素全品系与病房调糖实战"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-9",
+      "raw": "胰岛素 7 大品系药代与实战用法表",
+      "anchorLabel": "胰岛素 7 大品系药代与实战用法表",
+      "html": "胰岛素 7 大品系药代与实战用法表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "胰岛素类型",
+        "代表制剂与外观",
+        "起效时间",
+        "达峰时间",
+        "持续时间",
+        "注射时机与病房核心用途"
+      ],
+      "rows": [
+        [
+          "<strong>超短效（速效餐时）</strong>",
+          "门冬 / 赖脯 / 谷赖（澄清）",
+          "<code>10–15 min</code>",
+          "<code>1–2 h</code>",
+          "<code>3–5 h</code>",
+          "<strong>餐前即刻</strong>（吃不准可餐后即刻补打）；CSII 胰岛素泵与 ISF 校正补打首选"
+        ],
+        [
+          "<strong>短效（常规人胰岛素）</strong>",
+          "RI 普通人胰岛素（澄清）",
+          "皮下 <code>30–60m</code>；静注即刻",
+          "<code>2–4 h</code>",
+          "<code>6–8 h</code>",
+          "皮下须 <strong>餐前 <code>30 min</code></strong>；<strong>唯一可静脉静泵制剂</strong>（DKA/HHS/高钾移钾/围术静滴）"
+        ],
+        [
+          "<strong>中效（NPH）</strong>",
+          "低精蛋白锌人胰岛素（混悬）",
+          "<code>1.5–2 h</code>",
+          "<code>4–8 h</code>",
+          "<code>12–16 h</code>",
+          "须摇匀；<strong>晨打 <code>0.1–0.4 U/kg</code> 对位晨起激素（泼尼松）午后飙糖王牌</strong>；GDM 常用"
+        ],
+        [
+          "<strong>长效基础</strong>",
+          "甘精 U100 / 地特（澄清）",
+          "<code>2–4 h</code>",
+          "无明显峰",
+          "<code>20–24 h</code>",
+          "固定睡前 <code>22:00</code> 或固定时间 <code>qd</code>；禁静推及混抽；甘精 U300 适合大剂量抵抗"
+        ],
+        [
+          "<strong>超长效基础</strong>",
+          "德谷胰岛素（澄清）",
+          "<code>1–2 h</code>",
+          "平稳无峰",
+          "<strong><code>&gt;42 h</code></strong>",
+          "<code>qd</code> 弹性注射窗；达稳态需 <code>3–4</code> 天（切勿天天加量）；夜间低血糖最少"
+        ],
+        [
+          "<strong>传统预混</strong>",
+          "门冬 30 / 赖脯 25 / 30R（混悬）",
+          "<code>10–30 min</code>",
+          "双峰",
+          "<code>14–24 h</code>",
+          "<strong>注射前务必轻柔摇匀</strong>；早晚餐前 <code>bid</code>；禁食/检查多时易叠加中效峰低血糖"
+        ],
+        [
+          "<strong>双胰岛素复方</strong>",
+          "德谷门冬 70/30（澄清）",
+          "<code>10–15 min</code>",
+          "仅餐时单峰",
+          "基础 <code>&gt;24h</code>",
+          "<strong>澄清免摇匀</strong>；主餐前 <code>qd/bid</code>；含 30% 门冬 + 70% 德谷无中效叠加低血糖"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-10",
+      "raw": "病房调糖实操四步法（7 点监测与 ISF 校正）",
+      "anchorLabel": "病房调糖实操四步法",
+      "html": "病房调糖实操四步法（7 点监测与 ISF 校正）"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>住院起始 TDD 估算与分配</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "一般非危重患者 <strong><code>TDD = 体重(kg) × 0.4 U/kg/d</code></strong>（高龄/虚弱/<code>eGFR &lt;45</code> 取 <code>0.25–0.3</code>；重度肥胖/高糖/大剂量激素/感染取 <code>0.5–0.6</code>）。",
+        "<strong>基-餐各半方案（四针强化首选）</strong>：<strong><code>50% TDD</code></strong> 作为基础胰岛素（甘精/德谷），剩余 <strong><code>50% TDD</code></strong> 均分三餐前即刻注射速效餐时胰岛素（各约 <code>1/6 TDD</code>）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>基础量（空腹决定）防误调死规律</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "遇 <strong>空腹血糖 <code>&gt;7.8 mmol/L</code> 先查夜间 <code>03:00</code> 血糖</strong>！",
+        "若 <code>03:00 ≥3.9</code> 且空腹高（黎明现象）：每 <code>2–3</code> 天增基础 <strong><code>1–2 U</code></strong>（或增 <code>10%</code>）；若 <strong><code>03:00 &lt;3.9</code></strong>（苏木杰反跳）：<strong>立刻减基础 <code>2–4 U</code></strong>！"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>餐前追加校正计算（<code>ISF = 100 / TDD</code> 法则）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "胰岛素敏感系数 <code>ISF (mmol/L per 1 U) = 100 ÷ 全日总胰岛素 TDD</code>（如 <code>TDD = 40 U</code> 时 <code>ISF = 2.5</code>，即多打 <code>1 U</code> 速效可降 <code>2.5 mmol/L</code>；亦可选简化分层补打表，目标均压至 <code>7.8–10.0 mmol/L</code>）："
+      ]
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "场景 / 餐前血糖",
+        "低敏患者 (<code>TDD &lt;30</code> 或高龄肾衰)",
+        "常规住院患者 (<code>TDD 30–60</code>)",
+        "高抵抗/肥胖/激素 (<code>TDD &gt;60</code>)",
+        "注意事项"
+      ],
+      "rows": [
+        [
+          "<strong><code>8.5–11.0 mmol/L</code></strong>",
+          "暂不追加 (<code>0 U</code>)",
+          "<code>0–1 U</code> 速效",
+          "<code>2 U</code> 速效",
+          "仅在下一餐前按主餐量加打；睡前从严防夜低"
+        ],
+        [
+          "<strong><code>11.1–13.9 mmol/L</code></strong>",
+          "<code>+1 U</code> 速效",
+          "<code>+2 U</code> 速效",
+          "<code>+3 U</code> 速效",
+          "不进食仅打校正量，不可套打正常餐时量"
+        ],
+        [
+          "<strong><code>14.0–16.7 mmol/L</code></strong>",
+          "<code>+2 U</code> 速效",
+          "<code>+3–4 U</code> 速效",
+          "<code>+5 U</code> 速效",
+          "同日同步排查饮食偷吃、导管堵塞或隐性感染"
+        ],
+        [
+          "<strong><code>&gt;16.7 mmol/L</code></strong>",
+          "<code>+3 U</code> + 急查血酮",
+          "<code>+4–6 U</code> + 急查血酮",
+          "<code>+6–8 U</code> + 急查血酮",
+          "若伴恶心呕吐血酮 <code>≥1.5–3.0</code> 转入 DKA 评估"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 4,
+      "items": [
+        "<strong>住院核心方案互换与 4 大特殊场景</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>院外预混转住院四针</strong>：将院外预混总量的 <code>70%</code> 转为基础（<code>×0.8</code> 安全起步），<code>30%</code> 拆为三餐前速效（或总预混 <code>1:1</code> 对半拆分基/餐），避免做检查禁食时中效峰压出低血糖。",
+        "<strong>基-餐四针转胰岛素泵 (CSII)</strong>：原皮下 <code>TDD × 0.75–0.8</code> 为泵每日总量，<code>50%</code> 设为 24h 基础率（初期平分或微抬凌晨 <code>04:00–08:00</code> 防黎明现象），<code>50%</code> 分三餐大剂量；改用泵后 <strong><code>2–4 小时</code> 拔除旧长效干扰窗口</strong>。",
+        "<strong>糖皮质激素诱导高血糖</strong>：晨服泼尼松/甲泼尼龙典型呈 <strong>“早空腹尚可，午餐后至睡前一路飙升”</strong>。<strong>晨起 <code>08:00</code> 加打单针中效 <code>NPH 0.1–0.4 U/kg</code></strong>（泼尼松 <code>10/20/≥40 mg</code> 对应 <code>0.1/0.2/0.4 U/kg</code>）完美匹配激素达峰窗口；<strong>激素减停同日必须同步下调 NPH</strong>！",
+        "<strong>肠内/肠外营养与禁食围术期</strong>：持续鼻饲或 TPN 时切勿沿用“三餐前打针+夜间空腹”；鼻饲泵可改 <code>NPH q8–12h</code> 或短效 <code>RI q6h</code> + 停泵即给 <code>5% GS</code>；全 TPN 可按每 <strong><code>4–6 g</code> 葡萄糖加 <code>1 U RI</code></strong> 入袋内。择期手术禁食当晨 <strong>停一切餐时短效及口服降糖药，保留原基础胰岛素的 <code>60%–80%</code></strong>（T1DM 绝不可停光基础），大手术改 RI 微泵 <code>0.5–2 U/h</code> 维持 <code>7.8–10.0</code>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-11",
+      "raw": "5. 高频病房场景：出院降阶梯、短期强化逆转、血透日调量与痛性神经病变",
+      "anchorLabel": "5. 高频病房场景：出院降阶梯、短期强化逆转、血透日调量与痛性神经病变",
+      "html": "5. 高频病房场景：出院降阶梯、短期强化逆转、血透日调量与痛性神经病变"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床高频场景",
+        "触发条件与评估核心",
+        "指南与临床精准处方"
+      ],
+      "rows": [
+        [
+          "<strong>按入院 HbA1c 定制出院方案</strong>",
+          "住院四针控稳准备出院简化交接（ADA 2026）",
+          "<strong><code>HbA1c &lt;8%</code></strong>：恢复或升级口服药（保留/加 SGLT2i 或 GLP-1RA）即可；<strong><code>8%–10%</code></strong>：口服药联合 <strong>单针基础胰岛素 (或基础+GLP-1RA)</strong>；<strong><code>&gt;10%</code></strong>：继续四针强化或精简为 <strong>德谷门冬 70/30</strong>，预约 2 周内随访降阶梯"
+        ],
+        [
+          "<strong>初诊重度 T2DM 短期强化逆转</strong>",
+          "初诊 <code>FPG ≥11.1</code> 或 <code>HbA1c ≥9.0%</code> 伴明显糖毒性",
+          "排除 T1DM 后予 <strong>CSII 胰岛素泵或每日四针强化 <code>2–4 周</code></strong> 彻底解除葡萄糖毒性与脂毒性，常可使约半数患者停用胰岛素恢复内源 β 细胞反应进入无药/单口服缓解期"
+        ],
+        [
+          "<strong>CKD 4–5 期 / 血透日调量</strong>",
+          "<code>eGFR &lt;30</code> 或规律血液透析日胰岛素极易半衰期延长",
+          "胰岛素经肾灭活显著减少，总需量下调 <strong><code>25%–50%</code></strong>；<strong>血透当日极易诱发透析中/后低血糖</strong>，血透日将基础与透析前餐时胰岛素 <strong>预先减量 <code>25%–50%</code></strong> 并首选利格列汀/瑞格列奈等肝清除口服药"
+        ],
+        [
+          "<strong>急性心梗 / 脑卒中急症窗</strong>",
+          "合并 ACS 或急性缺血性/出血性脑卒中收住监护",
+          "均取稳健靶区 <strong><code>7.8–10.0 mmol/L</code></strong>（严格避 <code>&lt;3.9</code> 加重缺血梗死区神经元坏死与恶性心律失常）；禁二甲双胍（防造影/休克 MALA）与高潴留吡格列酮"
+        ],
+        [
+          "<strong>痛性糖尿病神经病变 (pDPN)</strong>",
+          "夜间双足灼痛、刀割样电击痛致重度失眠",
+          "常规止痛药多无效！一线单药选 <strong>普瑞巴林 (<code>75 mg bid</code> 起渐增至 <code>150 mg bid</code>)</strong>、<strong>度洛西汀 (<code>30→60 mg qd</code>)</strong> 或 <strong>加巴喷丁 (<code>300 mg qn→tid</code>)</strong>；辅用 <strong>α-硫辛酸 (<code>600 mg ivgtt qd × 2w</code>) + 甲钴胺</strong>；顽固者避免单纯长期依赖阿片类"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-12",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>CKM 心-肾-代谢终末器官获益为核心（ADA 2026 &amp; 中国 2024 指南）</strong>：治疗路线彻底从单纯降 HbA1c 跃迁为以脏器结局为先——确诊 ASCVD、高危心血管风险、各型心衰或 CKD 者，<strong>不依赖基线 HbA1c 亦不论是否已用二甲双胍</strong>，一线优先启动证实获益的 <strong>SGLT2i</strong> 与/或 <strong>GLP-1RA</strong>。",
+        "<strong>FLOW 试验重塑 DKD 四支柱标准</strong>：FLOW 试验确证司美格鲁肽降低蛋白尿糖尿病肾病肾衰进展与心血管死亡风险，正式确立 <strong>最大耐受 RASi + SGLT2i + 非奈利酮 (<code>eGFR ≥25, K⁺ ≤4.8</code>) + GLP-1RA</strong> 四支柱共管路径。",
+        "<strong>肥胖、MASH 与睡眠呼吸暂停精准扩展</strong>：ADA 2026 明确对合并代谢相关性脂肪性肝炎 (MASH) 伴显著肝纤维化患者优先推荐 GLP-1RA、替尔泊肽或吡格列酮；伴中重度 OSA 的肥胖 T2DM 优选替尔泊肽减重改善呼吸暂停指数。",
+        "<strong>全员 15-15 低血糖急救（含阿卡波糖红线）</strong>：<code>Glu &lt;3.9 mmol/L</code> 且清醒立即口服 <strong><code>15 g</code> 速效碳水（纯葡萄糖片/糖水）</strong>，<code>15 min</code> 后复测未达 <code>≥3.9</code> 再补 <code>15 g</code>；<strong>联用 α-糖苷酶抑制剂者严禁喂蔗糖、果汁或馒头，必须口服纯葡萄糖</strong>；重度昏迷立即 <strong><code>50% GS 20–40 mL iv</code></strong>（避用外渗）或肌注 <strong>胰高血糖素 <code>1 mg</code></strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-13",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "糖代谢临床六大铁律",
+      "bodyHtml": "- 血钾 <code>&lt;3.5 mmol/L</code> 未补就先开启静脉胰岛素泵，可急速压低血钾触发致命性室颤骤停（必先补钾至 <code>≥3.5</code>）。<br>- 服 SGLT2 抑制剂患者遇住院禁食、大手术前未停足 <strong><code>3–4 天</code></strong>、或伴发热呕吐腹泻，即使血糖仅 <code>8–13 mmol/L</code> 也必须急查血酮与血气排查 <strong>eDKA</strong>。<br>- <code>eGFR &lt;30 mL/min</code>、急性休克缺氧或静脉碘造影前后 <strong><code>48 小时</code></strong> 仍继续给予二甲双胍，可诱发致死率极高的 <strong>乳酸性酸中毒 (MALA)</strong>。<br>- 服用阿卡波糖期间联用胰岛素或磺脲发生低血糖时喂馒头、饼干或白糖水，蔗糖被阻分解无法吸收，<strong>必须给纯葡萄糖或静脉推高糖</strong>。<br>- 高龄老人或 CKD 患者使用磺脲类（格列美脲/格列齐特）出现低血糖昏迷后，切不可推完一针高糖清醒即放离院——磺脲药效长达 <code>24h+</code>，极易数小时后再次昏迷！<br>- 1 型糖尿病患者住院禁食或准备手术时被医嘱“停全部胰岛素”，数小时内必然医源性诱发重度 <strong>DKA</strong>（任何禁食期必保基础胰岛素）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与病理生理机制",
+      "anchorLabel": "病因与病理生理机制",
+      "html": "病因与病理生理机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "糖尿病是由遗传易感性与环境因素长期共同作用导致的以慢性高血糖为共同特征的代谢性疾病群，核心病理生理改变为 <strong>胰岛 β 细胞分泌绝对或相对不足</strong> 与 <strong>外周组织（肝脏、骨骼肌、脂肪）胰岛素抵抗</strong>："
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>胰岛素信号转导障碍与 DKA 生酮分子开关</strong>：正常生理状态下胰岛素结合靶细胞胰岛素受体后激活酪氨酸激酶并磷酸化 <strong>IRS-1/2 → PI3K → Akt</strong>，推动细胞内 <strong>GLUT4 囊泡易位至肌/脂肪细胞膜</strong> 摄取葡萄糖，同时在肝脏抑制糖原分解与糖异生关键酶；当发生胰岛素抵抗（过量游离脂肪酸 FFA 通过 PKC 诱导 IRS 丝氨酸异常磷酸化）或绝对缺乏并叠加 <strong>胰高血糖素、儿茶酚胺与皮质醇反调激素激增</strong> 时，脂肪组织激素敏感性脂肪酶 (HSL) 失控大量水解产生 FFA，肝内 <strong>乙酰辅酶 A 羧化酶被抑制 → 丙二酰辅酶 A (<code>Malonyl-CoA</code>) 骤降 → 解除对肉碱棕榈酰转移酶-1 (<code>CPT-1</code>) 的变构抑制</strong>，大量脂酰 CoA 涌入线粒体经 β-氧化爆量合成 <strong>β-羟丁酸与乙酰乙酸</strong> 诱发致命酮症酸中毒 (DKA)。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>1 型糖尿病 (T1DM) 与 LADA</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>经典 T1DM</strong>：多为儿童青少年起病，胰岛 β 细胞遭受 T 细胞介导的自身免疫破坏，外周血可检出 <strong>谷氨酸脱羧酶抗体 (GADA)、胰岛素瘤相关蛋白-2 抗体 (IA-2A)、锌转运体 8 抗体 (ZnT8A) 与胰岛素自身抗体 (IAA)</strong>。ADA 2026 按免疫与糖代谢演进划分为 <strong>1 期</strong>（≥2 项抗体阳性+血糖正常）、<strong>2 期</strong>（≥2 项抗体+糖调节受损，此时高危人群可使用 <strong>替利珠单抗 Teplizumab</strong> 延缓临床发病）及 <strong>3 期</strong>（临床确诊高血糖期）。",
+        "<strong>成人隐匿性自身免疫糖尿病 (LADA)</strong>：属缓进型免疫介导 1 型，起病 <code>≥30 岁</code>、多非肥胖，病初 <code>≥6 个月</code> 尚不依赖胰岛素常被误诊为 T2DM，但 GADA 多呈强阳性，β 细胞功能将在数年内快速耗竭，严禁长期用磺脲加速 β 细胞衰竭。",
+        "<strong>特发性与免疫检查点抑制剂 (ICI) 暴发性 T1DM</strong>：PD-1/PD-L1 单抗可急性破坏全部胰岛导致突发极重度 DKA，特征为 <strong>高血糖伴极其显著 C 肽近零，但病程太急以致 HbA1c 常仅 <code>6%–7%</code></strong>。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>2 型糖尿病（占 <code>&gt;90%</code>，“八重奏”病理网络）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "从最初的肌肉摄取糖下降、内脏脂肪过度脂解产生高游离脂肪酸 (FFA) 与慢性炎症因子、肝脏无序持续糖异生，进展至 <strong>β 细胞代偿失效</strong>；",
+        "同时叠加 <strong>α 细胞胰高血糖素异常高分泌</strong>、<strong>肠道 GLP-1/GIP 肠促胰素效应大幅减弱</strong>、<strong>近端肾小管 SGLT2 葡萄糖重吸收阈代偿性上调</strong>（把本来该排掉的糖再吸回血里），以及 <strong>下丘脑饱食与神经递质调控失衡</strong>，共同推高全天血糖。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>特殊类型糖尿病（临床常被漏诊的精准分型）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>单基因糖尿病 MODY</strong>（常染色体显性遗传、三代早发非肥胖家族史、抗体阴性）：如 <strong><em>GCK</em>-MODY（MODY2）</strong> 因葡萄糖激酶阈值上调表现为终身轻度稳定空腹高糖（<code>5.5–8.0</code>），几乎不发生微血管并发症，<strong>除孕期按胎儿基因型评估外通常无需吃降糖药</strong>！<strong><em>HNF1A</em>-MODY（MODY3）</strong> 则对极小剂量磺脲（格列美脲 <code>0.5–1 mg</code>）呈戏剧性特效敏感。",
+        "<strong>胰源性糖尿病 (T3cDM)</strong>：见于慢性胰腺炎、胰管结石、胰腺大部分切除或囊性纤维化——因同步破坏分泌胰岛素的 β 细胞与分泌胰高血糖素的 α 细胞，血糖波动极大（<strong>脆性糖尿病</strong>），极易在常规剂量胰岛素下突发严重低血糖。"
+      ]
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart TD\n  A[\"生理对照：胰岛素 → IRS-1/2 → PI3K → Akt\"] --> B[\"GLUT4 上膜摄糖 + 抑肝糖输出与脂解\"]\n  B -. \"失衡反转：胰岛素极缺或重度抵抗 + 胰高血糖素↑\" .-> C[\"脂肪 HSL 失控激活 → 大量释放游离脂肪酸 FFA\"]\n  C --> D[\"肝 Malonyl-CoA ↓↓ → 解除 CPT-1 抑制\"]\n  D --> E[\"脂酰CoA 涌入线粒体 β-氧化 → β-羟丁酸爆增 (DKA)\"]"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-1",
+      "raw": "2 型糖尿病“八重奏”机制与降糖药靶点汇总表",
+      "anchorLabel": "2 型糖尿病“八重奏”机制与降糖药靶点汇总表",
+      "html": "2 型糖尿病“八重奏”机制与降糖药靶点汇总表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "病变靶器官",
+        "核心病理异常",
+        "精准对应降糖药",
+        "核心作用环节"
+      ],
+      "rows": [
+        [
+          "<strong>胰岛 β 细胞</strong>",
+          "第一时相分泌缺失与 β 细胞凋亡衰竭",
+          "磺脲类、格列奈类、GLP-1RA/替尔泊肽、DPP-4i、外源胰岛素",
+          "促分泌或外源补充（LADA 禁长用磺脲）"
+        ],
+        [
+          "<strong>胰岛 α 细胞</strong>",
+          "餐后胰高血糖素反常高分泌不降",
+          "GLP-1RA、替尔泊肽、DPP-4i",
+          "葡萄糖依赖性抑制胰高血糖素释放"
+        ],
+        [
+          "<strong>肝脏</strong>",
+          "空腹及夜间持续糖异生与肝糖输出失控",
+          "<strong>二甲双胍</strong>、吡格列酮、GLP-1RA",
+          "激活 AMPK 强力抑制肝糖异生"
+        ],
+        [
+          "<strong>骨骼肌</strong>",
+          "IRS-PI3K-Akt-GLUT4 转运障碍摄糖下降",
+          "吡格列酮、二甲双胍、运动抗阻",
+          "改善外周胰岛素抵抗增加 GLUT4 摄糖"
+        ],
+        [
+          "<strong>脂肪组织</strong>",
+          "HSL 失控高脂解致 FFA↑ 与慢性炎症",
+          "吡格列酮、替尔泊肽、GLP-1RA",
+          "抑制脂肪过度脂解减轻脂毒性"
+        ],
+        [
+          "<strong>肠道</strong>",
+          "肠促胰素效应减弱与碳水快吸收",
+          "GLP-1RA、替尔泊肽、DPP-4i、<strong>α-糖苷酶抑制剂</strong>",
+          "放大肠促胰素信号或延缓碳水酶解"
+        ],
+        [
+          "<strong>肾脏近端小管</strong>",
+          "SGLT2 重吸收阈病理性上调排糖受阻",
+          "<strong>SGLT2 抑制剂</strong>（达格/恩格列净）",
+          "阻断肾小管葡萄糖重吸收促尿糖排出"
+        ],
+        [
+          "<strong>中枢下丘脑</strong>",
+          "饱食中枢调控钝化与食欲亢进",
+          "GLP-1RA（司美）、双靶点（替尔泊肽）",
+          "延缓胃排空并中枢抑食欲减重 <code>10%–20%+</code>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "临床表现、分型与慢性并发症",
+      "anchorLabel": "临床表现、分型与慢性并发症",
+      "html": "临床表现、分型与慢性并发症"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-3",
+      "raw": "1. 典型临床症状与起病特征",
+      "anchorLabel": "1. 典型临床症状与起病特征",
+      "html": "1. 典型临床症状与起病特征"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>典型“三多一少”代谢紊乱症候群</strong>：渗透性利尿致 <strong>多尿、口渴多饮</strong>，外周葡萄糖利用障碍致 <strong>多食易饥、短期体重下降与明显乏力</strong>；1 型糖尿病多呈急性明显“三多一少”甚至直接以酮症酸中毒首诊。",
+        "<strong>隐匿及不典型就诊线索</strong>：绝大多数 2 型糖尿病早期无明显三多一少，常因 <strong>体检偶然高血糖、一过性视物模糊（晶状体屈光度随血糖骤变）、反复外阴/尿路念珠菌感染、皮肤疖痈或术后切口难愈、双足对称性麻木蚁走感</strong> 首诊；高龄患者因肾糖阈升高兼口渴中枢迟钝，极易在未大量饮水的情况下悄然滑向严重高渗脱水。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-4",
+      "raw": "2. 急性代谢并发症",
+      "anchorLabel": "2. 急性代谢并发症",
+      "html": "2. 急性代谢并发症"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>糖尿病酮症酸中毒 (DKA)</strong>：多见于 1 型中断胰岛素或 2 型重度感染/SGLT2i 诱发，早期表现为原有三多一少加重与极度乏力、恶心呕吐、<strong>突出腹痛（儿童与青少年尤易误诊为急腹症）</strong>，继而出现 <strong>呼吸深快（Kussmaul 呼吸）伴烂苹果酮味</strong>、眼眶下陷脱水、血压下降乃至昏迷。",
+        "<strong>高渗性高血糖状态 (HHS)</strong>：多见于高龄 2 型糖尿病患者，起病较缓（常迁延数日），核心突出表现为 <strong>极严重脱水（皮肤弹性差、休克、少尿）与进行性神经精神障碍</strong>（烦躁、嗜睡、偏瘫/抽搐等局灶体征及昏迷），但多无明显深大呼吸与酮臭味。",
+        "<strong>医源性低血糖</strong>：交感神经兴奋症状（心悸、冷汗、手抖、饥饿感）与中枢神经缺糖症状（反应迟钝、精神异常、抽搐昏迷）；需高度警惕反复低血糖或伴自主神经病变者发生 <strong>无症状性低血糖</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-5",
+      "raw": "3. 慢性并发症",
+      "anchorLabel": "3. 慢性并发症",
+      "html": "3. 慢性并发症"
+    },
+    {
+      "type": "paragraph",
+      "html": "持续高血糖通过 <strong>① 多元醇（山梨醇）通路激活</strong>、<strong>② 晚期糖基化终末产物 (<code>AGEs-RAGE</code>) 交联</strong>、<strong>③ 二酰甘油-蛋白激酶 C (<code>DAG-PKC-β</code>) 激活引发 VEGF 渗漏</strong> 及 <strong>④ 己糖胺通路异常修饰</strong> 共同破坏全身微血管与靶器官："
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>微血管慢性并发症体系（《实用内科学》重点）</strong>：",
+        "<strong>糖尿病视网膜病变 (DR)</strong>：微血管瘤、硬性渗出、棉絮斑直至 <strong>新生血管增生期 (PDR)</strong> 与黄斑水肿 (DME)，是成人致盲首要原因（T2DM 确诊即查散瞳眼底；<strong>血糖长期极高者切忌几周内猛降 3%–4% HbA1c，反触发 DR 一过性恶化</strong>）。",
+        "<strong>糖尿病肾脏病 (DKD)</strong>：经典分五期（Mogensen 分期）：Ⅰ 高滤过肾肥大 → Ⅱ 静息病理改变 → Ⅲ <strong>微量白蛋白尿 (<code>UACR 30–300 mg/g</code>，此期尿常规试纸依然阴性！)</strong> → Ⅳ 显性大量蛋白尿 (<code>UACR &gt;300</code>) → Ⅴ 尿毒症；另须警惕部分缺血型/肾小管型表现为 <strong>正常白蛋白尿但 eGFR 持续下降</strong>。",
+        "<strong>糖尿病神经病变</strong>：最常见 <strong>远端对称性多发性神经病变 (DSPN)</strong> 呈“手套-袜套样”夜间加重痛温觉/震动觉减退；<strong>心脏自主神经病变 (CAN)</strong> 表现为 <strong>静息心动过速、体位性低血压与无痛性急性心梗</strong>；胃肠自主病变致 <strong>糖尿病胃轻瘫</strong>（餐后早饱、血糖骤高骤低难以预测）。",
+        "<strong>大血管并发症与糖尿病足</strong>：冠心病（多支弥漫钙化且症状隐蔽）、缺血性脑卒中与外周动脉疾病 (PAD)；叠加神经病变后足底受压形成胼胝破溃、缺血与多菌种深部感染，依 <strong>Wagner 0–5 级</strong>评估清创保肢。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-6",
+      "raw": "微血管与大血管慢性并发症演进及干预汇总表",
+      "anchorLabel": "微血管与大血管慢性并发症演进及干预汇总表",
+      "html": "微血管与大血管慢性并发症演进及干预汇总表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "并发症类别",
+        "核心病理与分期演进",
+        "筛查时机与漏诊红旗",
+        "一线干预支柱"
+      ],
+      "rows": [
+        [
+          "<strong>糖尿病视网膜病变 DR</strong>",
+          "微血管瘤/硬渗/棉絮斑 → 增殖期新生血管 PDR / 黄斑水肿 DME",
+          "<strong>T2DM 确诊即查散瞳眼底；T1DM 病程 5 年起每年查</strong>；视力良好仍可已生 PDR",
+          "稳步控糖（<strong>禁数周内暴降 3%–4% HbA1c 防眼底加重</strong>）+ 控压 + 眼科抗 VEGF/光凝"
+        ],
+        [
+          "<strong>糖尿病肾脏病 DKD</strong>",
+          "Mogensen I 高滤过 → II 静息 → <strong>III 微量蛋白尿</strong> → IV 显性 → V 尿毒症",
+          "测 <strong>UACR + 血肌酐算 eGFR</strong>；III 期试纸 PRO 常阴性，且部分仅表现为低 eGFR",
+          "<strong>四支柱：最大耐受 RASi + SGLT2i + 非奈利酮 (<code>eGFR ≥25, K⁺ ≤4.8</code>) + 司美格鲁肽</strong>"
+        ],
+        [
+          "<strong>神经病变 DSPN &amp; CAN</strong>",
+          "对称手套-袜套痛温震动减退；CAN 静息心速、直立低血压与无痛心梗",
+          "<strong>10 g 尼龙单丝 + 128 Hz 音叉</strong> + 躺立位血压/心率差",
+          "平稳控糖 + <strong>痛性单选普瑞巴林 / 度洛西汀</strong> + 胃轻瘫少食多餐"
+        ],
+        [
+          "<strong>大血管 ASCVD / 糖足</strong>",
+          "多支弥漫冠脉钙化、脑梗、下肢动脉 PAD 与 <strong>Wagner 0–5 级</strong> 足坏疽",
+          "查心电图/下肢动脉彩超/<strong>ABI</strong>；<strong>ABI <code>&gt;1.3</code> 为血管钙化假正常</strong>",
+          "<strong>ABCDE 达标</strong>：<code>BP &lt;130/80</code> + 中高强度 <strong>他汀</strong> + 阿司匹林 + <strong>24h 血管清创保肢</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-7",
+      "raw": "实验室与胰岛功能检查实操",
+      "anchorLabel": "实验室与胰岛功能检查实操",
+      "html": "实验室与胰岛功能检查实操"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-8",
+      "raw": "标准化 75g OGTT 与 C 肽释放试验操作规程",
+      "anchorLabel": "标准化 75g OGTT 与 C 肽释放试验操作规程",
+      "html": "标准化 75g OGTT 与 C 肽释放试验操作规程"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>检查前准备</strong>：试验前 <code>3 天</code> 每日碳水化合物摄入不少于 <code>150–250 g</code>，停用影响糖耐量干扰药（噻嗪类、大剂量激素等如可停）至少 3 天；试验前夜禁食 <code>8–12 h</code>（可少量饮白水），<strong>抽血当晨停早降糖药、禁烟、避免剧烈奔跑情绪应激</strong>。",
+        "<strong>标准配液与采血点</strong>：抽取空腹静脉血（0 min）测血糖 + 胰岛素 + <strong>C 肽</strong>；将 <strong>75 g 无水葡萄糖粉</strong>（或 82.5 g 一水合葡萄糖）溶于 <code>250–300 mL</code> 温水中，<strong>5 分钟内匀速饮完</strong>（从喝第一口开始计时！）；分别于 <strong>30 min、60 min、120 min（必要时加 180 min）</strong> 静坐采静脉血。",
+        "<strong>结果判读与 C 肽优势</strong>：<strong>C 肽</strong>与胰岛素呈 <code>1:1</code> 等摩尔从 β 细胞裂解分泌，不经肝脏首过灭活且 <strong>完全不受外源注射胰岛素或胰岛素抗体的交叉干扰</strong>——因此凡已打胰岛素的患者评价自身储备必须测 <strong>空腹及餐后 2h（或 100g 馒头餐）C 肽</strong>（空腹 <code>&lt;0.2 nmol/L / &lt;0.6 ng/mL</code> 且刺激峰值 <code>&lt;0.6 nmol/L</code> 高度提示内源胰岛功能近乎枯竭，必须终生依赖基础-餐时胰岛素方案）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-9",
+      "raw": "住院糖尿病并发症基线筛查清单（《实用内科学》规范）",
+      "anchorLabel": "住院糖尿病并发症基线筛查清单",
+      "html": "住院糖尿病并发症基线筛查清单（《实用内科学》规范）"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "靶器官",
+        "必查项目与操作要点",
+        "常见漏诊陷阱"
+      ],
+      "rows": [
+        [
+          "<strong>肾脏与水盐</strong>",
+          "<strong>尿白蛋白/肌酐比值 (UACR) + 血肌酐算 eGFR</strong>（间隔 3–6 月复核 2/3 次）",
+          "仅看尿常规试纸 PRO(-) 会直接漏诊极可逆转的 G3a/A2 期微量白蛋白尿"
+        ],
+        [
+          "<strong>眼底视网膜</strong>",
+          "<strong>散瞳眼底照相或眼科裂隙灯直接检眼镜</strong>（T2DM 确诊即查；T1DM 病程 5 年起）",
+          "仅凭患者自我感觉“视力挺好”不查眼底（周边大量新生血管可全无视力改变）"
+        ],
+        [
+          "<strong>周围神经与足</strong>",
+          "<strong>10 g 尼龙单丝触觉 + 128 Hz 音叉震动觉 + 针刺痛温觉 + 踝反射</strong>",
+          "每日脱鞋袜检查趾间真菌破溃、骨突畸形与足背/胫后动脉搏动"
+        ],
+        [
+          "<strong>大血管动脉</strong>",
+          "心电图、颈动脉及下肢动脉彩超、<strong>踝肱指数 (ABI)</strong>",
+          "ABI <strong><code>&gt;1.3–1.4</code></strong> 在糖尿病人中反常偏高并非畅通，而是 <strong>血管壁严重钙化压不瘪（假正常）</strong>！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-10",
+      "raw": "诊断思路与系统鉴别诊断",
+      "anchorLabel": "诊断思路与系统鉴别诊断",
+      "html": "诊断思路与系统鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart TD\n  A[\"静脉血糖 / OGTT / HbA1c 跨切点确立糖尿病\"] --> B{\"合并急症危机?\"}\n  B -- \"血糖≥11.1 + 酮体≥3.0 / 酸中毒 / 高渗\" --> C[\"先按 DKA / HHS 急救补液补钾+RI静泵<br>排查 SGLT2i eDKA 与感染诱因\"]\n  B -- \"无急性危象\" --> D[\"精确分型: 查 GADA+IA-2A + 空腹/餐后 C肽<br>结合年龄、BMI 与三代家族史\"]\n  D --> E[\"抗体阳性或 C肽枯竭: T1DM / LADA<br>终身规范胰岛素方案 + 禁长用磺脲\"]\n  D --> F[\"T2DM: 评估 ASCVD / 心衰 / CKD / MASH\"]\n  F -- \"合并心肾靶器官风险\" --> G[\"优先 SGLT2i + GLP-1RA / 非奈利酮四支柱\"]\n  F -- \"无明确心肾合并症\" --> H[\"二甲双胍基石 + 个体化联合控 HbA1c & 体重\"]"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-11",
+      "raw": "主要糖尿病亚型系统鉴别对比表",
+      "anchorLabel": "主要糖尿病亚型系统鉴别对比表",
+      "html": "主要糖尿病亚型系统鉴别对比表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "维度",
+        "经典 1 型糖尿病",
+        "成人隐匿自身免疫 LADA",
+        "经典 2 型糖尿病",
+        "<em>HNF1A</em>-MODY (MODY3)",
+        "胰源性 T3cDM"
+      ],
+      "rows": [
+        [
+          "<strong>起病年龄与体型</strong>",
+          "多 <code>&lt;30</code> 岁，消瘦",
+          "<code>≥30</code> 岁，多非肥胖 (<code>BMI &lt;25</code>)",
+          "多 <code>&gt;35–40</code> 岁，多超重/腹胖",
+          "<code>&lt;25–35</code> 岁，非肥胖，<strong>三代常显家族史</strong>",
+          "任意年龄，<strong>慢性胰腺炎/胰切史</strong>"
+        ],
+        [
+          "<strong>起病方式与酮症</strong>",
+          "急骤，酮症/DKA 倾向极高",
+          "缓进，初诊 <code>≥6</code> 月不依赖胰岛素",
+          "隐匿起病，极少自发酮症（重应激可发）",
+          "无明显自发酮症，轻中度血糖升",
+          "极脆性血糖剧烈波动，<strong>极易低血糖</strong>"
+        ],
+        [
+          "<strong>胰岛自身抗体</strong>",
+          "<strong>阳性（GADA 等高滴度）</strong>",
+          "<strong>阳性（GADA 常阳性）</strong>",
+          "<strong>阴性</strong>",
+          "阴性",
+          "阴性"
+        ],
+        [
+          "<strong>内源 C 肽水平</strong>",
+          "<strong>极低或测不出</strong>",
+          "早期可留存，数年内逐年耗竭",
+          "正常或偏高（抵抗），晚期可降",
+          "保留但呈葡萄糖阈值上移/分泌迟钝",
+          "显著低下（伴胰高血糖素同步缺）"
+        ],
+        [
+          "<strong>核心治疗策略</strong>",
+          "<strong>自诊断起即终身基础-餐时胰岛素</strong>",
+          "尽早启用胰岛素护残余功能，<strong>忌长服磺脲</strong>",
+          "生活方式 + 二甲双胍 + CKM 心肾保护药",
+          "<strong>极小剂量磺脲类特效敏感</strong>",
+          "胰岛素极谨慎小量滴定 + 补胰酶"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-12",
+      "raw": "综合治疗原则、预后与跨科联动",
+      "anchorLabel": "综合治疗原则、预后与跨科联动",
+      "html": "综合治疗原则、预后与跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>大内科 ABCDE 综合达标管理（降糖只是冰山一角）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>A (A1c &amp; 抗血小板)</strong>：分层控制 <code>HbA1c</code>；已合并 ASCVD 者长期阿司匹林 <code>75–100 mg/d</code>（极高危一级预防经出血评估后个体化）。",
+        "<strong>B (Blood Pressure)</strong>：一般糖尿病患者血压控至 <strong><code>&lt;130/80 mmHg</code></strong>（伴蛋白尿或高血压首选 <strong>ACEI / ARB</strong>，严禁 ACEI 与 ARB 联用）。",
+        "<strong>C (Cholesterol)</strong>：无论基线胆固醇多高，合并糖尿病伴多危险因素或靶器官损害按极高危/高危予以中高强度 <strong>他汀</strong> 压 <code>LDL-C &lt;1.4 / &lt;1.8 mmol/L</code>（不达标尽早联合依折麦布/PCSK9i）。",
+        "<strong>D/E (生活方式、教育与体重)</strong>：超重肥胖 T2DM 减重 <strong><code>5%–15%</code></strong> 可明显逆转早期高血糖（部分短期缓解）；每周 <code>≥150 分钟</code> 中等强度有氧+每周 <code>2–3</code> 次抗阻训练，严格戒烟。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>DKA / HHS 停泵闭环交接与跨科联动</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>停泵金标准（2024 ADA/EASD 国际共识）</strong>：必须满足 <strong>血糖平稳 (<code>&lt;11.1–13.9 mmol/L</code>)、血 β-羟丁酸 <code>&lt;0.6 mmol/L</code>、静脉 <code>pH ≥7.3</code>（且/或 <code>HCO₃⁻ ≥18 mmol/L</code>）且患者能正常进食</strong>（2024 共识不再强求阴离子间隙完全正常作为唯一停泵阈值，因大量生理盐水输注常并存一过性高氯性代谢性酸中毒）——停泵前务必先皮下注射 <strong>基础+餐时胰岛素并保持静脉泵重叠运行 <code>1–2 小时</code></strong>，再关掉静脉泵，切防半小时后酮体反跳！",
+        "<strong>多学科跨科闭环</strong>：联合 <strong>肾内科</strong> 管理 DKD 四支柱与 UACR/eGFR 追踪；联合 <strong>心内科</strong> 共管心衰/ASCVD SGLT2i+GLP-1RA 路径；联合 <strong>眼科与血管外科/足病组</strong> 抢救增殖期眼底与缺血感染糖尿病足，大幅压低失明、透析与截肢致残率。"
+      ]
+    }
+  ]
+}

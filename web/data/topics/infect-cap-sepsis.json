@@ -1,0 +1,101 @@
+{
+  "id": "infect-cap-sepsis",
+  "title": "社区获得性肺炎",
+  "kindLabel": "感染 · 抗菌药物精用",
+  "deptTitle": "感染",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "idsa-abx",
+    "cma-resp",
+    "sanford-abx"
+  ],
+  "verifiedEditions": {
+    "idsa-abx": "2024 AMR / IDSA",
+    "cma-resp": "2024 修订版",
+    "sanford-abx": "55e (2025)"
+  },
+  "relatedCalcs": [
+    "curb65",
+    "egfr",
+    "qsofa"
+  ],
+  "relatedDrugs": [
+    "ceftriaxone",
+    "levofloxacin",
+    "pip_tazo",
+    "meropenem"
+  ],
+  "relatedScripts": [
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>住院指征看 <code>CURB-65</code></strong>：<code>0–1 分</code> 门诊；<code>2 分</code> 住院；<code>≥3 分</code> 评估重症肺炎 / ICU！",
+        "<strong>非重症住院经验一线方案（必覆盖肺炎链球菌 + 支原体/衣原体/军团菌等非典型菌！）</strong>：",
+        "<strong>方案 A</strong>：<strong>β-内酰胺（头孢曲松 <code>2.0 g qd</code> / 头孢噻肟 / 氨苄西林舒巴坦）+ 大环内酯（阿奇霉素）或 多西环素</strong>；",
+        "<strong>方案 B</strong>：<strong>单用呼吸喹诺酮（左氧氟沙星 <code>0.5–0.75 g qd</code> 或 莫西沙星 <code>0.4 g qd</code>）</strong>（⚠️ <strong>切忌怀疑肺结核还没排涂片前就盲用喹诺酮导致掩盖症状与耐药!</strong>）。",
+        "<strong>无铜绿高危因素勿滥用广谱重炮</strong>：仅合并 <strong>结构性肺病（支扩/重度 COPD 反复住院）、既往分离过铜绿或近 90 天静脉抗菌暴露</strong> 才覆盖抗假单胞菌 (哌他/头孢他啶/美罗培南)。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 微生物送检与疗效评估",
+      "anchorLabel": "微生物送检与疗效评估",
+      "html": "📖 微生物送检与疗效评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>留标本在先</strong>：重症肺炎留 <strong>双套血培养 + 合格深部痰/BALF 培养 + 尿军团菌/肺炎链球菌抗原</strong>；发热高危免疫低下加查 G/GM/T-SPOT。",
+        "<strong>72 小时评估规律</strong>：有效抗感染 <strong>48–72 小时</strong> 体温渐降、PCT 显著下降（切勿第 2 天热度没全退就天天换更高级碳青霉烯！）。稳态能口服后及时序贯口服，普通 CAP 总疗程通常 <strong><code>5–7 天</code></strong>（达体温正常 ≥48–72h 且生命体征平稳即可停药）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "抗感染常见失误",
+      "bodyHtml": "- <strong>只开单药头孢曲松治疗非典型病原体肺炎（如支原体/军团菌）连用 1 周高热不退</strong> → 忘记加多西环素/阿奇/或换喹诺酮！<br>- <strong>莫西沙星用来治疗泌尿系感染</strong> → 莫西沙星不经过尿路排出，完全无效（尿感须用左氧或环丙并调 eGFR）！<br>- <strong>慢性肺脓肿 / 吸入性肺炎误以为『所有肺部感染靠甲硝唑』</strong>，现代指南普通吸入性肺炎多用阿莫西林克拉维酸/哌他/氨苄舒巴坦已足，仅明确肺脓肿或重度牙周坏死加专门抗厌氧。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动肾内科『按 eGFR 调整头孢他啶/哌他/左氧/美罗培南/万古剂量』及血液科『粒缺肺炎经验全覆盖』。"
+      ]
+    }
+  ]
+}

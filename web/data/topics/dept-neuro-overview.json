@@ -1,0 +1,87 @@
+{
+  "id": "dept-neuro-overview",
+  "title": "神经内科",
+  "kindLabel": "神内 · 入科生存包",
+  "deptTitle": "神内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "harrisons",
+    "cma-stroke",
+    "aha-asa-stroke"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "harrisons": "21e/22e (2025)",
+    "cma-stroke": "2023 版",
+    "aha-asa-stroke": "2024 Update"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>绿道极速查</strong>：起病 24 小时内急性局灶神经缺损立刻查指尖血糖、头颅 CT 平扫排除出血、血常规、凝血及 12 导联心电图。",
+        "<strong>血管与病因</strong>：头颈部 CTA 或 MRA、头颅 MRI、颈动脉及经颅多普勒超声、心脏超声、血脂血糖及同型半胱氨酸。",
+        "<strong>专科量表</strong>：入院与每日记录 NIHSS 卒中评分及 GCS 昏迷评分。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "进食或口服药物前先完成洼田饮水试验，防吞咽障碍导致吸入性肺炎",
+          "html": "进食或口服药物前先完成洼田饮水试验，防吞咽障碍导致吸入性肺炎"
+        },
+        {
+          "raw": "核对溶栓 24 小时后复查头颅 CT 再加用抗血小板或抗凝药",
+          "html": "核对溶栓 24 小时后复查头颅 CT 再加用抗血小板或抗凝药"
+        },
+        {
+          "raw": "区分缺血与出血患者血压控制靶标，防降压过快扩大梗死灶",
+          "html": "区分缺血与出血患者血压控制靶标，防降压过快扩大梗死灶"
+        },
+        {
+          "raw": "卧床偏瘫患者落实用药或机械预防深静脉血栓形成",
+          "html": "卧床偏瘫患者落实用药或机械预防深静脉血栓形成"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>腰椎穿刺术</strong>：怀疑中枢感染或脱髓鞘先行眼底或头颅 CT 排除颅内占位，严格同步测脑脊液压力与血糖对照。",
+        "<strong>高危脑水肿脱水</strong>：甘露醇与甘油果糖交替使用，严密监测肾功能、电解质及渗透压，防急性肾损伤。"
+      ]
+    }
+  ]
+}

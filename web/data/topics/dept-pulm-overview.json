@@ -1,0 +1,87 @@
+{
+  "id": "dept-pulm-overview",
+  "title": "呼吸与危重症医学科",
+  "kindLabel": "呼吸 · 入科生存包",
+  "deptTitle": "呼吸",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "cma-resp",
+    "gina-gold",
+    "idsa-abx"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "cma-resp": "2024 修订版",
+    "gina-gold": "2025",
+    "idsa-abx": "2024 AMR / IDSA"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>呼吸功能与血气</strong>：静息及氧疗下指脉氧、动脉血气分析、肺功能检查与支气管舒张试验。",
+        "<strong>病原与炎症</strong>：血常规、CRP、PCT、痰涂片加培养、血培养、甲乙流/支原体/新冠核酸、T-SPOT、血清 G/GM 试验。",
+        "<strong>影像评估</strong>：胸部高分辨 CT、怀疑肺栓塞行 CT 肺动脉造影 CTPA、胸腔积液查胸水超声定位。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "慢阻肺或 II 型呼衰患者核对控制性氧疗目标 SpO₂ 88%–92%，严防高流量吸氧加重二氧化碳潴留",
+          "html": "慢阻肺或 II 型呼衰患者核对控制性氧疗目标 SpO₂ 88%–92%，严防高流量吸氧加重二氧化碳潴留"
+        },
+        {
+          "raw": "无创呼吸机治疗者复查 1–2 小时血气分析及面罩漏气与压疮情况",
+          "html": "无创呼吸机治疗者复查 1–2 小时血气分析及面罩漏气与压疮情况"
+        },
+        {
+          "raw": "指导吸入制剂与雾化正确方法并叮嘱含激素吸完务必清水漱口",
+          "html": "指导吸入制剂与雾化正确方法并叮嘱含激素吸完务必清水漱口"
+        },
+        {
+          "raw": "长期卧床及恶性肿瘤合并呼吸困难随时警惕肺栓塞",
+          "html": "长期卧床及恶性肿瘤合并呼吸困难随时警惕肺栓塞"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>胸腔穿刺与闭式引流</strong>：超声定位后沿下一肋骨上缘进针，首次抽液不超过 600–800 mL，防复张性肺水肿。",
+        "<strong>无创通气失败指征</strong>：意识进一步恶化、痰液无法排出或 pH 持续低于 7.25 时果断改行有创插管。"
+      ]
+    }
+  ]
+}

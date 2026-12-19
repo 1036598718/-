@@ -1,0 +1,26 @@
+name: ClinicalRotation
+options:
+  bundleIdPrefix: com.rotation
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  ClinicalRotation:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources/Assets.xcassets
+      - path: web
+        type: folder
+        buildPhase: resources
+    info:
+      path: Resources/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rotation.handbook
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: "NO"
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "1"

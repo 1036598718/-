@@ -1,0 +1,91 @@
+{
+  "id": "cardio-hf",
+  "title": "心力衰竭",
+  "kindLabel": "心内 · 心力衰竭",
+  "deptTitle": "心内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-hf",
+    "esc-guidelines",
+    "braunwald"
+  ],
+  "verifiedEditions": {
+    "cma-hf": "2024 版",
+    "esc-guidelines": "2024–2025",
+    "braunwald": "12e (2022)"
+  },
+  "relatedCalcs": [
+    "egfr",
+    "pump"
+  ],
+  "relatedDrugs": [
+    "furosemide",
+    "sacubitril_valsartan",
+    "spironolactone",
+    "empagliflozin_sglt2i"
+  ],
+  "relatedScripts": [
+    "acute-heart-failure"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>急性失代偿期</strong>：半卧位吸氧维持 SpO₂ ≥90% + 静脉 <strong>呋塞米</strong> 20–40 mg 首剂推注 + 收缩压 &gt;110 mmHg 尽早小剂量 <strong>硝酸甘油</strong> 静泵减后负荷。",
+        "<strong>慢性 HFrEF 四联基石</strong>：<strong>ARNI/ACEI + β 受体阻滞剂 + MRA（螺内酯）+ SGLT2i（达格/恩格列净）</strong> 尽早小剂量并行启动并每 2 周滴定，出院前力争覆盖全四联。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "指标",
+        "关键评估意义",
+        "临床注意"
+      ],
+      "rows": [
+        [
+          "<strong>LVEF 分型</strong>",
+          "≤40% 为 HFrEF；41%–49% 为 HFmrEF；≥50% 为 HFpEF",
+          "HFpEF 同样优先使用 SGLT2i 及利尿剂控制容量"
+        ],
+        [
+          "<strong>NT-proBNP / BNP</strong>",
+          "用 ARNI 沙库巴曲缬沙坦患者评估疗效须改看 <strong>NT-proBNP</strong>",
+          "ARNI 抑制脑啡肽酶会致 BNP 假性升高"
+        ],
+        [
+          "<strong>容量与灌注</strong>",
+          "区分干暖、湿暖、湿冷、干冷四型",
+          "湿冷先谨慎强心升压改善灌注，勿盲目大量利尿"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "心衰查房四大禁忌",
+      "bodyHtml": "1. 急性湿啰音肺水肿正喘憋时禁忌新启 β 受体阻滞剂，须等容量减轻后再上。<br>2. ACEI 切换沙库巴曲缬沙坦必须停药满 <strong>36 小时</strong> 以上，严防致命血管性水肿。<br>3. 非甾体抗炎药、吡格列酮与维拉帕米禁止用于 HFrEF。<br>4. 补钾前先查肌酐与 eGFR，严防 MRA 联合 RASi 致严重高钾血症。"
+    }
+  ]
+}

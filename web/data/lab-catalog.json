@@ -1,0 +1,5175 @@
+{
+  "version": "2.0",
+  "note": "按真实三甲医院检验科 (LIS) 15 大标准分类组织，覆盖常规、急诊、生化、免疫、肿瘤、微生物及全轴内分泌激素。",
+  "sources": [
+    "wst-lab-std",
+    "pmph-lab-diag",
+    "henry-lab",
+    "cha-critical"
+  ],
+  "categories": [
+    {
+      "id": "01-cbc-anemia",
+      "order": 1,
+      "name": "血常规与贫血/铁代谢",
+      "shortName": "血常规·贫血",
+      "icon": "🩸",
+      "panelFile": "panels/01-cbc-anemia.json",
+      "description": "白细胞五分类、ANC、红细胞指数 (MCV/MCH/RDW)、血小板、网织红、铁蛋白/TSAT、叶酸与 Vit B12",
+      "keywords": [
+        "血常规",
+        "血象",
+        "贫血",
+        "铁代谢",
+        "xcg",
+        "cbc",
+        "px"
+      ],
+      "items": [
+        {
+          "key": "wbc",
+          "name": "白细胞计数",
+          "abbr": "WBC",
+          "category": "01-cbc-anemia",
+          "unit": "×10⁹/L",
+          "type": "num",
+          "ref": {
+            "low": 3.5,
+            "high": 9.5,
+            "text": "3.5–9.5"
+          },
+          "critLow": 1,
+          "critHigh": 30,
+          "significance": {
+            "high": "细菌感染、急性应激/创伤、糖皮质激素使用（糖皮质激素可致中性粒假性倍增）、白血病/骨髓增殖性肿瘤",
+            "low": "病毒感染、重度革兰阴性菌脓毒症消耗、骨髓抑制/放化疗、抗甲状腺药(ATD)或免疫抑制剂毒性、脾亢",
+            "pitfall": "激素期间常见 WBC 12–18×10⁹/L 伴淋巴减少；判断感染须看 PCT/CRP 及中毒颗粒，勿单凭 WBC 盲目升级抗生素"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "neut_pct",
+          "name": "中性粒细胞百分比",
+          "abbr": "NEUT%",
+          "category": "01-cbc-anemia",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 40,
+            "high": 75,
+            "text": "40–75%"
+          },
+          "significance": {
+            "high": "急性化脓性感染、组织坏死、DKA 应激或激素作用",
+            "low": "病毒感染、粒细胞缺乏、再障或血液系统恶性疾病",
+            "pitfall": "百分比受淋巴细胞波动干扰，判断粒缺与抗感染决策必须看绝对值 ANC"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "anc",
+          "name": "中性粒细胞绝对值",
+          "abbr": "ANC",
+          "category": "01-cbc-anemia",
+          "unit": "×10⁹/L",
+          "type": "num",
+          "ref": {
+            "low": 1.8,
+            "high": 6.3,
+            "text": "1.8–6.3"
+          },
+          "critLow": 0.5,
+          "significance": {
+            "high": "急性细菌感染、组织损伤、生理性应激及糖皮质激素应用",
+            "low": "<1.5 为粒细胞减少，<0.5 为粒细胞缺乏（极高感染致死风险），常见于化疗、ATD(甲巯咪唑/PTU)、氯氮平、免疫药或病毒感染",
+            "pitfall": "服用 ATD 或化疗患者只要 ANC <0.5 立刻停药并留血培养；ANC <0.5 伴单次体温 ≥38.3℃ 即刻 60 min 内上广谱抗假单胞菌抗生素"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cha-critical",
+            "csco-heme-onco"
+          ]
+        },
+        {
+          "key": "lymph_pct",
+          "name": "淋巴细胞百分比",
+          "abbr": "LYMPH%",
+          "category": "01-cbc-anemia",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 20,
+            "high": 50,
+            "text": "20–50%"
+          },
+          "significance": {
+            "high": "病毒感染（EBV/CMV/流感）、百日咳、慢性淋巴细胞白血病 (CLL)",
+            "low": "重症感染早期、糖皮质激素使用、HIV/免疫缺陷、放化疗后",
+            "pitfall": "高龄重症肺炎或脓毒症常见持续性淋巴细胞明显低下（提示免疫麻痹与预后不良）"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "lymph_abs",
+          "name": "淋巴细胞绝对值",
+          "abbr": "LYMPH#",
+          "category": "01-cbc-anemia",
+          "unit": "×10⁹/L",
+          "type": "num",
+          "ref": {
+            "low": 1.1,
+            "high": 3.2,
+            "text": "1.1–3.2"
+          },
+          "critLow": 0.5,
+          "significance": {
+            "high": "急性病毒感染、传染性单核细胞增多症、淋巴增殖性疾病",
+            "low": "<0.8 警惕重症病毒感染、免疫抑制剂过深（警惕 PCP/CMV）、SLE 活动期（狼疮重要线索）",
+            "pitfall": "不明原因高热伴 LYMPH# 显著升高需加涂片镜检异型淋巴细胞"
+          },
+          "sources": [
+            "wst-lab-std",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "mono_pct",
+          "name": "单核细胞百分比",
+          "abbr": "MONO%",
+          "category": "01-cbc-anemia",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 3,
+            "high": 10,
+            "text": "3–10%"
+          },
+          "significance": {
+            "high": "结核/亚急性感染性心内膜炎等慢性肉芽肿感染、单核细胞白血病/CMML、骨髓恢复早期",
+            "low": "严重全血细胞减少或再障",
+            "pitfall": "骨髓抑制恢复期单核细胞常先于中性粒细胞回升"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "eos_pct",
+          "name": "嗜酸性粒细胞百分比",
+          "abbr": "EOS%",
+          "category": "01-cbc-anemia",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 0.4,
+            "high": 8,
+            "text": "0.4–8.0%"
+          },
+          "significance": {
+            "high": "过敏反应/药疹 (DRESS)、支气管哮喘、寄生虫感染、Churg-Strauss (EGPA) 血管炎、肾上腺皮质功能减退（低皮质醇致嗜酸反跳！）",
+            "low": "库欣综合征、外源性糖皮质激素、急性重症应激",
+            "pitfall": "不明原因低血压/低钠伴 EOS% 不降反升，是原发性肾上腺危象的经典线索"
+          },
+          "sources": [
+            "wst-lab-std",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "rbc",
+          "name": "红细胞计数",
+          "abbr": "RBC",
+          "category": "01-cbc-anemia",
+          "unit": "×10¹²/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 4.3,
+              "high": 5.8,
+              "text": "男 4.3–5.8"
+            },
+            "female": {
+              "low": 3.8,
+              "high": 5.1,
+              "text": "女 3.8–5.1"
+            }
+          },
+          "significance": {
+            "high": "真性红细胞增多症、慢性缺氧 (COPD/高原/OSAHS)、SGLT2i 轻度血液浓缩、严重脱水",
+            "low": "各类贫血、急性失血或妊娠期/心衰稀释性贫血",
+            "pitfall": "地中海贫血轻型可见 RBC 正常甚至偏高但 MCV 显著缩小"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "hb",
+          "name": "血红蛋白",
+          "abbr": "Hb / HGB",
+          "category": "01-cbc-anemia",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 130,
+              "high": 175,
+              "text": "男 130–175"
+            },
+            "female": {
+              "low": 115,
+              "high": 150,
+              "text": "女 115–150"
+            }
+          },
+          "critLow": 60,
+          "critHigh": 200,
+          "significance": {
+            "high": "脱水浓缩、COPD 继发红细胞增多、真性红细胞增多症 (需查 JAK2)",
+            "low": "贫血（按 MCV 查缺铁/慢病/肾性/巨幼/溶血/出血）；<70 g/L（ACS 患者 <80 g/L）常为输注红细胞指征",
+            "pitfall": "急性大出血早期血液尚未稀释时 Hb 可正常！勿仅凭首次正常 Hb 排除消化道或穿刺后大出血；Hb 异常还会干扰 HbA1c"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cha-critical",
+            "kdigo-ckd"
+          ]
+        },
+        {
+          "key": "hct",
+          "name": "红细胞压积",
+          "abbr": "HCT",
+          "category": "01-cbc-anemia",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 40,
+              "high": 50,
+              "text": "男 40–50%"
+            },
+            "female": {
+              "low": 35,
+              "high": 45,
+              "text": "女 35–45%"
+            }
+          },
+          "significance": {
+            "high": "血液浓缩（急性胰腺炎 48h 内 HCT 升高提示高渗脱水与重症风险）、真红",
+            "low": "各类贫血与液体过负荷稀释",
+            "pitfall": "胰腺炎患者补液后 HCT 下降提示有效扩容"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cma-gi"
+          ]
+        },
+        {
+          "key": "mcv",
+          "name": "平均红细胞体积",
+          "abbr": "MCV",
+          "category": "01-cbc-anemia",
+          "unit": "fL",
+          "type": "num",
+          "ref": {
+            "low": 82,
+            "high": 100,
+            "text": "82–100"
+          },
+          "significance": {
+            "high": ">100 大细胞性贫血：Vit B12（长期二甲双胍/萎缩性胃炎！）或叶酸缺乏、MDS、甲减、慢性肝病/酒精性",
+            "low": "<80 小细胞性贫血：缺铁性贫血（最常见，男/绝经女必查胃肠镜排肿瘤）、地中海贫血、慢性病贫血晚期",
+            "pitfall": "缺铁与 B12 缺乏并存时 MCV 可『假正常』，看 RDW 明显升高"
+          },
+          "sources": [
+            "wst-lab-std",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "mch",
+          "name": "平均红细胞血红蛋白量",
+          "abbr": "MCH",
+          "category": "01-cbc-anemia",
+          "unit": "pg",
+          "type": "num",
+          "ref": {
+            "low": 27,
+            "high": 34,
+            "text": "27–34"
+          },
+          "significance": {
+            "high": "大细胞性贫血 (B12/叶酸缺乏)",
+            "low": "小细胞低色素性贫血（缺铁、地贫）",
+            "pitfall": "与 MCV 同步判读贫血形态分类"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "mchc",
+          "name": "平均红细胞血红蛋白浓度",
+          "abbr": "MCHC",
+          "category": "01-cbc-anemia",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 316,
+            "high": 354,
+            "text": "316–354"
+          },
+          "significance": {
+            "high": ">360 提示遗传性球形红细胞增多症、冷凝集或严重高脂/溶血干扰",
+            "low": "典型缺铁性贫血低色素表现",
+            "pitfall": "MCHC 异常飙高伴 RBC 极低需疑冷凝集素干扰，需 37℃ 温浴复测"
+          },
+          "sources": [
+            "wst-lab-std",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "rdw",
+          "name": "红细胞分布宽度",
+          "abbr": "RDW-CV",
+          "category": "01-cbc-anemia",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 11,
+            "high": 14.5,
+            "text": "11.0–14.5%"
+          },
+          "significance": {
+            "high": "红细胞大小不均：早期缺铁、混合性贫血 (缺铁+B12)、网织红显著升高",
+            "low": "无临床病理意义；地中海贫血轻型 RDW 多正常（可鉴别缺铁）",
+            "pitfall": "RDW 升高是早期铁缺乏敏感指标"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "plt",
+          "name": "血小板计数",
+          "abbr": "PLT",
+          "category": "01-cbc-anemia",
+          "unit": "×10⁹/L",
+          "type": "num",
+          "ref": {
+            "low": 125,
+            "high": 350,
+            "text": "125–350"
+          },
+          "critLow": 20,
+          "critHigh": 1000,
+          "significance": {
+            "high": "原发性血小板增多、缺铁/感染炎症反应、脾切除术后；>1000 警惕血栓与反常出血",
+            "low": "ITP、脾亢/肝硬化、DIC/TMA (TTP 必须查碎裂红细胞!)、HIT(肝素诱导)、脓毒症消耗、造血抑制；<50 慎有创操作，<20 极高自发出血风险",
+            "pitfall": "若患者无紫癜出血却突报血小板极低，立刻查涂片+枸橼酸钠抗凝管复查排除『EDTA 依赖性假性血小板减少』"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cha-critical",
+            "cecil"
+          ]
+        },
+        {
+          "key": "mpv",
+          "name": "平均血小板体积",
+          "abbr": "MPV",
+          "category": "01-cbc-anemia",
+          "unit": "fL",
+          "type": "num",
+          "ref": {
+            "low": 7.5,
+            "high": 12.5,
+            "text": "7.5–12.5"
+          },
+          "significance": {
+            "high": "外周血小板破坏增多（ITP、脾亢）伴骨髓巨核代偿新生大血小板",
+            "low": "骨髓造血衰竭（再障、化疗后骨髓抑制）",
+            "pitfall": "可辅助鉴别外周破坏型与骨髓生成不足型血小板减少"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "ret_pct",
+          "name": "网织红细胞百分比",
+          "abbr": "RET%",
+          "category": "01-cbc-anemia",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 0.5,
+            "high": 1.5,
+            "text": "0.5–1.5%"
+          },
+          "significance": {
+            "high": "溶血性贫血、急性失血后 3–5 天、缺铁/B12 治疗有效后 5–7 天网织红危象",
+            "low": "贫血时网织红不升反降提示骨髓生成障碍（再障、肾性贫血缺 EPO、纯红再障）",
+            "pitfall": "所有未明原因贫血必查 RET，区分『丢失/破坏增多』vs『生成减少』"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "serum_fe",
+          "name": "血清铁",
+          "abbr": "Fe",
+          "category": "01-cbc-anemia",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 10.6,
+              "high": 36.7,
+              "text": "男 10.6–36.7"
+            },
+            "female": {
+              "low": 7.8,
+              "high": 32.2,
+              "text": "女 7.8–32.2"
+            }
+          },
+          "significance": {
+            "high": "铁过载、血色病、溶血、反复输血、口服铁剂后短期采血",
+            "low": "缺铁性贫血、慢性病贫血（炎症时铁调素升高锁铁，血清铁同样低！）",
+            "pitfall": "血清铁昼夜波动大，单独不能鉴别缺铁与慢性病贫血，必联合铁蛋白和 TIBC"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "ferritin",
+          "name": "血清铁蛋白",
+          "abbr": "SF / Ferritin",
+          "category": "01-cbc-anemia",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 30,
+              "high": 400,
+              "text": "男 30–400"
+            },
+            "female": {
+              "low": 15,
+              "high": 150,
+              "text": "女 15–150"
+            }
+          },
+          "significance": {
+            "high": "急性期反应蛋白！严重感染/脓毒症、Still 病 (>1000)、噬血细胞综合征、肝细胞坏死、肿瘤、铁过载",
+            "low": "<30 ng/mL 确诊绝对缺铁；在 CKD/心衰等慢性炎症下，<100 ng/mL（或 <200 伴 TSAT <20%）仍提示功能/绝对缺铁",
+            "pitfall": "因为铁蛋白是急性炎性蛋白，CRP 明显升高时即使铁蛋白 80–150 也可能同时缺铁，必看 TSAT！"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "kdigo-ckd",
+            "cma-hf"
+          ]
+        },
+        {
+          "key": "tsat",
+          "name": "转铁蛋白饱和度",
+          "abbr": "TSAT",
+          "category": "01-cbc-anemia",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 20,
+            "high": 50,
+            "text": "20–50%"
+          },
+          "significance": {
+            "high": ">45–50% 警惕血色病或铁过载（暂停补铁）",
+            "low": "<20% 提示可用于造血的循环铁不足（缺铁或慢性炎症功能性缺铁）",
+            "pitfall": "CKD 患者启 ESA 前与心衰补铁均要求参考 TSAT + 铁蛋白"
+          },
+          "sources": [
+            "kdigo-ckd",
+            "cma-hf"
+          ]
+        },
+        {
+          "key": "tibc",
+          "name": "总铁结合力",
+          "abbr": "TIBC",
+          "category": "01-cbc-anemia",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "low": 45,
+            "high": 77,
+            "text": "45–77"
+          },
+          "significance": {
+            "high": "缺铁性贫血（代偿性转铁蛋白增多）、妊娠、口服雌激素",
+            "low": "慢性病/炎症性贫血、肝硬化蛋白合成减少、营养不良",
+            "pitfall": "鉴别缺铁(TIBC↑) vs 慢性病贫血(TIBC↓) 的关键"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "folate",
+          "name": "血清叶酸",
+          "abbr": "Folate",
+          "category": "01-cbc-anemia",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 3.1,
+            "high": 17.5,
+            "text": ">3.1 (常用 3.1–17.5)"
+          },
+          "significance": {
+            "high": "近期过量口服补充剂",
+            "low": "巨幼细胞性贫血、营养不良/酗酒、甲氨蝶呤或抗癫痫药拮抗",
+            "pitfall": "未排除 Vit B12 缺乏前忌单用大剂量叶酸，否则可掩盖贫血而加重不可逆脊髓亚急性联合变性！"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "vitb12",
+          "name": "维生素 B12",
+          "abbr": "Vit B12",
+          "category": "01-cbc-anemia",
+          "unit": "pg/mL",
+          "type": "num",
+          "ref": {
+            "low": 190,
+            "high": 900,
+            "text": "190–900"
+          },
+          "significance": {
+            "high": "近期肌注/口服 B12 补充、肝细胞坏死释放、骨髓增殖性疾病",
+            "low": "巨幼贫血与周围神经病变：长期服用二甲双胍（重要内分泌必查！）、PPI 长期使用、萎缩性胃炎、回肠切除、严格素食",
+            "pitfall": "长期服二甲双胍患者出现周围神经麻木切勿一味归咎糖尿病神经病变，务必查 Vit B12！"
+          },
+          "sources": [
+            "ada-soc",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "epo",
+          "name": "促红细胞生成素",
+          "abbr": "EPO",
+          "category": "01-cbc-anemia",
+          "unit": "mIU/mL",
+          "type": "num",
+          "ref": {
+            "low": 4.3,
+            "high": 29,
+            "text": "4.3–29.0"
+          },
+          "significance": {
+            "high": "缺铁/溶血继发代偿升高、慢性缺氧、分泌 EPO 肿瘤（肾癌/肝癌）；明显升高排除了真性红细胞增多症",
+            "low": "CKD 肾性贫血相对缺乏、真性红细胞增多症 (EPO 受抑制压低)",
+            "pitfall": "鉴别继发性红细胞增多(EPO↑) vs 真红(EPO↓ + JAK2 突变)"
+          },
+          "sources": [
+            "cecil",
+            "kdigo-ckd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-urine-quant",
+      "order": 2,
+      "name": "尿常规、沉渣与尿液定量",
+      "shortName": "尿液检查",
+      "icon": "💧",
+      "panelFile": "panels/02-urine-quant.json",
+      "description": "尿干化学 10 项、镜检红白细胞/畸形率/管型、UACR/UPCR、24h 尿蛋白与尿电解质",
+      "keywords": [
+        "尿常规",
+        "尿检",
+        "尿沉渣",
+        "尿定量",
+        "ncg",
+        "urine"
+      ],
+      "items": [
+        {
+          "key": "u_sg",
+          "name": "尿比重",
+          "abbr": "SG",
+          "category": "02-urine-quant",
+          "unit": "",
+          "type": "num",
+          "ref": {
+            "low": 1.003,
+            "high": 1.03,
+            "text": "1.003–1.030"
+          },
+          "significance": {
+            "high": "脱水浓缩、SIADH、严重糖尿、含碘造影剂残留",
+            "low": "大量饮水、尿崩症（常 <1.005）、CKD 等渗尿（固定在 1.010 左右提示肾小管浓缩功能丧失）",
+            "pitfall": "尿常规 `+` 号受尿比重浓缩/稀释影响极大，怀疑蛋白尿务必查定量"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "u_ph",
+          "name": "尿 pH",
+          "abbr": "Urine pH",
+          "category": "02-urine-quant",
+          "unit": "",
+          "type": "num",
+          "ref": {
+            "low": 5,
+            "high": 8,
+            "text": "5.0–8.0"
+          },
+          "significance": {
+            "high": ">7.5 提示产脲酶细菌尿路感染（奇异变形杆菌）、素食或碱中毒；若伴正常 AG 代酸而尿 pH >5.5 强烈提示远端肾小管酸中毒 (RTA I 型)",
+            "low": "酸中毒、痛风尿酸结石易发环境、高蛋白饮食",
+            "pitfall": "代谢性酸中毒患者尿液本应酸化 (<5.3)，不能酸化即指向 RTA"
+          },
+          "sources": [
+            "brenner-kidney",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "u_pro",
+          "name": "尿蛋白定性",
+          "abbr": "PRO",
+          "category": "02-urine-quant",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "肾小球/肾小管蛋白尿、发热/剧烈运动一过性蛋白尿、心衰淤血",
+            "low": "正常",
+            "pitfall": "干化学试纸仅对白蛋白敏感，对轻链/溢出性蛋白尿（多发性骨髓瘤）可能假阴性！疑似骨髓瘤必做 24h 尿蛋白电泳或加热乙酸/磺基水杨酸试验"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "kdigo-ckd"
+          ]
+        },
+        {
+          "key": "u_glu",
+          "name": "尿糖定性",
+          "abbr": "GLU (Urine)",
+          "category": "02-urine-quant",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "血糖超肾糖阈 (>8.9–10.0 mmol/L)、应用 SGLT2i 药物（期望出现尿糖！）、肾性糖尿/范可尼综合征",
+            "low": "正常",
+            "pitfall": "使用达格/恩格列净等 SGLT2i 出现尿糖 3+–4+ 属于药理作用，不可据此误判血糖极高"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "ada-soc"
+          ]
+        },
+        {
+          "key": "u_ket",
+          "name": "尿酮体",
+          "abbr": "KET (Urine)",
+          "category": "02-urine-quant",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "DKA、饥饿性酮症、妊娠剧吐、酒精性酮症、SGLT2i 正常血糖 DKA (eDKA)",
+            "low": "正常",
+            "pitfall": "尿酮测的是乙酰乙酸；DKA 好转期间 β-OHB 转为乙酰乙酸可使尿酮短暂『不降反升』，评估 DKA 恢复必须看血 β-OHB 与阴离子间隙"
+          },
+          "sources": [
+            "intl-consensus-hgc",
+            "ada-soc"
+          ]
+        },
+        {
+          "key": "u_bld",
+          "name": "尿潜血",
+          "abbr": "BLD",
+          "category": "02-urine-quant",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "真性血尿、血红蛋白尿（溶血）、肌红蛋白尿（横纹肌溶解：BLD +++ 但镜检 uRBC 0–2/HP！）",
+            "low": "正常",
+            "pitfall": "潜血强阳性而镜检无红细胞，立刻查 CK 排查横纹肌溶解或血管内溶血"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "u_leu",
+          "name": "尿白细胞酯酶",
+          "abbr": "LEU",
+          "category": "02-urine-quant",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "尿路感染、无菌性脓尿（泌尿系结核、间质性肾炎、泌尿道结石、妇科污染）",
+            "low": "正常（留取中段尿排除阴道分泌物污染）",
+            "pitfall": "无尿频尿急尿痛的无症状老年菌尿/脓尿除孕期或泌尿手术前，严禁常规抗生素治疗"
+          },
+          "sources": [
+            "idsa-abx",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "u_nit",
+          "name": "尿亚硝酸盐",
+          "abbr": "NIT",
+          "category": "02-urine-quant",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "革兰阴性杆菌感染（大肠埃希菌等可将硝酸盐还原为亚硝酸盐，特异性很高）",
+            "low": "阴性不能排除 UTI（肠球菌/假单胞/葡萄球菌不产生，或膀胱尿液停留不足 4h）",
+            "pitfall": "LEU(+) + NIT(+) 对尿路感染阳性预测价值极高"
+          },
+          "sources": [
+            "idsa-abx",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "u_bil",
+          "name": "尿胆红素",
+          "abbr": "BIL (Urine)",
+          "category": "02-urine-quant",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "肝细胞性黄疸或梗阻性黄疸（仅结合胆红素能经肾滤过）",
+            "low": "正常或溶血性黄疸（溶血以非结合胆红素为主，尿胆红素常阴性）",
+            "pitfall": "结合血清 DBil 与尿胆原协助鉴别三类黄疸"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "u_ubg",
+          "name": "尿胆原",
+          "abbr": "UBG",
+          "category": "02-urine-quant",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性或弱阳性 (±)"
+          },
+          "significance": {
+            "high": "溶血性黄疸、肝细胞受损（门体分流处理减少）",
+            "low": "完全性胆道梗阻（胆红素进不了肠道，尿胆原反变阴性！）",
+            "pitfall": "尿胆红素强阳 + 尿胆原阴性典型提示完全性胆道梗阻"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "u_rbc",
+          "name": "尿沉渣镜检红细胞",
+          "abbr": "uRBC",
+          "category": "02-urine-quant",
+          "unit": "/HP (或 /μL)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 3,
+            "text": "0–3 /HP"
+          },
+          "significance": {
+            "high": "≥3/HP 为镜下血尿；需区分肾小球源性 vs 结石/肿瘤/感染等外科血尿",
+            "low": "正常",
+            "pitfall": "持续镜下血尿务必查红细胞形态学畸形率；老年男性无痛性血尿须排泌尿系肿瘤"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "cma-ckd"
+          ]
+        },
+        {
+          "key": "u_rbc_dys",
+          "name": "尿红细胞畸形率",
+          "abbr": "畸形 uRBC%",
+          "category": "02-urine-quant",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 20,
+            "text": "<20%"
+          },
+          "significance": {
+            "high": ">70%–80%（或棘形红细胞 >5%）强烈提示肾小球源性血尿（IgA 肾病、狼疮肾、RPGN）",
+            "low": "均一形红细胞为主提示非肾小球来源（结石、肿瘤、感染、抗凝过量）",
+            "pitfall": "T2DM 合并显著畸形红细胞血尿且无糖网时，严防误当单纯 DKD，须提请肾穿排除 NDKD！"
+          },
+          "sources": [
+            "cma-ckd",
+            "kdigo-ckd"
+          ]
+        },
+        {
+          "key": "u_wbc",
+          "name": "尿沉渣镜检白细胞",
+          "abbr": "uWBC",
+          "category": "02-urine-quant",
+          "unit": "/HP",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 5,
+            "text": "0–5 /HP"
+          },
+          "significance": {
+            "high": "泌尿系感染、急性肾盂肾炎、间质性肾炎（查尿嗜酸粒细胞辅助 AIN）",
+            "low": "正常",
+            "pitfall": "见白细胞管型几乎确诊上尿路/肾实质炎症（肾盂肾炎或 AIN）"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "u_cast",
+          "name": "尿管型（沉渣）",
+          "abbr": "Casts",
+          "category": "02-urine-quant",
+          "unit": "/LP",
+          "type": "qual",
+          "ref": {
+            "text": "无或偶见透明管型"
+          },
+          "significance": {
+            "high": "红细胞管型→急性肾炎/RPGN；白细胞管型→肾盂肾炎/AIN；泥棕色颗粒管型→急性肾小管坏死 (ATN)；蜡样管型→慢性肾衰",
+            "low": "剧烈运动/脱水可见少量透明管型",
+            "pitfall": "尿沉渣发现红细胞管型或泥棕色管型是肾科最重要的床旁形态线索"
+          },
+          "sources": [
+            "brenner-kidney",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "uacr",
+          "name": "尿白蛋白/肌酐比值",
+          "abbr": "UACR",
+          "category": "02-urine-quant",
+          "unit": "mg/g",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 30,
+            "text": "<30 (A1)"
+          },
+          "significance": {
+            "high": "30–300 微量白蛋白尿 (A2)；≥300 显性蛋白尿 (A3)；DKD、高血压肾损早期金标准及心血管独立预后因子",
+            "low": "正常 (<30 mg/g)",
+            "pitfall": "发热、剧烈运动、心衰失代偿、UTI 与高血糖急性期可假性升高，应 3–6 月内重复 2/3 次阳性方确诊 CKD"
+          },
+          "sources": [
+            "kdigo-ckd",
+            "cma-dm",
+            "ada-soc"
+          ]
+        },
+        {
+          "key": "upcr",
+          "name": "尿总蛋白/肌酐比值",
+          "abbr": "UPCR",
+          "category": "02-urine-quant",
+          "unit": "mg/g (或 g/g)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 150,
+            "text": "<150 mg/g"
+          },
+          "significance": {
+            "high": "肾小球与肾小管蛋白均涵盖；≥3500 mg/g (3.5 g/g) 达肾病综合征蛋白尿水平",
+            "low": "正常",
+            "pitfall": "当 UPCR 明显高于 UACR（差距很大）提示非白蛋白蛋白尿（肾小管间质病或骨髓瘤轻链溢出！）"
+          },
+          "sources": [
+            "kdigo-ckd",
+            "cma-ckd"
+          ]
+        },
+        {
+          "key": "u_pro24",
+          "name": "24 小时尿蛋白定量",
+          "abbr": "24h-UTP",
+          "category": "02-urine-quant",
+          "unit": "g/24h",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 0.15,
+            "text": "<0.15"
+          },
+          "significance": {
+            "high": ">0.15 异常；≥3.5 g/24h 为大量蛋白尿（肾病综合征诊断必要条件）",
+            "low": "正常",
+            "pitfall": "需核对同期 24h 尿肌酐总量评估留尿是否完整（一般成人尿肌酐约 7–15 mmol/d）"
+          },
+          "sources": [
+            "kdigo-ckd",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "u_k24",
+          "name": "24 小时尿钾",
+          "abbr": "24h 尿 K⁺",
+          "category": "02-urine-quant",
+          "unit": "mmol/24h",
+          "type": "num",
+          "ref": {
+            "low": 25,
+            "high": 100,
+            "text": "25–100 (视饮食)"
+          },
+          "significance": {
+            "high": "在低钾血症 (K⁺ <3.5) 患者中，24h 尿钾 >20–25 mmol（或点尿 K/Cr >1.5）提示『经肾丢钾』（原醛、库欣、利尿剂、RTA、Bartter/Gitelman）",
+            "low": "低钾时尿钾 <15–20 mmol/d 提示经胃肠道丢失（腹泻、呕吐后早期）或细胞内转移（TPP）",
+            "pitfall": "低钾患者切勿在猛补钾后再查 24h 尿钾，尽量在低钾当下或未大剂量补钾时留点尿/24h 尿"
+          },
+          "sources": [
+            "williams-endo",
+            "cma-ckd"
+          ]
+        },
+        {
+          "key": "u_na24",
+          "name": "24 小时尿钠（或随机尿钠）",
+          "abbr": "尿 Na⁺",
+          "category": "02-urine-quant",
+          "unit": "mmol/L (或 mmol/d)",
+          "type": "num",
+          "ref": {
+            "low": 130,
+            "high": 260,
+            "text": "130–260 mmol/24h"
+          },
+          "significance": {
+            "high": "低钠血症患者随机尿钠 >30 mmol/L 强烈提示 SIADH、肾皮减、失盐性肾病或利尿剂作用（需核对容量）",
+            "low": "AKI/低钠患者尿钠 <20 mmol/L 强烈提示肾前性有效循环血容量不足（脱水/心衰/肝硬化）",
+            "pitfall": "使用襻/噻嗪利尿剂期间尿钠会假性升高，不可单靠尿钠排除肾前性缺水"
+          },
+          "sources": [
+            "brenner-kidney",
+            "cn-consensus-lytes"
+          ]
+        },
+        {
+          "key": "u_ca24",
+          "name": "24 小时尿钙",
+          "abbr": "24h 尿 Ca²⁺",
+          "category": "02-urine-quant",
+          "unit": "mmol/24h",
+          "type": "num",
+          "ref": {
+            "low": 2.5,
+            "high": 7.5,
+            "text": "2.5–7.5"
+          },
+          "significance": {
+            "high": "原发性甲旁亢、特发性高钙尿症、维生素 D 中毒、结节病",
+            "low": "低血钙病因、家族性低尿钙性高钙血症 (FHH，钙清除比 UCCR <0.01 与甲旁亢鉴别的关键！)",
+            "pitfall": "高钙伴 PTH 轻高但 24h 尿钙极低需警惕 FHH，避免误切甲状旁腺"
+          },
+          "sources": [
+            "williams-endo",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "u_osm",
+          "name": "尿渗透压",
+          "abbr": "UOsm",
+          "category": "02-urine-quant",
+          "unit": "mOsm/kg",
+          "type": "num",
+          "ref": {
+            "low": 50,
+            "high": 1200,
+            "text": "300–900 (宽幅 50–1200)"
+          },
+          "significance": {
+            "high": "SIADH：低钠+低血渗 (<275) 时尿渗不适当升高 (>100，常 >300) 是核心诊断金标准",
+            "low": "<300 伴多尿提示中枢/肾性尿崩症或精神性烦渴（禁水加压素试验动态看 UOsm）",
+            "pitfall": "判读尿渗透压必须对比『同期血浆渗透压与血钠』"
+          },
+          "sources": [
+            "williams-endo",
+            "cn-consensus-lytes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-stool-gi-pancreas",
+      "order": 3,
+      "name": "便常规与消化/胰腺酶",
+      "shortName": "便·胰酶",
+      "icon": "🩺",
+      "panelFile": "panels/03-stool-gi-pancreas.json",
+      "description": "便常规、便潜血 (FOBT)、血/尿淀粉酶、脂肪酶、胃蛋白酶原及幽门螺杆菌检测",
+      "keywords": [
+        "便常规",
+        "大便常规",
+        "粪便",
+        "胰酶",
+        "幽门螺杆菌",
+        "dbcg",
+        "bcg",
+        "stool"
+      ],
+      "items": [
+        {
+          "key": "fobt",
+          "name": "粪便潜血试验",
+          "abbr": "FOBT",
+          "category": "03-stool-gi-pancreas",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "上下消化道隐匿性出血、消化性溃疡、结直肠息肉/肿瘤、口服 NSAIDs/抗栓药黏膜损伤",
+            "low": "正常",
+            "pitfall": "免疫法(FIT)不受动物血/铁剂干扰，但下消化道敏感度高于上消化道；不明缺铁性贫血男性或绝经女性 FOBT 阳性务必建议胃肠镜"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "cma-gi"
+          ]
+        },
+        {
+          "key": "stool_cell",
+          "name": "便常规白细胞/红细胞/脓球",
+          "abbr": "Stool WBC/RBC",
+          "category": "03-stool-gi-pancreas",
+          "unit": "/HP",
+          "type": "qual",
+          "ref": {
+            "text": "未见 (0–偶见)"
+          },
+          "significance": {
+            "high": "WBC/脓球增多提示侵袭性细菌性肠炎（菌痢/沙门/弯曲菌）、溃疡性结肠炎或伪膜性肠炎（抗生素相关腹泻加查难辨梭菌毒素）",
+            "low": "水样便伴便 WBC 阴性多为病毒性或分泌性腹泻",
+            "pitfall": "伴发热脓血便切勿盲目先用洛哌丁胺止泻"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "sleisenger-gi"
+          ]
+        },
+        {
+          "key": "amy",
+          "name": "血清淀粉酶",
+          "abbr": "AMY",
+          "category": "03-stool-gi-pancreas",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "low": 35,
+            "high": 135,
+            "text": "35–135 (视方法)"
+          },
+          "significance": {
+            "high": "≥3 倍正常上限伴典型上腹痛指向急性胰腺炎；亦见于腮腺炎、肠梗阻/穿孔、DKA 非特异性升高（关键避坑！）、肾衰清除减慢",
+            "low": "严重慢性胰腺炎终末期分泌枯竭",
+            "pitfall": "高甘油三酯血症性胰腺炎或 DKA 时淀粉酶可正常或轻高，必须查脂肪酶与腹部增强 CT"
+          },
+          "sources": [
+            "cma-gi",
+            "pmph-lab-diag",
+            "intl-consensus-hgc"
+          ]
+        },
+        {
+          "key": "lps",
+          "name": "血清脂肪酶",
+          "abbr": "LPS / Lipase",
+          "category": "03-stool-gi-pancreas",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 60,
+            "text": "<60 (视方法)"
+          },
+          "significance": {
+            "high": "急性胰腺炎特异性与持续时间优于淀粉酶（≥3 倍 ULN 为重要诊断阈值）；亦可见于肾衰、消化道穿孔",
+            "low": "无特殊意义",
+            "pitfall": "淀粉酶与脂肪酶峰值高低不代表胰腺炎严重程度，重症看 HCT/BUN/器官衰竭/CT"
+          },
+          "sources": [
+            "cma-gi",
+            "sleisenger-gi"
+          ]
+        },
+        {
+          "key": "pg_ratio",
+          "name": "胃蛋白酶原 I/II 比值",
+          "abbr": "PG I / PG II",
+          "category": "03-stool-gi-pancreas",
+          "unit": "比值",
+          "type": "num",
+          "ref": {
+            "low": 3,
+            "high": 20,
+            "text": "PGR >3.0 (PG I >70)"
+          },
+          "significance": {
+            "high": "胃酸分泌亢进或 PPI 用药后反馈性升高",
+            "low": "PG I ≤70 且 PG I/II ≤3.0 提示重度胃体萎缩性胃炎及早期胃癌高危筛查线索",
+            "pitfall": "仅作血清学筛查，不可替代胃镜及病理活检"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "hp_test",
+          "name": "幽门螺杆菌检测 (呼气/粪便抗原)",
+          "abbr": "Hp (¹³C/¹⁴C)",
+          "category": "03-stool-gi-pancreas",
+          "unit": "定性 / DOB",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (¹³C DOB <4.0)"
+          },
+          "significance": {
+            "high": "活动性 Hp 感染（消化性溃疡、MALT 淋巴瘤、胃癌预防根除指征）",
+            "low": "阴性",
+            "pitfall": "检测前须停 PPI 至少 2 周、停抗菌药及铋剂至少 4 周，否则极易假阴性；急性出血期呼气敏感性同样下降"
+          },
+          "sources": [
+            "cma-gi",
+            "sleisenger-gi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-liver-nutrition",
+      "order": 4,
+      "name": "肝功能、胆红素与蛋白营养",
+      "shortName": "肝功·营养",
+      "icon": "🧪",
+      "panelFile": "panels/04-liver-nutrition.json",
+      "description": "转氨酶、ALP/GGT、总/直/间胆红素、总蛋白/白蛋白/球蛋白、前白蛋白、胆汁酸、胆碱酯酶与血氨",
+      "keywords": [
+        "肝功",
+        "肝功能",
+        "肝生化",
+        "胆红素",
+        "gg",
+        "ggn",
+        "lft"
+      ],
+      "items": [
+        {
+          "key": "alt",
+          "name": "丙氨酸氨基转移酶",
+          "abbr": "ALT",
+          "category": "04-liver-nutrition",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 9,
+              "high": 50,
+              "text": "男 9–50"
+            },
+            "female": {
+              "low": 7,
+              "high": 40,
+              "text": "女 7–40"
+            }
+          },
+          "critHigh": 1000,
+          "significance": {
+            "high": "肝细胞损伤最敏感特异指标（MASLD、病毒性肝炎、DILI 药肝、缺血性休克肝 >1000）；启用他汀/ATD/抗风湿药基线必查",
+            "low": "无临床意义（慢性肾衰/透析者基线可偏低）",
+            "pitfall": "他汀期间 ALT <3×ULN 可继续观察勿轻率停药；若 ≥3×ULN 或伴 TBil ≥2×ULN (Hy's 法则) 立刻停肝损可疑药！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag",
+            "aasld-easl"
+          ]
+        },
+        {
+          "key": "ast",
+          "name": "天门冬氨酸氨基转移酶",
+          "abbr": "AST",
+          "category": "04-liver-nutrition",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 15,
+              "high": 40,
+              "text": "男 15–40"
+            },
+            "female": {
+              "low": 13,
+              "high": 35,
+              "text": "女 13–35"
+            }
+          },
+          "critHigh": 1000,
+          "significance": {
+            "high": "肝损伤、心肌梗死、横纹肌溶解/剧烈运动/肌注、溶血；AST 显著高于 ALT (>2) 警惕酒精性肝病、肝硬化或非肝源性肌酶升高",
+            "low": "无特殊临床意义",
+            "pitfall": "单纯 AST 升高而 ALT 正常，立刻补查 CK 排除横纹肌溶解或心肌损伤"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "ast_alt",
+          "name": "AST / ALT 比值 (De Ritis)",
+          "abbr": "AST/ALT",
+          "category": "04-liver-nutrition",
+          "unit": "比值",
+          "type": "num",
+          "ref": {
+            "low": 0.8,
+            "high": 1.5,
+            "text": "约 0.8–1.5"
+          },
+          "significance": {
+            "high": ">2.0 高度提示酒精性肝病、肝硬化纤维化进展或肌源性/溶血干扰",
+            "low": "<1.0 多见于急性/轻症病毒性肝炎、MASLD 早期脂肪肝",
+            "pitfall": "须结合 GGT、超声及 FIB-4 指数评估肝纤维化"
+          },
+          "sources": [
+            "aasld-easl",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "alp",
+          "name": "碱性磷酸酶",
+          "abbr": "ALP",
+          "category": "04-liver-nutrition",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 45,
+              "high": 125,
+              "text": "男 45–125"
+            },
+            "female": {
+              "low": 35,
+              "high": 135,
+              "text": "女 35–135 (随绝经浮动)"
+            }
+          },
+          "significance": {
+            "high": "胆汁淤积/胆道梗阻 (PBC/结石/肿瘤，伴 GGT 同步升)、高转换骨病 (甲旁亢、Paget 病、骨转移、骨软化，此时 GGT 正常)、妊娠胎盘来源",
+            "low": "严重甲减、贫血、罕见低磷酸酯酶症",
+            "pitfall": "ALP 孤立升高先看 GGT：GGT 同升是肝胆，GGT 正常是骨源！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "ggt",
+          "name": "γ-谷氨酰转移酶",
+          "abbr": "GGT",
+          "category": "04-liver-nutrition",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 10,
+              "high": 60,
+              "text": "男 10–60"
+            },
+            "female": {
+              "low": 7,
+              "high": 45,
+              "text": "女 7–45"
+            }
+          },
+          "significance": {
+            "high": "胆道梗阻/胆汁淤积 (与 ALP 同步)、酒精性肝损伤、MASLD 代谢综合征、肝酶诱导药（苯妥英、卡马西平）",
+            "low": "无意义",
+            "pitfall": "饮酒人群 GGT 敏感性极高，但不单独代表严重肝衰竭"
+          },
+          "sources": [
+            "wst-lab-std",
+            "aasld-easl"
+          ]
+        },
+        {
+          "key": "tbil",
+          "name": "总胆红素",
+          "abbr": "TBil",
+          "category": "04-liver-nutrition",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "low": 3.4,
+            "high": 20.5,
+            "text": "3.4–20.5"
+          },
+          "critHigh": 342,
+          "significance": {
+            "high": ">34.2 出现临床黄疸（结合 DBil/IBil 区分溶血前/肝细胞性/梗阻性）；纳入 Child-Pugh 与脓毒症 SOFA 评分",
+            "low": "无意义",
+            "pitfall": "饥饿/应激后孤立轻度间胆升高 (<50) 常见良性 Gilbert 综合征"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "dbil",
+          "name": "直接（结合）胆红素",
+          "abbr": "DBil",
+          "category": "04-liver-nutrition",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 6.8,
+            "text": "0–6.8"
+          },
+          "significance": {
+            "high": "DBil/TBil >50% 为肝内胆汁淤积或肝外胆道梗阻（胆石、胰头癌、胆管炎）；>20% 亦见于肝细胞性黄疸",
+            "low": "正常",
+            "pitfall": "胆红素升伴发热腹痛 (Charcot 三联征) 急诊超声/MRCP 排急性化脓性胆管炎"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "cma-gi"
+          ]
+        },
+        {
+          "key": "ibil",
+          "name": "间接（非结合）胆红素",
+          "abbr": "IBil",
+          "category": "04-liver-nutrition",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "low": 1.7,
+            "high": 13.7,
+            "text": "1.7–13.7"
+          },
+          "significance": {
+            "high": "溶血性贫血（伴 LDH↑、网织红↑、结合珠蛋白↓）、Gilbert 综合征、大血肿吸收",
+            "low": "无意义",
+            "pitfall": "孤立 IBil 升高优先排查溶血和 Gilbert"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "tp",
+          "name": "总蛋白",
+          "abbr": "TP",
+          "category": "04-liver-nutrition",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 65,
+            "high": 85,
+            "text": "65–85"
+          },
+          "significance": {
+            "high": "脱水浓缩、多发性骨髓瘤或慢肝/风湿病高球蛋白血症（此时 Alb 常降低而 TP 反而很正常甚至升高！）",
+            "low": "营养不良、肾病综合征丢失、肝硬化合成不足、蛋白丢失性肠病",
+            "pitfall": "TP 正常甚至偏高但 Alb 低，立刻算球蛋白 (TP-Alb)：球蛋白显著升高须排查骨髓瘤或慢肝/SLE"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "alb",
+          "name": "血清白蛋白",
+          "abbr": "Alb",
+          "category": "04-liver-nutrition",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 40,
+            "high": 55,
+            "text": "40–55"
+          },
+          "critLow": 20,
+          "significance": {
+            "high": "仅见于急性脱水血液浓缩",
+            "low": "肝硬化合成下降、肾病综合征尿丢、严重营养不良、急性炎性毛细血管渗漏；<30 g/L 显著影响血钙判定并降低袢利尿剂效力",
+            "pitfall": "低白蛋白血症患者判读总钙必算『校正钙 = 实测钙 + 0.02×(40-Alb)』，否则易漏真性高钙危象！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "aasld-easl",
+            "pmph-im"
+          ]
+        },
+        {
+          "key": "glb",
+          "name": "球蛋白",
+          "abbr": "GLB",
+          "category": "04-liver-nutrition",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 20,
+            "high": 40,
+            "text": "20–40"
+          },
+          "significance": {
+            "high": ">40 常见于肝硬化、SLE/干燥综合征等多克隆升高；或浆细胞瘤/多发性骨髓瘤单克隆 M 蛋白（加查蛋白电泳）",
+            "low": "原发/继发体液免疫缺陷、使用强免疫抑制剂",
+            "pitfall": "高球蛋白+高钙+贫血+肾损/骨痛 = 骨髓瘤警示四联，必须查血清蛋白电泳！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "csco-heme-onco"
+          ]
+        },
+        {
+          "key": "ag_ratio",
+          "name": "白球比",
+          "abbr": "A/G",
+          "category": "04-liver-nutrition",
+          "unit": "比值",
+          "type": "num",
+          "ref": {
+            "low": 1.2,
+            "high": 2.4,
+            "text": "1.2–2.4"
+          },
+          "significance": {
+            "high": "多无病理意义或低球蛋白血症",
+            "low": "<1.0 倒置常见于慢性肝病失代偿、自身免疫病、多发性骨髓瘤",
+            "pitfall": "A/G 倒置比看总蛋白更有排查价值"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "pa",
+          "name": "前白蛋白",
+          "abbr": "PA",
+          "category": "04-liver-nutrition",
+          "unit": "mg/L",
+          "type": "num",
+          "ref": {
+            "low": 200,
+            "high": 400,
+            "text": "200–400"
+          },
+          "significance": {
+            "high": "糖皮质激素、营养改善恢复",
+            "low": "半衰期仅 1.9 天（比白蛋白 20 天敏感得多）：急性营养不良、急性肝损及重症炎症消耗的灵敏预警指标",
+            "pitfall": "评估近期肠内外营养支持疗效优于白蛋白"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "tba",
+          "name": "总胆汁酸",
+          "abbr": "TBA",
+          "category": "04-liver-nutrition",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 10,
+            "text": "0–10"
+          },
+          "significance": {
+            "high": "敏感反映肝细胞摄取障碍、门体分流及胆汁淤积，在妊娠期肝内胆汁淤积 (ICP) 中常比胆红素更早显著升高",
+            "low": "无临床意义",
+            "pitfall": "餐后生理性升高，须空腹采血"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "aasld-easl"
+          ]
+        },
+        {
+          "key": "che",
+          "name": "胆碱酯酶",
+          "abbr": "CHE",
+          "category": "04-liver-nutrition",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "low": 4300,
+            "high": 11500,
+            "text": "4300–11500 (视试剂)"
+          },
+          "significance": {
+            "high": "肾病综合征代偿合成、肥胖/脂肪肝",
+            "low": "高度敏感反映肝脏合成储备衰竭（肝硬化晚期）以及急性有机磷农药中毒（重度 <30% 活性）",
+            "pitfall": "肝硬化患者 CHE 断崖下降比转氨酶升高更能说明肝功能储备枯竭"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "nh3",
+          "name": "血氨",
+          "abbr": "NH₃",
+          "category": "04-liver-nutrition",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "low": 11,
+            "high": 51,
+            "text": "11–51 (或 18–72 视法)"
+          },
+          "critHigh": 120,
+          "significance": {
+            "high": "肝性脑病、重症肝衰、门体分流、上消化道出血吸收入血、尿素循环障碍或丙戊酸相关高氨脑病",
+            "low": "无临床意义",
+            "pitfall": "采血禁忌扎压脉带握拳，须肝素管立即冰浴 30 min 内上机否则极易假性飙高；肝性脑病血氨正常亦不能绝对排除"
+          },
+          "sources": [
+            "aasld-easl",
+            "henry-lab",
+            "pmph-lab-diag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-renal-ua",
+      "order": 5,
+      "name": "肾功能与尿酸",
+      "shortName": "肾功·尿酸",
+      "icon": "🫘",
+      "panelFile": "panels/05-renal-ua.json",
+      "description": "血肌酐 SCr、eGFR、尿素氮 BUN、尿酸 UA、胱抑素 C、β2-微球蛋白与实测血浆渗透压",
+      "keywords": [
+        "肾功",
+        "肾功能",
+        "尿酸",
+        "渗透压",
+        "sg",
+        "sgn",
+        "rft"
+      ],
+      "items": [
+        {
+          "key": "scr",
+          "name": "血肌酐",
+          "abbr": "SCr",
+          "category": "05-renal-ua",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 57,
+              "high": 97,
+              "text": "男 57–97"
+            },
+            "female": {
+              "low": 41,
+              "high": 73,
+              "text": "女 41–73"
+            }
+          },
+          "critHigh": 707,
+          "convertHint": "1 mg/dL = 88.4 μmol/L",
+          "significance": {
+            "high": "AKI（48h 升高 ≥26.5 μmol/L 或 7 天较基线升 ≥1.5 倍）、CKD/尿毒症、横纹肌溶解/高肌肉量；心衰充分利尿轻升 ≤30% 需鉴别血液动力学适应",
+            "low": "肌少症、消瘦营养不良、肝硬化（肌肉量极低使肾衰严重程度被严重低估！）",
+            "pitfall": "老年消瘦卧床患者 SCr 70 可能已合并明显肾损，须结合 eGFR 或胱抑素 C 评估"
+          },
+          "sources": [
+            "wst-lab-std",
+            "kdigo-ckd",
+            "cha-critical"
+          ]
+        },
+        {
+          "key": "egfr",
+          "name": "估算肾小球滤过率 (CKD-EPI)",
+          "abbr": "eGFR",
+          "category": "05-renal-ua",
+          "unit": "mL/min/1.73m²",
+          "type": "num",
+          "ref": {
+            "low": 90,
+            "high": 140,
+            "text": "≥90 (G1)"
+          },
+          "critLow": 15,
+          "significance": {
+            "high": "糖尿病肾病早期肾小球高滤过状态 (>135) 或妊娠生理性高滤过",
+            "low": "<60 持续 ≥3 月确立 CKD (G3a 45-59, G3b 30-44, G4 15-29, G5 <15)；直接决定二甲双胍/SGLT2i/抗菌药/DOAC 调量与造影剂水化门槛",
+            "pitfall": "AKI 急性波动期血肌酐尚未达稳态，eGFR 公式不可信！急性调药需结合每日尿量与 Cr 趋势"
+          },
+          "sources": [
+            "kdigo-ckd",
+            "cma-ckd",
+            "sanford-abx"
+          ]
+        },
+        {
+          "key": "bun",
+          "name": "尿素氮",
+          "abbr": "BUN / Urea",
+          "category": "05-renal-ua",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 3.1,
+            "high": 8,
+            "text": "3.1–8.0 (高龄可至 9.5)"
+          },
+          "convertHint": "1 mmol/L = 2.8 mg/dL",
+          "significance": {
+            "high": "肾功能不全、上消化道大出血（血液蛋白肠道分解吸收导致 BUN 飙升而 Cr 正常！）、脱水肾前性、高蛋白饮食、大剂量激素高分解状态",
+            "low": "严重肝衰（尿素合成障碍）、低蛋白饮食、孕妇稀释",
+            "pitfall": "上消化道出血或脱水时 BUN/Cr 比值显著不成比例升高；也是肺炎 CURB-65 (>7 mmol/L) 重要指标"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag",
+            "cma-resp"
+          ]
+        },
+        {
+          "key": "ua",
+          "name": "血尿酸",
+          "abbr": "UA",
+          "category": "05-renal-ua",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 208,
+              "high": 428,
+              "text": "男 208–428"
+            },
+            "female": {
+              "low": 155,
+              "high": 357,
+              "text": "女 155–357"
+            }
+          },
+          "convertHint": "1 mg/dL = 59.5 μmol/L",
+          "significance": {
+            "high": "原发/继发高尿酸血症与痛风 (>420)、CKD 排泄减少、肿瘤溶解综合征 (TLS)、利尿剂 (噻嗪/呋塞米) 与小剂量阿司匹林副作用",
+            "low": "SIADH（伴低钠高尿尿酸排除分数提示经典 SIADH）、范可尼综合征、黄嘌呤氧化酶缺乏",
+            "pitfall": "急性痛风发作期约 30% 患者血尿酸可一过性降到正常范围！不能因急诊尿酸正常排除痛风；痛风降尿酸切忌发作当周新启/骤停药"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cma-rheum",
+            "eular-acr"
+          ]
+        },
+        {
+          "key": "cysc",
+          "name": "血清胱抑素 C",
+          "abbr": "CysC",
+          "category": "05-renal-ua",
+          "unit": "mg/L",
+          "type": "num",
+          "ref": {
+            "low": 0.51,
+            "high": 1.09,
+            "text": "0.51–1.09"
+          },
+          "significance": {
+            "high": "极早期反映 GFR 轻度下降（较肌酐更早，不受肌肉量/年龄/性别影响），适合肌少症、高龄、肝硬化及早期糖尿病肾病评估",
+            "low": "甲减时 CysC 可偏低；甲亢或大剂量糖皮质激素可致 CysC 假性升高",
+            "pitfall": "联合 Cr+CysC 计算的 CKD-EPI 联合 eGFR 为当前 KDIGO 推荐最准公式"
+          },
+          "sources": [
+            "kdigo-ckd",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "b2mg",
+          "name": "血 β2-微球蛋白",
+          "abbr": "β2-MG",
+          "category": "05-renal-ua",
+          "unit": "mg/L",
+          "type": "num",
+          "ref": {
+            "low": 0.8,
+            "high": 2.4,
+            "text": "0.8–2.4"
+          },
+          "significance": {
+            "high": "肾小球滤过下降、多发性骨髓瘤（肿瘤负荷与 ISS 分期重要指标！）、淋巴瘤、风湿免疫活动",
+            "low": "无意义",
+            "pitfall": "若肌酐正常而 β2-MG 异常升高，排查淋巴/浆细胞血液系统疾病"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "csco-heme-onco"
+          ]
+        },
+        {
+          "key": "sosm",
+          "name": "血浆渗透压（实测）",
+          "abbr": "Posm",
+          "category": "05-renal-ua",
+          "unit": "mOsm/kg",
+          "type": "num",
+          "ref": {
+            "low": 275,
+            "high": 305,
+            "text": "275–305"
+          },
+          "critLow": 250,
+          "critHigh": 320,
+          "significance": {
+            "high": "≥320 mOsm/kg 结合显著高血糖指向 HHS；若实测渗明显高于估算渗 (>10 渗透间隙)，警惕甲醇/乙二醇中毒或严重乙醇/甘露醇蓄积",
+            "low": "<275 真性低渗性低钠血症（需区分容量结合尿渗评估 SIADH）",
+            "pitfall": "假性低钠血症（重度高脂/副蛋白血症）时实测血浆渗透压正常，与真性低钠立刻鉴别"
+          },
+          "sources": [
+            "intl-consensus-hgc",
+            "henry-lab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06-electrolytes-ck",
+      "order": 6,
+      "name": "电解质与心肌/骨骼肌酶谱",
+      "shortName": "电解质·肌酶",
+      "icon": "⚡",
+      "panelFile": "panels/06-electrolytes-ck.json",
+      "description": "Na⁺/K⁺/Cl⁻/HCO₃⁻/总钙/游离钙/磷/镁及 CK、CK-MB、LDH、肌红蛋白",
+      "keywords": [
+        "电解质",
+        "心肌酶",
+        "肌酶",
+        "离子",
+        "钙磷",
+        "djz",
+        "xjm",
+        "electrolyte"
+      ],
+      "items": [
+        {
+          "key": "na",
+          "name": "血钠",
+          "abbr": "Na⁺",
+          "category": "06-electrolytes-ck",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 137,
+            "high": 147,
+            "text": "137–147"
+          },
+          "critLow": 120,
+          "critHigh": 160,
+          "significance": {
+            "high": "脱水丢水（尿崩症/HHS/高热不饮水）、原醛或过量输高渗盐",
+            "low": "SIADH、肾上腺危象/垂体炎、心衰/肝硬化稀释、利尿剂 (噻嗪尤甚)、高血糖转移假性低钠（每升 5.6 mmol/L 血糖约拉低 Na 1.6）",
+            "pitfall": "1) 高血糖必算校正血钠！2) 慢性重度低钠 24h 补钠严禁超 8 mmol/L 防不可逆 ODS！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cha-critical",
+            "cn-consensus-lytes"
+          ]
+        },
+        {
+          "key": "k",
+          "name": "血钾",
+          "abbr": "K⁺",
+          "category": "06-electrolytes-ck",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 3.5,
+            "high": 5.3,
+            "text": "3.5–5.3"
+          },
+          "critLow": 2.8,
+          "critHigh": 6,
+          "significance": {
+            "high": "≥5.5 警惕，≥6.0 危急（立查 ECG！）：肾衰少尿、RASi/螺内酯/非奈利酮联用、DKA 未补液移出、横纹肌溶解/溶血假高钾",
+            "low": "<3.5 低钾，<2.8 危急易诱发 TdP 恶性心律失常：胃肠丢失、利尿剂、原醛/库欣、甲亢周期麻痹 (TPP)、DKA 启胰岛素后内移",
+            "pitfall": "DKA/HHS 血钾 <3.5 时严禁直接启胰岛素（先补钾至 ≥3.5 再开泵）；WBC>50 或溶血标本常报假性高钾，即查全血血气钾核实！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cha-critical",
+            "cn-consensus-lytes"
+          ]
+        },
+        {
+          "key": "cl",
+          "name": "血氯",
+          "abbr": "Cl⁻",
+          "category": "06-electrolytes-ck",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 99,
+            "high": 110,
+            "text": "99–110"
+          },
+          "critLow": 80,
+          "critHigh": 125,
+          "significance": {
+            "high": "高氯性正常 AG 代酸（大量输 0.9% NS、RTA 肾小管酸中毒、严重腹泻）、尿崩脱水",
+            "low": "剧烈呕吐/胃液引流低氯碱中毒、肺心病慢呼酸代偿期",
+            "pitfall": "DKA 大量补 0.9% NS 后常转为高氯性正常 AG 代酸，此时 AG 已闭但 HCO₃⁻ 仍低，切勿误当酮症未解继续狂加胰岛素"
+          },
+          "sources": [
+            "wst-lab-std",
+            "brenner-kidney"
+          ]
+        },
+        {
+          "key": "hco3_v",
+          "name": "静脉碳酸氢根 / 二氧化碳结合力",
+          "abbr": "HCO₃⁻ / CO₂CP",
+          "category": "06-electrolytes-ck",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 22,
+            "high": 29,
+            "text": "22–29"
+          },
+          "critLow": 10,
+          "critHigh": 40,
+          "significance": {
+            "high": "代谢性碱中毒（呕吐、利尿剂、原醛）或慢性呼酸代偿 (AECOPD，必须查动脉血气分清！)",
+            "low": "<18 配合血糖酮体指向 DKA；亦见于乳酸酸中毒、肾衰/RTA、严重腹泻",
+            "pitfall": "单独静脉 CO₂CP 高绝不可误判代碱就盲目推酸药，COPD 慢呼酸代偿患者强降碳酸氢根会破坏代偿"
+          },
+          "sources": [
+            "wst-lab-std",
+            "intl-consensus-hgc"
+          ]
+        },
+        {
+          "key": "ca",
+          "name": "血清总钙",
+          "abbr": "Ca²⁺",
+          "category": "06-electrolytes-ck",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 2.11,
+            "high": 2.52,
+            "text": "2.11–2.52"
+          },
+          "critLow": 1.65,
+          "critHigh": 3.5,
+          "significance": {
+            "high": "原发性甲旁亢与恶性肿瘤骨转移/PTHrP 是 90% 病因；>3.5 mmol/L 为高钙危象红线（立刻充分 0.9% NS 水化！）",
+            "low": "甲旁减（甲状腺术后常见）、维生素 D 缺乏、急性坏死性胰腺炎、低白蛋白伪低钙、CKD 高磷继发",
+            "pitfall": "必须结合白蛋白算『校正钙』；顽固性低钙抽搐补钙无效时，务必查血镁 Mg²⁺！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cha-critical",
+            "nccn-esmo"
+          ]
+        },
+        {
+          "key": "ica",
+          "name": "游离（离子）钙",
+          "abbr": "iCa²⁺",
+          "category": "06-electrolytes-ck",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 1.12,
+            "high": 1.32,
+            "text": "1.12–1.32"
+          },
+          "critLow": 0.85,
+          "critHigh": 1.6,
+          "significance": {
+            "high": "真正具有生物活性的高钙血症金标准（不受白蛋白与副蛋白影响）",
+            "low": "低钙手足抽搐、碱中毒（pH 每升 0.1 使蛋白结合钙增加而游离钙降！）、大量输库血枸橼酸螯合",
+            "pitfall": "ICU 脓毒症、肾衰及严重酸碱紊乱患者评估真实钙状态直接看动脉血气游离钙"
+          },
+          "sources": [
+            "henry-lab",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "p",
+          "name": "血磷",
+          "abbr": "P³⁻ / Phos",
+          "category": "06-electrolytes-ck",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0.85,
+            "high": 1.51,
+            "text": "0.85–1.51"
+          },
+          "critLow": 0.35,
+          "critHigh": 2.8,
+          "significance": {
+            "high": "CKD G3–G5 潴留（促进血管钙化）、甲旁减、肿瘤溶解综合征 (TLS)、横纹肌溶解",
+            "low": "再喂养综合征（极其致命！）、DKA 胰岛素治疗后内移、原发甲旁亢、酒精中毒",
+            "pitfall": "<0.32–0.35 mmol/L 重度低磷可致呼吸肌麻痹、心衰、横纹肌溶解与溶血，需静脉补磷"
+          },
+          "sources": [
+            "wst-lab-std",
+            "kdigo-ckd",
+            "intl-consensus-hgc"
+          ]
+        },
+        {
+          "key": "mg",
+          "name": "血镁",
+          "abbr": "Mg²⁺",
+          "category": "06-electrolytes-ck",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0.75,
+            "high": 1.02,
+            "text": "0.75–1.02"
+          },
+          "critLow": 0.45,
+          "critHigh": 2,
+          "significance": {
+            "high": "CKD 含镁泻药/制酸剂蓄积、过量硫酸镁治疗",
+            "low": "长期 PPI/利尿剂/氨基糖苷/顺铂、慢性腹泻、酗酒；引发顽固性低钾+顽固性低钙+尖端扭转型室速 (TdP)",
+            "pitfall": "低钾或低钙反复补不上去，十有八九合并隐匿低镁，先补镁才能锁住钾、激活 PTH 升钙"
+          },
+          "sources": [
+            "wst-lab-std",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "ck",
+          "name": "肌酸激酶",
+          "abbr": "CK",
+          "category": "06-electrolytes-ck",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 50,
+              "high": 310,
+              "text": "男 50–310"
+            },
+            "female": {
+              "low": 40,
+              "high": 200,
+              "text": "女 40–200"
+            }
+          },
+          "critHigh": 5000,
+          "significance": {
+            "high": "≥5 倍 ULN (常 >1000–5000) 提示横纹肌溶解（防 AKI 立即大量等渗盐水碱化扩容！）、他汀相关肌病、甲减（常致 CK 慢性升高!）、剧烈运动/癫痫抽搐/心梗",
+            "low": "长期卧床肌少症",
+            "pitfall": "无痛性 CK 轻中度升高切记筛查 TSH 排除甲减性肌病；使用他汀出现肌痛加 CK >4–10×ULN 须停药"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag",
+            "kdigo-ckd"
+          ]
+        },
+        {
+          "key": "ckmb",
+          "name": "肌酸激酶同工酶",
+          "abbr": "CK-MB",
+          "category": "06-electrolytes-ck",
+          "unit": "ng/mL (或 U/L)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 5,
+            "text": "<5.0 ng/mL (活性 <25 U/L)"
+          },
+          "significance": {
+            "high": "急性心肌坏死（4–6h 升、24h 峰、48–72h 降，适用于判断早期再梗！）、重度横纹肌溶解（骨骼肌亦含约 3% CK-MB）",
+            "low": "正常",
+            "pitfall": "诊断心梗首选 hs-cTn，CK-MB 主要用于判断 PCI 后再梗或补充佐证；注意巨 CK 假升高"
+          },
+          "sources": [
+            "braunwald",
+            "esc-guidelines"
+          ]
+        },
+        {
+          "key": "ldh",
+          "name": "乳酸脱氢酶",
+          "abbr": "LDH",
+          "category": "06-electrolytes-ck",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "low": 120,
+            "high": 250,
+            "text": "120–250"
+          },
+          "significance": {
+            "high": "溶血性贫血、淋巴瘤/肿瘤负荷/TLS（高度敏感！）、肺孢子菌肺炎 (PCP)、急性肝坏死、急性心梗晚期、横纹肌溶解",
+            "low": "无临床意义",
+            "pitfall": "标本轻微溶血就会导致 LDH 与血钾同时飙升！见溶血提示需重抽复测"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "myo",
+          "name": "肌红蛋白",
+          "abbr": "MYO / Mb",
+          "category": "06-electrolytes-ck",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 70,
+            "text": "<70 (视性别试剂)"
+          },
+          "significance": {
+            "high": "胸痛发病后 1–3h 最早升高但无心肌特异性；明显升高伴肾功恶化提示横纹肌溶解肾小管堵塞风险",
+            "low": "早期阴性可辅助阴性排除早期肌损伤",
+            "pitfall": "肾衰竭患者因清除减慢可基线偏高"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "hbdh",
+          "name": "α-羟丁酸脱氢酶",
+          "abbr": "α-HBDH",
+          "category": "06-electrolytes-ck",
+          "unit": "U/L",
+          "type": "num",
+          "ref": {
+            "low": 72,
+            "high": 182,
+            "text": "72–182"
+          },
+          "significance": {
+            "high": "实质反映 LDH1/LDH2 同工酶活性：心肌损伤晚期、血管内溶血、巨幼贫血骨髓原位溶血",
+            "low": "无临床意义",
+            "pitfall": "可与 LDH 联看辅助判断心/红细胞破坏来源"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-lipids",
+      "order": 7,
+      "name": "血脂与动脉硬化代谢风险",
+      "shortName": "血脂代谢",
+      "icon": "🫧",
+      "panelFile": "panels/07-lipids.json",
+      "description": "TC、TG、LDL-C、HDL-C、非 HDL-C、Lp(a)、载脂蛋白 ApoA1/ApoB 及同型半胱氨酸",
+      "keywords": [
+        "血脂",
+        "血脂四项",
+        "胆固醇",
+        "xz",
+        "lipid"
+      ],
+      "items": [
+        {
+          "key": "tc",
+          "name": "总胆固醇",
+          "abbr": "TC",
+          "category": "07-lipids",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 5.2,
+            "text": "<5.2 合适 (<6.2 边缘)"
+          },
+          "convertHint": "1 mmol/L = 38.67 mg/dL",
+          "significance": {
+            "high": "原发性/家族性高胆固醇血症、肾病综合征、甲状腺功能减退（重要可逆病因！）、胆汁淤积",
+            "low": "甲亢高代谢、严重肝衰合成障碍、营养不良、消耗性恶性肿瘤",
+            "pitfall": "发现明显高胆固醇或启动他汀前务必查 TSH 排除甲减与肝功"
+          },
+          "sources": [
+            "esc-guidelines",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "tg",
+          "name": "甘油三酯",
+          "abbr": "TG",
+          "category": "07-lipids",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 1.7,
+            "text": "<1.7"
+          },
+          "critHigh": 11.3,
+          "convertHint": "1 mmol/L = 88.57 mg/dL",
+          "significance": {
+            "high": "≥1.7 升高；≥5.6 mmol/L 为急性胰腺炎危险红线（优先贝特类/ω-3 快速降 TG 防胰腺炎！）；极高时还可致乳糜血干扰电解质/淀粉酶检测",
+            "low": "营养不良、甲亢",
+            "pitfall": "非空腹波动极大！高 TG 假性压低血钠（假性低钠血症），重度脂血看血气全血 Na⁺"
+          },
+          "sources": [
+            "esc-guidelines",
+            "cma-dm",
+            "cma-gi"
+          ]
+        },
+        {
+          "key": "ldl",
+          "name": "低密度脂蛋白胆固醇",
+          "abbr": "LDL-C",
+          "category": "07-lipids",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 3.4,
+            "text": "<3.4 (分层见目标)"
+          },
+          "significance": {
+            "high": "致动脉粥样硬化核心靶标：一般人群 <3.4、糖尿病常 <2.6/<1.8、ASCVD 极高危严格 <1.4 且较基线降幅 ≥50%",
+            "low": "降脂达标越低越获益（目前无明确低限临床损伤证据）",
+            "pitfall": "当 TG >4.5 mmol/L 时，公式计算的 LDL-C 失效且偏低，此时应直接看『非 HDL-C』或直接法 LDL-C"
+          },
+          "sources": [
+            "esc-guidelines",
+            "cma-dm",
+            "acc-aha"
+          ]
+        },
+        {
+          "key": "hdl",
+          "name": "高密度脂蛋白胆固醇",
+          "abbr": "HDL-C",
+          "category": "07-lipids",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 1,
+            "high": 2.2,
+            "text": "男 ≥1.0 / 女 ≥1.2"
+          },
+          "significance": {
+            "high": "一般提示保护，但极度升高 (>2.5) 并不额外降低事件风险",
+            "low": "<1.0 (男) / <1.2 (女) 常见于胰岛素抵抗、肥胖、糖尿病、吸烟及高甘油三酯血症",
+            "pitfall": "现代指南强调以降低 LDL-C / 非 HDL-C / ApoB 为靶标，不再专门用药物升高 HDL-C"
+          },
+          "sources": [
+            "esc-guidelines",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "non_hdl",
+          "name": "非高密度脂蛋白胆固醇",
+          "abbr": "Non-HDL-C",
+          "category": "07-lipids",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 4.1,
+            "text": "<4.1 (较 LDL 目标 +0.8)"
+          },
+          "significance": {
+            "high": "等于 TC - HDL-C，反映所有致动脉粥样硬化颗粒总量，在肥胖、糖尿病及高甘油三酯人群中比 LDL-C 更准确",
+            "low": "达标（一般为对应 LDL-C 目标加 0.8 mmol/L，极高危 <2.2）",
+            "pitfall": "无需空腹即可准确计算！"
+          },
+          "sources": [
+            "esc-guidelines",
+            "cma-dm"
+          ]
+        },
+        {
+          "key": "lpa",
+          "name": "脂蛋白 (a)",
+          "abbr": "Lp(a)",
+          "category": "07-lipids",
+          "unit": "nmol/L (或 mg/L)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 300,
+            "text": "<300 mg/L (<75 nmol/L)"
+          },
+          "significance": {
+            "high": "遗传决定的独立早发冠心病、主动脉瓣钙化狭窄与卒中风险因子；>500 mg/L (>125 nmol/L) 需显著收紧 LDL-C 控制目标",
+            "low": "正常",
+            "pitfall": "受饮食与普通他汀影响极小，成人一生建议至少筛查 1 次；PCSK9 抑制剂可降约 20–30%"
+          },
+          "sources": [
+            "esc-guidelines",
+            "braunwald"
+          ]
+        },
+        {
+          "key": "apoa1",
+          "name": "载脂蛋白 A1",
+          "abbr": "ApoA1",
+          "category": "07-lipids",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 1.2,
+            "high": 1.6,
+            "text": "1.2–1.6"
+          },
+          "significance": {
+            "high": "高水平多伴 HDL 丰富",
+            "low": "反映抗动脉硬化载脂蛋白储备不足，常见于胰岛素抵抗、肝功合成减退",
+            "pitfall": "与 ApoB 联合评估 ApoB/ApoA1 比值"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "apob",
+          "name": "载脂蛋白 B",
+          "abbr": "ApoB",
+          "category": "07-lipids",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 0.6,
+            "high": 1.1,
+            "text": "<1.1 (极高危 <0.65)"
+          },
+          "significance": {
+            "high": "每个致病脂蛋白颗粒含 1 分子 ApoB，是评估 ASCVD 残余风险（尤其高 TG 与糖尿病）最精确指标",
+            "low": "降脂充分或营养不良",
+            "pitfall": "极高危心血管病患者可参考 ApoB <0.65 g/L 作为双达标佐证"
+          },
+          "sources": [
+            "esc-guidelines",
+            "ada-soc"
+          ]
+        },
+        {
+          "key": "hcy",
+          "name": "同型半胱氨酸",
+          "abbr": "Hcy",
+          "category": "07-lipids",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "low": 5,
+            "high": 15,
+            "text": "<15"
+          },
+          "significance": {
+            "high": "≥15 伴高血压称『H 型高血压』（脑卒中风险倍增！）；可见于叶酸/Vit B12 缺乏（长期二甲双胍！）、MTHFR 基因多态性及 CKD",
+            "low": "正常",
+            "pitfall": "H 型高血压优先考虑补充叶酸 (0.8 mg/d) 联合依那普利等；亦要复核 Vit B12"
+          },
+          "sources": [
+            "cma-htn",
+            "pmph-lab-diag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08-glucose-ketone",
+      "order": 8,
+      "name": "糖代谢、酮体与胰岛功能",
+      "shortName": "糖代谢·酮体",
+      "icon": "🍬",
+      "panelFile": "panels/08-glucose-ketone.json",
+      "description": "FPG/餐后/随机血糖、HbA1c、GA、空腹及餐后 C 肽/胰岛素、血酮 β-OHB 与胰岛自身抗体",
+      "keywords": [
+        "糖代谢",
+        "糖尿病",
+        "血糖",
+        "胰岛功能",
+        "血酮",
+        "糖化",
+        "tdx",
+        "xt"
+      ],
+      "items": [
+        {
+          "key": "fpg",
+          "name": "空腹静脉血糖",
+          "abbr": "FPG",
+          "category": "08-glucose-ketone",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 3.9,
+            "high": 6.1,
+            "text": "3.9–6.1"
+          },
+          "critLow": 2.2,
+          "critHigh": 22.2,
+          "convertHint": "mmol/L × 18 = mg/dL",
+          "significance": {
+            "high": "中国 IFG 6.1–6.9 (ADA 5.6–6.9)；≥7.0 达糖尿病诊断切点；空腹持续飙高注意排除凌晨低血糖后反跳（苏木杰效应）或黎明现象",
+            "low": "<3.9 为临床警报线，≤3.0 显著低血糖；反复空腹严重低血糖（胰岛素瘤/Whipple 三联征/肝肾衰/垂体肾上腺皮减）",
+            "pitfall": "采血未及时离心血细胞糖酵解每小时降 ~0.3–0.6 mmol/L（用氟化钠管）；诊断糖尿病须静脉血浆血糖，禁用指尖毛细血管血糖确诊"
+          },
+          "sources": [
+            "cma-dm",
+            "ada-soc",
+            "cha-critical"
+          ]
+        },
+        {
+          "key": "ppg2h",
+          "name": "餐后 2h / OGTT 2h 血糖",
+          "abbr": "2hPG",
+          "category": "08-glucose-ketone",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 3.9,
+            "high": 7.8,
+            "text": "<7.8"
+          },
+          "critLow": 2.2,
+          "critHigh": 25,
+          "significance": {
+            "high": "7.8–11.0 糖耐量受损 (IGT)；≥11.1 糖尿病确诊切点；GDM 妊娠期 75g OGTT 2h ≥8.5 确诊 GDM（治疗控在 <6.7）",
+            "low": "餐后反应性低血糖（早期 T2DM 胰岛素分泌延迟高峰、倾倒综合征）",
+            "pitfall": "住院早间使用泼尼松等激素突出推高午餐后及晚餐前血糖，空腹反而正常，查房切勿只看 FPG！"
+          },
+          "sources": [
+            "cma-dm",
+            "ada-soc",
+            "cn-consensus-hgc-bg"
+          ]
+        },
+        {
+          "key": "glu_rand",
+          "name": "随机 / 指尖即刻血糖",
+          "abbr": "Random Glu",
+          "category": "08-glucose-ketone",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 3.9,
+            "high": 11,
+            "text": "随机 <11.1 (住院 7.8–10.0)"
+          },
+          "critLow": 2.2,
+          "critHigh": 22.2,
+          "significance": {
+            "high": "≥11.1 伴三多一少可确诊 DM；≥13.9 警惕 DKA/eDKA 立即查血酮；≥33.3 警惕 HHS；住院期间一般控制在 7.8–10.0",
+            "low": "<3.9 立即按低血糖 15-15 法则处置！意识障碍禁口服立刻静推 50% 葡萄糖",
+            "pitfall": "使用 SGLT2i 发生 DKA 时随机血糖常仅 9–14 mmol/L (eDKA)，绝不能看到血糖不高就不查血酮和血气！"
+          },
+          "sources": [
+            "ada-soc",
+            "intl-consensus-hgc",
+            "cha-critical"
+          ]
+        },
+        {
+          "key": "hba1c",
+          "name": "糖化血红蛋白",
+          "abbr": "HbA1c",
+          "category": "08-glucose-ketone",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 4,
+            "high": 6,
+            "text": "4.0–6.0% (DM 目标 <7.0%)"
+          },
+          "significance": {
+            "high": "反映过去 2–3 个月平均血糖水平；标准化 ≥6.5% 为糖尿病诊断标准之一；住院患者据此判断是否既往漏诊或评估近期控糖基线",
+            "low": "反复隐匿低血糖、溶血性贫血/近期输血/红细胞寿命缩短（假性偏低！）",
+            "pitfall": "贫血、ESRD、妊娠中晚期、血红蛋白病及肝硬化脾亢时 HbA1c 严重失真，改查糖化白蛋白 (GA) 与 CGM；ICI 暴发 T1DM 可 HbA1c 近正常而突发 DKA！"
+          },
+          "sources": [
+            "cma-dm",
+            "ada-soc",
+            "cn-consensus-irae"
+          ]
+        },
+        {
+          "key": "ga",
+          "name": "糖化白蛋白",
+          "abbr": "GA",
+          "category": "08-glucose-ketone",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 11,
+            "high": 16,
+            "text": "11.0–16.0%"
+          },
+          "significance": {
+            "high": "反映近 2–3 周平均血糖变化，对刚调整降糖方案、透析/贫血患者及妊娠期糖监控极其敏感",
+            "low": "肾病综合征大量蛋白丢失（白蛋白周转加速致 GA 假低）、甲亢（加速白蛋白代谢）、严重肥胖（炎症影响）",
+            "pitfall": "CKD G4-G5 透析与重度贫血时用 GA 替代 HbA1c，但低蛋白肾病综合征时 GA 同样偏低需看指尖谱"
+          },
+          "sources": [
+            "cma-dm",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "fins",
+          "name": "空腹胰岛素",
+          "abbr": "FINS",
+          "category": "08-glucose-ketone",
+          "unit": "μIU/mL (mU/L)",
+          "type": "num",
+          "ref": {
+            "low": 2.6,
+            "high": 24.9,
+            "text": "2.6–24.9"
+          },
+          "significance": {
+            "high": "胰岛素抵抗 (肥胖/PCOS/黑棘皮)、外源胰岛素打针或存在胰岛素自身抗体 (IAS 极高可 >100–1000!)、胰岛素瘤",
+            "low": "T1DM、LADA 晚期、长期 T2DM 胰岛 β 细胞功能衰竭",
+            "pitfall": "只要患者在注射外源胰岛素，血胰岛素检测完全失真（且可能含交叉抗体），评估内源胰岛功能必看『C 肽』！"
+          },
+          "sources": [
+            "williams-endo",
+            "cma-dm"
+          ]
+        },
+        {
+          "key": "cpep0",
+          "name": "空腹 C 肽",
+          "abbr": "F-CP (0min)",
+          "category": "08-glucose-ketone",
+          "unit": "ng/mL (或 nmol/L)",
+          "type": "num",
+          "ref": {
+            "low": 1.1,
+            "high": 4.4,
+            "text": "1.1–4.4 ng/mL (0.37–1.47 nmol/L)"
+          },
+          "convertHint": "1 nmol/L ≈ 3.0 ng/mL",
+          "significance": {
+            "high": "胰岛素抵抗 (T2DM 早期)、肾衰清除下降 (C 肽经肾代谢，ESRD 假升高！)、胰岛素瘤（低血糖时同步 C 肽不低于切点 ≥0.2 nmol/L / 0.6 ng/mL）",
+            "low": "<0.6 ng/mL (<0.2 nmol/L) 提示胰岛功能绝对/重度缺乏（T1DM / 终末期 T2DM，必须依赖胰岛素替代）",
+            "pitfall": "外源胰岛素患者唯一可靠反映自身 β 细胞储备的指标；急性高糖毒性期 (血糖 >15) 可暂时压低 C 肽，待血糖稳后再复查更准"
+          },
+          "sources": [
+            "ada-soc",
+            "williams-endo",
+            "cma-dm"
+          ]
+        },
+        {
+          "key": "cpep2h",
+          "name": "餐后 2 小时 C 肽",
+          "abbr": "2h-CP",
+          "category": "08-glucose-ketone",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 3,
+            "high": 12,
+            "text": "空腹的 3–5 倍"
+          },
+          "significance": {
+            "high": "胰岛β细胞负荷储备良好（可用口服降糖药如 GLP-1RA/SGLT2i/二甲双胍）",
+            "low": "峰值未达空腹 2 倍或 <0.6–1.2 ng/mL 提示需基础-餐时胰岛素强化的绝对缺乏趋势",
+            "pitfall": "必结合刺激试验同时刻的静脉血糖一起看（血糖太低时刺激不出峰）"
+          },
+          "sources": [
+            "cma-dm",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "bohb",
+          "name": "血 β-羟丁酸（血酮）",
+          "abbr": "β-OHB",
+          "category": "08-glucose-ketone",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 0.6,
+            "text": "<0.6"
+          },
+          "critHigh": 3,
+          "significance": {
+            "high": "0.6–1.5 轻度高酮；1.6–2.9 高酮血症预警；≥3.0 mmol/L 达 2024 国际共识 DKA 酮症诊断标准！降至 <0.6 是 DKA 缓解核心达标项",
+            "low": "正常",
+            "pitfall": "2024 共识强调『血 β-OHB 比尿酮更准』：治疗恢复期尿酮会短暂假性不降，判断 DKA 缓解以血酮 <0.6 + pH ≥7.3/HCO3 ≥18 + AG 正常为准"
+          },
+          "sources": [
+            "intl-consensus-hgc",
+            "ada-soc",
+            "cha-critical"
+          ]
+        },
+        {
+          "key": "gad_ab",
+          "name": "谷氨酸脱羧酶抗体",
+          "abbr": "GAD-Ab",
+          "category": "08-glucose-ketone",
+          "unit": "IU/mL / 定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性"
+          },
+          "significance": {
+            "high": "经典 T1DM 与成人隐匿性自身免疫性糖尿病 (LADA，最敏感且持久的标志物！)，往往在诊断数年前即阳性并预示快速进展至胰岛素依赖",
+            "low": "阴性（暴发性 T1DM 及部分特发 1B 抗体亦阴性）",
+            "pitfall": "30岁以上偏瘦『2型糖尿病』早用口服药无效或 C 肽偏低，务必查 GAD-Ab 排除 LADA"
+          },
+          "sources": [
+            "cma-dm",
+            "ada-soc"
+          ]
+        },
+        {
+          "key": "islet_ab",
+          "name": "其他胰岛抗体 (IA-2A / ZnT8A / IAA)",
+          "abbr": "IA-2A/ZnT8A/IAA",
+          "category": "08-glucose-ketone",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性"
+          },
+          "significance": {
+            "high": "2 个及以上胰岛自身抗体阳性基本确诊自身免疫 T1DM，联合 GAD-Ab 提高检出率至 >90%",
+            "low": "阴性",
+            "pitfall": "曾用外源胰岛素超过 2 周的患者查 IAA (胰岛素自身抗体) 常现假阳性（外源抗体交叉），无分型意义"
+          },
+          "sources": [
+            "ada-soc",
+            "williams-endo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-abg",
+      "order": 9,
+      "name": "动脉血气分析 (ABG)",
+      "shortName": "动脉血气",
+      "icon": "🫁",
+      "panelFile": "panels/09-abg.json",
+      "description": "pH、PaCO₂、PaO₂、氧合指数 PaO₂/FiO₂、SaO₂、BE、AG、动脉乳酸及碳氧/高铁血红蛋白",
+      "keywords": [
+        "血气",
+        "血气分析",
+        "动脉血气",
+        "酸碱",
+        "xq",
+        "xqfx",
+        "abg"
+      ],
+      "items": [
+        {
+          "key": "ph",
+          "name": "动脉血 pH",
+          "abbr": "pH",
+          "category": "09-abg",
+          "unit": "",
+          "type": "num",
+          "ref": {
+            "low": 7.35,
+            "high": 7.45,
+            "text": "7.35–7.45"
+          },
+          "critLow": 7.2,
+          "critHigh": 7.6,
+          "significance": {
+            "high": ">7.45 碱血症（呼碱：过度通气/焦虑/PE早期/脓毒症早期；代碱：剧吐/利尿/原醛/慢呼酸突然纠酸后）",
+            "low": "<7.35 酸血症，<7.20 极危急！区分呼酸 (PaCO2↑) vs 代酸 (HCO3⁻↓，算 AG 定 DKA/乳酸/肾衰)",
+            "pitfall": "pH 在正常 7.35–7.45 不代表无酸碱失衡！若 PaCO2 与 HCO3⁻ 明显同向或反向大幅偏移提示混合性酸碱失衡"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "cha-critical",
+            "brenner-kidney"
+          ]
+        },
+        {
+          "key": "paco2",
+          "name": "动脉血二氧化碳分压",
+          "abbr": "PaCO₂",
+          "category": "09-abg",
+          "unit": "mmHg",
+          "type": "num",
+          "ref": {
+            "low": 35,
+            "high": 45,
+            "text": "35–45"
+          },
+          "critLow": 20,
+          "critHigh": 70,
+          "significance": {
+            "high": ">45 肺泡通气不足（COPD/哮喘重症疲竭/镇静过深/呼吸肌无力）；>50 伴低氧确诊 II 型呼衰，pH <7.35 积极上 NIV",
+            "low": "<35 肺过度通气（呼碱，或严重代酸如 DKA 呼吸深大代偿：Winter 公式预期 PaCO₂ ≈ 1.5×HCO₃⁻ + 8 ± 2）",
+            "pitfall": "COPD 患者急诊吸高浓度氧后突现嗜睡与 PaCO₂ 飙高，立即降吸氧浓度守 SpO₂ 88%–92% 并评估无创通气"
+          },
+          "sources": [
+            "gina-gold",
+            "cma-resp",
+            "cha-critical"
+          ]
+        },
+        {
+          "key": "pao2",
+          "name": "动脉血氧分压",
+          "abbr": "PaO₂",
+          "category": "09-abg",
+          "unit": "mmHg",
+          "type": "num",
+          "ref": {
+            "low": 80,
+            "high": 100,
+            "text": "80–100 (吸空气)"
+          },
+          "critLow": 50,
+          "significance": {
+            "high": "高流量/机械通气高氧浓度下升高（过度高氧亦可致氧化损伤）",
+            "low": "<60 mmHg 确诊呼吸衰竭（I 型：PaCO₂ 正常/降低；II 型：伴 PaCO₂ >50）",
+            "pitfall": "评估 PaO₂ 必须同步标注当时吸入氧浓度 FiO₂！吸氧 5L/min 下 PaO₂ 70 实际氧合已严重恶化"
+          },
+          "sources": [
+            "cma-resp",
+            "pmph-lab-diag",
+            "cha-critical"
+          ]
+        },
+        {
+          "key": "pfratio",
+          "name": "氧合指数",
+          "abbr": "PaO₂ / FiO₂",
+          "category": "09-abg",
+          "unit": "mmHg",
+          "type": "num",
+          "ref": {
+            "low": 400,
+            "high": 500,
+            "text": "400–500"
+          },
+          "critLow": 200,
+          "significance": {
+            "high": "氧合肺换气功能良好",
+            "low": "≤300 mmHg 达 ARDS / 急性肺损伤及 SOFA 呼衰阈值（轻度 200–300，中度 100–200，重度 ≤100 急需高呼气末正压/俯卧位通气）",
+            "pitfall": "鼻导管估算 FiO₂ ≈ 21 + 4 × 氧流量(L/min)"
+          },
+          "sources": [
+            "ssc-sepsis",
+            "intl-consensus-sepsis"
+          ]
+        },
+        {
+          "key": "sao2",
+          "name": "动脉血氧饱和度",
+          "abbr": "SaO₂",
+          "category": "09-abg",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 95,
+            "high": 100,
+            "text": "95–100%"
+          },
+          "critLow": 88,
+          "significance": {
+            "high": "正常氧合",
+            "low": "<90%（对应 PaO₂ ≈60）提示低氧血症；COPD 目标 88%–92%",
+            "pitfall": "一氧化碳中毒时指脉氧仪 SpO₂ 呈虚假 98–100%！必须做血气 COHb 测定；高铁血红蛋白血症指脉氧常固定在 ~85%"
+          },
+          "sources": [
+            "gina-gold",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "hco3_a",
+          "name": "动脉实际碳酸氢根",
+          "abbr": "HCO₃⁻ (ABG)",
+          "category": "09-abg",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 22,
+            "high": 27,
+            "text": "22–27"
+          },
+          "critLow": 10,
+          "critHigh": 40,
+          "significance": {
+            "high": "代谢性碱中毒或慢性呼吸性酸中毒肾脏代偿升高",
+            "low": "代谢性酸中毒（<18 伴血酮 ≥3.0 符合 DKA；<10 重度酸中毒）；或慢性呼碱代偿",
+            "pitfall": "DKA 补碳酸氢钠极为严格：仅推荐成人 pH <6.9–7.0 时小剂量慎重使用，以免加重反跳低钾与组织缺氧"
+          },
+          "sources": [
+            "intl-consensus-hgc",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "sbe",
+          "name": "剩余碱",
+          "abbr": "BE / SBE",
+          "category": "09-abg",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": -3,
+            "high": 3,
+            "text": "-3 ～ +3"
+          },
+          "significance": {
+            "high": ">+3 提示代谢性碱超（纯代谢指标，已排除急性 PaCO2 波动影响）",
+            "low": "<-3 提示代谢性酸中毒 / 缓冲碱耗竭",
+            "pitfall": "急性呼吸性酸碱失衡时 BE 仍接近 0，可快速鉴别急性 vs 慢性呼衰"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "ag_abg",
+          "name": "阴离子间隙",
+          "abbr": "AG",
+          "category": "09-abg",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 8,
+            "high": 16,
+            "text": "8–16"
+          },
+          "critHigh": 25,
+          "significance": {
+            "high": ">16 高 AG 代酸：GOLDMARK（乙二醇/草酸/L-与D-乳酸/甲醇/阿司匹林/肾衰尿毒症/DKA 酮症）；≥12 为 DKA 酮症闭合关键界值",
+            "low": "<8 低白蛋白（白蛋白每降 10 g/L 使 AG 降 2.5！）、多发性骨髓瘤阳离子 IgG、高钙/高镁或锂中毒",
+            "pitfall": "低白蛋白血症会掩盖高 AG 代酸！计算『校正 AG = 实测 AG + 0.25 × (40 - Alb g/L)』"
+          },
+          "sources": [
+            "brenner-kidney",
+            "intl-consensus-hgc"
+          ]
+        },
+        {
+          "key": "lac",
+          "name": "动脉血乳酸",
+          "abbr": "Lac",
+          "category": "09-abg",
+          "unit": "mmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0.5,
+            "high": 2,
+            "text": "0.5–2.0"
+          },
+          "critHigh": 4,
+          "significance": {
+            "high": ">2.0 提示组织低灌注/缺氧或休克早期；≥4.0 危急（脓毒症休克/肠系膜缺血/急性肝衰/二甲双胍相关性乳酸性酸中毒 MALA 伴肾衰）",
+            "low": "正常",
+            "pitfall": "1) 休克乳酸清除率 (2–4h 复测) 比单次绝对值更指导复苏；2) 采动脉血气时严禁扎止血带握拳，否则局灶乳酸假性飙高！"
+          },
+          "sources": [
+            "ssc-sepsis",
+            "cha-critical",
+            "cma-dm"
+          ]
+        },
+        {
+          "key": "methb",
+          "name": "高铁血红蛋白",
+          "abbr": "MetHb",
+          "category": "09-abg",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 1.5,
+            "text": "<1.5%"
+          },
+          "critHigh": 20,
+          "significance": {
+            "high": ">10–15% 出现典型发绀且抽血呈『巧克力棕色』，吸氧不改善低氧！见于亚硝酸盐/苯胺/氨苯砜/局麻药普鲁卡因等中毒",
+            "low": "正常",
+            "pitfall": "特效解毒药为亚甲蓝（注意 G6PD 缺乏禁用防溶血）"
+          },
+          "sources": [
+            "henry-lab",
+            "harrisons"
+          ]
+        },
+        {
+          "key": "cohb",
+          "name": "碳氧血红蛋白",
+          "abbr": "COHb",
+          "category": "09-abg",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 2,
+            "text": "非吸烟 <2% (吸烟 3–9%)"
+          },
+          "critHigh": 25,
+          "significance": {
+            "high": ">15–20% 出现头痛恶心抽搐昏迷（一氧化碳中毒），立刻高浓度吸氧及评估高压氧仓",
+            "low": "正常",
+            "pitfall": "切忌依赖普通指脉氧仪评估 CO 中毒！"
+          },
+          "sources": [
+            "henry-lab",
+            "pmph-lab-diag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10-coagulation",
+      "order": 10,
+      "name": "凝血功能与纤溶指标",
+      "shortName": "凝血·纤溶",
+      "icon": "🩹",
+      "panelFile": "panels/10-coagulation.json",
+      "description": "PT、INR、PTA、APTT、TT、纤维蛋白原 FIB、D-二聚体、FDP 与抗凝血酶 AT-III",
+      "keywords": [
+        "凝血",
+        "凝血功能",
+        "凝血四项",
+        "纤溶",
+        "nx",
+        "nxgn",
+        "coag"
+      ],
+      "items": [
+        {
+          "key": "pt",
+          "name": "凝血酶原时间",
+          "abbr": "PT",
+          "category": "10-coagulation",
+          "unit": "s",
+          "type": "num",
+          "ref": {
+            "low": 9.8,
+            "high": 14,
+            "text": "9.8–14.0 (对±3s内)"
+          },
+          "critHigh": 30,
+          "significance": {
+            "high": "外源性凝血途径障碍：华法林、Vit K 缺乏（长期禁食+广谱抗菌药！）、肝功能衰竭合成下降（Child-Pugh 核心）、DIC 消耗",
+            "low": "血液高凝倾向或标本微凝块",
+            "pitfall": "肝硬化患者 PT 明显延长是最敏感的肝脏合成储备恶化警示"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag",
+            "aasld-easl"
+          ]
+        },
+        {
+          "key": "inr",
+          "name": "国际标准化比值",
+          "abbr": "INR",
+          "category": "10-coagulation",
+          "unit": "",
+          "type": "num",
+          "ref": {
+            "low": 0.8,
+            "high": 1.2,
+            "text": "0.8–1.2 (华法林多 2.0–3.0)"
+          },
+          "critHigh": 5,
+          "significance": {
+            "high": "华法林抗凝效果或过量出血风险；未服华法林而 INR ≥1.5 提示严重肝衰竭、Vit K 缺乏或 DIC；>4–5 需考虑 Vit K1 或 PCC 逆转",
+            "low": "华法林抗凝不达标（<2.0 易发心源性脑栓塞）",
+            "pitfall": "用华法林合并胺碘酮/氟康唑/左氧/甲硝唑极易令 INR 飙升！用 DOAC 监测不依赖 INR（仅作急诊参考）"
+          },
+          "sources": [
+            "cma-af",
+            "esc-guidelines",
+            "cha-critical"
+          ]
+        },
+        {
+          "key": "pta",
+          "name": "凝血酶原活动度",
+          "abbr": "PTA",
+          "category": "10-coagulation",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 70,
+            "high": 130,
+            "text": "70–130%"
+          },
+          "critLow": 40,
+          "significance": {
+            "high": "高凝状态",
+            "low": "<40% 为国内重型肝炎 / 急性或慢加急性肝衰竭 (ACLF) 核心诊断与抢救警戒阈值！",
+            "pitfall": "PTA 与 INR 互为镜像评价肝脏外源凝血因子合成"
+          },
+          "sources": [
+            "aasld-easl",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "aptt",
+          "name": "活化部分凝血活酶时间",
+          "abbr": "APTT",
+          "category": "10-coagulation",
+          "unit": "s",
+          "type": "num",
+          "ref": {
+            "low": 25,
+            "high": 37,
+            "text": "25–37"
+          },
+          "critHigh": 70,
+          "significance": {
+            "high": "普通肝素抗凝监测（目标多 1.5–2.5 倍基线）、内源途径因子缺乏（血友病 VIII/IX）、抗磷脂抗体综合征（狼疮抗凝物致体外 APTT 假延长但体内易血栓！）",
+            "low": "早期 DIC 高凝期、采血不畅激活凝血",
+            "pitfall": "无出血却发现 APTT 显著延长先做『1:1 正常血浆纠正试验』，不纠正提示狼疮抗凝物或抑制物而非真缺凝血因子"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab",
+            "cha-critical"
+          ]
+        },
+        {
+          "key": "tt",
+          "name": "凝血酶时间",
+          "abbr": "TT",
+          "category": "10-coagulation",
+          "unit": "s",
+          "type": "num",
+          "ref": {
+            "low": 14,
+            "high": 21,
+            "text": "14–21"
+          },
+          "significance": {
+            "high": "普通肝素或达比加群药物作用（TT 极度延长对达比加群抗凝存在高度敏感!）、低纤维蛋白原血症、FDP 升高 (DIC)、副蛋白干扰",
+            "low": "无意义",
+            "pitfall": "TT 正常几乎可以排除临床显著浓度的肝素或达比加群存在"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "esc-guidelines"
+          ]
+        },
+        {
+          "key": "fib",
+          "name": "纤维蛋白原",
+          "abbr": "FIB",
+          "category": "10-coagulation",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 2,
+            "high": 4,
+            "text": "2.0–4.0"
+          },
+          "critLow": 1,
+          "significance": {
+            "high": "急性期反应蛋白（严重感染、风湿活动、恶性肿瘤、糖尿病及肾病综合征高凝）",
+            "low": "<1.5 警惕，<1.0 极高出血风险（严重 DIC 消耗、急性肝衰竭、溶栓治疗后消耗），常需输冷沉淀或人纤维蛋白原",
+            "pitfall": "孕期和炎症时 FIB 基线可达 5–6 g/L，此时若降至 2.0 已属严重消耗警报！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "cha-critical",
+            "csco-heme-onco"
+          ]
+        },
+        {
+          "key": "ddimer",
+          "name": "D-二聚体",
+          "abbr": "D-Dimer",
+          "category": "10-coagulation",
+          "unit": "mg/L FEU (或 μg/L)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 0.5,
+            "text": "<0.50 mg/L FEU (<500 μg/L)"
+          },
+          "significance": {
+            "high": "VTE (DVT/肺栓塞)、主动脉夹层、DIC、脓毒症、近期手术/创伤、恶性肿瘤、高龄或妊娠",
+            "low": "对低/中危肺栓塞及 DVT 具极高『阴性排除价值』（50 岁以上肺栓塞排除切点可按 年龄 × 10 μg/L，即 年龄/100 mg/L）",
+            "pitfall": "临床高度怀疑肺栓塞或主动脉夹层时，严禁等 D-二聚体结果再行动，直接上 CTA！"
+          },
+          "sources": [
+            "esc-guidelines",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "fdp",
+          "name": "纤维蛋白(原)降解产物",
+          "abbr": "FDP",
+          "category": "10-coagulation",
+          "unit": "μg/mL (mg/L)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 5,
+            "text": "<5.0"
+          },
+          "significance": {
+            "high": "原发性纤溶与继发性纤溶 (DIC、VTE、溶栓后显著飙升)",
+            "low": "正常",
+            "pitfall": "DIC 诊断积分 (ISTH) 同时参考 PLT + D-二聚体/FDP + PT + FIB"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "at3",
+          "name": "抗凝血酶 III",
+          "abbr": "AT-III",
+          "category": "10-coagulation",
+          "unit": "%",
+          "type": "num",
+          "ref": {
+            "low": 80,
+            "high": 120,
+            "text": "80–120%"
+          },
+          "significance": {
+            "high": "无特殊意义",
+            "low": "遗传性/获得性易栓症（肾病综合征经尿大量丢失 AT-III 致静脉血栓高发！）、DIC/脓毒症消耗、严重肝病",
+            "pitfall": "肾病综合征患者 AT-III 极低时，常规剂量普通肝素可能抗凝失效（肝素依赖 AT-III 起效）"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "kdigo-ckd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11-cardiac-markers",
+      "order": 11,
+      "name": "心肌损伤与心衰标志物",
+      "shortName": "心标·BNP",
+      "icon": "❤️",
+      "panelFile": "panels/11-cardiac-markers.json",
+      "description": "高敏肌钙蛋白 hs-cTnI/T、BNP 及 NT-proBNP 动态变化与心肾干扰校正",
+      "keywords": [
+        "心标",
+        "心肌标志物",
+        "心梗",
+        "心衰",
+        "xb",
+        "jgdb",
+        "cardiac"
+      ],
+      "items": [
+        {
+          "key": "hscTn",
+          "name": "高敏心肌肌钙蛋白 I / T",
+          "abbr": "hs-cTnI / hs-cTnT",
+          "category": "11-cardiac-markers",
+          "unit": "ng/L (或 ng/mL 视医院)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 14,
+            "text": "<14–26 ng/L (以本院第99百分位为准)"
+          },
+          "critHigh": 100,
+          "significance": {
+            "high": "急性心梗 (STEMI/NSTEMI，诊断核心为缺血症状/ECG + 0h→1h/2h 明显升降 Delta!)；慢性微高可见于心衰、CKD、肺栓塞、心肌炎、脓毒症、快房颤或极度高血压",
+            "low": "阴性排除 NSTEMI（起病 >3h 单次低于检出限或 0h/1h 无动态升高）",
+            "pitfall": "不同医院试剂盒参考上限差异极大（0.03 ng/mL vs 14 ng/L 等），建议点击上方用『校正为本院参考范围』并重点追踪动态倍增曲线！"
+          },
+          "sources": [
+            "esc-guidelines",
+            "acc-aha",
+            "braunwald"
+          ]
+        },
+        {
+          "key": "bnp",
+          "name": "B 型利钠肽",
+          "abbr": "BNP",
+          "category": "11-cardiac-markers",
+          "unit": "pg/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 100,
+            "text": "<100 (慢性 <35)"
+          },
+          "critHigh": 1000,
+          "significance": {
+            "high": "急性喘憋患者 BNP <100 pg/mL 基本排除急性心衰；>400 高度支持；肥胖常致 BNP 假性偏低，肾衰及房颤基线偏高",
+            "low": "基本排除心室容积压力负荷超载",
+            "pitfall": "使用沙库巴曲缬沙坦 (ARNI) 抑制脑啡肽酶会减少 BNP 降解导致治疗期间 BNP 反升——用 ARNI 后看疗效请改查 NT-proBNP！"
+          },
+          "sources": [
+            "cma-hf",
+            "esc-guidelines"
+          ]
+        },
+        {
+          "key": "ntprobnp",
+          "name": "N 末端 B 型利钠肽前体",
+          "abbr": "NT-proBNP",
+          "category": "11-cardiac-markers",
+          "unit": "pg/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 300,
+            "text": "急性排除 <300 (按年龄确诊 450/900/1800)"
+          },
+          "critHigh": 5000,
+          "significance": {
+            "high": "急性心衰年龄分层切点：<50岁 >450、50–75岁 >900、>75岁 >1800 pg/mL；亦可因房颤、肺栓塞右心劳损、CKD（经肾清除）、脓毒症明显升高",
+            "low": "<300 pg/mL（慢性门诊 <125 pg/mL）具极高阴性排除急性失代偿心衰价值",
+            "pitfall": "不受 ARNI（沙库巴曲缬沙坦）直接干扰；但随 eGFR 下降和年龄增长基线升高，严重肥胖时偏低"
+          },
+          "sources": [
+            "cma-hf",
+            "esc-guidelines",
+            "cma-ckd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12-infection-serology",
+      "order": 12,
+      "name": "感染炎症与传染病/特殊病原",
+      "shortName": "感染·病原",
+      "icon": "🦠",
+      "panelFile": "panels/12-infection-serology.json",
+      "description": "CRP/hs-CRP、PCT、ESR、IL-6、SAA、输血前传染病全套、真菌 G/GM 与结核 T-SPOT",
+      "keywords": [
+        "感染",
+        "炎症",
+        "传染病",
+        "术前八项",
+        "输血前",
+        "乙肝两对半",
+        "gr",
+        "crb"
+      ],
+      "items": [
+        {
+          "key": "crp",
+          "name": "C 反应蛋白 / 超敏 CRP",
+          "abbr": "CRP / hs-CRP",
+          "category": "12-infection-serology",
+          "unit": "mg/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 10,
+            "text": "<10 (hs-CRP 心血管 <3.0)"
+          },
+          "significance": {
+            "high": "细菌感染、创伤手术后、非感染性炎症（风湿活动/痛风急性发作/肿瘤/急性心梗组织坏死）；起病 6–12h 升、半衰期 19h，适合动态监测抗感染疗效",
+            "low": "正常",
+            "pitfall": "SLE 患者单纯狼疮活动期 CRP 多正常或仅轻升高，一旦 SLE 患者 CRP 显著飙高 (>50–100) 高度警惕合并细菌感染或浆膜炎！"
+          },
+          "sources": [
+            "wst-lab-std",
+            "pmph-lab-diag",
+            "eular-acr"
+          ]
+        },
+        {
+          "key": "pct",
+          "name": "降钙素原",
+          "abbr": "PCT",
+          "category": "12-infection-serology",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 0.5,
+            "text": "<0.05 正常 (<0.5 低菌血症)"
+          },
+          "critHigh": 10,
+          "significance": {
+            "high": ">0.5 提示全身细菌感染可能；≥2.0 高度提示脓毒症/脓毒性休克；≥10 常为重度革兰阴性菌脓毒休克或器官灌注障碍",
+            "low": "<0.25 强烈支持停用或降阶梯抗生素（病毒感染/自身免疫病/无菌炎症多不升高！）",
+            "pitfall": "1) 局部脓肿或早期感染 PCT 可尚未升高；2) CKD 重度肾衰、严重休克/大手术后 48h 内及甲状腺髓样癌（高降钙素）可致非感染性 PCT 轻中度升高！"
+          },
+          "sources": [
+            "ssc-sepsis",
+            "idsa-abx",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "esr",
+          "name": "红细胞沉降率（血沉）",
+          "abbr": "ESR",
+          "category": "12-infection-serology",
+          "unit": "mm/h",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 0,
+              "high": 15,
+              "text": "男 0–15"
+            },
+            "female": {
+              "low": 0,
+              "high": 20,
+              "text": "女 0–20"
+            }
+          },
+          "significance": {
+            "high": "各种炎症、亚急性甲状腺炎（重要：亚甲炎血沉常显著飙升 50–100 + 颈痛 + 游离甲状腺毒症！）、风湿免疫活动 (SLE/PMR/GCA)、骨髓瘤、结核、贫血",
+            "low": "真性红细胞增多症、极低纤维蛋白原",
+            "pitfall": "血沉变化慢（数天到数周），不适用于急性感染当天评估，但对亚甲炎与风湿肌痛鉴别极佳"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "ata-endo"
+          ]
+        },
+        {
+          "key": "il6",
+          "name": "白细胞介素-6",
+          "abbr": "IL-6",
+          "category": "12-infection-serology",
+          "unit": "pg/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 7,
+            "text": "<7.0"
+          },
+          "critHigh": 1000,
+          "significance": {
+            "high": "感染发作后 1–2h 最早急升的细胞因子！重症脓毒症、细胞因子释放综合征 (CRS 治疗参考托珠单抗)、重型新冠/重症肺炎",
+            "low": "正常",
+            "pitfall": "IL-6 比 PCT 和 CRP 升得更早、降得更快，适合抢救室超早期重症预警"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "csco-heme-onco"
+          ]
+        },
+        {
+          "key": "saa",
+          "name": "血清淀粉样蛋白 A",
+          "abbr": "SAA",
+          "category": "12-infection-serology",
+          "unit": "mg/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 10,
+            "text": "<10"
+          },
+          "significance": {
+            "high": "在病毒感染和细菌感染中均会敏感升高（CRP 常在病毒时正常而 SAA 可显著升高）",
+            "low": "正常",
+            "pitfall": "联合 CRP 看：SAA↑ + CRP 正常偏向病毒，两者均显著↑偏向细菌"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "hbsag",
+          "name": "乙肝表面抗原",
+          "abbr": "HBsAg",
+          "category": "12-infection-serology",
+          "unit": "定性 / IU/mL",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "现症乙肝病毒感染（使用激素、生物制剂、免疫抑制剂或化疗前必查！防止乙肝再激活致暴发肝衰）",
+            "low": "阴性（注意若仅 HBcAb 阳性而计划强免疫抑制/利妥昔单抗仍需筛查 HBV-DNA 及预防抗病毒！）",
+            "pitfall": "启动甲泼尼龙大剂量或化疗前务必看齐乙肝两对半，不能只看 HBsAg 一项！"
+          },
+          "sources": [
+            "aasld-easl",
+            "cma-rheum"
+          ]
+        },
+        {
+          "key": "anti_hbs",
+          "name": "乙肝表面抗体",
+          "abbr": "Anti-HBs",
+          "category": "12-infection-serology",
+          "unit": "mIU/mL / 定性",
+          "type": "qual",
+          "ref": {
+            "text": "阳性 ≥10 (有保护力)"
+          },
+          "significance": {
+            "high": "既往接种疫苗或感染恢复期产生的保护性抗体",
+            "low": "无保护力（血透室或职业暴露前建议加强接种）",
+            "pitfall": "孤立抗-HBs 阳性提示接种免疫"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "aasld-easl"
+          ]
+        },
+        {
+          "key": "hbeag",
+          "name": "乙肝 e 抗原 / 抗体",
+          "abbr": "HBeAg",
+          "category": "12-infection-serology",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "病毒活跃复制、高传染性（大三阳）",
+            "low": "阴性（小三阳仍需查 HBV-DNA 排除前 C 区变异导致的活动期复制）",
+            "pitfall": "传染性与抗病毒指征必须结合 HBV-DNA 判定"
+          },
+          "sources": [
+            "aasld-easl"
+          ]
+        },
+        {
+          "key": "hbv_dna",
+          "name": "乙肝病毒 DNA 定量",
+          "abbr": "HBV-DNA",
+          "category": "12-infection-serology",
+          "unit": "IU/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 20,
+            "text": "低于检测下限 (<10–20)"
+          },
+          "significance": {
+            "high": "存在真实乙肝病毒复制（评价恩替卡韦/替诺福韦疗效与隐匿性肝炎核心指标）",
+            "low": "病毒受抑制",
+            "pitfall": "高灵敏度核酸定量是肝硬化与准备大剂量免疫抑制者核心监测项"
+          },
+          "sources": [
+            "aasld-easl",
+            "cma-gi"
+          ]
+        },
+        {
+          "key": "anti_hcv",
+          "name": "丙肝抗体 (及 HCV-RNA)",
+          "abbr": "Anti-HCV",
+          "category": "12-infection-serology",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "曾感染或现症丙肝（初筛阳性必须补查 HCV-RNA 确认现症病毒复制，现直接抗病毒药 DAA 治愈率 >95%！）",
+            "low": "排除丙肝（极早期窗口期或重度免疫抑制者可查 HCV-RNA）",
+            "pitfall": "有创操作与透析患者常规筛查"
+          },
+          "sources": [
+            "aasld-easl",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "hiv_ab",
+          "name": "人类免疫缺陷病毒抗体/抗原",
+          "abbr": "HIV Ag/Ab",
+          "category": "12-infection-serology",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "初筛阳性须疾控确证试验 (WB) 与 HIV-RNA，发热待查/PCP 肺孢子菌肺炎/难治真菌与结核患者重点筛查",
+            "low": "阴性",
+            "pitfall": "注意患者隐私保护规范及确证前严谨沟通"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "idsa-abx"
+          ]
+        },
+        {
+          "key": "syphilis",
+          "name": "梅毒血清学 (TPPA + RPR/TRUST)",
+          "abbr": "TPPA / TRUST",
+          "category": "12-infection-serology",
+          "unit": "定性 / 滴度",
+          "type": "qual",
+          "ref": {
+            "text": "均阴性 (-)"
+          },
+          "significance": {
+            "high": "TPPA 阳 + TRUST 阳多为现症或未完全治愈梅毒（查脑脊液排神经梅毒：如不明认知/视力障碍）；TPPA 阴 + TRUST 阳见于生物学假阳性（如 SLE 抗磷脂抗体！）",
+            "low": "阴性",
+            "pitfall": "TPPA 治愈后多终身阳性不代表活动期；看疗效复发看 TRUST/RPR 滴度变化 4 倍"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "g_test",
+          "name": "真菌 (1,3)-β-D-葡聚糖 (G 试验)",
+          "abbr": "G 试验",
+          "category": "12-infection-serology",
+          "unit": "pg/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 60,
+            "text": "<60 (80–100 以上阳性 视试剂)"
+          },
+          "significance": {
+            "high": "广谱筛查念珠菌、曲霉菌及肺孢子菌 (PCP 常明显飙高!)，但不检隐球菌与毛霉菌",
+            "low": "正常",
+            "pitfall": "白蛋白/静丙输注、纤维素膜血透及某些 β-内酰胺类抗生素可致假阳性！孤立升高需结合临床"
+          },
+          "sources": [
+            "idsa-abx",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "gm_test",
+          "name": "半乳甘露聚糖 (GM 试验)",
+          "abbr": "GM 试验",
+          "category": "12-infection-serology",
+          "unit": "I 值 (指数)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 0.5,
+            "text": "血 <0.5 (BALF <0.8–1.0)"
+          },
+          "significance": {
+            "high": "侵袭性曲霉菌感染特异性极高（血液粒缺高危发热、重型流感/COPD 伴肺空洞或晕征）",
+            "low": "阴性",
+            "pitfall": "支气管肺泡灌洗液 (BALF) GM 敏感性远高于外周血！注意哌拉西林他唑巴坦批号偶见假阳"
+          },
+          "sources": [
+            "idsa-abx",
+            "csco-heme-onco"
+          ]
+        },
+        {
+          "key": "tspot",
+          "name": "结核γ-干扰素释放试验",
+          "abbr": "T-SPOT.TB / QFT",
+          "category": "12-infection-serology",
+          "unit": "定性 / 斑点数",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (-)"
+          },
+          "significance": {
+            "high": "提示体内存在结核分枝杆菌致敏（不能区分『潜伏结核 LTBI』与『活动性结核』！启用 TNF-α 等生物制剂或大剂量激素前必筛）",
+            "low": "阴性（重度免疫低下/淋巴细胞极少时可现『不确定』或假阴性）",
+            "pitfall": "确诊活动结核仍需痰/BALF 抗酸涂片、Xpert MTB/RIF 核酸与培养"
+          },
+          "sources": [
+            "idsa-abx",
+            "cma-rheum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13-endocrine-bone",
+      "order": 13,
+      "name": "内分泌激素与骨代谢（全轴）",
+      "shortName": "激素·骨代谢",
+      "icon": "🧬",
+      "panelFile": "panels/13-endocrine-bone.json",
+      "description": "甲功及甲状腺抗体/Tg/降钙素、皮质醇/ACTH/ARR/MN-NMN、垂体性腺轴、PTH/25-(OH)D/骨转换标志物",
+      "keywords": [
+        "甲功",
+        "甲状腺功能",
+        "内分泌",
+        "激素",
+        "肾上腺",
+        "性激素",
+        "骨代谢",
+        "jg",
+        "nfm"
+      ],
+      "items": [
+        {
+          "key": "tsh",
+          "name": "促甲状腺激素",
+          "abbr": "TSH",
+          "category": "13-endocrine-bone",
+          "unit": "mIU/L",
+          "type": "num",
+          "ref": {
+            "low": 0.4,
+            "high": 4,
+            "text": "0.40–4.00"
+          },
+          "significance": {
+            "high": "原发性甲减（最敏感首筛！）、亚临床甲减、中枢性/TSH 瘤不适当正常或轻升 (伴 FT4 升高!)",
+            "low": "甲亢（Graves/结节/亚甲炎早期/胺碘酮 AIT）、外源左甲状腺素过量、垂体中枢性甲减（FT4 也低但 TSH 不升！）、非甲状腺疾病综合征 (NTIS)",
+            "pitfall": "1) 胺碘酮、大剂量生物素（某些营养剂！致假性甲亢样结果）及住院重症 NTIS 会扰乱甲功；2) 中枢性甲减必同步看 FT4 切勿只查 TSH！"
+          },
+          "sources": [
+            "ata-endo",
+            "williams-endo",
+            "pmph-im"
+          ]
+        },
+        {
+          "key": "ft4",
+          "name": "游离甲状腺素",
+          "abbr": "FT4",
+          "category": "13-endocrine-bone",
+          "unit": "pmol/L",
+          "type": "num",
+          "ref": {
+            "low": 12,
+            "high": 22,
+            "text": "12.0–22.0 (电化学发光法)"
+          },
+          "convertHint": "1 ng/dL ≈ 12.87 pmol/L",
+          "significance": {
+            "high": "临床甲亢、亚甲炎破坏期、左甲状腺素替代过量、罕见 TSH 瘤或甲状腺激素抵抗 (RTH)",
+            "low": "临床原发性甲减、中枢性垂体甲减（调整左甲状腺素替代剂量主要看 FT4，而非 TSH！）、黏液性水肿昏迷",
+            "pitfall": "用左甲状腺素当天采血前应暂缓晨药（查完血再吞药），否则采血后 2–4h FT4 出现一过性峰高误导减量"
+          },
+          "sources": [
+            "ata-endo",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "ft3",
+          "name": "游离三碘甲状腺原氨酸",
+          "abbr": "FT3",
+          "category": "13-endocrine-bone",
+          "unit": "pmol/L",
+          "type": "num",
+          "ref": {
+            "low": 3.1,
+            "high": 6.8,
+            "text": "3.1–6.8"
+          },
+          "significance": {
+            "high": "T3 型甲亢、早发甲亢或复发预警（T3 常比 T4 更早升高）",
+            "low": "重度重症/禁食/脓毒症患者低 T3 综合征 (NTIS：外周 D1/D2 脱碘酶受抑致 FT3↓、rT3↑、TSH 正常或略低)",
+            "pitfall": "ICU 危重病人单纯 FT3 降低伴 TSH 正常属『正常甲状腺病态综合征 (NTIS)』，常规不予左甲状腺素替代！"
+          },
+          "sources": [
+            "ata-endo",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "tt4",
+          "name": "总甲状腺素",
+          "abbr": "TT4",
+          "category": "13-endocrine-bone",
+          "unit": "nmol/L",
+          "type": "num",
+          "ref": {
+            "low": 66,
+            "high": 181,
+            "text": "66–181"
+          },
+          "significance": {
+            "high": "甲亢、高结合球蛋白血症 (TBG↑：妊娠、口服雌激素/避孕药，此时 TT4 明显升但 FT4 正常！)",
+            "low": "甲减、低白蛋白/TBG↓（肾病综合征丢失）",
+            "pitfall": "妊娠评估甲功注意 TT4 因雌激素致 TBG 倍增而生理性升高约 1.5 倍"
+          },
+          "sources": [
+            "ata-endo",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "tt3",
+          "name": "总三碘甲状腺原氨酸",
+          "abbr": "TT3",
+          "category": "13-endocrine-bone",
+          "unit": "nmol/L",
+          "type": "num",
+          "ref": {
+            "low": 1.3,
+            "high": 3.1,
+            "text": "1.3–3.1"
+          },
+          "significance": {
+            "high": "甲亢评估甲状腺毒症严重程度（Graves 病常见 T3/T4 比值明显偏高，与无痛性/亚急性甲状腺炎破坏期区分）",
+            "low": "重度甲减、NTIS 低 T3 综合征",
+            "pitfall": "TT3/TT4 明显增高偏向 Graves 合成增多；TT3/TT4 低常偏向亚甲炎破坏漏出"
+          },
+          "sources": [
+            "ata-endo",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "tpoab",
+          "name": "甲状腺过氧化物酶抗体",
+          "abbr": "TPOAb",
+          "category": "13-endocrine-bone",
+          "unit": "IU/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 34,
+            "text": "<34 (视试剂)"
+          },
+          "significance": {
+            "high": "慢性淋巴细胞性（桥本）甲状腺炎黄金标志物 (阳性率 >90%)、产后甲状腺炎及部分 Graves 病；预示亚临床甲减进展为临床甲减高风险",
+            "low": "阴性",
+            "pitfall": "抗体滴度本身无需反复每月复查或试图用药物转阴，监测关注点仍是 TSH/FT4"
+          },
+          "sources": [
+            "ata-endo",
+            "pmph-im"
+          ]
+        },
+        {
+          "key": "tgab",
+          "name": "甲状腺球蛋白抗体",
+          "abbr": "TgAb",
+          "category": "13-endocrine-bone",
+          "unit": "IU/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 115,
+            "text": "<115 (视试剂)"
+          },
+          "significance": {
+            "high": "自身免疫性甲状腺炎；且在分化型甲状腺癌 (DTC) 术后随访中必与 Tg 同步检测！",
+            "low": "阴性",
+            "pitfall": "TgAb 阳性会严重干扰使血清 Tg 假性偏低！DTC 术后一旦 TgAb 阳性，需动态盯 TgAb 滴度变化替代 Tg 判断复发"
+          },
+          "sources": [
+            "ata-endo"
+          ]
+        },
+        {
+          "key": "trab",
+          "name": "促甲状腺素受体抗体",
+          "abbr": "TRAb",
+          "category": "13-endocrine-bone",
+          "unit": "IU/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 1.75,
+            "text": "<1.75"
+          },
+          "significance": {
+            "high": "Graves 病最特异病因确诊指标 (>95% 阳性)！指导抗甲状腺药 (ATD) 疗程满 12–18 月能否停药，以及评估妊娠高危新生儿甲亢风险",
+            "low": "阴性（配合摄碘率低提示破坏性甲状腺炎：亚甲炎/无痛炎/ICI 甲状腺炎，严禁错用 ATD!）",
+            "pitfall": "甲亢首诊务必先查 TRAb：TRAb 阴性伴甲亢可能是破坏性甲状腺炎，错开甲巯咪唑会加重后续甲减！"
+          },
+          "sources": [
+            "ata-endo",
+            "cn-consensus-irae"
+          ]
+        },
+        {
+          "key": "tg_thyroid",
+          "name": "甲状腺球蛋白",
+          "abbr": "Tg",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 3.5,
+            "high": 77,
+            "text": "完整腺体 3.5–77 (DTC 术后全切 <0.2–1)"
+          },
+          "significance": {
+            "high": "DTC 甲状腺全切+碘131术后复发/转移最敏感监测标；明显升高还见于亚甲炎腺泡破坏（而外源偷服甲状腺素致甲亢时 Tg 反而被极度压低!）",
+            "low": "全切术后达标阴性；或外源甲状腺素中毒（重要鉴别点！）",
+            "pitfall": "必须同步查 TgAb，否则 Tg 假低漏报复发"
+          },
+          "sources": [
+            "ata-endo",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "calcitonin",
+          "name": "降钙素",
+          "abbr": "Calcitonin / CT",
+          "category": "13-endocrine-bone",
+          "unit": "pg/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 10,
+            "text": "男 <8.4 / 女 <5.0 (或 <10)"
+          },
+          "significance": {
+            "high": "甲状腺髓样癌 (MTC) 核心诊断标志物！>100 pg/mL 高度确立 MTC 并启动 RET 基因/MEN2 筛查（必排嗜铬细胞瘤！）",
+            "low": "正常",
+            "pitfall": "肾衰、长期用 PPI、自身免疫甲状腺炎及高钙血症可轻度升高 (<20–50)"
+          },
+          "sources": [
+            "ata-endo",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "cortisol8",
+          "name": "血清皮质醇 (08:00 晨峰)",
+          "abbr": "Cor 08:00",
+          "category": "13-endocrine-bone",
+          "unit": "nmol/L (或 μg/dL)",
+          "type": "num",
+          "ref": {
+            "low": 166,
+            "high": 507,
+            "text": "166–507 nmol/L (6–18.4 μg/dL)"
+          },
+          "convertHint": "μg/dL × 27.59 ≈ nmol/L",
+          "significance": {
+            "high": "库欣综合征、急性重症应激、口服雌激素/避孕药致 CBG↑、抑郁/酗酒（伪库欣）；1mg 过夜地塞米松抑制试验后 >50 nmol/L (1.8 μg/dL) 为阳性！",
+            "low": "<80–100 nmol/L (<3 μg/dL) 高度确立肾上腺皮质功能减退；100–400 灰区需 ACTH 兴奋试验；外源激素（含中药/关节封闭）下丘脑轴抑制",
+            "pitfall": "怀疑急性肾上腺危象时绝不等皮质醇回报！留一管随机血即刻静推氢化可的松 100 mg！避开外源泼尼松/氢化可的松交叉反应"
+          },
+          "sources": [
+            "williams-endo",
+            "intl-consensus-ese-eta",
+            "xiehe-im"
+          ]
+        },
+        {
+          "key": "cortisol16",
+          "name": "血清皮质醇 (16:00)",
+          "abbr": "Cor 16:00",
+          "category": "13-endocrine-bone",
+          "unit": "nmol/L",
+          "type": "num",
+          "ref": {
+            "low": 73,
+            "high": 290,
+            "text": "73–290 (约 08:00 一半)"
+          },
+          "significance": {
+            "high": "昼夜节律消失（与 08:00 比值下降或持平），提示库欣综合征或应激",
+            "low": "肾上腺皮减或外源激素抑制",
+            "pitfall": "需固定静息采血，避免剧痛穿刺前强烈应激"
+          },
+          "sources": [
+            "williams-endo",
+            "xiehe-im"
+          ]
+        },
+        {
+          "key": "cortisol0",
+          "name": "血清皮质醇 (00:00 夜间谷值)",
+          "abbr": "Cor 00:00",
+          "category": "13-endocrine-bone",
+          "unit": "nmol/L",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 140,
+            "text": "清醒 <207 / 熟睡 <50 nmol/L (1.8 μg/dL)"
+          },
+          "significance": {
+            "high": "00:00 熟睡后皮质醇 >50 nmol/L (或 >207 清醒态) 提示皮质醇昼夜节律丧失，支持库欣综合征筛查",
+            "low": "正常夜间谷值抑制（强烈排除库欣）",
+            "pitfall": "入院头 48h 病房环境失眠应激极易假升高！午夜采血务必保证患者安静入睡状态一针采出，避免吵醒多次穿刺"
+          },
+          "sources": [
+            "williams-endo",
+            "xiehe-im"
+          ]
+        },
+        {
+          "key": "ufc24",
+          "name": "24 小时尿游离皮质醇",
+          "abbr": "24h-UFC",
+          "category": "13-endocrine-bone",
+          "unit": "nmol/24h (或 μg/24h)",
+          "type": "num",
+          "ref": {
+            "low": 100,
+            "high": 379,
+            "text": "100–379 nmol/24h (以本院实验室为准)"
+          },
+          "significance": {
+            "high": "连续 2 次均大于正常上限 3 倍强有力支持库欣综合征（不受 CBG 影响，反映游离生物活性激素总分泌量）",
+            "low": "严重肾衰 (eGFR <30–60 滤过大幅减低使 UFC 假性偏低！) 或肾皮减",
+            "pitfall": "大量饮水多尿 (>5L/d) 可假性冲高 UFC，肾衰可假低；留尿务必核对 24h 尿肌酐总排量防留漏"
+          },
+          "sources": [
+            "williams-endo",
+            "intl-consensus-ese-eta"
+          ]
+        },
+        {
+          "key": "acth8",
+          "name": "促肾上腺皮质激素 (08:00)",
+          "abbr": "ACTH 08:00",
+          "category": "13-endocrine-bone",
+          "unit": "pg/mL (或 pmol/L)",
+          "type": "num",
+          "ref": {
+            "low": 7.2,
+            "high": 63.3,
+            "text": "7.2–63.3 pg/mL"
+          },
+          "convertHint": "pg/mL × 0.22 ≈ pmol/L",
+          "significance": {
+            "high": "显著升高 (>2×ULN) 见于原发性肾上腺皮减 (Addison 病，伴低皮质醇)、垂体库欣病或异位 ACTH 肿瘤（极高常 >200 伴顽固低钾碱中毒！）",
+            "low": "<5–10 pg/mL 提示 ACTH 非依赖性（外源激素抑制、肾上腺自主分泌皮质醇瘤）或垂体/ICI 垂体炎继发性肾皮减（伴低皮质醇！）",
+            "pitfall": "⚠️ 极易降解假降低！必须使用预冷 EDTA 紫头管采血，立刻冰水浴 30 分钟内低温离心送检！"
+          },
+          "sources": [
+            "williams-endo",
+            "xiehe-im",
+            "cn-consensus-irae"
+          ]
+        },
+        {
+          "key": "pac",
+          "name": "立位血浆醛固酮浓度",
+          "abbr": "PAC",
+          "category": "13-endocrine-bone",
+          "unit": "ng/dL (或 pg/mL)",
+          "type": "num",
+          "ref": {
+            "low": 4,
+            "high": 31,
+            "text": "立位 4–31 ng/dL (40–310 pg/mL)"
+          },
+          "convertHint": "1 ng/dL = 10 pg/mL = 27.7 pmol/L",
+          "significance": {
+            "high": ">15 ng/dL（或 >10）伴肾素受抑制指向原发性醛固酮增多症 (PA)；若肾素同步升高则是继发性高醛（肾动脉狭窄/利尿/脱水）",
+            "low": "低肾素低醛固酮血症（高龄/CKD IV型 RTA、Liddle 综合征、甘草过量、库欣）或原发 Addison 盐皮质缺乏",
+            "pitfall": "血钾 <3.5 时会直接抑制醛固酮分泌造成假阴性！做 PA 筛查前必须先把血钾补至 ≥3.5–4.0 mmol/L！"
+          },
+          "sources": [
+            "ata-endo",
+            "williams-endo",
+            "cma-htn"
+          ]
+        },
+        {
+          "key": "pra",
+          "name": "立位血浆肾素活性 / 浓度",
+          "abbr": "PRA / DRC",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL/h (或 mIU/L)",
+          "type": "num",
+          "ref": {
+            "low": 0.5,
+            "high": 4,
+            "text": "PRA 0.5–4.0 (DRC 4.4–46 mIU/L)"
+          },
+          "significance": {
+            "high": "肾动脉狭窄（肾血管性高血压）、肾素瘤、有效容量不足、使用 ACEI/ARB/利尿剂/SGLT2i/DHP-CCB",
+            "low": "受抑制提示原发性醛固酮增多症（盐皮质受体过度激活负反馈压低肾素！）或使用 β 阻滞剂（假性压低肾素！）",
+            "pitfall": "采血前须按规洗脱干扰药（螺内酯停 4–6 周，ACEI/ARB/利尿/β 阻滞停 2–4 周，可用维拉帕米缓释/哌唑嗪/特拉唑嗪桥接）并保持立位/走动 2h 坐采！"
+          },
+          "sources": [
+            "ata-endo",
+            "cma-htn",
+            "xiehe-im"
+          ]
+        },
+        {
+          "key": "arr",
+          "name": "醛固酮/肾素比值",
+          "abbr": "ARR",
+          "category": "13-endocrine-bone",
+          "unit": "比值 (注意单位!)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 30,
+            "text": "PAC(ng/dL)/PRA <30 (DRC <3.7)"
+          },
+          "significance": {
+            "high": "PAC(ng/dL)/PRA ≥30（或 PAC/DRC ≥3.7）为原醛初筛阳性（仍需生理盐水/卡托普利确诊试验！）",
+            "low": "阴性",
+            "pitfall": "1) 不同单位换算切点天差地别！2) β 阻滞剂拉低肾素易致假阳性；ACEI/ARB/利尿/低钾易致假阴性"
+          },
+          "sources": [
+            "ata-endo",
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "mn",
+          "name": "血/尿甲氧基肾上腺素",
+          "abbr": "MN",
+          "category": "13-endocrine-bone",
+          "unit": "pg/mL (或 nmol/L)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 90,
+            "text": "<90 pg/mL (以试剂为准)"
+          },
+          "significance": {
+            "high": "嗜铬细胞瘤 / 副神经节瘤 (PPGL) 最灵敏最特异首筛指标！超出参考上限 2–3 倍以上几乎确立 PPGL",
+            "low": "正常值可高可信度排除嗜铬细胞瘤",
+            "pitfall": "⚠️ 采血必须卧床平躺休息 ≥30 min 后平卧抽取！直立穿刺、剧痛、三环抗抑郁药、对乙酰氨基酚、拉贝洛尔、减充血剂均可致假性升高"
+          },
+          "sources": [
+            "williams-endo",
+            "ata-endo",
+            "xiehe-im"
+          ]
+        },
+        {
+          "key": "nmn",
+          "name": "血/尿甲氧基去甲肾上腺素",
+          "abbr": "NMN",
+          "category": "13-endocrine-bone",
+          "unit": "pg/mL (或 nmol/L)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 180,
+            "text": "<180 pg/mL (以试剂为准)"
+          },
+          "significance": {
+            "high": "去甲肾上腺素分泌型嗜铬细胞瘤 / 副神经节瘤（尤见于肾上腺外病变或 VHL/SDHB 基因突变）",
+            "low": "正常",
+            "pitfall": "与 MN 联合诊断敏感度近 99%！疑诊 PPGL 在阻滞 α 受体前严禁单用 β 阻滞剂或行活检穿刺"
+          },
+          "sources": [
+            "williams-endo",
+            "ata-endo"
+          ]
+        },
+        {
+          "key": "dheas",
+          "name": "硫酸脱氢表雄酮",
+          "abbr": "DHEA-S",
+          "category": "13-endocrine-bone",
+          "unit": "μmol/L",
+          "type": "num",
+          "ref": {
+            "low": 1,
+            "high": 11.5,
+            "text": "随年龄性别递减"
+          },
+          "significance": {
+            "high": "肾上腺雄激素过量（先天性肾上腺皮质增生、PCOS 肾上腺组分、肾上腺皮质癌极度飙高）",
+            "low": "外源糖皮质激素长期压轴（提示 ACTH 受抑，辅助诊断垂体性/药源性肾皮减！）",
+            "pitfall": "无明显昼夜节律，比雄烯二酮更稳定反映肾上腺网状带功能"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "gh",
+          "name": "生长激素",
+          "abbr": "GH",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 3,
+            "text": "基础 <3.0 (OGTT 谷值 <0.4–1.0)"
+          },
+          "significance": {
+            "high": "75g OGTT 抑制试验 2h 内 GH 谷值不能被压低到 <1.0 (或 <0.4) 结合 IGF-1 升高确诊肢端肥大症",
+            "low": "脉动低谷正常即可极低！不能靠单次基础 GH 低诊断成人生长激素缺乏 (GHD)",
+            "pitfall": "随机单次 GH 脉冲波动极大，筛选肢端肥大症首选 IGF-1，确诊做 OGTT 抑制"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "igf1",
+          "name": "胰岛素样生长因子-1",
+          "abbr": "IGF-1",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 50,
+            "high": 300,
+            "text": "必须严格对照年龄性别区间"
+          },
+          "significance": {
+            "high": "超越同年龄性别参考上限：肢端肥大症 / 巨人症首选稳定筛查与术后活动度随访标",
+            "low": "成人垂体功能减退 (GHD)、严重营养不良、肝硬化合成不足、极度控制不良糖尿病",
+            "pitfall": "受衰老影响大，80 岁正常值远低于 20 岁；口服雌激素会降低肝源 IGF-1"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "prl",
+          "name": "泌乳素",
+          "abbr": "PRL",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL (或 mIU/L)",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 2.1,
+              "high": 17.7,
+              "text": "男 2.1–17.7 ng/mL"
+            },
+            "female": {
+              "low": 2.8,
+              "high": 29.2,
+              "text": "女 2.8–29.2 ng/mL"
+            }
+          },
+          "convertHint": "1 ng/mL ≈ 21.2 mIU/L",
+          "significance": {
+            "high": ">200 ng/mL 高度提示垂体泌乳素大腺瘤；25–150 可见于微腺瘤、垂体柄阻断效应（任何鞍区瘤压迫!）、药物（胃复安/多潘立酮/利培酮/舒必利!）、原发性甲减、妊娠/哺乳、CKD",
+            "low": "垂体前叶坏死（席汉综合征）",
+            "pitfall": "⚠️ 大瘤但 PRL 仅轻度升高？立刻要求检验科做『1:100 稀释重测』排除高剂量钩状效应 (Hook Effect)！若无临床症状偏高先查『巨泌乳素 (PEG 沉淀)』"
+          },
+          "sources": [
+            "williams-endo",
+            "xiehe-im"
+          ]
+        },
+        {
+          "key": "fsh",
+          "name": "卵泡刺激素",
+          "abbr": "FSH",
+          "category": "13-endocrine-bone",
+          "unit": "IU/L",
+          "type": "num",
+          "ref": {
+            "low": 1.5,
+            "high": 12.4,
+            "text": "男/卵泡期 ~1.5–12.4 (绝经 >25–40)"
+          },
+          "significance": {
+            "high": "原发性性腺功能减退（卵巢早衰 POF / 克氏综合征、围绝经期或绝经生理升高）",
+            "low": "低促性腺激素性性腺减退（垂体瘤压迫/席汉综合征/Kallmann/极端消瘦厌食/外源睾酮或雌孕激素抑制）",
+            "pitfall": "低性激素必须结合 FSH/LH 区分『原发性性腺衰竭(高促)』vs『下丘脑-垂体病变(低促)』！"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "lh",
+          "name": "黄体生成素",
+          "abbr": "LH",
+          "category": "13-endocrine-bone",
+          "unit": "IU/L",
+          "type": "num",
+          "ref": {
+            "low": 1.7,
+            "high": 12.6,
+            "text": "男/卵泡期 ~1.7–12.6 (排卵峰 >14)"
+          },
+          "significance": {
+            "high": "原发性性腺衰竭、排卵前峰、PCOS 常见 LH/FSH >2 倾向",
+            "low": "中枢性性腺减退或外源激素抑制",
+            "pitfall": "女性查性激素六项若无紧急情况建议于月经第 2–4 天（早卵泡期）采血最标准"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "e2",
+          "name": "雌二醇",
+          "abbr": "E2",
+          "category": "13-endocrine-bone",
+          "unit": "pg/mL (或 pmol/L)",
+          "type": "num",
+          "ref": {
+            "low": 12,
+            "high": 166,
+            "text": "随月经周期浮动 (绝经 <20)"
+          },
+          "convertHint": "pg/mL × 3.67 ≈ pmol/L",
+          "significance": {
+            "high": "排卵前、妊娠、颗粒细胞瘤、男性肝硬化（雌激素灭活减退致乳房发育）",
+            "low": "闭经、卵巢衰竭、垂体性腺减退",
+            "pitfall": "不同免疫平台绝对值有差异，看清报告单单位是 pg/mL 还是 pmol/L"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "testo",
+          "name": "总睾酮",
+          "abbr": "Testosterone / T",
+          "category": "13-endocrine-bone",
+          "unit": "nmol/L (或 ng/dL)",
+          "type": "num",
+          "ref": {
+            "male": {
+              "low": 8.6,
+              "high": 29,
+              "text": "男 8.6–29.0 nmol/L"
+            },
+            "female": {
+              "low": 0.2,
+              "high": 1.7,
+              "text": "女 <1.7 nmol/L"
+            }
+          },
+          "convertHint": "nmol/L × 28.84 ≈ ng/dL",
+          "significance": {
+            "high": "女性升高见于 PCOS、卵巢/肾上腺分泌雄激素肿瘤 (>5–7 nmol/L 极可疑肿瘤!)、非经典 CAH",
+            "low": "男性低性腺功能（须 08:00–10:00 清晨两次空腹采血复核，并查 LH/FSH/SHBG）",
+            "pitfall": "严重肥胖/甲减/糖尿病男性总睾酮偏低多系 SHBG 降低所致，此时游离/生物活性睾酮可正常"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "prog",
+          "name": "孕酮",
+          "abbr": "P / Progesterone",
+          "category": "13-endocrine-bone",
+          "unit": "nmol/L (或 ng/mL)",
+          "type": "num",
+          "ref": {
+            "low": 0.6,
+            "high": 5,
+            "text": "卵泡期 <3.0 / 黄体期 5–80 nmol/L"
+          },
+          "significance": {
+            "high": "黄体期已排卵（>3–10 ng/mL 确证排卵）、妊娠早期、极少数黄体囊肿/17α-羟化酶缺陷",
+            "low": "无排卵性周期 (PCOS)",
+            "pitfall": "按月经周期阶段对照参考范围"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "bhcg",
+          "name": "血清人绒毛膜促性腺激素",
+          "abbr": "β-hCG",
+          "category": "13-endocrine-bone",
+          "unit": "IU/L (mIU/mL)",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 5,
+            "text": "<5.0 (未孕)"
+          },
+          "significance": {
+            "high": "早孕/异位妊娠（育龄女性住院用药/拍 CT/手术/DKA 前必排妊娠！）、滋养细胞肿瘤或生殖细胞癌；极高 hCG 还可刺激 TSH 受体致一过性妊娠甲亢！",
+            "low": "阴性",
+            "pitfall": "绝经后妇女偶见垂体来源极微高 hCG (5–15 IU/L，可测 FSH >30 与绝经一致)"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "ipth",
+          "name": "全段甲状旁腺激素",
+          "abbr": "iPTH",
+          "category": "13-endocrine-bone",
+          "unit": "pg/mL",
+          "type": "num",
+          "ref": {
+            "low": 15,
+            "high": 65,
+            "text": "15–65 (血透可放宽 2–9×ULN)"
+          },
+          "significance": {
+            "high": "血钙升高+PTH 升或未被压低 = 原发性甲旁亢！血钙正常/低+PTH 升 = 继发性甲旁亢（Vit D 缺乏、CKD 肾衰、低钙）；CKD G5 透析目标维持 2–9 倍 ULN (~130–585)",
+            "low": "血钙高+PTH 被极度压低 (<15–20) = 恶性肿瘤体液高钙/骨转移或 Vit D 中毒；血钙低+PTH 低 = 术后/特发甲旁减",
+            "pitfall": "⚠️ 判读 PTH 必须永远与『同管血校正血钙』并排对照！"
+          },
+          "sources": [
+            "williams-endo",
+            "kdigo-ckd"
+          ]
+        },
+        {
+          "key": "vitd25",
+          "name": "25-羟维生素 D",
+          "abbr": "25-(OH)D",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL (或 nmol/L)",
+          "type": "num",
+          "ref": {
+            "low": 30,
+            "high": 100,
+            "text": "充足 ≥30 (不足 20–29, 缺乏 <20)"
+          },
+          "convertHint": "1 ng/mL = 2.5 nmol/L",
+          "significance": {
+            "high": ">100–150 警惕维生素 D 过量中毒致高钙血症与肾钙化",
+            "low": "<20 ng/mL 明确缺乏（易诱发骨软化、继发甲旁亢及双膦酸盐/地舒单抗注射后致命重度低钙血症！）",
+            "pitfall": "静脉输唑来膦酸或皮下打地舒单抗前务必查 25-(OH)D、血钙与 eGFR，重度缺乏须先补够再打抗骨松针"
+          },
+          "sources": [
+            "williams-endo",
+            "pmph-im"
+          ]
+        },
+        {
+          "key": "bctx",
+          "name": "β-胶原特殊序列",
+          "abbr": "β-CTX",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL (pg/mL)",
+          "type": "num",
+          "ref": {
+            "low": 0.1,
+            "high": 0.6,
+            "text": "<0.6 ng/mL (绝经前参考)"
+          },
+          "significance": {
+            "high": "反映破骨细胞骨吸收活性亢进（绝经后骨松、甲旁亢、甲亢、多发性骨髓瘤骨破坏）",
+            "low": "使用抗骨吸收药（双膦酸盐/地舒单抗）3–6 月后明显下降 >30–50% 提示抗骨松治疗起效良好；极度压低警示长期用药下颌骨坏死/非典型股骨骨折风险",
+            "pitfall": "受进食与昼夜影响极大！必须严格清晨空腹 08:00–09:00 采血"
+          },
+          "sources": [
+            "williams-endo",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "p1np",
+          "name": "I 型前胶原氨基端前肽",
+          "abbr": "P1NP",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 15,
+            "high": 65,
+            "text": "约 15–65 (随绝经/年龄变化)"
+          },
+          "significance": {
+            "high": "反映成骨细胞骨形成速率：特立帕肽/罗莫佐单抗促骨形成药起效后 1–3 月显著翻倍升高！",
+            "low": "骨转换极低状态（长期抑吸收或糖皮质激素抑成骨）",
+            "pitfall": "联合 β-CTX 在骨密度变大前提前 3 个月判断骨松用药依从性与疗效"
+          },
+          "sources": [
+            "williams-endo"
+          ]
+        },
+        {
+          "key": "oc",
+          "name": "骨钙素 (N-MID)",
+          "abbr": "OC / BGP",
+          "category": "13-endocrine-bone",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 11,
+            "high": 43,
+            "text": "11–43 (视性别年龄)"
+          },
+          "significance": {
+            "high": "高骨转换状态（甲亢、甲旁亢、Paget 病、绝经后骨松）及 CKD 骨肾性骨病蓄积（经肾清除！）",
+            "low": "糖皮质激素强烈抑制成骨细胞活性后早期显著降低",
+            "pitfall": "肾功能不全时骨钙素因排泄受阻而明显升高，CKD 患者评估骨形成首选『骨特异性 ALP』或 P1NP（单聚体少受肾干扰）"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "kdigo-ckd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14-autoimmune",
+      "order": 14,
+      "name": "风湿免疫与自身抗体谱",
+      "shortName": "风湿·抗体",
+      "icon": "🛡️",
+      "panelFile": "panels/14-autoimmune.json",
+      "description": "ANA 滴度、抗 dsDNA、ENA 谱、ANCA (MPO/PR3)、RF/抗 CCP、HLA-B27、补体 C3/C4 及抗磷脂抗体",
+      "keywords": [
+        "风湿",
+        "免疫",
+        "自身抗体",
+        "狼疮",
+        "抗体谱",
+        "fs",
+        "my",
+        "ana"
+      ],
+      "items": [
+        {
+          "key": "ana",
+          "name": "抗核抗体滴度与核型",
+          "abbr": "ANA",
+          "category": "14-autoimmune",
+          "unit": "滴度/核型",
+          "type": "qual",
+          "ref": {
+            "text": "<1:80 阴性"
+          },
+          "significance": {
+            "high": "≥1:80–1:160 提示结缔组织病 (SLE 几乎均阳、SSc、干燥、MCTD) 筛查线索；也可见于自身免疫性肝病/桥本及少数健康老人",
+            "low": "ANA <1:80 基本可排除典型 SLE",
+            "pitfall": "低滴度 (1:80) 无临床表现绝不诊断风湿病；见高滴度须查抗 dsDNA 与 ENA 谱进一步定型"
+          },
+          "sources": [
+            "cma-rheum",
+            "eular-acr"
+          ]
+        },
+        {
+          "key": "dsdna",
+          "name": "抗双链 DNA 抗体",
+          "abbr": "Anti-dsDNA",
+          "category": "14-autoimmune",
+          "unit": "IU/mL / 定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性"
+          },
+          "significance": {
+            "high": "SLE 高度特异性抗体（~95%），滴度波动与狼疮肾炎活动度高度平行！",
+            "low": "阴性不能完全排除 SLE（部分 SLE 以抗 Sm/SSA 阳性为主）",
+            "pitfall": "随访狼疮活动度：看『抗 dsDNA 升 + 补体 C3/C4 降 + 尿蛋白/镜下血尿』三联"
+          },
+          "sources": [
+            "cma-rheum",
+            "eular-acr"
+          ]
+        },
+        {
+          "key": "ena",
+          "name": "可提取核抗原抗体谱",
+          "abbr": "ENA 谱",
+          "category": "14-autoimmune",
+          "unit": "多聚项定性",
+          "type": "qual",
+          "ref": {
+            "text": "全阴性"
+          },
+          "significance": {
+            "high": "抗 Sm→SLE 特异；抗 SSA/SSB→干燥综合征/新生儿狼疮先天房室阻滞；抗 U1-RNP→MCTD；抗 Scl-70→弥漫硬皮病；抗 Jo-1→抗合成酶炎性肌病+间质肺",
+            "low": "全阴性",
+            "pitfall": "育龄女性抗 SSA/SSB 阳性妊娠期需加强胎儿心率超声监测"
+          },
+          "sources": [
+            "cma-rheum",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "anca",
+          "name": "抗中性粒细胞胞浆抗体",
+          "abbr": "ANCA (MPO/PR3)",
+          "category": "14-autoimmune",
+          "unit": "定性 / AU/mL",
+          "type": "qual",
+          "ref": {
+            "text": "阴性 (c-ANCA/PR3 与 p-ANCA/MPO)"
+          },
+          "significance": {
+            "high": "ANCA 相关性血管炎 (AAV)：PR3/c-ANCA 多指肉芽肿性多血管炎 (GPA)；MPO/p-ANCA 多指显微镜下多血管炎 (MPA) 或 EGPA；急进性肾炎+咯血立查！",
+            "low": "阴性",
+            "pitfall": "丙硫氧嘧啶 (PTU！) 长期治疗甲亢可诱发药物性 MPO-ANCA 血管炎，出现血尿/皮疹/肺出血立即停 PTU！"
+          },
+          "sources": [
+            "eular-acr",
+            "ata-endo",
+            "kdigo-ckd"
+          ]
+        },
+        {
+          "key": "rf",
+          "name": "类风湿因子",
+          "abbr": "RF",
+          "category": "14-autoimmune",
+          "unit": "IU/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 20,
+            "text": "<20"
+          },
+          "significance": {
+            "high": "类风湿关节炎 (RA)、干燥综合征 (常极高!)、混合性冷球蛋白血症 (丙肝相关)、亚急性细菌性心内膜炎、老年健康人群低滴度",
+            "low": "阴性（血清阴性 RA 约占 20–30%）",
+            "pitfall": "特异性不如抗 CCP，不可孤立凭 RF 高确诊类风湿"
+          },
+          "sources": [
+            "cma-rheum",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "anti_ccp",
+          "name": "抗环瓜氨酸肽抗体",
+          "abbr": "Anti-CCP",
+          "category": "14-autoimmune",
+          "unit": "U/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 20,
+            "text": "<17–25 (视试剂)"
+          },
+          "significance": {
+            "high": "对类风湿关节炎特异性极高 (>95%)，早期骨侵蚀预测价值高，可在关节症状前多年出现",
+            "low": "阴性",
+            "pitfall": "联合 RF 显著提升 RA 诊断准确率"
+          },
+          "sources": [
+            "cma-rheum",
+            "eular-acr"
+          ]
+        },
+        {
+          "key": "hlab27",
+          "name": "人类白细胞抗原 B27",
+          "abbr": "HLA-B27",
+          "category": "14-autoimmune",
+          "unit": "定性",
+          "type": "qual",
+          "ref": {
+            "text": "阴性"
+          },
+          "significance": {
+            "high": "强直性脊柱炎 (AS 阳性率 >90%) 及脊柱关节炎、前葡萄膜炎；青年夜间炎性腰背痛伴晨僵必查",
+            "low": "阴性不能完全排除脊柱关节炎",
+            "pitfall": "正常汉族人群约 4–8% 携带，有遗传易感但无骶髂关节影像改变及症状不诊断 AS"
+          },
+          "sources": [
+            "cma-rheum",
+            "pmph-im"
+          ]
+        },
+        {
+          "key": "c3",
+          "name": "补体 C3",
+          "abbr": "C3",
+          "category": "14-autoimmune",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 0.9,
+            "high": 1.8,
+            "text": "0.9–1.8 (或 0.79–1.52)"
+          },
+          "significance": {
+            "high": "急性期炎症反应轻度代偿升高",
+            "low": "消耗性补体降低：SLE 活动（极关键！）、急性链球菌感染后肾炎 (APSGN)、膜增生性肾炎、冷球蛋白血症、C3 肾病",
+            "pitfall": "C3 下降是鉴别『狼疮肾/感染后肾炎』与『IgA 肾病/ANCA 血管炎(多正常)』的实用切入点"
+          },
+          "sources": [
+            "kdigo-ckd",
+            "eular-acr"
+          ]
+        },
+        {
+          "key": "c4",
+          "name": "补体 C4",
+          "abbr": "C4",
+          "category": "14-autoimmune",
+          "unit": "g/L",
+          "type": "num",
+          "ref": {
+            "low": 0.1,
+            "high": 0.4,
+            "text": "0.10–0.40"
+          },
+          "significance": {
+            "high": "急性炎症反应",
+            "low": "经典途径补体消耗：SLE 活动期、冷球蛋白血症（C4 常骤降至测不出！）、遗传性血管性水肿",
+            "pitfall": "同步监测 C3 + C4 评估狼疮免疫复合物激活程度"
+          },
+          "sources": [
+            "eular-acr",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "ig_panel",
+          "name": "免疫球蛋白 (IgG / IgA / IgM / IgE)",
+          "abbr": "IgG/A/M/E",
+          "category": "14-autoimmune",
+          "unit": "g/L",
+          "type": "qual",
+          "ref": {
+            "text": "IgG 7–16 / IgA 0.7–4 / IgM 0.4–2.3"
+          },
+          "significance": {
+            "high": "单一免疫球蛋白极高警惕单克隆浆细胞病 (骨髓瘤/巨球蛋白血症) 或 IgG4 相关性疾病 (伴血清 IgG4 >1.35 g/L)；IgE 骤高见于过敏/EGPA",
+            "low": "严重肾病综合征丢 IgG、原发/药物相关低丙种球蛋白血症（如利妥昔单抗后）",
+            "pitfall": "不明原因胰腺炎/颌下腺肿大/腹膜后纤维化务必查血清 IgG4 亚类！"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "cecil"
+          ]
+        },
+        {
+          "key": "apl_ab",
+          "name": "抗磷脂抗体谱 (aCL / β2-GP1 / LA)",
+          "abbr": "aPL",
+          "category": "14-autoimmune",
+          "unit": "定性 / GPL",
+          "type": "qual",
+          "ref": {
+            "text": "阴性"
+          },
+          "significance": {
+            "high": "抗磷脂综合征 (APS)：年轻不明原因动静脉血栓、习惯性流产、伴网状青斑与血小板减少；确诊需间隔 ≥12 周两次中-高滴度阳性",
+            "low": "阴性",
+            "pitfall": "高危三阳性 APS 患者抗凝首选华法林（禁忌用 DOAC 如利伐沙班，易再发血栓！）"
+          },
+          "sources": [
+            "eular-acr",
+            "esc-guidelines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15-tumor",
+      "order": 15,
+      "name": "肿瘤标志物与浆细胞蛋白",
+      "shortName": "肿瘤·M蛋白",
+      "icon": "🎗️",
+      "panelFile": "panels/15-tumor.json",
+      "description": "AFP、CEA、CA19-9、CA125、CA15-3、CYFRA21-1、NSE、PSA、血清蛋白电泳/M 蛋白与游离轻链",
+      "keywords": [
+        "肿瘤",
+        "肿瘤标志物",
+        "肿标",
+        "M蛋白",
+        "轻链",
+        "zl",
+        "zb",
+        "tumor"
+      ],
+      "items": [
+        {
+          "key": "afp",
+          "name": "甲胎蛋白",
+          "abbr": "AFP",
+          "category": "15-tumor",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 20,
+            "text": "<20 (常规 <7–20 视试剂)"
+          },
+          "significance": {
+            "high": "原发性肝细胞癌 (HCC，>400 结合典型影像高度确立)、生殖细胞肿瘤（卵黄囊瘤）、慢性活动性肝炎/肝硬化再生、妊娠生理性升高",
+            "low": "正常",
+            "pitfall": "乙肝肝硬化患者须每 6 月查 AFP + 肝脏超声；部分 HCC 患者 AFP 亦可完全正常"
+          },
+          "sources": [
+            "csco-heme-onco",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "cea",
+          "name": "癌胚抗原",
+          "abbr": "CEA",
+          "category": "15-tumor",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 5,
+            "text": "<5.0 (重度吸烟者可轻升)"
+          },
+          "significance": {
+            "high": "结直肠癌、胃癌、肺腺癌、胰腺癌，以及重要内分泌线索——『甲状腺髓样癌 (MTC)』！亦见于重度吸烟、COPD、甲减、炎症性肠病轻高",
+            "low": "正常",
+            "pitfall": "甲状腺结节伴降钙素升高或 CEA 无消化道病变却明显升高，注意排查甲状腺髓样癌"
+          },
+          "sources": [
+            "csco-heme-onco",
+            "ata-endo"
+          ]
+        },
+        {
+          "key": "ca199",
+          "name": "糖类抗原 19-9",
+          "abbr": "CA19-9",
+          "category": "15-tumor",
+          "unit": "U/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 37,
+            "text": "<37"
+          },
+          "significance": {
+            "high": "胰腺癌、胆管/胆囊癌、壶腹周围癌；良性胆道梗阻/胆管炎、急性胰腺炎及糖尿病控糖极差时也可明显一过性升高！",
+            "low": "Lewis a⁻b⁻ 血型人群 (~5–10%) 即使患胰腺癌也不表达 CA19-9",
+            "pitfall": "合并梗阻性黄疸时 CA19-9 可飙至数百甚至上千，引流退黄后再复测方有肿瘤鉴别意义；T2DM 血糖剧高时轻升退糖后会降"
+          },
+          "sources": [
+            "csco-heme-onco",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "ca125",
+          "name": "糖类抗原 125",
+          "abbr": "CA125",
+          "category": "15-tumor",
+          "unit": "U/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 35,
+            "text": "<35"
+          },
+          "significance": {
+            "high": "卵巢上皮癌、子宫内膜异位；极具警示的假阳性——任何原因所致『胸腹腔积液/心衰浆膜腔积液/结核性腹膜炎/肝硬化腹水』均会致 CA125 明显升高！",
+            "low": "正常",
+            "pitfall": "见大量腹水/心衰胸水患者 CA125 飙高，切勿草率直接下诊断卵巢癌，腹水消退后多明显回落！"
+          },
+          "sources": [
+            "pmph-lab-diag",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "ca153",
+          "name": "糖类抗原 15-3",
+          "abbr": "CA15-3",
+          "category": "15-tumor",
+          "unit": "U/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 25,
+            "text": "<25–30"
+          },
+          "significance": {
+            "high": "乳腺癌监测与转移评估（骨/肝转移时明显升高）",
+            "low": "正常",
+            "pitfall": "早期乳腺癌敏感性低，不可作为筛查手段"
+          },
+          "sources": [
+            "csco-heme-onco"
+          ]
+        },
+        {
+          "key": "ca724",
+          "name": "糖类抗原 72-4",
+          "abbr": "CA72-4",
+          "category": "15-tumor",
+          "unit": "U/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 6.9,
+            "text": "<6.9"
+          },
+          "significance": {
+            "high": "胃癌辅助监测（亦常见良性非特异假阳性：口服痛风药秋水仙碱、质子泵抑制剂或某些保健品可导致大幅波动！）",
+            "low": "正常",
+            "pitfall": "轻中度孤立 CA72-4 升高最常见于服用秋水仙碱或胃炎，务必追问用药史再决定复查/胃镜"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "cyfra211",
+          "name": "细胞角蛋白 19 片段",
+          "abbr": "CYFRA 21-1",
+          "category": "15-tumor",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 3.3,
+            "text": "<3.3"
+          },
+          "significance": {
+            "high": "非小细胞肺癌（尤其肺鳞癌最敏感）；亦受 CKD 肾衰轻度升高干扰",
+            "low": "正常",
+            "pitfall": "联合 CEA 与 NSE 构成肺癌常用血清学组合"
+          },
+          "sources": [
+            "csco-heme-onco"
+          ]
+        },
+        {
+          "key": "nse",
+          "name": "神经元特异性烯醇化酶",
+          "abbr": "NSE",
+          "category": "15-tumor",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 16.3,
+            "text": "<16.3"
+          },
+          "significance": {
+            "high": "小细胞肺癌 (SCLC) 与神经内分泌肿瘤（可伴异位 ACTH/SIADH！）、严重缺血缺氧脑损伤后评估神经预后",
+            "low": "正常",
+            "pitfall": "红细胞与血小板富含 NSE！轻微溶血即可致 NSE 假性大幅升高"
+          },
+          "sources": [
+            "csco-heme-onco",
+            "henry-lab"
+          ]
+        },
+        {
+          "key": "scc",
+          "name": "鳞状上皮细胞癌抗原",
+          "abbr": "SCC-Ag",
+          "category": "15-tumor",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 1.5,
+            "text": "<1.5"
+          },
+          "significance": {
+            "high": "肺鳞癌、宫颈鳞癌、头颈/食管鳞癌；湿疹银屑病皮损或肾衰常假性轻高",
+            "low": "正常",
+            "pitfall": "严重皮肤病炎症或样本唾液污染可致明显假阳"
+          },
+          "sources": [
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "psa",
+          "name": "前列腺特异性抗原 (tPSA / fPSA)",
+          "abbr": "tPSA",
+          "category": "15-tumor",
+          "unit": "ng/mL",
+          "type": "num",
+          "ref": {
+            "low": 0,
+            "high": 4,
+            "text": "<4.0 (4–10 灰区看 f/t <0.16)"
+          },
+          "significance": {
+            "high": ">10 前列腺癌风险大增；4–10 灰区查游离/总比 f/tPSA；急性前列腺炎、留置导尿管、直肠指检/膀胱镜后显著一过性飙升",
+            "low": "正常；5α-还原酶抑制剂（非那雄胺）使用 6 个月后可人为压低 PSA 约 50%！",
+            "pitfall": "导尿或肛诊前采血；服用非那雄胺的患者需将实测 PSA × 2 判读防漏诊"
+          },
+          "sources": [
+            "csco-heme-onco",
+            "pmph-lab-diag"
+          ]
+        },
+        {
+          "key": "spep_m",
+          "name": "血清蛋白电泳 / M 蛋白",
+          "abbr": "SPEP / M 蛋白",
+          "category": "15-tumor",
+          "unit": "定性 / g/L",
+          "type": "qual",
+          "ref": {
+            "text": "未见单克隆 M 带"
+          },
+          "significance": {
+            "high": "发现单克隆 M 蛋白窄峰指向多发性骨髓瘤 (MM)、意义未明单克隆丙种球蛋白病 (MGUS) 或华氏巨球蛋白血症；不明贫血/高球蛋白/高钙/肾衰/骨痛必查",
+            "low": "阴性",
+            "pitfall": "部分轻链型骨髓瘤血清蛋白电泳可正常（假阴性）！必加查『免疫固定电泳 + 血清游离轻链比值』"
+          },
+          "sources": [
+            "csco-heme-onco",
+            "kdigo-ckd"
+          ]
+        },
+        {
+          "key": "flc_ratio",
+          "name": "血清游离轻链比值",
+          "abbr": "κ / λ FLC 比",
+          "category": "15-tumor",
+          "unit": "比值",
+          "type": "num",
+          "ref": {
+            "low": 0.26,
+            "high": 1.65,
+            "text": "0.26–1.65 (肾衰时参考 0.37–3.1)"
+          },
+          "significance": {
+            "high": "≥100 (或受累/非受累 ≥100 且受累 ≥100 mg/L) 直接符合多发性骨髓瘤诊断事件 (SLiM-CRAB)",
+            "low": "<0.26 提示 λ 轻链单克隆增殖（常见于系统性轻链淀粉样变性 AL — 不明心衰+蛋白尿+体位低血压必筛!）",
+            "pitfall": "肾功能不全经肾清除轻链均减少导致双侧绝对值同升，但κ/λ比值仍稳守 0.37–3.1；比值显著失衡才提示单克隆"
+          },
+          "sources": [
+            "csco-heme-onco",
+            "kdigo-ckd"
+          ]
+        }
+      ]
+    }
+  ],
+  "quickPackages": [
+    {
+      "id": "admission",
+      "name": "入院常规全套",
+      "icon": "🏥",
+      "summary": "血尿便常规 + 肝肾功 + 电解质 + 血糖 + 血脂 + 凝血 + 传染病筛查",
+      "preferredSpecialties": [
+        "endo",
+        "cardio",
+        "nephro",
+        "gastro",
+        "neuro",
+        "pulm",
+        "rheum",
+        "heme",
+        "onco"
+      ],
+      "keys": [
+        "wbc",
+        "anc",
+        "hb",
+        "plt",
+        "alt",
+        "ast",
+        "tbil",
+        "alb",
+        "scr",
+        "egfr",
+        "ua",
+        "na",
+        "k",
+        "ca",
+        "fpg",
+        "ldl",
+        "tg",
+        "inr",
+        "aptt",
+        "ddimer",
+        "crp"
+      ]
+    },
+    {
+      "id": "er-abg",
+      "name": "急诊危重/血气套",
+      "icon": "🚨",
+      "summary": "动脉血气 + 电解质 + 血糖血酮 + 肾功 + 肌钙蛋白/BNP + 凝血炎症",
+      "preferredSpecialties": [
+        "emergency",
+        "cardio",
+        "pulm",
+        "infect"
+      ],
+      "keys": [
+        "ph",
+        "paco2",
+        "pao2",
+        "pfratio",
+        "hco3_a",
+        "lac",
+        "na",
+        "k",
+        "cl",
+        "glu_rand",
+        "bohb",
+        "scr",
+        "hscTn",
+        "ntprobnp",
+        "ddimer",
+        "pct",
+        "wbc",
+        "hb",
+        "plt"
+      ]
+    },
+    {
+      "id": "diabetes",
+      "name": "糖尿病评估全套",
+      "icon": "🍬",
+      "summary": "FPG/PPG + HbA1c/GA + C 肽 + UACR/eGFR + 血脂四项 + 血酮",
+      "preferredSpecialties": [
+        "endo"
+      ],
+      "keys": [
+        "fpg",
+        "ppg2h",
+        "hba1c",
+        "ga",
+        "cpep0",
+        "cpep2h",
+        "bohb",
+        "uacr",
+        "scr",
+        "egfr",
+        "ldl",
+        "tg",
+        "tc",
+        "hdl",
+        "alt",
+        "k"
+      ]
+    },
+    {
+      "id": "thyroid",
+      "name": "甲功抗体全套",
+      "icon": "🦋",
+      "summary": "TSH/FT4/FT3 + TPOAb/TgAb/TRAb + 血常规/肝功（ATD 安全基线）",
+      "preferredSpecialties": [
+        "endo",
+        "cardio",
+        "onco"
+      ],
+      "keys": [
+        "tsh",
+        "ft4",
+        "ft3",
+        "tt4",
+        "tt3",
+        "tpoab",
+        "tgab",
+        "trab",
+        "tg_thyroid",
+        "calcitonin",
+        "wbc",
+        "anc",
+        "alt",
+        "tbil"
+      ]
+    },
+    {
+      "id": "secondary-htn",
+      "name": "继发高血压/肾上腺套",
+      "icon": "🩻",
+      "summary": "血钾/尿钾 + ARR (醛固酮/肾素) + 08/16/00h 皮质醇/ACTH + MN/NMN",
+      "preferredSpecialties": [
+        "endo",
+        "cardio",
+        "nephro"
+      ],
+      "keys": [
+        "k",
+        "na",
+        "hco3_v",
+        "u_k24",
+        "pac",
+        "pra",
+        "arr",
+        "cortisol8",
+        "cortisol0",
+        "acth8",
+        "mn",
+        "nmn",
+        "scr",
+        "egfr"
+      ]
+    },
+    {
+      "id": "nephrology",
+      "name": "肾病与电解质全套",
+      "icon": "🫘",
+      "summary": "肾功/CysC/尿酸 + 尿沉渣/UACR/24h尿蛋白 + 电解质钙磷PTH + 贫血铁代谢",
+      "preferredSpecialties": [
+        "nephro",
+        "rheum"
+      ],
+      "keys": [
+        "scr",
+        "egfr",
+        "bun",
+        "ua",
+        "cysc",
+        "u_rbc",
+        "u_rbc_dys",
+        "uacr",
+        "u_pro24",
+        "k",
+        "na",
+        "hco3_v",
+        "ca",
+        "p",
+        "ipth",
+        "vitd25",
+        "hb",
+        "ferritin",
+        "tsat"
+      ]
+    },
+    {
+      "id": "cardiac",
+      "name": "胸痛心衰心标套",
+      "icon": "❤️",
+      "summary": "hs-cTnI/T + BNP/NT-proBNP + D-二聚体 + CK-MB + 电解质 + 血脂 + 肾功 + TSH",
+      "preferredSpecialties": [
+        "cardio",
+        "emergency"
+      ],
+      "keys": [
+        "hscTn",
+        "ckmb",
+        "ntprobnp",
+        "bnp",
+        "ddimer",
+        "k",
+        "mg",
+        "scr",
+        "egfr",
+        "ldl",
+        "tg",
+        "tsh",
+        "inr",
+        "hb"
+      ]
+    },
+    {
+      "id": "infection",
+      "name": "感染/发热待查套",
+      "icon": "🦠",
+      "summary": "血常规/ANC + CRP/PCT/ESR/IL-6 + 乳酸 + 肝肾功 + G/GM + T-SPOT",
+      "preferredSpecialties": [
+        "infect",
+        "pulm",
+        "heme",
+        "emergency"
+      ],
+      "keys": [
+        "wbc",
+        "neut_pct",
+        "anc",
+        "plt",
+        "crp",
+        "pct",
+        "esr",
+        "il6",
+        "lac",
+        "alt",
+        "tbil",
+        "alb",
+        "scr",
+        "g_test",
+        "gm_test",
+        "tspot"
+      ]
+    }
+  ]
+}

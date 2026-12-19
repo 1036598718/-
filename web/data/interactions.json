@@ -1,0 +1,697 @@
+{
+  "version": "2.0",
+  "note": "32 组高频高危临床药物相互作用 (DDI) 规则。兼用于『药库防雷器』查询及『管床医嘱本』自动冲突检测。",
+  "interactions": [
+    {
+      "id": "ddi-01",
+      "severity": "danger",
+      "title": "碳青霉烯 + 丙戊酸钠",
+      "keywordsA": [
+        "美罗培南",
+        "亚胺培南",
+        "厄他培南",
+        "比阿培南"
+      ],
+      "keywordsB": [
+        "丙戊酸",
+        "德巴金"
+      ],
+      "risk": "碳青霉烯可在 24–48h 令丙戊酸血药浓度暴跌 70–90%，立刻诱发癫痫大发作持续状态",
+      "action": "严禁联用！换用其他抗生素（如头孢/哌他）或临时加换左乙拉西坦抗癫痫",
+      "sources": [
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-02",
+      "severity": "danger",
+      "title": "ACEI + 沙库巴曲缬沙坦 (ARNI)",
+      "keywordsA": [
+        "培哚普利",
+        "依那普利",
+        "贝那普利",
+        "福辛普利",
+        "雷米普利",
+        "卡托普利"
+      ],
+      "keywordsB": [
+        "沙库巴曲",
+        "诺欣妥",
+        "ARNI"
+      ],
+      "risk": "双重抑制缓激肽降解，极高诱发致命喉头血管神经性水肿！",
+      "action": "绝对禁止联用！ACEI 切换 ARNI 必须停药洗脱 ≥36 小时",
+      "sources": [
+        "cma-hf",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-03",
+      "severity": "danger",
+      "title": "硝酸酯类 + PDE5 抑制剂",
+      "keywordsA": [
+        "硝酸甘油",
+        "单硝酸异山梨酯",
+        "硝酸异山梨酯",
+        "硝普钠"
+      ],
+      "keywordsB": [
+        "西地那非",
+        "他达拉非",
+        "伐地那非"
+      ],
+      "risk": "协同强效扩血管引发难治性致命性低血压休克",
+      "action": "24–48h 内绝对禁止联用！胸痛问诊必问是否用过伟哥",
+      "sources": [
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-04",
+      "severity": "danger",
+      "title": "头孢曲松钠 + 含钙液体",
+      "keywordsA": [
+        "头孢曲松"
+      ],
+      "keywordsB": [
+        "葡萄糖酸钙",
+        "氯化钙",
+        "乳酸林格",
+        "复方氯化钠",
+        "卡文",
+        "钙"
+      ],
+      "risk": "静脉通路同输立刻析出头孢曲松钙致命不溶性微粒栓塞肺肾！",
+      "action": "严禁同管同瓶混合！间隔冲管或另行建通路",
+      "sources": [
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-05",
+      "severity": "danger",
+      "title": "硫唑嘌呤 / 巯嘌呤 + 别嘌醇 / 非布司他",
+      "keywordsA": [
+        "硫唑嘌呤",
+        "巯嘌呤"
+      ],
+      "keywordsB": [
+        "别嘌醇",
+        "非布司他"
+      ],
+      "risk": "黄嘌呤氧化酶抑制剂阻断巯嘌呤代谢致致命全血细胞骨髓抑制",
+      "action": "严格禁忌（尤非布司他），极迫不得已时硫唑嘌呤减至 1/4 并每周盯血常规",
+      "sources": [
+        "lexicomp-uptodate",
+        "cma-rheum"
+      ]
+    },
+    {
+      "id": "ddi-06",
+      "severity": "danger",
+      "title": "二甲双胍 + 碘造影剂 (eGFR 减退)",
+      "keywordsA": [
+        "二甲双胍"
+      ],
+      "keywordsB": [
+        "碘造影",
+        "增强CT",
+        "冠造",
+        "CTA",
+        "碘海醇",
+        "碘克沙醇"
+      ],
+      "risk": "若造影诱发一过性 AKI，二甲双胍蓄积诱发致命乳酸性酸中毒 (MALA)",
+      "action": "增强 CT / 冠造当日及前后 48h 暂停二甲双胍，复查肌酐平稳再恢复",
+      "sources": [
+        "cma-dm",
+        "cn-consensus-crs-aki"
+      ]
+    },
+    {
+      "id": "ddi-07",
+      "severity": "danger",
+      "title": "高钾风险叠加 (RASi + MRA + 补钾 / 保钾利尿)",
+      "keywordsA": [
+        "培哚普利",
+        "依那普利",
+        "厄贝沙坦",
+        "缬沙坦",
+        "沙库巴曲"
+      ],
+      "keywordsB": [
+        "螺内酯",
+        "非奈利酮",
+        "氯化钾",
+        "氨苯蝶啶",
+        "阿米洛利"
+      ],
+      "risk": "显著叠加高钾血症（K⁺ ≥6.0 室颤/骤停风险）",
+      "action": "心衰新四联虽需联用但禁同时猛补钾，1–2 周复查 K⁺ 守 ≤5.0–5.5",
+      "sources": [
+        "cn-consensus-lytes",
+        "kdigo-ckd"
+      ]
+    },
+    {
+      "id": "ddi-08",
+      "severity": "danger",
+      "title": "华法林 + 胺碘酮 / 氟康唑 / 甲硝唑",
+      "keywordsA": [
+        "华法林"
+      ],
+      "keywordsB": [
+        "胺碘酮",
+        "氟康唑",
+        "伏立康唑",
+        "甲硝唑",
+        "左氧氟沙星",
+        "莫西沙星"
+      ],
+      "risk": "强力抑制华法林 CYP2C9 代谢，INR 3–5 天内飙升 >5 致脑/消化道大出血！",
+      "action": "联用即刻先下调华法林剂量 25–50% 并 48–72h 复查 INR",
+      "sources": [
+        "lexicomp-uptodate",
+        "cma-af"
+      ]
+    },
+    {
+      "id": "ddi-09",
+      "severity": "danger",
+      "title": "β 阻滞剂 (美托洛尔等) + 非二氢吡啶 CCB",
+      "keywordsA": [
+        "美托洛尔",
+        "比索洛尔",
+        "卡维地洛",
+        "普萘洛尔",
+        "艾司洛尔"
+      ],
+      "keywordsB": [
+        "维拉帕米",
+        "地尔硫卓",
+        "合心爽"
+      ],
+      "risk": "双重强抑窦房结与房室结，极易诱发严重心动过缓、三度 AVB 或停搏",
+      "action": "尽量避免静脉/口服联用（尤心衰/老年人）",
+      "sources": [
+        "esc-guidelines",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "ddi-10",
+      "severity": "danger",
+      "title": "QTc 延长危险叠加 (胺碘酮 + 氟喹诺酮/大环/昂丹)",
+      "keywordsA": [
+        "胺碘酮",
+        "索他洛尔"
+      ],
+      "keywordsB": [
+        "左氧氟沙星",
+        "莫西沙星",
+        "阿奇霉素",
+        "克拉霉素",
+        "氟康唑",
+        "昂丹司琼",
+        "氟哌啶醇"
+      ],
+      "risk": "诱发尖端扭转型室速 (TdP) 猝死（合并低钾低镁雪上加霜！）",
+      "action": "避开重叠！必查 ECG QTc (<480–500 ms) 并守稳血钾 ≥4.0、血镁 ≥0.8",
+      "sources": [
+        "acc-aha",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "ddi-11",
+      "severity": "warn",
+      "title": "氯吡格雷 + 奥美拉唑 / 艾司奥美拉唑",
+      "keywordsA": [
+        "氯吡格雷"
+      ],
+      "keywordsB": [
+        "奥美拉唑",
+        "艾司奥美拉唑"
+      ],
+      "risk": "奥美/艾司奥美抑 CYP2C19 阻断氯吡格雷活化增加支架血栓",
+      "action": "合并氯吡格雷护胃首选『泮托拉唑』或『雷贝拉唑』",
+      "sources": [
+        "esc-guidelines",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "ddi-12",
+      "severity": "warn",
+      "title": "哌拉西林他唑巴坦 + 万古霉素",
+      "keywordsA": [
+        "哌拉西林"
+      ],
+      "keywordsB": [
+        "万古霉素"
+      ],
+      "risk": "协同增加急性肾小管间质损伤 (AKI) 发生率达 2–3 倍",
+      "action": "需联 MRSA+阴性菌时改用头孢吡肟/美罗培南+万古，或改哌他+利奈唑胺",
+      "sources": [
+        "sanford-abx",
+        "idsa-abx"
+      ]
+    },
+    {
+      "id": "ddi-13",
+      "severity": "warn",
+      "title": "肾毒『三联打击』 (RASi + 利尿剂 + NSAIDs)",
+      "keywordsA": [
+        "布洛芬",
+        "双氯芬酸",
+        "洛索洛芬",
+        "塞来昔布",
+        "依托考昔",
+        "美洛昔康"
+      ],
+      "keywordsB": [
+        "培哚普利",
+        "依那普利",
+        "厄贝沙坦",
+        "缬沙坦",
+        "沙库巴曲",
+        "呋塞米",
+        "氢氯噻嗪"
+      ],
+      "risk": "入球小动脉收缩+出球小动脉舒张+血容量少 → 骤发严重 AKI！",
+      "action": "心衰/CKD/降压患者严格避免随手加用 NSAIDs 止痛退热！",
+      "sources": [
+        "kdigo-ckd",
+        "cma-ckd"
+      ]
+    },
+    {
+      "id": "ddi-14",
+      "severity": "warn",
+      "title": "阿托伐他汀/辛伐他汀 + 克拉霉素/伊曲康唑",
+      "keywordsA": [
+        "阿托伐他汀",
+        "辛伐他汀"
+      ],
+      "keywordsB": [
+        "克拉霉素",
+        "红霉素",
+        "伊曲康唑",
+        "伏立康唑",
+        "利托那韦"
+      ],
+      "risk": "CYP3A4 强效抑制致他汀血浓度飙高数倍诱发横纹肌溶解 (AKI)",
+      "action": "停他汀期间或换用瑞舒伐/匹伐/普伐他汀 + 阿奇霉素",
+      "sources": [
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-15",
+      "severity": "warn",
+      "title": "GLP-1RA + DPP-4i 重复靶点",
+      "keywordsA": [
+        "司美格鲁肽",
+        "利拉鲁肽",
+        "度拉糖肽",
+        "替尔泊肽"
+      ],
+      "keywordsB": [
+        "西格列汀",
+        "利格列汀",
+        "沙格列汀",
+        "阿格列汀",
+        "维格列汀"
+      ],
+      "risk": "同为肠促胰素通路无额外降糖获益，反而叠加恶心胰腺风险及费用",
+      "action": "启 GLP-1RA 时常规停用原 DPP-4i",
+      "sources": [
+        "ada-soc",
+        "cma-dm"
+      ]
+    },
+    {
+      "id": "ddi-16",
+      "severity": "warn",
+      "title": "左甲状腺素 + 铁剂 / 钙剂 / PPI",
+      "keywordsA": [
+        "左甲状腺素",
+        "优甲乐"
+      ],
+      "keywordsB": [
+        "碳酸钙",
+        "葡萄糖酸钙",
+        "蔗糖铁",
+        "琥珀酸亚铁",
+        "多糖铁",
+        "泮托拉唑",
+        "奥美拉唑"
+      ],
+      "risk": "胃肠道螯合或酸度升高致左甲状腺素吸收率暴跌 30–50%",
+      "action": "左甲状腺素晨起空腹单用，与钙/铁/抑酸药严格错开至少 4 小时！",
+      "sources": [
+        "ata-endo",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-17",
+      "severity": "warn",
+      "title": "氟喹诺酮 + 钙铁铝镁阳离子口服剂",
+      "keywordsA": [
+        "左氧氟沙星",
+        "莫西沙星",
+        "环丙沙星"
+      ],
+      "keywordsB": [
+        "碳酸钙",
+        "琥珀酸亚铁",
+        "铝碳酸镁",
+        "硫糖铝",
+        "多糖铁"
+      ],
+      "risk": "多价阳离子在肠道与喹诺酮螯合失效（抗菌失败！）",
+      "action": "口服时间错开 ≥2 小时",
+      "sources": [
+        "sanford-abx",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-18",
+      "severity": "warn",
+      "title": "地高辛 + 胺碘酮 / 维拉帕米 / 呋塞米低钾",
+      "keywordsA": [
+        "地高辛"
+      ],
+      "keywordsB": [
+        "胺碘酮",
+        "维拉帕米",
+        "地尔硫卓",
+        "克拉霉素",
+        "呋塞米"
+      ],
+      "risk": "抑 P-gp 升高地高辛浓 + 利尿低钾极易致洋地黄中毒致命心律失常",
+      "action": "联用胺碘酮立刻把地高辛减半，密切查 K⁺ 与地高辛谷浓度 (<1.2 ng/mL)",
+      "sources": [
+        "cma-hf",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "ddi-19",
+      "severity": "warn",
+      "title": "氨茶碱 + 环丙沙星 / 克拉霉素",
+      "keywordsA": [
+        "氨茶碱",
+        "茶碱"
+      ],
+      "keywordsB": [
+        "环丙沙星",
+        "依诺沙星",
+        "克拉霉素",
+        "西咪替丁"
+      ],
+      "risk": "茶碱清除明显下降致恶心呕吐抽搐室速中毒",
+      "action": "避免联用或改多索茶碱/减半并监测茶碱浓度",
+      "sources": [
+        "gina-gold",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "ddi-20",
+      "severity": "warn",
+      "title": "含乙醇氢化可的松 + 头孢哌酮舒巴坦 / 甲硝唑",
+      "keywordsA": [
+        "头孢哌酮",
+        "头孢曲松",
+        "甲硝唑",
+        "替硝唑"
+      ],
+      "keywordsB": [
+        "氢化可的松注射液"
+      ],
+      "risk": "若使用含酒精溶剂的普通氢化可的松易诱发双硫仑样休克（潮红、低血压）",
+      "action": "务必选用『注射用氢化可的松琥珀酸钠（无醇水溶性）』！",
+      "sources": [
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-21",
+      "severity": "warn",
+      "title": "非选择性 β 阻滞剂 + 肾上腺素 (过敏休克除外警示) / 嗜铬未阻α",
+      "keywordsA": [
+        "普萘洛尔",
+        "美托洛尔",
+        "比索洛尔"
+      ],
+      "keywordsB": [
+        "多巴胺",
+        "去甲肾上腺素"
+      ],
+      "risk": "未阻断 α 受体直接单用 β 阻滞可令嗜铬细胞瘤血压飙破天际",
+      "action": "嗜铬必须先酚苄明/哌唑嗪充分阻 α 后再小心加 β 阻滞",
+      "sources": [
+        "williams-endo",
+        "ata-endo"
+      ]
+    },
+    {
+      "id": "ddi-22",
+      "severity": "warn",
+      "title": "甲氨蝶呤 + 复方新诺明 / 大剂量 NSAIDs / PPI",
+      "keywordsA": [
+        "甲氨蝶呤"
+      ],
+      "keywordsB": [
+        "磺胺",
+        "复方新诺明",
+        "布洛芬",
+        "双氯芬酸",
+        "泮托拉唑"
+      ],
+      "risk": "共同抑制叶酸及肾小管排泄致致命全血减少骨髓衰竭",
+      "action": "使用甲氨蝶呤严禁私加高剂量 NSAIDs 或治疗量磺胺",
+      "sources": [
+        "eular-acr",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "ddi-23",
+      "severity": "warn",
+      "title": "阿司匹林 (>100mg) + 替格瑞洛",
+      "keywordsA": [
+        "替格瑞洛"
+      ],
+      "keywordsB": [
+        "阿司匹林"
+      ],
+      "risk": "阿司匹林 >100 mg/d 反削弱替格瑞洛抗血小板心血管获益",
+      "action": "联用时阿司匹林每日严格控制在 75–100 mg!",
+      "sources": [
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ddi-24",
+      "severity": "warn",
+      "title": "利奈唑胺 + SSRI/SNRI 抗抑郁药 / 哌替啶",
+      "keywordsA": [
+        "利奈唑胺"
+      ],
+      "keywordsB": [
+        "舍曲林",
+        "艾司西酞普兰",
+        "氟西汀",
+        "帕罗西汀",
+        "文拉法辛",
+        "度洛西汀",
+        "哌替啶",
+        "曲马多"
+      ],
+      "risk": "利奈唑胺为弱 MAOI，叠加易致高热大汗肌阵挛『5-羟色胺综合征』",
+      "action": "密切监高热瞻妄，必要时换万古/达托霉素",
+      "sources": [
+        "sanford-abx",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "ddi-25",
+      "severity": "danger",
+      "title": "未纠正肾皮减 + 先启左甲状腺素",
+      "keywordsA": [
+        "左甲状腺素",
+        "优甲乐"
+      ],
+      "keywordsB": [
+        "低钠未纠",
+        "氢化可的松未用"
+      ],
+      "risk": "加速皮质醇清除诱发致命急性肾上腺危象",
+      "action": "全垂体减退 / ICI 垂体炎必先氢化可的松再加左甲状腺素！",
+      "sources": [
+        "williams-endo",
+        "cn-consensus-irae"
+      ]
+    },
+    {
+      "id": "ddi-26",
+      "severity": "danger",
+      "title": "胰岛素静泵启动时血钾 <3.5",
+      "keywordsA": [
+        "胰岛素"
+      ],
+      "keywordsB": [
+        "低钾"
+      ],
+      "risk": "胰岛素驱动 K⁺ 快速内移致极重度低钾室颤骤停",
+      "action": "K⁺ <3.5 mmol/L 严禁启动静脉胰岛素泵，先补钾至 ≥3.5！",
+      "sources": [
+        "intl-consensus-hgc",
+        "cn-consensus-lytes"
+      ]
+    },
+    {
+      "id": "ddi-27",
+      "severity": "warn",
+      "title": "糖皮质激素 + NSAIDs 叠加胃出血",
+      "keywordsA": [
+        "泼尼松",
+        "甲泼尼龙",
+        "地塞米松",
+        "氢化可的松"
+      ],
+      "keywordsB": [
+        "阿司匹林",
+        "布洛芬",
+        "双氯芬酸",
+        "洛索洛芬",
+        "依托考昔"
+      ],
+      "risk": "上消化道穿孔/大出血风险呈几何倍增",
+      "action": "如必需联用高危人群务必加用 PPI 护胃",
+      "sources": [
+        "cma-gi",
+        "eular-acr"
+      ]
+    },
+    {
+      "id": "ddi-28",
+      "severity": "warn",
+      "title": "苯妥英 / 利福平 + DOAC / 华法林 / 激素",
+      "keywordsA": [
+        "利福平",
+        "苯妥英",
+        "卡马西平"
+      ],
+      "keywordsB": [
+        "利伐沙班",
+        "艾多沙班",
+        "达比加群",
+        "华法林",
+        "泼尼松",
+        "左甲状腺素"
+      ],
+      "risk": "超强肝酶/P-gp 诱导使抗凝药/激素骤然失效致卒中栓塞或肾上腺危象！",
+      "action": "避开强诱导剂联用，抗结核期间糖皮质激素剂量往往需翻倍！",
+      "sources": [
+        "lexicomp-uptodate",
+        "esc-guidelines"
+      ]
+    },
+    {
+      "id": "ddi-29",
+      "severity": "warn",
+      "title": "口服胰岛素促泌剂 (格列美脲/格列齐特) + 喹诺酮/磺胺",
+      "keywordsA": [
+        "格列美脲",
+        "格列齐特",
+        "格列吡嗪",
+        "格列喹酮",
+        "瑞格列奈"
+      ],
+      "keywordsB": [
+        "左氧氟沙星",
+        "莫西沙星",
+        "复方新诺明"
+      ],
+      "risk": "置换蛋白结合及促进释放致顽固致死性持久低血糖",
+      "action": "联用期间高危老人频繁测指尖血糖，必要停促泌剂",
+      "sources": [
+        "ada-soc",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "ddi-30",
+      "severity": "warn",
+      "title": "两性霉素B / 氨基糖苷 + 袢利尿剂 / 万古",
+      "keywordsA": [
+        "两性霉素",
+        "阿米卡星",
+        "庆大霉素"
+      ],
+      "keywordsB": [
+        "呋塞米",
+        "万古霉素"
+      ],
+      "risk": "致命性耳聋与急性肾小管坏死双重叠加",
+      "action": "尽量避开联用并严密盯肌酐听力",
+      "sources": [
+        "sanford-abx",
+        "kdigo-ckd"
+      ]
+    },
+    {
+      "id": "ddi-31",
+      "severity": "warn",
+      "title": "胰岛素 + α/β 阻滞剂（尤其非选择性普萘洛尔）",
+      "keywordsA": [
+        "胰岛素",
+        "甘精",
+        "门冬"
+      ],
+      "keywordsB": [
+        "普萘洛尔",
+        "美托洛尔"
+      ],
+      "risk": "掩盖低血糖早期心悸手抖预警（但保留大汗），延长低血糖恢复",
+      "action": "交待糖尿病人注意无端冷汗饥饿即刻测血糖",
+      "sources": [
+        "ada-soc",
+        "pmph-pharm"
+      ]
+    },
+    {
+      "id": "ddi-32",
+      "severity": "warn",
+      "title": "葡萄糖酸钙 + 洋地黄 (地高辛/西地兰)",
+      "keywordsA": [
+        "葡萄糖酸钙",
+        "氯化钙"
+      ],
+      "keywordsB": [
+        "地高辛",
+        "去乙酰毛花苷",
+        "西地兰"
+      ],
+      "risk": "高钙协同洋地黄强效增强心肌兴奋诱发致命心室颤动",
+      "action": "正在洋地黄化患者原则禁用静推钙剂（非低钙紧急致命莫推）",
+      "sources": [
+        "pmph-pharm",
+        "chp-clinical"
+      ]
+    }
+  ]
+}

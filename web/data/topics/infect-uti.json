@@ -1,0 +1,73 @@
+{
+  "id": "infect-uti",
+  "title": "尿路感染",
+  "kindLabel": "感染 · 抗菌药物精用",
+  "deptTitle": "感染",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "idsa-abx",
+    "pmph-im",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "idsa-abx": "2024 AMR / IDSA",
+    "pmph-im": "第 10 版 (2024)",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [
+    "egfr",
+    "qsofa"
+  ],
+  "relatedDrugs": [
+    "levofloxacin",
+    "ceftriaxone",
+    "piperacillin_tazobactam"
+  ],
+  "relatedScripts": [
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>单纯膀胱炎</strong>：无发热腰痛者可选 <strong>磷霉素氨丁三醇 3g 单剂</strong> 或 <strong>呋喃妥因</strong>（eGFR ≥30），无需覆盖全身静滴三代头孢。",
+        "<strong>急性肾盂肾炎 / 复杂性尿感</strong>：先留 <strong>中段尿培养 + 双套血培养</strong> 后给静脉 <strong>头孢曲松 2g qd</strong> 或 <strong>哌拉西林他唑巴坦</strong>；疑产 ESBL 耐药革兰阴性菌重症选用厄他培南或美罗培南，热退 48 小时后依据药敏降阶梯。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>排梗阻第一要务</strong>：高热寒战伴腰痛对抗菌药 48 小时无反应，立刻查 <strong>泌尿系超声</strong> 排查结石、梗阻或肾周脓肿，须急诊置管引流。",
+        "<strong>无症状菌尿原则</strong>：非妊娠及非泌尿外科侵入性操作前，老年人、糖尿病及留置导尿管者检出菌尿 <strong>严禁使用抗菌药</strong>。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "尿感治疗三大误区",
+      "bodyHtml": "1. <strong>左氧氟沙星</strong> 禁用于单纯膀胱炎一线首选且必须按 eGFR &lt;50 减量，高龄联用激素易致跟腱断裂。<br>2. <strong>莫西沙星</strong> 在尿液浓度极低，严禁用于尿路感染。<br>3. 导尿管相关尿感核心措施是 <strong>拔除或更换导尿管</strong>，而非无休止升级碳青霉烯。"
+    }
+  ]
+}

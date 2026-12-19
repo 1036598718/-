@@ -1,0 +1,462 @@
+{
+  "id": "endo-adrenal-insufficiency",
+  "title": "肾上腺皮质功能减退症",
+  "kindLabel": "内分泌 · 肾上腺疾病",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "williams-endo",
+    "intl-consensus-ese-eta",
+    "cn-consensus-irae",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "williams-endo": "15e (2024)",
+    "intl-consensus-ese-eta": "2023–2024",
+    "cn-consensus-irae": "2024 共识",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "corrNa"
+  ],
+  "relatedDrugs": [
+    "hydrocortisone_steroids"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>怀疑急性肾上腺危象先救命后等报告</strong>：出现难治性低血压/休克、剧烈呕吐腹痛、低钠+高钾或低血糖时，抽留 1 管急诊皮质醇+ACTH 血样后 <strong>立刻静推氢化可的松琥珀酸钠 <code>100 mg iv st</code></strong> + <strong>0.9% NS 快速扩容</strong>。",
+        "<strong>非急救清晨初筛阈值</strong>：<code>08:00</code> 血清皮质醇 <strong><code>&lt;83 nmol/L</code> (<code>&lt;3 μg/dL</code>)</strong> 高度确立；<strong><code>&gt;400–500 nmol/L</code></strong> 基本排除；中间灰区须做 <strong>250 μg ACTH 兴奋试验</strong>（峰值 <code>&lt;500 nmol/L</code> 确诊）。",
+        "<strong>一眼鉴别原发 vs 继发</strong>：原发性 (Addison 病) 表现为 <strong>皮肤黏膜黑褐色沉着 + 低钠高钾 + ACTH 显著升高</strong>；继发/三发 <strong>无色素沉着 + 血钾通常正常 + ACTH 偏低或不适当地正常</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "场景",
+        "标准化处方",
+        "关键执行与患者教育"
+      ],
+      "rows": [
+        [
+          "<strong>急性危象抢救</strong>",
+          "<strong>氢化可的松琥珀酸钠 <code>100 mg iv st</code></strong>，继以 <code>200 mg/24h</code> 持续静滴（或 <code>50 mg iv q6h</code>）",
+          "前 24h 快速补充 <code>0.9% NS 2–3 L</code> 纠脱水低钠；危机期大剂量氢可已兼盐皮质活性"
+        ],
+        [
+          "<strong>慢性维持 · 糖皮质</strong>",
+          "<strong>氢化可的松 <code>15–25 mg/d</code></strong> 分次模拟昼夜峰值（如 <code>07:30 10 mg + 14:30 5 mg</code>）",
+          "末次服药不晚于睡前 <code>4–6 小时</code> 防失眠；忌长期用地米维持"
+        ],
+        [
+          "<strong>慢性维持 · 盐皮质 (仅原发)</strong>",
+          "<strong>氟氢可的松 <code>0.05–0.2 mg po qd</code></strong> 晨服",
+          "监测坐立位血压无下降、血钾正常及无水肿；夏季出汗多酌情微加"
+        ],
+        [
+          "<strong>病假应激法则 (Sick-Day)</strong>",
+          "发热 <code>&gt;38℃</code>/感染/拔牙：<strong>口服氢可加倍（或 3 倍）连用 2–3 天</strong>",
+          "<strong>呕吐腹泻吐出药片时口服归零，必须立刻来院静注/肌注 <code>100 mg</code>！</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>替代药物精细化减负与微调</strong>：近年国际指南一致重申慢性替代 <strong>日总氢化可的松尽量压在生理等效区间 <code>15–20 mg/d</code></strong>（避免过去动辄 <code>30 mg/d</code> 造成医源性骨松、高血压与代谢损伤），疗效评估主要依赖精神体重血压等 <strong>临床体验而非频繁抽血测皮质醇峰谷</strong>。",
+        "<strong>利福平抗痨与肝酶诱导剂增量提醒</strong>：合并 <strong>肾上腺结核</strong> 启动含利福平抗痨方案（或联用卡马西平/苯妥英/米托坦）时，强肝药酶加速皮质醇清除，须主动将氢化可的松日量增至 <strong><code>2–3 倍</code></strong> 防诱发急性危象！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "肾上腺皮质减退五大临床死线",
+      "bodyHtml": "- 怀疑肾上腺危象却要等次晨 8 点或等待 ACTH 报告出来才肯给氢化可的松，可导致数小时内不可逆休克死亡。<br>- 同时存在甲减时先给左甲状腺素 (L-T4) 后补氢化可的松，必然加快皮质醇分解诱发危象。<br>- 长期服等效泼尼松 <code>≥5–10 mg/d</code> 超过 <code>3–4 周</code> 者遇感染手术突然停药，HPA 轴早已萎缩极易暴发药源性危象。<br>- 原发性 Addison 病仅予地塞米松 <code>0.75 mg</code> 替代而完全不用氟氢可的松/盐水，患者仍将反复低钠脱水休克。<br>- 患者频繁呕吐不止仍被医生嘱“在家把氢化可的松加倍口服观察”，药片全部吐出等于零吸收。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "肾上腺皮质功能减退症根据病变部位分为两类："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>原发性（Addison 病，肾上腺皮质全层破坏：糖+盐+雄激素均缺）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>自身免疫性肾上腺炎</strong>：占非感染高发区约 <code>80%</code>，常检出 21-羟化酶抗体，约半数合并桥本氏甲状腺炎、1 型糖尿病或早发卵巢功能减退，构成 <strong>自身免疫性多内分泌腺病综合征 (APS-1 / APS-2)</strong>；",
+        "<strong>感染与破坏性病变</strong>：我国临床仍需高度警惕 <strong>双侧肾上腺结核</strong>、深部真菌、CMV；双侧肾上腺出血梗死（暴发脑膜炎球菌脓毒症 Waterhouse-Friderichsen 综合征、抗磷脂综合征/华法林过度抗凝）、双侧恶性肿瘤转移及双侧肾上腺切除术后。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>继发性与三发性（仅垂体 ACTH 或下丘脑 CRH 不足，RAAS 调控的醛固酮通常完整）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>长期使用超生理外源性糖皮质激素后撤药过快</strong> 是临床最常见医源性原因；其余见于垂体瘤术后放疗、席汉综合征及 <strong>ICI 免疫治疗所致垂体炎</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床特征维度",
+        "原发性 (Addison 病)",
+        "继发性 / 三发性"
+      ],
+      "rows": [
+        [
+          "<strong>皮肤黏膜外观</strong>",
+          "<strong>显著全身或摩擦处黑褐色色素沉着</strong>（掌纹、指关节背、乳晕、齿龈、颊黏膜及陈旧瘢痕）",
+          "苍白萎黄，<strong>无色素沉着</strong>（缺乏 ACTH 升黑素效应）"
+        ],
+        [
+          "<strong>水电解质谱</strong>",
+          "<strong>低血钠 + 高血钾 + 轻度代谢性酸中毒</strong> + 喜咸食、直立低血压",
+          "<strong>稀释性低血钠</strong>（皮质醇缺乏解除对 ADH 抑制）+ 易发低血糖，<strong>血钾多正常</strong>"
+        ],
+        [
+          "<strong>肾上腺危象伪装</strong>",
+          "常以高热、剧烈腹痛肌紧张伴恶心呕吐、顽固血管活性药低反应休克伪装“感染休克或急腹症”",
+          "可由单纯感染或不当先补甲状腺素诱发昏迷休克"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>基础筛查</strong>：清晨 <code>08:00</code> 同步查血清皮质醇（<code>&lt;83 nmol/L</code> 支持诊断；<code>&gt;400–500 nmol/L</code> 排除；注意口服雌激素升高 CBG 会拉高总皮质醇造成假正常，低蛋白血症相反会压低总皮质醇读数！）与血浆 ACTH（冰浴管送检，原发性显著↑，继发性↓或不适当地正常）。",
+        "<strong>250 μg ACTH 兴奋试验（金标准确诊灰区）</strong>：静注或肌注人工促皮质素 <code>250 μg</code>，<code>30 min</code> 与 <code>60 min</code> 皮质醇峰值 <strong><code>&lt;500 nmol/L</code> (<code>&lt;18 μg/dL</code>)</strong> 确诊（注意新发作不足 4 周的急性垂体术后因肾上腺皮质尚未废用性萎缩，250 μg 试验可出现假正常！）。",
+        "<strong>病因追查</strong>：非术后成人原发性患者常规查 <strong>21-羟化酶抗体</strong>、<strong>肾上腺平扫 CT</strong>（结核常示双侧肿大或钙化，自身免疫常呈双侧萎缩，同时排除出血/转移）及甲功筛选 APS-2。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"疑诊皮质功能减退<br>或不明低钠休克\"] --> B[\"08:00 抽血查皮质醇 + ACTH<br>危重者先抽留血立刻静推氢可 100mg\"]\n  B -- \"皮质醇低 且 ACTH显著升高\" --> C[\"确诊原发性 Addison病<br>查 21-OHAb + 肾上腺 CT 排结核/出血\"]\n  B -- \"皮质醇低 且 ACTH偏低/正常\" --> D[\"确诊继发性/三发性<br>排查外源激素史 + 鞍区 MRI\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：临床最容易漏诊 <strong>“以稀释性低钠为主的继发性肾上腺皮质减退”</strong>——其尿钠、尿渗透压表现与 SIADH 完全一致，故任何疑似 SIADH 患者必须查清晨皮质醇排除皮质减退后再限水或开托伐普坦！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>长期护航与患者识别卡</strong>：规范教育患者随身携带标明“肾上腺皮质功能减退，危急需静推氢化可的松”的急救信息卡及自备急诊针剂；每年筛查甲状腺功能、血糖、维生素 B12（APS-2 常伴自身免疫性萎缩性胃炎与甲减）。",
+        "<strong>跨科联动</strong>：<strong>急诊与重症医学科</strong>（对升高去甲肾上腺素仍难稳压的休克第一时间疑诊危象给氢可）；<strong>感染科</strong>（规范抗痨同时上调氢可剂量防利福平诱导危象）；<strong>肿瘤科</strong>（ICI 治疗后乏力低钠即查晨皮质醇）。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>怀疑急性肾上腺危象先救命后等报告</strong>：出现难治性低血压/休克、剧烈呕吐腹痛、低钠+高钾或低血糖时，抽留 1 管急诊皮质醇+ACTH 血样后 <strong>立刻静推氢化可的松琥珀酸钠 <code>100 mg iv st</code></strong> + <strong>0.9% NS 快速扩容</strong>。",
+        "<strong>非急救清晨初筛阈值</strong>：<code>08:00</code> 血清皮质醇 <strong><code>&lt;83 nmol/L</code> (<code>&lt;3 μg/dL</code>)</strong> 高度确立；<strong><code>&gt;400–500 nmol/L</code></strong> 基本排除；中间灰区须做 <strong>250 μg ACTH 兴奋试验</strong>（峰值 <code>&lt;500 nmol/L</code> 确诊）。",
+        "<strong>一眼鉴别原发 vs 继发</strong>：原发性 (Addison 病) 表现为 <strong>皮肤黏膜黑褐色沉着 + 低钠高钾 + ACTH 显著升高</strong>；继发/三发 <strong>无色素沉着 + 血钾通常正常 + ACTH 偏低或不适当地正常</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "场景",
+        "标准化处方",
+        "关键执行与患者教育"
+      ],
+      "rows": [
+        [
+          "<strong>急性危象抢救</strong>",
+          "<strong>氢化可的松琥珀酸钠 <code>100 mg iv st</code></strong>，继以 <code>200 mg/24h</code> 持续静滴（或 <code>50 mg iv q6h</code>）",
+          "前 24h 快速补充 <code>0.9% NS 2–3 L</code> 纠脱水低钠；危机期大剂量氢可已兼盐皮质活性"
+        ],
+        [
+          "<strong>慢性维持 · 糖皮质</strong>",
+          "<strong>氢化可的松 <code>15–25 mg/d</code></strong> 分次模拟昼夜峰值（如 <code>07:30 10 mg + 14:30 5 mg</code>）",
+          "末次服药不晚于睡前 <code>4–6 小时</code> 防失眠；忌长期用地米维持"
+        ],
+        [
+          "<strong>慢性维持 · 盐皮质 (仅原发)</strong>",
+          "<strong>氟氢可的松 <code>0.05–0.2 mg po qd</code></strong> 晨服",
+          "监测坐立位血压无下降、血钾正常及无水肿；夏季出汗多酌情微加"
+        ],
+        [
+          "<strong>病假应激法则 (Sick-Day)</strong>",
+          "发热 <code>&gt;38℃</code>/感染/拔牙：<strong>口服氢可加倍（或 3 倍）连用 2–3 天</strong>",
+          "<strong>呕吐腹泻吐出药片时口服归零，必须立刻来院静注/肌注 <code>100 mg</code>！</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>替代药物精细化减负与微调</strong>：近年国际指南一致重申慢性替代 <strong>日总氢化可的松尽量压在生理等效区间 <code>15–20 mg/d</code></strong>（避免过去动辄 <code>30 mg/d</code> 造成医源性骨松、高血压与代谢损伤），疗效评估主要依赖精神体重血压等 <strong>临床体验而非频繁抽血测皮质醇峰谷</strong>。",
+        "<strong>利福平抗痨与肝酶诱导剂增量提醒</strong>：合并 <strong>肾上腺结核</strong> 启动含利福平抗痨方案（或联用卡马西平/苯妥英/米托坦）时，强肝药酶加速皮质醇清除，须主动将氢化可的松日量增至 <strong><code>2–3 倍</code></strong> 防诱发急性危象！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "肾上腺皮质减退五大临床死线",
+      "bodyHtml": "- 怀疑肾上腺危象却要等次晨 8 点或等待 ACTH 报告出来才肯给氢化可的松，可导致数小时内不可逆休克死亡。<br>- 同时存在甲减时先给左甲状腺素 (L-T4) 后补氢化可的松，必然加快皮质醇分解诱发危象。<br>- 长期服等效泼尼松 <code>≥5–10 mg/d</code> 超过 <code>3–4 周</code> 者遇感染手术突然停药，HPA 轴早已萎缩极易暴发药源性危象。<br>- 原发性 Addison 病仅予地塞米松 <code>0.75 mg</code> 替代而完全不用氟氢可的松/盐水，患者仍将反复低钠脱水休克。<br>- 患者频繁呕吐不止仍被医生嘱“在家把氢化可的松加倍口服观察”，药片全部吐出等于零吸收。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "肾上腺皮质功能减退症根据病变部位分为两类："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>原发性（Addison 病，肾上腺皮质全层破坏：糖+盐+雄激素均缺）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>自身免疫性肾上腺炎</strong>：占非感染高发区约 <code>80%</code>，常检出 21-羟化酶抗体，约半数合并桥本氏甲状腺炎、1 型糖尿病或早发卵巢功能减退，构成 <strong>自身免疫性多内分泌腺病综合征 (APS-1 / APS-2)</strong>；",
+        "<strong>感染与破坏性病变</strong>：我国临床仍需高度警惕 <strong>双侧肾上腺结核</strong>、深部真菌、CMV；双侧肾上腺出血梗死（暴发脑膜炎球菌脓毒症 Waterhouse-Friderichsen 综合征、抗磷脂综合征/华法林过度抗凝）、双侧恶性肿瘤转移及双侧肾上腺切除术后。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>继发性与三发性（仅垂体 ACTH 或下丘脑 CRH 不足，RAAS 调控的醛固酮通常完整）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>长期使用超生理外源性糖皮质激素后撤药过快</strong> 是临床最常见医源性原因；其余见于垂体瘤术后放疗、席汉综合征及 <strong>ICI 免疫治疗所致垂体炎</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床特征维度",
+        "原发性 (Addison 病)",
+        "继发性 / 三发性"
+      ],
+      "rows": [
+        [
+          "<strong>皮肤黏膜外观</strong>",
+          "<strong>显著全身或摩擦处黑褐色色素沉着</strong>（掌纹、指关节背、乳晕、齿龈、颊黏膜及陈旧瘢痕）",
+          "苍白萎黄，<strong>无色素沉着</strong>（缺乏 ACTH 升黑素效应）"
+        ],
+        [
+          "<strong>水电解质谱</strong>",
+          "<strong>低血钠 + 高血钾 + 轻度代谢性酸中毒</strong> + 喜咸食、直立低血压",
+          "<strong>稀释性低血钠</strong>（皮质醇缺乏解除对 ADH 抑制）+ 易发低血糖，<strong>血钾多正常</strong>"
+        ],
+        [
+          "<strong>肾上腺危象伪装</strong>",
+          "常以高热、剧烈腹痛肌紧张伴恶心呕吐、顽固血管活性药低反应休克伪装“感染休克或急腹症”",
+          "可由单纯感染或不当先补甲状腺素诱发昏迷休克"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>基础筛查</strong>：清晨 <code>08:00</code> 同步查血清皮质醇（<code>&lt;83 nmol/L</code> 支持诊断；<code>&gt;400–500 nmol/L</code> 排除；注意口服雌激素升高 CBG 会拉高总皮质醇造成假正常，低蛋白血症相反会压低总皮质醇读数！）与血浆 ACTH（冰浴管送检，原发性显著↑，继发性↓或不适当地正常）。",
+        "<strong>250 μg ACTH 兴奋试验（金标准确诊灰区）</strong>：静注或肌注人工促皮质素 <code>250 μg</code>，<code>30 min</code> 与 <code>60 min</code> 皮质醇峰值 <strong><code>&lt;500 nmol/L</code> (<code>&lt;18 μg/dL</code>)</strong> 确诊（注意新发作不足 4 周的急性垂体术后因肾上腺皮质尚未废用性萎缩，250 μg 试验可出现假正常！）。",
+        "<strong>病因追查</strong>：非术后成人原发性患者常规查 <strong>21-羟化酶抗体</strong>、<strong>肾上腺平扫 CT</strong>（结核常示双侧肿大或钙化，自身免疫常呈双侧萎缩，同时排除出血/转移）及甲功筛选 APS-2。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"疑诊皮质功能减退<br>或不明低钠休克\"] --> B[\"08:00 抽血查皮质醇 + ACTH<br>危重者先抽留血立刻静推氢可 100mg\"]\n  B -- \"皮质醇低 且 ACTH显著升高\" --> C[\"确诊原发性 Addison病<br>查 21-OHAb + 肾上腺 CT 排结核/出血\"]\n  B -- \"皮质醇低 且 ACTH偏低/正常\" --> D[\"确诊继发性/三发性<br>排查外源激素史 + 鞍区 MRI\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：临床最容易漏诊 <strong>“以稀释性低钠为主的继发性肾上腺皮质减退”</strong>——其尿钠、尿渗透压表现与 SIADH 完全一致，故任何疑似 SIADH 患者必须查清晨皮质醇排除皮质减退后再限水或开托伐普坦！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>长期护航与患者识别卡</strong>：规范教育患者随身携带标明“肾上腺皮质功能减退，危急需静推氢化可的松”的急救信息卡及自备急诊针剂；每年筛查甲状腺功能、血糖、维生素 B12（APS-2 常伴自身免疫性萎缩性胃炎与甲减）。",
+        "<strong>跨科联动</strong>：<strong>急诊与重症医学科</strong>（对升高去甲肾上腺素仍难稳压的休克第一时间疑诊危象给氢可）；<strong>感染科</strong>（规范抗痨同时上调氢可剂量防利福平诱导危象）；<strong>肿瘤科</strong>（ICI 治疗后乏力低钠即查晨皮质醇）。"
+      ]
+    }
+  ]
+}

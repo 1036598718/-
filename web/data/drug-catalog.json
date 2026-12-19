@@ -1,0 +1,4865 @@
+{
+  "version": "2.0",
+  "drugs": [
+    {
+      "id": "norepinephrine",
+      "chapter": "ch01",
+      "subclass": "α/β 受体激动升压强心药",
+      "name": "去甲肾上腺素",
+      "enName": "Norepinephrine (NE)",
+      "defaultSpec": "12 mg + 5% GS 至 50 mL（240 μg/mL）",
+      "hospitalOverrideable": true,
+      "dosage": "微泵 0.05–0.5 μg/kg/min 起始，极危休克可滴定至 1–2 μg/kg/min，维持 MAP ≥65 mmHg",
+      "titration": "每 5–15 min 视动脉压与指脉灌注调节 0.02–0.05 μg/kg/min；高剂量反应差加垂体后叶素/氢化可的松",
+      "maxDose": "常规 ≤1–2 μg/kg/min",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "权衡获益挽救休克",
+      "contraindications": "未充分液体复苏的纯粹低血容量性休克禁忌单用强缩血管；外周漏液可致组织坏死（须酚妥拉明局部拮抗）",
+      "pearls": "脓毒性休克及多数分布性/心源性休克绝对首选一线升压药；首选中心静脉泵入，抢救初期可短时粗大外周静脉过渡",
+      "orderTemplate": "去甲肾上腺素 12mg + 5%GS 至 50mL 微泵维持，起始 ___ mL/h，目标 MAP ≥65 mmHg",
+      "sources": [
+        "ssc-sepsis",
+        "pmph-pharm",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "epinephrine",
+      "chapter": "ch01",
+      "subclass": "α/β 受体激动升压强心药",
+      "name": "肾上腺素",
+      "enName": "Epinephrine / Adrenaline",
+      "defaultSpec": "1 mg/1 mL 支；微泵 5 mg + NS 至 50 mL（100 μg/mL）",
+      "hospitalOverrideable": true,
+      "dosage": "ACLS：1 mg iv q3–5min；严重过敏休克：1:1000 原液 0.3–0.5 mg 大腿外侧肌注 (IM)！；静泵：0.02–0.3 μg/kg/min",
+      "titration": "过敏休克 IM 5–15 min 无效可重复 1 次；静泵按血压心率微调",
+      "maxDose": "ACLS 按 1 mg 轮次；过敏休克单次 IM 0.5 mg",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "急救挽救生命适用",
+      "contraindications": "过敏性休克严禁因为『先推静注地塞米松』而延误肾上腺素肌注；有创静推 1 mg 仅限心脏骤停!",
+      "pearls": "β2 兴奋可致一过性血乳酸轻升（糖原分解）及血钾向细胞内转移",
+      "orderTemplate": "1) ACLS: 肾上腺素 1mg iv；2) 过敏休克: 肾上腺素 0.3–0.5mg 大腿中段外侧 IM",
+      "sources": [
+        "acc-aha",
+        "cn-consensus-er-shock",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "dopamine",
+      "chapter": "ch01",
+      "subclass": "α/β 受体激动升压强心药",
+      "name": "多巴胺",
+      "enName": "Dopamine",
+      "defaultSpec": "100 mg + NS/GS 至 50 mL（2000 μg/mL）",
+      "hospitalOverrideable": true,
+      "dosage": "5–20 μg/kg/min 微泵（低剂量 2–5 现已不推荐『保肾』；>10 呈 α 缩血管）",
+      "titration": "按血压滴定；突发窦速/室早/房颤优先改用去甲肾上腺素",
+      "maxDose": "20 μg/kg/min",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "谨慎权衡",
+      "contraindications": "嗜铬细胞瘤、未纠正的快速型室性心律失常或室颤严禁使用",
+      "pearls": "现代脓毒性休克指南仅限于心动过缓且极低心律失常风险者，常规已被去甲肾替代；忌『小剂量多巴胺护肾』过时用法",
+      "orderTemplate": "多巴胺 100mg + 0.9%NS 至 50mL 微泵 ___ mL/h",
+      "sources": [
+        "ssc-sepsis",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "dobutamine",
+      "chapter": "ch01",
+      "subclass": "α/β 受体激动升压强心药",
+      "name": "多巴酚丁胺",
+      "enName": "Dobutamine",
+      "defaultSpec": "100 mg + NS/GS 至 50 mL（2000 μg/mL）",
+      "hospitalOverrideable": true,
+      "dosage": "2.5–10 μg/kg/min 持续静脉泵入（极重可至 20）",
+      "titration": "从小剂量 2.5 起步；若血压本身偏低常需联合去甲肾上腺素防止外周扩张进一步降压",
+      "maxDose": "20 μg/kg/min",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "权衡获益",
+      "contraindications": "肥厚型梗阻性心肌病 (HOCM)、严重主动脉瓣狭窄禁忌（加重左室流出道梗阻）",
+      "pearls": "急性低心排心源性休克 (湿冷型心衰) 一线强心正性肌力药；长期使用有耐受及增加耗氧心律失常风险",
+      "orderTemplate": "多巴酚丁胺 100mg + 5%GS 至 50mL 微泵 ___ mL/h",
+      "sources": [
+        "cma-hf",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "atropine",
+      "chapter": "ch01",
+      "subclass": "M 胆碱受体阻断药",
+      "name": "阿托品",
+      "enName": "Atropine",
+      "defaultSpec": "0.5 mg/1 mL 支",
+      "hospitalOverrideable": true,
+      "dosage": "症状性心动过缓：0.5–1.0 mg iv，每 3–5 min 可重复至总量 3 mg；有机磷中毒解毒按阿托品化滴定",
+      "titration": "忌小于 0.5 mg 静推（防反常性心动过缓）；三度房室传导阻滞或莫氏 II 型常无效须即备经皮/临时起搏",
+      "maxDose": "常规心动过缓累计 ≤3 mg",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "急救权衡可用",
+      "contraindications": "急性闭角型青光眼、前列腺增生急性尿潴留、麻痹性肠梗阻、重症肌无力禁用（非有机磷抢救时）",
+      "pearls": "心脏移植患者去迷走神经支配对阿托品完全无反应，必须备异丙肾或起搏",
+      "orderTemplate": "硫酸阿托品 1mg iv st（症状性心动过缓）",
+      "sources": [
+        "acc-aha",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "metaraminol",
+      "chapter": "ch01",
+      "subclass": "血管张力应急调节药",
+      "name": "间羟胺（阿拉明）",
+      "enName": "Metaraminol",
+      "defaultSpec": "50 mg + NS/GS 至 50 mL（1000 μg/mL）",
+      "hospitalOverrideable": true,
+      "dosage": "急诊应急外周静滴或微泵 2–10 mL/h (1–5 mg/h)，短时维持血压后建议尽快建深静脉换去甲肾",
+      "titration": "按血压 3–5 min 微调，避免与单胺氧化酶抑制剂联用致高血压危象",
+      "maxDose": "微泵一般 ≤0.5 mg/min",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "谨慎权衡",
+      "contraindications": "急性肺水肿、嗜铬细胞瘤、严重冠脉缺血痉挛慎用或禁用",
+      "pearls": "急诊室尚未建中心静脉通路时极为顺手的短时外周过渡升压药",
+      "orderTemplate": "重酒石酸间羟胺 50mg + 0.9%NS 至 50mL 微泵 ___ mL/h",
+      "sources": [
+        "pmph-pharm",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "sacubitril_valsartan",
+      "chapter": "ch02",
+      "subclass": "RAAS 抑制剂 (ACEI/ARB/ARNI)",
+      "name": "沙库巴曲缬沙坦 (ARNI)",
+      "enName": "Sacubitril / Valsartan",
+      "defaultSpec": "50 mg / 100 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "25–50 mg bid 起步（初治或低血压 25 mg bid），每 2–4 周倍增至目标 200 mg bid",
+      "titration": "切换自 ACEI 患者务必停用 ACEI ≥36 小时后再给药防血管神经性水肿！",
+      "maxDose": "200 mg bid",
+      "renalBands": {
+        "g60": "常规剂量",
+        "g45": "常规（紧盯血钾与 Cr）",
+        "g30": "起始 25–50 mg bid 缓慢滴定",
+        "g15": "25 mg bid 慎用并密查 K⁺/SCr",
+        "esrd": "慎用/减半起始"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "Child B 减半 25mg bid；Child C 禁用",
+      "pregnancy": "禁用（致畸与胎肾损伤）",
+      "contraindications": "禁与 ACEI 合用或间隔 <36h；血管性水肿病史、双侧肾动脉狭窄、K⁺ >5.5、SBP <90–95 禁用",
+      "pearls": "HFrEF 新四联首选基石之一；治疗后看疗效改查 NT-proBNP，切勿被升高的 BNP 误导",
+      "orderTemplate": "沙库巴曲缬沙坦钠片 50mg po bid（血压稳定时，确认停 ACEI >36h）",
+      "sources": [
+        "cma-hf",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "perindopril_acei",
+      "chapter": "ch02",
+      "subclass": "RAAS 抑制剂 (ACEI/ARB/ARNI)",
+      "name": "培哚普利 / 依那普利 (ACEI 代表)",
+      "enName": "Perindopril / Enalapril",
+      "defaultSpec": "培哚普利 4 mg/片（或依那普利 5–10 mg/片）",
+      "hospitalOverrideable": true,
+      "dosage": "培哚普利 4 mg qd（高龄/心衰 2 mg qd 起）滴定至 8 mg qd；依那普利 2.5–5 mg bid 起",
+      "titration": "用药 1–2 周复查血钾及 SCr；若 SCr 升 ≤30% 且 K⁺ ≤5.5 为正常入球小动脉舒张反应无需停药",
+      "maxDose": "培哚普利 8 mg/d；依那普利 20 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规（复查 K⁺/SCr）",
+        "g30": "起始减半 (培哚普利 2 mg)",
+        "g15": "2 mg qod 严密监测防高钾",
+        "esrd": "个体化/部分可透析清除"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝病注意低血压",
+      "pregnancy": "全程禁用！",
+      "contraindications": "双侧肾动脉狭窄、K⁺ >5.5、既往血管神经性水肿、禁与 ARB 或 ARNI (36h内) 联用；急性腹泻吐泻 (SADMANS) 暂停",
+      "pearls": "刺激性干咳出现率 ~10–15% 可直接换用 ARB；做原醛 ARR 筛查前需按规洗脱 2–4 周",
+      "orderTemplate": "培哚普利叔丁胺片 4mg po qd（用药 1 周后复查肾功+血钾）",
+      "sources": [
+        "cma-htn",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "irbesartan_arb",
+      "chapter": "ch02",
+      "subclass": "RAAS 抑制剂 (ACEI/ARB/ARNI)",
+      "name": "厄贝沙坦 / 缬沙坦 (ARB 代表)",
+      "enName": "Irbesartan / Valsartan",
+      "defaultSpec": "厄贝沙坦 150 mg/片；缬沙坦 80 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "厄贝沙坦 150 mg qd（最高 300 mg）；缬沙坦 80 mg qd（心衰 40 mg bid 起滴至 160 mg bid）",
+      "titration": "DKD 蛋白尿耐受下争取滴定至靶剂量最大化降蛋白尿获益；防 K⁺ >5.5",
+      "maxDose": "厄贝沙坦 300 mg/d；缬沙坦 320 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "免调常规剂量（重在监 K⁺/SCr）",
+        "g15": "减半慎用（紧密防高钾）",
+        "esrd": "可用并防高钾"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "轻中度可慎用，重度胆道梗阻禁用",
+      "pregnancy": "禁用！",
+      "contraindications": "双肾动脉狭窄、高钾 >5.5、妊娠、禁与 ACEI 双阻断",
+      "pearls": "合并蛋白尿性 DKD 即使血压正常亦应在耐受内从小剂量起用 RASi 护肾；阿利吉仑/ACEI 禁忌联合",
+      "orderTemplate": "厄贝沙坦片 150mg po qd",
+      "sources": [
+        "cma-htn",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "metoprolol_succinate",
+      "chapter": "ch02",
+      "subclass": "β 受体阻滞剂与 α 阻滞剂",
+      "name": "美托洛尔缓释片 (琥珀酸)",
+      "enName": "Metoprolol Succinate",
+      "defaultSpec": "47.5 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "高血压/冠心病 23.75–47.5 mg qd；慢性 HFrEF 务必干体重平稳后 11.875–23.75 mg qd 起，每 2 周倍增至目标 190 mg qd",
+      "titration": "目标静息心率 55–60 次/分；急性肺水肿/休克未稳禁用",
+      "maxDose": "190–200 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重度肝硬化减量（主要经肝 CYP2D6 代谢）",
+      "pregnancy": "相对安全可用",
+      "contraindications": "严重心动过缓 (<45–50)、II/III 度房室阻滞（无起搏器）、急性失代偿心衰/休克、支气管哮喘急性重度痉挛、单用于未阻滞 α 的嗜铬细胞瘤！",
+      "pearls": "不可突然停药防反跳性心绞痛或心动过速；平片（酒石酸美托洛尔）多用于 bid 控制或急性期，缓释片可掰开但不可碾碎嚼服",
+      "orderTemplate": "琥珀酸美托洛尔缓释片 23.75mg po qd（监测晨起 HR ≥55）",
+      "sources": [
+        "cma-hf",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "amlodipine",
+      "chapter": "ch02",
+      "subclass": "钙通道阻滞剂 (CCB)",
+      "name": "氨氯地平（苯磺酸/左旋）",
+      "enName": "Amlodipine",
+      "defaultSpec": "5 mg/片（左旋氨氯地平 2.5 mg/片）",
+      "hospitalOverrideable": true,
+      "dosage": "2.5–5 mg po qd，最大 10 mg qd（左旋最大 5 mg/d）",
+      "titration": "半衰期长 (35–50h)，调量后需看 1–2 周血压稳态，勿 2 天不降就猛加量",
+      "maxDose": "10 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调（不经透析清除）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重度肝损 2.5 mg qd 起（肝代谢明显减慢）",
+      "pregnancy": "需时权衡可用（相对安全或用硝苯地平控释）",
+      "contraindications": "严重主动脉瓣狭窄、心源性休克及低血压禁用",
+      "pearls": "内分泌科行原醛 ARR 筛查前最常用的少干扰安全降压药之一（优先特拉唑嗪/维拉帕米，次选氨氯地平）；常见踝部凹陷性水肿非心衰",
+      "orderTemplate": "苯磺酸氨氯地平片 5mg po qd",
+      "sources": [
+        "cma-htn",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "nicardipine",
+      "chapter": "ch02",
+      "subclass": "钙通道阻滞剂 (CCB)",
+      "name": "尼卡地平（静脉泵）",
+      "enName": "Nicardipine IV",
+      "defaultSpec": "20 mg + NS/5%GS 至 50 mL（0.4 mg/mL）",
+      "hospitalOverrideable": true,
+      "dosage": "3–5 mg/h 起静脉微泵，每 5–15 min 增减 1–2.5 mg/h，稳定后降至 2–4 mg/h",
+      "titration": "极适合急性脑出血 (ICH) 控压至 140 mmHg、急性缺血性卒中溶栓前压至 <185/110 或嗜铬高血压危象",
+      "maxDose": "15 mg/h",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "慎密调压",
+        "esrd": "慎密调压"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "肝损减慢代谢从低速起",
+      "pregnancy": "急症可用",
+      "contraindications": "严重主动脉瓣狭窄、急性低血压禁；注意反射性心动过速",
+      "pearls": "相比硝普钠无氰化物中毒风险且控压平滑可控，但外周滴注注意更换血管防静脉炎",
+      "orderTemplate": "尼卡地平 20mg + 0.9%NS 至 50mL 微泵维持，起始 ___ mL/h，目标 SBP ___ mmHg",
+      "sources": [
+        "cma-stroke",
+        "aha-asa-stroke",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "amiodarone",
+      "chapter": "ch02",
+      "subclass": "抗心律失常药 (I–IV 类)",
+      "name": "胺碘酮（口服与静脉负荷）",
+      "enName": "Amiodarone",
+      "defaultSpec": "静注 150 mg/3 mL 支；口服 0.2 g/片",
+      "hospitalOverrideable": true,
+      "dosage": "无脉 VT/VF：首剂 300 mg iv，必要第 2 剂 150 mg；有脉室速/快房颤：150 mg + 5%GS 10–15 min 静推/滴，后 1 mg/min × 6h → 0.5 mg/min × 18h（须 5% 葡萄糖配制！）",
+      "titration": "每日总静脉+口服尽量不超过 1200–1500 mg；外周泵高浓度易发静脉炎建议用中心静脉",
+      "maxDose": "急性 24h 多 ≤1.5–2.2 g",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调（非肾清除）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重度肝损慎用并监测转氨酶",
+      "pregnancy": "禁用（致胎儿甲状腺肿与甲减）",
+      "contraindications": "重度窦缓/病窦/II-III度 AVB（无起搏器）、基线 QTc 显著延长致 TdP 禁用、失代偿重度低血压禁静推、碘过敏禁用",
+      "pearls": "1) 静脉严禁使用生理盐水稀释，只能用 5% GS！2) 含大量碘，长用每 3–6 月必复查 TSH/FT4 警惕 AIT 甲亢/AIH 甲减、肝功与肺间质；3) 显著抑华法林代谢使 INR 飙高!",
+      "orderTemplate": "胺碘酮 150mg + 5%GS 20mL 慢推(≥10min)，继以 300mg + 5%GS 至 50mL 微泵 10mL/h (1mg/min)×6h",
+      "sources": [
+        "cma-af",
+        "esc-guidelines",
+        "chp-clinical",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "esmolol",
+      "chapter": "ch02",
+      "subclass": "抗心律失常药 (I–IV 类)",
+      "name": "艾司洛尔（超短效静脉 β1 阻滞）",
+      "enName": "Esmolol",
+      "defaultSpec": "100 mg/10 mL 支（微泵 1000 mg/50 mL）",
+      "hospitalOverrideable": true,
+      "dosage": "负荷 0.5 mg/kg iv (1 min)，后 50–200 μg/kg/min 持续泵入",
+      "titration": "半衰期仅 9 分钟，停泵 15 分钟作用消退；主动脉夹层救急先推艾司洛尔控心率至 60 再上降压药防反射增快",
+      "maxDose": "300 μg/kg/min",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调（红细胞酯酶代谢）",
+      "pregnancy": "急症权衡",
+      "contraindications": "窦缓、高度传导阻滞、心源性休克、急性支气管痉挛禁用",
+      "pearls": "主动脉夹层、围术期心动过速与不确定能否耐受长效 β 阻滞患者的理想试探性降率药",
+      "orderTemplate": "艾司洛尔 ___ mg iv 负荷，继以 500mg + 0.9%NS 至 50mL 微泵 ___ mL/h",
+      "sources": [
+        "esc-guidelines",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "nitroglycerin",
+      "chapter": "ch02",
+      "subclass": "硝酸酯与肺血管扩张药",
+      "name": "硝酸甘油（舌下与静脉泵）",
+      "enName": "Nitroglycerin",
+      "defaultSpec": "舌下片 0.5 mg；微泵 25 mg + NS/GS 至 50 mL（500 μg/mL）",
+      "hospitalOverrideable": true,
+      "dosage": "心绞痛舌下含服 0.5 mg (5 min 可复至 3 次)；微泵 5–10 μg/min 起每 5–10 min 加 5–10 μg/min（急性心衰/高血压伴肺水肿常用 10–100 μg/min）",
+      "titration": "全程保持 SBP ≥95–100 mmHg；每连用 24h 后易耐药",
+      "maxDose": "常规 100–200 μg/min",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调",
+      "pregnancy": "急症权衡",
+      "contraindications": "24–48h 内用过西地那非/他达拉非等 PDE5i（致命休克！）；下壁+右室心梗伴低血压绝对禁用！；严重主动脉瓣狭窄/HOCM 禁用",
+      "pearls": "下壁心梗拉 ECG 一定加看 V3R/V4R，确认无右室梗死才能放心推硝酸酯；使用非 PVC 玻璃/PE 管减吸附",
+      "orderTemplate": "硝酸甘油 25mg + 5%GS 至 50mL 微泵，起始 0.6–1.2 mL/h (5–10 μg/min) 滴定",
+      "sources": [
+        "cma-hf",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "sodium_nitroprusside",
+      "chapter": "ch02",
+      "subclass": "硝酸酯与肺血管扩张药",
+      "name": "硝普钠",
+      "enName": "Sodium Nitroprusside",
+      "defaultSpec": "50 mg + 5% GS 至 50 mL（1000 μg/mL，须绝对避光!）",
+      "hospitalOverrideable": true,
+      "dosage": "0.3–0.5 μg/kg/min 起始泵入，通常 1–3 μg/kg/min 维持",
+      "titration": "降压秒起秒停！连续使用不超过 48–72 小时防硫氰酸盐/氰化物蓄积中毒；严密监护 BP 每 2–5 min 一次",
+      "maxDose": "≤10 μg/kg/min (超 4–10 禁长期持续)",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "防疗程 >48h",
+        "g30": "防硫氰酸盐蓄积（改尼卡地平/乌拉地尔优选）",
+        "g15": "慎/短用",
+        "esrd": "极易中毒避免长期用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝衰易致氰化物蓄积慎用",
+      "pregnancy": "尽量避免（致胎儿氰化物中毒）",
+      "contraindications": "只准用 5% 葡萄糖现配现用+全程黑布避光（变色即废！）；肝肾重度衰竭尽量选乌拉地尔/尼卡地平替代",
+      "pearls": "动脉伴前负荷同时极高（主动脉夹层、高血压危象合并急性左心衰肺水肿）时降压效力最凶猛",
+      "orderTemplate": "硝普钠 50mg + 5%GS 至 50mL 避光微泵，起始 ___ mL/h，每 4–6h 现配",
+      "sources": [
+        "cma-htn",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "atorvastatin",
+      "chapter": "ch02",
+      "subclass": "调脂稳斑药物",
+      "name": "阿托伐他汀 / 瑞舒伐他汀",
+      "enName": "Atorvastatin / Rosuvastatin",
+      "defaultSpec": "阿托 20 mg/片；瑞舒 10 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "ASCVD 强化稳斑：阿托伐他汀 20–40 mg qn 或 瑞舒伐他汀 10–20 mg qn；4–6 周不达标加依折麦布 10 mg qd",
+      "titration": "用药前及第 4–12 周查血脂+ALT；肌肉痛随时查 CK",
+      "maxDose": "阿托 80 mg/d (亚洲常用 ≤40)；瑞舒 40 mg/d (亚洲常用 ≤20)",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规（瑞舒 ≤20 mg）",
+        "g30": "阿托免调；瑞舒 5 mg 起最大 10 mg!",
+        "g15": "阿托免调优选；瑞舒限 5–10 mg",
+        "esrd": "阿托免调（透析新启他汀慎评估）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "活动性肝病或不明持续 ALT >3×ULN 禁用",
+      "pregnancy": "妊娠期及哺乳期禁用！",
+      "contraindications": "阿托伐他汀经 CYP3A4 代谢（禁与克拉霉素/伊曲康唑强抑剂联用，防横纹肌溶解！）；瑞舒伐他汀受肾排泄且高量偶致一过性蛋白尿",
+      "pearls": "糖尿病/CKD 合并重度肾衰患者优选『阿托伐他汀』（不经肾排泄）；他汀合并烟酸/吉非罗齐肌病风险大增",
+      "orderTemplate": "阿托伐他汀钙片 20mg po qn（4周后复查血脂四项及肝酶）",
+      "sources": [
+        "esc-guidelines",
+        "cma-ckd",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "fenofibrate",
+      "chapter": "ch02",
+      "subclass": "调脂稳斑药物",
+      "name": "非诺贝特",
+      "enName": "Fenofibrate",
+      "defaultSpec": "微粒化胶囊 200 mg / 160 mg",
+      "hospitalOverrideable": true,
+      "dosage": "200 mg (或 160 mg) po qd 随餐服（降 TG 及防治高 TG 急性胰腺炎首选用药）",
+      "titration": "对空腹 TG ≥5.6 mmol/L 一线降 TG 防胰腺炎；同时可轻度降尿酸",
+      "maxDose": "200 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "减量 (如 67–100 mg/d)",
+        "g30": "慎用或禁用（<30 大多指南禁用！）",
+        "g15": "禁用",
+        "esrd": "禁用"
+      },
+      "renalFlags": {
+        "lt60": "adjust",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "肝功能不全或胆囊结石患者禁用（增胆石风险）",
+      "pregnancy": "禁用",
+      "contraindications": "严重肾损 eGFR <30 禁用；与吉非罗齐不同虽肌病较少但仍勿与高剂量他汀随手滥用，注意观察 SCr 可逆性轻度升高",
+      "pearls": "高甘油三酯 (TG ≥5.6) 诱发急性胰腺炎急诊期暂禁食静泵胰岛素降 TG，能进食后非诺贝特维持预防复发",
+      "orderTemplate": "非诺贝特胶囊 200mg po qd 随主餐服（需核实 eGFR ≥60）",
+      "sources": [
+        "esc-guidelines",
+        "cma-dm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "nifedipine_gits",
+      "chapter": "ch02",
+      "subclass": "钙通道阻滞剂 (CCB)",
+      "name": "硝苯地平控释片 (GITS)",
+      "enName": "Nifedipine Controlled-Release",
+      "defaultSpec": "30 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "起始 30 mg po qd8；可增至 60 mg qd8（极量 90 mg/d）",
+      "titration": "2–4 周评估家庭晨起血压，未达标可联用 ACEI/ARB 或利尿剂",
+      "maxDose": "90 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调（透析不清除）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重度肝功能不全减量并监测血压",
+      "pregnancy": "妊娠期高血压可选用控释剂型",
+      "contraindications": "心源性休克、重度主动脉瓣狭窄及急性期慎用；严禁掰开、嚼碎或碾磨！",
+      "pearls": "常见胫前凹陷性水肿（联用 ACEI/ARB 可显著减轻），告知患者大便排出完整空壳属正常缓释现象",
+      "orderTemplate": "硝苯地平控释片 30mg po qd8（整片吞服，严禁掰开嚼碎）",
+      "startRegimen": {
+        "dose": "30",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-htn",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "isosorbide_mononitrate",
+      "chapter": "ch02",
+      "subclass": "硝酸酯与肺血管扩张药",
+      "name": "单硝酸异山梨酯缓释片",
+      "enName": "Isosorbide Mononitrate ER",
+      "defaultSpec": "40 mg / 50 mg / 60 mg 缓释片",
+      "hospitalOverrideable": true,
+      "dosage": "起始 30–40 mg po qd8，可滴定至 60 mg qd8（晨起单次防耐药）",
+      "titration": "保留每日 8–12 h 无硝酸酯间歇期防止血管耐药",
+      "maxDose": "120 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "严重肝病谨慎低量起始",
+      "pregnancy": "权衡利弊",
+      "contraindications": "24h 内使用西地那非/48h 内使用他达拉非绝对禁用！右室心梗、重度低血压、肥厚型梗阻性心肌病禁用",
+      "pearls": "初始 3–5 天常有搏动性头痛，多可自行耐受；不可与 PDE-5 抑制剂联用以免灾难性休克",
+      "orderTemplate": "单硝酸异山梨酯缓释片 40mg po qd8（避开西地那非类药物）",
+      "startRegimen": {
+        "dose": "40",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "esc-guidelines",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ezetimibe",
+      "chapter": "ch02",
+      "subclass": "调脂稳斑药物",
+      "name": "依折麦布（胆固醇吸收抑制剂）",
+      "enName": "Ezetimibe",
+      "defaultSpec": "10 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "10 mg po qd8（不受进食影响）",
+      "titration": "常与他汀联合以进一步降低 LDL-C 18%–25%",
+      "maxDose": "10 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调（可与低量他汀合用）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "中重度肝功能不全 (Child-Pugh B/C) 不推荐",
+      "pregnancy": "禁用",
+      "contraindications": "活动性肝病或不明原因转氨酶持续升高（合用他汀时）",
+      "pearls": "ASCVD 极高危患者他汀不耐受或单用未达 LDL-C <1.4 mmol/L 时优先加用",
+      "orderTemplate": "依折麦布片 10mg po qd8（4–6周复查血脂与肝酶）",
+      "startRegimen": {
+        "dose": "10",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "esc-guidelines",
+        "cma-dm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "digoxin",
+      "chapter": "ch02",
+      "subclass": "抗心律失常药 (I–IV 类)",
+      "name": "地高辛（强心苷 / 房颤控室率）",
+      "enName": "Digoxin",
+      "defaultSpec": "0.25 mg/片；注射液 0.5 mg/2 mL",
+      "hospitalOverrideable": true,
+      "dosage": "常规维持 0.125 mg po qd8；高龄/瘦弱/肾损 0.0625–0.125 mg qd8 或隔日",
+      "titration": "目标谷浓度：心衰 0.5–0.9 ng/mL，房颤控室率 0.8–1.2 ng/mL",
+      "maxDose": "0.25 mg/d（慢性维持）",
+      "renalBands": {
+        "g60": "0.125–0.25 mg qd",
+        "g45": "0.0625–0.125 mg qd",
+        "g30": "0.0625 mg qd 或 0.125 mg qod",
+        "g15": "大幅减量并查血药浓度",
+        "esrd": "按浓度滴定（透析不清除）"
+      },
+      "renalFlags": {
+        "lt60": "adjust",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "免调",
+      "pregnancy": "权衡利弊",
+      "contraindications": "肥厚型梗阻性心肌病、预激综合征伴房颤、II/III 度房室传导阻滞、室速/室颤及低钾/低镁血症禁盲目使用",
+      "pearls": "低钾、低镁、高钙及肾衰极易诱发中毒（黄绿视、恶心、双向室速/房颤伴三度阻滞）；严禁联合胺碘酮/维拉帕米不减量！",
+      "orderTemplate": "地高辛片 0.125mg po qd8（确认 K⁺ ≥4.0、HR ≥60、无传导阻滞）",
+      "startRegimen": {
+        "dose": "0.125",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-hf",
+        "cma-af",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "carvedilol_bisoprolol",
+      "chapter": "ch02",
+      "subclass": "β 受体阻滞剂与 α 阻滞剂",
+      "name": "比索洛尔 / 卡维地洛",
+      "enName": "Bisoprolol / Carvedilol",
+      "defaultSpec": "比索洛尔 2.5 mg / 5 mg 片；卡维地洛 6.25 mg / 12.5 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "比索洛尔起始 1.25–2.5 mg po qd8（目标 10 mg qd8）；卡维地洛 3.125–6.25 mg po bid(8-20)",
+      "titration": "心衰干体重稳定后每 2 周倍增，维持静息心率 55–65 次/分",
+      "maxDose": "比索洛尔 10 mg/d；卡维地洛 50 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "比索洛尔最高 ≤10 mg/d",
+        "g15": "比索洛尔低量起始；卡维地洛免调",
+        "esrd": "卡维地洛免调优选"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝病减量（卡维地洛经肝代谢明显）",
+      "pregnancy": "权衡利弊（防胎儿心动过缓/低血糖）",
+      "contraindications": "急性失代偿心衰、心源性休克、II/III 度房室传导阻滞、病窦综合征、重度支气管哮喘",
+      "pearls": "比索洛尔心脏 β1 选择性高，COPD 稳定期耐受更好；卡维地洛兼阻滞 α1 适合合并高血压的心衰患者",
+      "orderTemplate": "富马酸比索洛尔片 2.5mg po qd8（监测晨起 HR ≥55 及血压）",
+      "startRegimen": {
+        "dose": "2.5",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-hf",
+        "cma-htn",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "trimetazidine",
+      "chapter": "ch02",
+      "subclass": "硝酸酯与肺血管扩张药",
+      "name": "曲美他嗪缓释片",
+      "enName": "Trimetazidine MR",
+      "defaultSpec": "35 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "35 mg po bid(8-20) 早晚餐随餐口服",
+      "titration": "稳定型心绞痛二线辅助改善心肌能量代谢",
+      "maxDose": "70 mg/d",
+      "renalBands": {
+        "g60": "35 mg bid",
+        "g45": "35 mg qd（中度肾损减半！）",
+        "g30": "禁用（CrCl <30 禁用！）",
+        "g15": "禁用",
+        "esrd": "禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝损慎用",
+      "pregnancy": "避免使用",
+      "contraindications": "帕金森病、帕金森症状、震颤及严重肾功能不全 (eGFR <30) 绝对禁用！",
+      "pearls": "不降压不减心率，适合低血压伴心绞痛患者；高龄长期使用警惕药物性震颤与步态不稳",
+      "orderTemplate": "盐酸曲美他嗪缓释片 35mg po bid(8-20) 随餐整片吞服",
+      "startRegimen": {
+        "dose": "35",
+        "unit": "mg",
+        "route": "po",
+        "freq": "bid(8-20)"
+      },
+      "sources": [
+        "esc-guidelines",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "aspirin",
+      "chapter": "ch03",
+      "subclass": "抗血小板药",
+      "name": "阿司匹林",
+      "enName": "Aspirin (ASA)",
+      "defaultSpec": "肠溶片 100 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "ACS 嚼服负荷 300 mg；冠心病/脑梗二级预防维持 100 mg po qd（空腹整片吞服肠溶片）",
+      "titration": "与替格瑞洛联合时阿司匹林日剂量严禁超过 100 mg（>100 mg 削弱替格瑞洛疗效）",
+      "maxDose": "抗血小板负荷 300 mg，维持 100 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调（权衡出血）",
+        "g15": "慎防出血",
+        "esrd": "可用（增出血风险）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝病出血倾向慎用",
+      "pregnancy": "孕晚期禁大剂量（产科低剂量子痫前防除外）",
+      "contraindications": "活动性消化道溃疡/出血、阿司匹林哮喘、严重血小板减少 (<30–50) 禁用；急性脑出血与未排除夹层的胸痛禁用！",
+      "pearls": "高危消化道出血+必须双抗者联用 PPI（如泮托/艾司奥美拉唑）护胃；可轻度抑制尿酸排泄",
+      "orderTemplate": "阿司匹林肠溶片 100mg po qd 早餐前整片口服（排除夹层与活动出血后）",
+      "sources": [
+        "esc-guidelines",
+        "cma-stroke",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "clopidogrel",
+      "chapter": "ch03",
+      "subclass": "抗血小板药",
+      "name": "氯吡格雷",
+      "enName": "Clopidogrel",
+      "defaultSpec": "75 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "ACS / PCI 负荷 300–600 mg；轻型卒中 DAPT 负荷 300 mg；维持 75 mg po qd",
+      "titration": "前药经 CYP2C19 活化（中国人群 ~30–50% 弱代谢，高危支架考虑查 CYP2C19 基因或换替格瑞洛）",
+      "maxDose": "负荷 600 mg，维持 75 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "慎防出血",
+        "esrd": "免调（临床经验有限慎用）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "极重度肝损慎用",
+      "pregnancy": "谨慎权衡",
+      "contraindications": "活动性病理性出血禁用；严重胃药冲突——奥美拉唑/艾司奥美拉唑强抑 CYP2C19 降低氯吡格雷药效，合并氯吡格雷优选『泮托拉唑 / 雷贝拉唑』!",
+      "pearls": "消化道出血风险明显高于缺血时优先单用或双抗改联用氯吡格雷而非替格瑞洛",
+      "orderTemplate": "硫酸氢氯吡格雷片 75mg po qd（合用护胃药优选泮托拉唑，避奥美拉唑）",
+      "sources": [
+        "esc-guidelines",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ticagrelor",
+      "chapter": "ch03",
+      "subclass": "抗血小板药",
+      "name": "替格瑞洛",
+      "enName": "Ticagrelor",
+      "defaultSpec": "90 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "ACS / PCI 负荷 180 mg po st，维持 90 mg po bid（高出血或 1 年后延续可评估 60 mg bid）",
+      "titration": "直接可逆起效无需 CYP2C19 活化；联用阿司匹林必须控制在 ≤100 mg/d",
+      "maxDose": "180 mg/d 维持",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "慎用（注意监测肌酐与出血）",
+        "esrd": "缺乏充足证据慎用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "中重度肝损禁用！",
+      "pregnancy": "不推荐",
+      "contraindications": "既往颅内出血史绝对禁用！活动性出血、中重度肝损及强效 CYP3A4 抑制剂禁用",
+      "pearls": "10–15% 患者出现腺苷样呼吸困难（一过性，非心衰肺水肿勿误诊）及缓慢心律失常/窦停搏；可轻微升高血尿酸与肌酐",
+      "orderTemplate": "替格瑞洛片 90mg po bid（禁超 100mg 阿司匹林联用，无脑出血史）",
+      "sources": [
+        "esc-guidelines",
+        "acc-aha",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "warfarin",
+      "chapter": "ch03",
+      "subclass": "口服抗凝药 (华法林 / DOAC)",
+      "name": "华法林钠",
+      "enName": "Warfarin",
+      "defaultSpec": "2.5 mg / 3 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "一般 2.5–3 mg po qd 起步（高龄衰弱 1.25–1.5 mg 起），按 INR 滴定（房颤/VTE 2.0–3.0；机械二尖瓣 2.5–3.5）",
+      "titration": "第 3 天、第 5 天查 INR 微调，稳定后每 2–4 周查 1 次；急性 VTE 起始前 5 天须与低分子肝素重叠桥接至 INR 达标 ≥24h",
+      "maxDose": "个体化按 INR 定",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调（CKD 末期出血风险增需加密 INR）",
+        "g15": "唯一适用于重度 CKD / 机械瓣口服抗凝但密查 INR",
+        "esrd": "谨慎个体化权衡"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝损凝血差禁用",
+      "pregnancy": "孕 6–12 周致畸，孕全程严密产科血液协同",
+      "contraindications": "中重度二尖瓣狭窄及机械瓣置换患者只能用华法林（严禁用 DOAC!）；急性大出血/极高危跌倒/未控恶性高血压禁用",
+      "pearls": "药物与饮食相互作用极多：胺碘酮、氟康唑、左氧氟沙星、甲硝唑使 INR 暴涨！利福平、Vit K 多食降 INR；过量出血立即给 Vit K1 + PCC/FFP",
+      "orderTemplate": "华法林钠片 2.5mg po qn（3天后复查 INR，目标 2.0–3.0；注意 DDI）",
+      "sources": [
+        "cma-af",
+        "esc-guidelines",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "rivaroxaban",
+      "chapter": "ch03",
+      "subclass": "口服抗凝药 (华法林 / DOAC)",
+      "name": "利伐沙班 (Xa 因子抑制剂)",
+      "enName": "Rivaroxaban",
+      "defaultSpec": "10 mg / 15 mg / 20 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "非瓣膜房颤：CrCl ≥50 用 20 mg qd（15–49 减至 15 mg qd！），必须随餐同服保证吸收；急性 DVT/PE：15 mg bid × 21 天后改 20 mg qd",
+      "titration": "绝对必须随晚饭同服（15/20mg 空腹生物利用度降 30–40%）！",
+      "maxDose": "20 mg/d (急性前3周 30 mg/d)",
+      "renalBands": {
+        "g60": "20 mg qd (随餐)",
+        "g45": "CrCl 15–49 减至 15 mg qd！",
+        "g30": "15 mg qd（密切防出血）",
+        "g15": "CrCl <15 禁用！",
+        "esrd": "禁用！"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "Child B/C 伴凝血异常禁用",
+      "pregnancy": "禁用！",
+      "contraindications": "机械瓣、中重度二尖瓣狭窄、三阳性抗磷脂综合征 (APS)、CrCl <15 禁用！",
+      "pearls": "每 3–6 月务必复算 CrCl 调整剂量！注意停药即失保护，切勿漏服",
+      "orderTemplate": "利伐沙班片 20mg (若 CrCl<50 用 15mg) po qd 晚餐中同服",
+      "sources": [
+        "cma-af",
+        "esc-guidelines",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "dabigatran",
+      "chapter": "ch03",
+      "subclass": "口服抗凝药 (华法林 / DOAC)",
+      "name": "达比加群酯 (IIa 凝血酶抑制)",
+      "enName": "Dabigatran",
+      "defaultSpec": "110 mg / 150 mg 胶囊",
+      "hospitalOverrideable": true,
+      "dosage": "非瓣膜房颤：150 mg po bid（高龄 ≥80岁 / HAS-BLED ≥3 / CrCl 30–49 / 合用维拉帕米减至 110 mg bid）",
+      "titration": "胶囊绝对不可掰开/拆粉（拆除囊壳生物利用度飙升 75% 致大出血！）",
+      "maxDose": "300 mg/d",
+      "renalBands": {
+        "g60": "150 mg bid",
+        "g45": "CrCl 30–49 考虑减至 110 mg bid",
+        "g30": "CrCl <30 绝对禁用（80% 经肾排泄!）",
+        "g15": "绝对禁用",
+        "esrd": "绝对禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "转氨酶 >2×ULN 慎用",
+      "pregnancy": "禁用",
+      "contraindications": "CrCl <30 禁用！机械瓣膜、胃管鼻饲患者（不能拆胶囊）禁用！",
+      "pearls": "拥有特效逆转单抗依达赛珠单抗；常见消化不良可随餐服用并加 PPI",
+      "orderTemplate": "达比加群酯胶囊 110mg/150mg po bid 整粒吞服（不可掰开，确认 CrCl ≥30）",
+      "sources": [
+        "cma-af",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "enoxaparin",
+      "chapter": "ch03",
+      "subclass": "肠外抗凝药 (肝素 / LMWH)",
+      "name": "依诺肝素（低分子肝素）",
+      "enName": "Enoxaparin (LMWH)",
+      "defaultSpec": "4000 AXaIU (40 mg) / 支",
+      "hospitalOverrideable": true,
+      "dosage": "治疗量 (ACS/PE/DVT)：1 mg/kg (100 IU/kg) ih q12h；住院 VTE 预防：40 mg ih qd",
+      "titration": "肥胖/肾衰长期应用可测抗 Xa 因子峰值；严防注射部位深部血肿",
+      "maxDose": "单剂通常 ≤100–120 mg q12h",
+      "renalBands": {
+        "g60": "1 mg/kg q12h",
+        "g45": "常规 q12h",
+        "g30": "CrCl 15–29 减半为 1 mg/kg q24h（每日 1 次！）",
+        "g15": "CrCl <15 避免使用，改普通肝素!",
+        "esrd": "禁用改普通肝素"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "严重肝病防出血",
+      "pregnancy": "不通过胎盘，孕期首选抗凝药",
+      "contraindications": "HIT (肝素诱导血小板减少)、活动性大出血、硬膜外置管/穿刺拔管时间窗内禁用",
+      "pearls": "严重肾衰 (eGFR <15–30) LMWH 极易蓄积导致腹膜后自发性巨大血肿，立即改普通肝素!",
+      "orderTemplate": "依诺肝素钠注射液 4000IU ih q12h (治疗) 或 qd (预防)（确认 eGFR ≥30）",
+      "sources": [
+        "esc-guidelines",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "alteplase",
+      "chapter": "ch03",
+      "subclass": "溶栓药",
+      "name": "阿替普酶 (rt-PA)",
+      "enName": "Alteplase",
+      "defaultSpec": "50 mg / 20 mg 冻干粉",
+      "hospitalOverrideable": true,
+      "dosage": "急性缺血卒中 (≤4.5h)：0.9 mg/kg (最大 90 mg)，10% 1min 静推 + 90% 1h 泵入；高危肺栓塞 (休克)：100 mg (或 50mg 低体重/国人方案) 2h 泵入",
+      "titration": "卒中溶栓前必须先压 BP <185/110，溶栓后 24h 内压 <180/105 且禁一切抗血小板抗凝！",
+      "maxDose": "卒中 ≤90 mg；PE ≤100 mg",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "权衡出血",
+        "esrd": "极谨权衡"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝病凝血障禁用",
+      "pregnancy": "极危抢救会诊",
+      "contraindications": "任何颅内出血史、近 3 月大手术/颅脑外伤、主动脉夹层、活动出血、PLT <100、INR >1.7、近 48h 用过 DOAC（未评估/逆转）绝对禁用",
+      "pearls": "溶栓中突发剧烈头痛血压飙升呕吐，立刻停泵急查头颅 CT！",
+      "orderTemplate": "阿替普酶 ___ mg（排除溶栓禁忌，BP <185/110）10% 1min 静推，余 90% 60min 泵入",
+      "sources": [
+        "cma-stroke",
+        "aha-asa-stroke",
+        "esc-guidelines"
+      ]
+    },
+    {
+      "id": "iron_sucrose",
+      "chapter": "ch03",
+      "subclass": "造血与止血药 (铁剂 / ESA / 止血)",
+      "name": "蔗糖铁 / 促红素 (ESA)",
+      "enName": "Iron Sucrose & Erythropoietin",
+      "defaultSpec": "蔗糖铁 100 mg/5 mL 支；EPO 3000–10000 IU 支",
+      "hospitalOverrideable": true,
+      "dosage": "蔗糖铁：100–200 mg + 0.9% NS 100 mL 慢滴 (biw/tiw) 补足铁储；EPO：CKD 50–100 IU/kg 2–3次/周 ih",
+      "titration": "先补铁至铁蛋白 ≥100 ng/mL 且 TSAT ≥20% 再加 ESA 才能真正起效！Hb 达 100–115 g/L 即减量维持",
+      "maxDose": "蔗糖铁单次一般 ≤200 mg；Hb 禁超 130 g/L",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "CKD 贫血首选静脉铁/ESA 核对",
+        "g15": "常规肾性贫血方案",
+        "esrd": "血透中补充"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重症肝病慎",
+      "pregnancy": "孕中晚可慎重静脉铁",
+      "contraindications": "急性败血症菌血症期暂缓静脉补铁（细菌嗜铁繁殖）；未控恶性高血压与 Hb >130 禁启 ESA！",
+      "pearls": "心衰伴缺铁 (铁蛋白 <100 或 100–299+TSAT<20%) 即使 Hb 正常亦可从静脉补铁获益改善活动耐量",
+      "orderTemplate": "蔗糖铁 100mg + 0.9%NS 100mL 慢滴 (≥30min)，监测血压防过敏",
+      "sources": [
+        "kdigo-ckd",
+        "cma-hf",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "apixaban_edoxaban",
+      "chapter": "ch03",
+      "subclass": "口服抗凝药 (华法林 / DOAC)",
+      "name": "阿哌沙班 / 艾多沙班 (DOAC)",
+      "enName": "Apixaban / Edoxaban",
+      "defaultSpec": "阿哌沙班 2.5 mg / 5 mg 片；艾多沙班 30 mg / 60 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "阿哌沙班常规 5 mg po bid(8-20)；符合≥2项（年龄≥80、体重≤60kg、SCr≥133）减至 2.5 mg bid(8-20)",
+      "titration": "艾多沙班常规 60 mg qd8（体重≤60kg 或 CrCl 15–50 减至 30 mg qd8）",
+      "maxDose": "阿哌沙班 10 mg/d；艾多沙班 60 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "艾多沙班减量 30 mg qd；阿哌沙班常规",
+        "g30": "阿哌沙班可常规/视三选二减量",
+        "g15": "慎用（参考说明书与专科）",
+        "esrd": "一般避免或仅由专科权衡"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝病 Child-Pugh C 禁用",
+      "pregnancy": "禁用！",
+      "contraindications": "机械瓣膜置换及中重度风湿性二尖瓣狭窄禁止使用 DOAC（仅用华法林）；活动性大出血禁用",
+      "pearls": "阿哌沙班肾排泄比例约 27% 为目前 DOAC 中最低，肾损与高龄患者消化道出血风险相对较低",
+      "orderTemplate": "阿哌沙班片 5mg po bid(8-20)（核查体重/年龄/SCr 减量指征）",
+      "startRegimen": {
+        "dose": "5",
+        "unit": "mg",
+        "route": "po",
+        "freq": "bid(8-20)"
+      },
+      "sources": [
+        "cma-af",
+        "esc-guidelines",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "cilostazol",
+      "chapter": "ch03",
+      "subclass": "抗血小板药",
+      "name": "西洛他唑（PAD / 间歇性跛行）",
+      "enName": "Cilostazol",
+      "defaultSpec": "50 mg / 100 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "起始 50–100 mg po bid(早晚餐前)（饭前 30 min 或饭后 2 h 空腹服）",
+      "titration": "慢性动脉闭塞症/糖尿病周围血管病变改善间歇性跛行",
+      "maxDose": "200 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "慎用（CrCl ≤25 监测不良反应）",
+        "g15": "慎用",
+        "esrd": "慎用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "中重度肝损禁用",
+      "pregnancy": "禁用",
+      "contraindications": "任何严重程度的心力衰竭患者绝对禁用（PDE-3 抑制增加心衰死亡风险）！活动出血禁用",
+      "pearls": "处方前必须确认无心衰病史；与高脂饮食同服血药浓度暴增，故须早晚餐前空腹服用",
+      "orderTemplate": "西洛他唑片 100mg po bid(早晚餐前)（确认无心衰史！）",
+      "startRegimen": {
+        "dose": "100",
+        "unit": "mg",
+        "route": "po",
+        "freq": "bid(早晚餐前)"
+      },
+      "sources": [
+        "cma-dm",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "tranexamic_acid",
+      "chapter": "ch03",
+      "subclass": "造血与止血药 (铁剂 / ESA / 止血)",
+      "name": "氨甲环酸（抗纤溶止血）",
+      "enName": "Tranexamic Acid",
+      "defaultSpec": "0.5 g / 1 g 注射液；0.25 g / 0.5 g 片",
+      "hospitalOverrideable": true,
+      "dosage": "创伤/大出血/咯血急救：1 g + NS 100 mL ivgtt (≥10 min) st，后续按需 1 g q8h",
+      "titration": "严重创伤建议伤后 3 小时内尽早首剂",
+      "maxDose": "3 g/d（常规）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "减量或延长至 q12h",
+        "g30": "明显减量（10 mg/kg q12h）",
+        "g15": "减至 q24h",
+        "esrd": "按肾功大幅减量"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "产后出血急救一线推荐",
+      "contraindications": "活动性血栓栓塞（DVT/PE/AIS）、DIC 高凝消耗期及蛛网膜下腔出血慎禁",
+      "pearls": "静脉推注过快易致低血压；高剂量及肾衰蓄积可诱发癫痫发作，务必核对 eGFR",
+      "orderTemplate": "氨甲环酸 1g + 0.9%NS 100mL ivgtt st（慢滴 ≥10min，排查血栓风险）",
+      "startRegimen": {
+        "dose": "1",
+        "unit": "g",
+        "route": "ivgtt",
+        "freq": "st"
+      },
+      "sources": [
+        "chp-clinical",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "insulin_regular",
+      "chapter": "ch04",
+      "subclass": "胰岛素全品系",
+      "name": "常规人胰岛素（短效 RI · 抢救与餐前）",
+      "enName": "Regular Human Insulin",
+      "defaultSpec": "400 U/10 mL 瓶；300 U/3 mL 笔芯（静泵常规 50 U + NS 至 50 mL = 1 U/mL）",
+      "hospitalOverrideable": true,
+      "dosage": "DKA 静泵：0.1 U/kg/h (约 5–7 mL/h)；HHS 减半：0.05 U/kg/h；高钾移钾：10 U + 50% GS 50 mL (或 10% GS 250 mL + 6–10 U) 静推/滴；餐前皮下：餐前 30 min 注射（一般占 TDD 的 50% 分三餐）",
+      "titration": "DKA 血糖降至 11.1–13.9 mmol/L 时换含 5% 糖液并降泵速至 0.02–0.05 U/kg/h 持续冲酮；待血酮 <0.6、AG ≤12、pH ≥7.3 且可进食后，先皮下注射基础+餐时胰岛素重叠 1–2 小时再关泵",
+      "maxDose": "重症按每小时血糖 Q1H 调速（常规 0.02–0.15 U/kg/h）；餐前皮下依 ISF 与饮食碳水个体化追加",
+      "pk": "皮下：起效 30–60 min，达峰 2–4 h，持续 6–8 h（须餐前 30 min 给药，两餐间易低血糖）；静注：即刻起效，血浆半衰期 5–10 min，停泵后半小时作用基本消失",
+      "adverseReactions": "① 低血糖：清醒按 15-15 法则予纯葡萄糖 15g，意识障碍/禁食静推 50% GS 20–40 mL；② 急性低钾：胰岛素促钾内移，Q2–4h 复查血钾防室颤；③ 脂肪增生萎缩：每日轮换注射部位",
+      "ddi": "β 阻滞剂（尤其普萘洛尔）掩盖心悸震颤等低血糖警兆（保留出汗）；糖皮质激素、生长激素、噻嗪类削弱降糖效力；ACEI、水杨酸、酒精增强低血糖风险",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "肾脏胰岛素降解减慢，微减防餐间低血糖",
+        "g30": "减量约 20–25% 密测血糖",
+        "g15": "减量 25–50%，高钾移钾糖增至 50g 防迟发低血糖",
+        "esrd": "高度警惕高钾移钾后 2–4h 迟发严重低血糖"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝衰糖异生受损减量防低血糖",
+      "pregnancy": "安全，不通过胎盘",
+      "contraindications": "血钾 K⁺ <3.5 mmol/L 严禁直接启动静脉胰岛素泵（必先补钾至 ≥3.5）；低血糖昏迷禁用",
+      "pearls": "静脉配液须先弃去前 20–50 mL 冲洗管路减少塑料管壁吸附；仅常规人胰岛素可静脉泵注，所有速效/长效/预混笔芯严禁抽入静脉输液",
+      "orderTemplate": "常规胰岛素 50U + 0.9%NS 至 50mL 微泵 (1U/mL)，5 mL/h (确认 K⁺ ≥3.5)",
+      "orderTemplates": [
+        {
+          "label": "DKA 静泵",
+          "type": "stat",
+          "text": "常规胰岛素 50U + 0.9%NS 至 50mL 微泵 (1U/mL)，起始 0.1 U/kg/h (约 5–7 mL/h)，Q1H 测指尖血糖"
+        },
+        {
+          "label": "HHS 减半泵",
+          "type": "stat",
+          "text": "常规胰岛素 50U + 0.9%NS 至 50mL 微泵 (1U/mL)，起始 0.05 U/kg/h (约 2.5–3.5 mL/h)，先补 NS 至少 1h"
+        },
+        {
+          "label": "高钾移钾",
+          "type": "rescue",
+          "text": "10% 葡萄糖注射液 250mL + 常规胰岛素 6–8U ivgtt (30min 滴完，CKD/透析配 50g 糖，监测 Q1H 血糖)"
+        },
+        {
+          "label": "三餐前皮下",
+          "type": "long",
+          "text": "常规人胰岛素 ___ U ih tid 三餐前 30min（每日轮换腹部避硬结）"
+        }
+      ],
+      "sources": [
+        "intl-consensus-hgc",
+        "cn-consensus-hgc-bg",
+        "ada-soc",
+        "cma-dm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "insulin_aspart",
+      "chapter": "ch04",
+      "subclass": "胰岛素全品系",
+      "name": "门冬胰岛素 / 赖脯胰岛素（速效餐时）",
+      "enName": "Insulin Aspart / Lispro",
+      "defaultSpec": "300 U/3 mL 预充笔（诺和锐 / 优泌乐 / 速秀霖）",
+      "hospitalOverrideable": true,
+      "dosage": "餐时初始每餐 4–6 U 或按住院基-餐各半占 TDD 的 50% 均分三餐前；纠高血糖校正因子 ISF = 100 / TDD（超速效更快起效）",
+      "titration": "紧贴进餐前 0–15 min 皮下注射（进食不确定者可餐后即刻补打），依下一餐前与餐后 2h 血糖每 2–3 天调整 1–2 U",
+      "maxDose": "按餐食碳水与血糖谱个体化滴定；CSII 胰岛素泵餐前大剂量专用",
+      "pk": "皮下起效 10–15 min，达峰 1–2 h，作用持续 3–5 h（极少两餐间蓄积低血糖）；与生理进餐胰岛素脉冲最吻合",
+      "adverseReactions": "① 餐前提前太久打药或误餐致低血糖（按 15-15 纯糖急救）；② 局部脂肪增生（切勿同点重复注射致吸收暴跳）",
+      "ddi": "与二甲双胍、SGLT2i 联用较安全；与磺脲类叠加剧增低血糖，起用速效胰岛素常停磺脲；与 β 阻滞剂同用掩盖低血糖交感症状",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "适当减量 10–20%",
+        "g30": "减量约 25% 防迟发低血糖",
+        "g15": "大幅减量防蓄积，进餐不稳可改餐后即刻注射",
+        "esrd": "仅小剂量随实际进食量餐后即刻补打"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "肝衰糖异生减退减量防低血糖",
+      "pregnancy": "门冬/赖脯获批可用于妊娠期糖尿病及孕期 1 型",
+      "contraindications": "低血糖发作期禁用；笔芯溶液严禁常规替代 RI 用于 DKA 微泵或静推",
+      "pearls": "住院食欲波动、术后刚恢复流食或老年进食不固定患者，可改为『看到吃了多少再在餐后即刻打门冬』，大幅减少餐前低血糖",
+      "orderTemplate": "门冬胰岛素 ___ U ih tid 三餐前即刻注射（视实际进食量可餐后即刻补打）",
+      "orderTemplates": [
+        {
+          "label": "三餐前即刻",
+          "type": "long",
+          "text": "门冬胰岛素 ___ U ih tid 三餐前即刻皮下注射（若未进食暂免当餐）"
+        },
+        {
+          "label": "临时高糖校正",
+          "type": "stat",
+          "text": "门冬胰岛素 ___ U ih st（按 ISF = 100/TDD 校正餐前/睡前高血糖，目标 7.8–10.0）"
+        }
+      ],
+      "sources": [
+        "ada-soc",
+        "cma-dm",
+        "cn-consensus-hgc-bg",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "insulin_nph",
+      "chapter": "ch04",
+      "subclass": "胰岛素全品系",
+      "name": "低精蛋白锌人胰岛素（中效 NPH）",
+      "enName": "Neutral Protamine Hagedorn (NPH)",
+      "defaultSpec": "300 U/3 mL 预充笔 / 400 U/10 mL 瓶（混悬乳白液）",
+      "hospitalOverrideable": true,
+      "dosage": "常规基础起始 0.1–0.2 U/kg ih qn/bid；晨起糖皮质激素诱导高血糖对位王牌：按激素剂量晨起皮下 NPH 0.1–0.4 U/kg qd（如泼尼松 10mg→0.1，20mg→0.2，≥40mg→0.4 U/kg）",
+      "titration": "糖皮质激素患者仅加晨起单针 NPH 即可精准压制午后至晚餐前飙糖而不诱发凌晨低血糖；激素减停当日起同比例下调 NPH！",
+      "maxDose": "按体重、激素剂量与午后/睡前血糖谱动态滴定",
+      "pk": "皮下起效 1.5–2 h，明显峰值 4–8 h，持续 12–16 h（注射后 4–8h 峰值正精准对齐晨服泼尼松的高血糖窗口）",
+      "adverseReactions": "① 峰值期（打后 4–8h）未进食易低血糖；② 混匀不充分致前几针偏稀无效、最后几针过浓致重度低血糖",
+      "ddi": "激素突然减停而不减 NPH 必发严重夜间或午后低血糖；与其他基础胰岛素叠用加重低血糖",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "减量 10–15%",
+        "g30": "减量 20–25%",
+        "g15": "慎小量起并盯峰值期血糖",
+        "esrd": "谨慎减量密测血糖"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "减量防低血糖",
+      "pregnancy": "经典安全的妊娠期基础胰岛素选择",
+      "contraindications": "严禁静脉注射！未充分上下倒置/掌心滚转混匀成均匀乳白色前不可注射",
+      "pearls": "风湿/呼吸/肿瘤科晨服泼尼松或甲泼尼龙导致『空腹正常、下午血糖飙到 18 mmol/L』，加甘精只会把夜间压低血糖，晨打一针 NPH 才是教材与指南首选精准武器",
+      "orderTemplate": "精蛋白生物合成人胰岛素 (NPH) ___ U ih qd 晨 08:00 注射（对位晨起激素高血糖）",
+      "orderTemplates": [
+        {
+          "label": "激素高糖晨打",
+          "type": "long",
+          "text": "中效胰岛素 (NPH) ___ U ih qd 08:00（每针前轻柔滚转混匀；若今日停用/减量激素同步下调本针）"
+        },
+        {
+          "label": "常规睡前基础",
+          "type": "long",
+          "text": "中效胰岛素 (NPH) ___ U ih qn 22:00（轻柔滚转混匀后腹部皮下注射）"
+        }
+      ],
+      "sources": [
+        "ada-soc",
+        "cn-consensus-hgc-bg",
+        "williams-endo",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "insulin_glargine",
+      "chapter": "ch04",
+      "subclass": "胰岛素全品系",
+      "name": "甘精胰岛素 U100/U300 · 德谷胰岛素（基础）",
+      "enName": "Insulin Glargine / Degludec",
+      "defaultSpec": "甘精 U100 300 U/3 mL 笔；甘精 U300 450 U/1.5 mL 笔；德谷 300 U/3 mL 笔",
+      "hospitalOverrideable": true,
+      "dosage": "起始 0.1–0.2 U/kg (或 10 U) ih qd 固定时刻；住院基-餐各半占 TDD 的 50%；德谷与甘精 U100 通常 1:1 转换（一日两次甘精/NPH 转德谷或 U300 时总量先减 20%）",
+      "titration": "仅凭『空腹及夜间 03:00 血糖』每 2–3 天调整 1–2 U（德谷达稳态需 3–4 天，切忌天天加量！）；禁食/术前一般保留原基础量的 60–80%",
+      "maxDose": "按空腹靶标滴定；U300 体积更小适合每日基础 >60–80 U 的高胰岛素抵抗患者",
+      "pk": "甘精 U100：2–4h 起效，无明显峰，持续 ~24h；甘精 U300：作用更平稳持续 >30–36h；德谷：平缓无峰持续 >42h（漏打可在 8h 以上安全窗补注，夜间低血糖风险更低）",
+      "adverseReactions": "① 夜间低血糖（02:00–04:00 最多见，尤其晚餐少吃或肾衰）；② 局部硬结脂肪增生影响吸收",
+      "ddi": "与 SGLT2i/GLP-1RA 联用时常可下调基础胰岛素 15–20% 防低血糖；绝不可与任何其他胰岛素抽在同一注射器混用（甘精系微酸性 pH 4.0，混用即析出失效）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "减量约 15–20%",
+        "g30": "减量 25% 从低剂量起",
+        "g15": "按 0.1 U/kg 谨慎起，优选平稳基础剂防凌晨低血糖",
+        "esrd": "大幅减量密查睡前与 03:00 血糖"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "减量防夜间低血糖",
+      "pregnancy": "常用地特或 NPH；甘精/德谷可参照最新循证个体化评估",
+      "contraindications": "严禁静脉注射！绝对不可与其他胰岛素混抽；1 型糖尿病住院禁食严禁完全断停基础胰岛素",
+      "pearls": "空腹血糖高必先测 03:00 血糖：若 03:00 ≥3.9 系黎明现象须加基础，若 <3.9 系『苏木杰反跳』须立刻减基础 2–4 U！德谷与度拉糖肽/利拉鲁肽联合制剂亦已广泛用于简化方案",
+      "orderTemplate": "甘精胰岛素 U100 ___ U ih qn 22:00（每日轮换腹部避硬结部位）",
+      "orderTemplates": [
+        {
+          "label": "甘精睡前基础",
+          "type": "long",
+          "text": "甘精胰岛素 U100 ___ U ih qn 22:00（空腹目标 4.4–7.0 / 住院 6.1–7.8，禁静推）"
+        },
+        {
+          "label": "德谷超长效基础",
+          "type": "long",
+          "text": "德谷胰岛素 ___ U ih qd 固定时刻（达稳需 3–4 天，切勿逐日加量）"
+        }
+      ],
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "cn-consensus-hgc-bg",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "insulin_premix_coform",
+      "chapter": "ch04",
+      "subclass": "胰岛素全品系",
+      "name": "德谷门冬双胰岛素 / 门冬 30（预混）",
+      "enName": "IDegAsp 70/30 & Biphasic Aspart 30",
+      "defaultSpec": "德谷门冬 70/30（300 U/3 mL 澄清笔）；门冬胰岛素 30（300 U/3 mL 混悬笔）",
+      "hospitalOverrideable": true,
+      "dosage": "口服药失效起始：qd 主餐前 10 U (0.1–0.2 U/kg) 或 bid 早晚各半（如 0.2–0.4 U/kg 分 1:1）；双胰岛素转基-餐按 70% 基础 + 30% 餐时拆分重构",
+      "titration": "仅凭餐前及空腹血糖每 3 天调整 2 U；注意区别『澄清免摇』的德谷门冬与『必摇混匀』的传统门冬 30/优泌林 70/30！",
+      "maxDose": "按餐前血糖与总剂量个体化调量；每日早晚分针但中午高糖常需额外加口服药（二甲/阿卡波糖）或改基-餐 4 针",
+      "pk": "门冬 30：10–20 min 起效，含 30% 速效 + 70% 精蛋白中效（必摇匀，持续 14–24h 仍有叠加峰）；德谷门冬 70/30：30% 门冬速效 + 70% 德谷超长效独立共存（澄清免混匀，无中效肩峰交叉低血糖）",
+      "adverseReactions": "① 传统预混于午餐前或深夜因中效叠加易低血糖；② 德谷门冬严禁用于连续三餐大比例递增超生理总量；③ 漏打混匀致传统预混浓稀不均",
+      "ddi": "禁与磺脲类或格列奈类联用；住院患者如须频繁禁食检查，务必先改回基础+按需餐时校正，绝不可挂着固定早晚预混硬禁食！",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "减量约 15%",
+        "g30": "减量 25%，优先拆回基础+按量餐时更安全",
+        "g15": "住院及 CKD 4–5 期不推荐固定预混，改分针个体化",
+        "esrd": "避免固定预混（极易迟发低血糖）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "减量慎用",
+      "pregnancy": "门冬 30 临床可用参考，高危或糖波大者改基-餐四针",
+      "contraindications": "严禁静推！禁食/极不规律饮食、频繁低血糖或住院应激剧烈波动患者禁用预混大剂量",
+      "pearls": "住院病人入院前吃预混胰岛素，住院第一天常改拆为『基础 70% + 三餐前短效 30%』以便灵活应对检查禁食；门冬 30 每次打前必上下颠倒滚转至均匀乳白，而德谷门冬直接透明注射",
+      "orderTemplate": "德谷门冬双胰岛素注射液 ___ U ih qd/bid 主餐前即刻注射",
+      "orderTemplates": [
+        {
+          "label": "德谷门冬主餐前",
+          "type": "long",
+          "text": "德谷门冬双胰岛素 ___ U ih qd 主餐前即刻（澄清液免摇匀，不进食不注射）"
+        },
+        {
+          "label": "门冬30早晚双针",
+          "type": "long",
+          "text": "门冬胰岛素30注射液 早 ___ U 晚 ___ U ih bid 餐前即刻（每次注射前务必轻柔混匀）"
+        }
+      ],
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "metformin",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "二甲双胍",
+      "enName": "Metformin",
+      "defaultSpec": "0.5 g/片（普通片 / 缓释片 XR / 肠溶片）",
+      "hospitalOverrideable": true,
+      "dosage": "0.5 g qd/bid 随餐或餐后即服起，每 1–2 周增 0.5 g 至最佳有效量 1.5–2.0 g/d（普通分 2–3 次，缓释 qn 或 bid）",
+      "titration": "T2DM 全程基石（除非禁忌或不能耐受），不单药引起低血糖且轻度减重；服药 >4 年或出现贫血/周围神经麻木者定期查血清维生素 B12",
+      "maxDose": "普通片极量 2550 mg/d（实用 ≤2000 mg/d）；缓释片极量 2000 mg/d",
+      "pk": "生物利用度 50–60%，不经肝代谢，几乎全部以原型经肾小管分泌排泄（故依赖 eGFR！）；缓释片晚餐后即服峰值更平缓，胃肠道反应降半",
+      "adverseReactions": "① 恶心/腹胀/腹泻（多在头 2 周）：从 0.5g qd 随晚餐起，或换缓释片/肠溶片多可耐受；② 维生素 B12 缺乏：补充甲钴胺/B12 无需停双胍；③ 极罕见致死乳酸性酸中毒 (MALA)",
+      "ddi": "西咪替丁、多替拉韦等经 OCT2/MATE 排泄药升高血药浓度；静脉碘造影剂诱发 AKI 时蓄积诱发 MALA（造影前后暂停 48h）；大量饮酒增 MALA",
+      "renalBands": {
+        "g60": "常规 (≤2000 mg/d)",
+        "g45": "eGFR 45–59：≤2000 mg/d 密随肾功",
+        "g30": "eGFR 30–44：减半上限 ≤1000 mg/d 且禁新启！",
+        "g15": "eGFR <30 绝对禁用！(MALA 风险)",
+        "esrd": "绝对禁用！"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝衰、失代偿肝硬化或血清转氨酶显著升高/嗜酒者禁用（严重损害乳酸清除）",
+      "pregnancy": "常规首选胰岛素（部分 PCOS 备孕至孕早期由专科权衡）",
+      "contraindications": "SADMANS 病假、严重缺氧/休克/失代偿心衰、急性重度感染脱水、eGFR <30 mL/min 禁用；行碘造影剂增强 CT/冠造当日及之后 48h 暂停（48h 复查肾功无 AKI 方可恢复）",
+      "pearls": "急诊遇到长期吃二甲双胍的老人因腹泻脱水发热后来院突发呕吐、深大呼吸与低血压，立刻查动脉血气与血乳酸（MALA：pH <7.2, Lac >5 mmol/L，需紧急血液透析清除双胍+纠酸）",
+      "orderTemplate": "盐酸二甲双胍缓释片 0.5g po qn 晚餐后即服（已核 eGFR ≥45 且近期无增强造影计划）",
+      "orderTemplates": [
+        {
+          "label": "缓释片起始",
+          "type": "long",
+          "text": "盐酸二甲双胍缓释片 0.5g po qn 晚餐中/后即服（eGFR ≥45，无造影/缺氧）"
+        },
+        {
+          "label": "全量维持",
+          "type": "long",
+          "text": "盐酸二甲双胍缓释片 1.0g po bid 早晚餐中服（长服监测 B12 及肾功）"
+        }
+      ],
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "empagliflozin_sglt2i",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "达格列净 / 恩格列净 (SGLT2i)",
+      "enName": "Dapagliflozin / Empagliflozin",
+      "defaultSpec": "10 mg/片（恩格列净另有 25 mg；卡格列净 100/300 mg）",
+      "hospitalOverrideable": true,
+      "dosage": "达格列净 10 mg po qd 晨服；恩格列净 10 mg po qd 晨服（单纯需再加强降糖且 eGFR ≥45 时恩格列净可用 25 mg qd）；兼管心衰全射血分数谱与蛋白尿 CKD",
+      "titration": "启用 2–4 周后复查肾功常出现 eGFR 一过性下降 ≤15%–30%——属于收缩入球/舒张出球小动脉降肾小球内压的保护性血流动力学改变，若无低血容量且下降 ≤30% 切勿误当 AKI 停药",
+      "maxDose": "达格 10 mg/d；恩格 25 mg/d（护心肾固定 10 mg 即可达最大获益）",
+      "pk": "半衰期 ~12–13 h，口服后迅速抑制肾小管 SGLT2 排出尿糖约 50–80 g/d（同时促尿钠排出温和降压 3–5 mmHg），降糖作用随 eGFR <45 下降而减弱，但心肾保护延续至 eGFR ≥20",
+      "adverseReactions": "① 生殖/泌尿道真菌感染（最常见）：嘱每日多饮水+温水清洗外阴，轻症外用克霉唑/口服氟康唑多可治愈无需永久停药；② 血容量不足/直立低血压（老年合用袢利尿剂慎微调利尿剂）；③ 正常血糖型酮症酸中毒 (eDKA)",
+      "ddi": "与髓袢/噻嗪类利尿剂合用叠加容量不足风险（必要时酌减利尿剂）；与胰岛素/磺脲联用需酌减后者 10–20% 防低血糖，但 1 型糖尿病禁用防暴发 eDKA",
+      "renalBands": {
+        "g60": "10 mg qd",
+        "g45": "10 mg qd",
+        "g30": "eGFR ≥20 仍可新启 10 mg qd 护心肾（单靠其降糖效力弱）",
+        "g15": "已启 eGFR <20 可维持至透析前；一般不在 <20 新启",
+        "esrd": "透析禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "轻中度肝损免调，重度肝损达格列净 5 mg 起慎用",
+      "pregnancy": "妊娠及哺乳期禁用",
+      "contraindications": "择期大手术前停用至少 3–4 天；急诊入院/禁食/剧烈呕吐腹泻 (SADMANS)/T1DM/重度感染/酗酒/低碳水生酮饮食时立刻停用，严防 eDKA",
+      "pearls": "用药期间尿常规几乎必然提示尿糖 3+–4+，属于预期药理机制；但若遇到吃 SGLT2i 的患者恶心呕吐乏力，即使末梢血糖才 9 mmol/L 也必须立即查血酮与动脉血气",
+      "orderTemplate": "恩格列净(或达格列净) 10mg po qd 晨服（嘱多饮水、清洁会阴，禁食手术前停 3–4 天防 eDKA）",
+      "orderTemplates": [
+        {
+          "label": "达格列净 10mg",
+          "type": "long",
+          "text": "达格列净片 10mg po qd 晨服（嘱多饮水清洁外阴；若遇禁食、呕吐、大手术前停药）"
+        },
+        {
+          "label": "恩格列净 10mg",
+          "type": "long",
+          "text": "恩格列净片 10mg po qd 晨服（护心肾核心用药；手术禁食前 3–4 天停用）"
+        }
+      ],
+      "sources": [
+        "ada-soc",
+        "kdigo-ckd",
+        "cma-hf",
+        "ucsf-hospitalist",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "semaglutide_glp1",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "司美格鲁肽 (GLP-1RA)",
+      "enName": "Semaglutide",
+      "defaultSpec": "注射笔 1.34 mg/mL (0.25/0.5/1.0 mg)；片剂 3/7/14 mg（另有度拉糖肽 1.5 mg 周笔 / 利拉鲁肽日针）",
+      "hospitalOverrideable": true,
+      "dosage": "皮下周制剂：0.25 mg ih qw × 4 周 → 0.5 mg qw × 4 周 → 按需增至 1.0 mg qw；口服片：3 mg po qd × 30 天 → 7 mg qd（最大 14 mg qd）",
+      "titration": "绝对严禁跳档起量！若爬坡出现明显恶心饱胀可延长当前低剂量周期至 6–8 周再升；口服片必须晨起绝对空腹配不超过 120 mL 白水整片吞服，等足 30 分钟后方可进食或服其他药（尤其 L-T4 需错开）",
+      "maxDose": "降糖周剂 1.0–2.0 mg qw（减重专用 2.4 mg qw）；口服片 14 mg/d",
+      "pk": "皮下长效半衰期约 1 周（每周固定一天注射，随时段免受进餐影响，漏打 ≤5 天可补）；强效延迟胃排空、葡萄糖依赖性促泌且不单药致低血糖",
+      "adverseReactions": "① 恶心/呕吐/早饱/便秘（多 4–8 周消退）：少食多餐、避油腻；若剧烈吐泻立即补液停药防急性肾前性 AKI！② 胆石症风险微增；③ 糖尿病视网膜病变已达增殖期且血糖骤降者短期眼底随访",
+      "ddi": "严禁与 DPP-4i (利格/西格列汀) 联用；显著延迟胃排空，全麻或无痛胃肠镜前按麻醉科规范评估停用至少 1 周或前 24h 改全流质防返流误吸！合用胰岛素/磺脲时减后者防低血糖",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调（FLOW 试验证实显著降低 DKD 终点）",
+        "g30": "免调",
+        "g15": "免调（注意吐泻致脱水 AKI）",
+        "esrd": "可用但警惕胃肠道耐受性与胆道风险"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "计划怀孕前至少停药 2 个月，妊娠哺乳期禁用",
+      "contraindications": "个人或家族甲状腺髓样癌 (MTC) 或 MEN2 综合征绝对禁用！严重胃轻瘫禁用；有急慢性胰腺炎病史慎忌（突发持续上腹剧痛放射至背立刻查淀粉酶停药）",
+      "pearls": "FLOW 研究已确立司美格鲁肽在蛋白尿型糖尿病肾病中的确凿护肾与降低全因/心血管死亡地位，与 SGLT2i 联合构筑 CKM 双重护靶核武器",
+      "orderTemplate": "司美格鲁肽注射液 0.25mg ih qw 固定每周 ___ 注射 ×4周（已排除 MTC/MEN2 及胰腺炎史）",
+      "orderTemplates": [
+        {
+          "label": "皮下周剂起始",
+          "type": "long",
+          "text": "司美格鲁肽注射液 0.25mg ih qw ×4周（若耐受4周后升至 0.5mg qw；无痛内镜/全麻前通知停评估）"
+        },
+        {
+          "label": "口服片起始",
+          "type": "long",
+          "text": "司美格鲁肽片 3mg po qd ×30天（晨起完全空腹配 ≤120mL 白水吞服，等足 30min 再进食服他药）"
+        }
+      ],
+      "sources": [
+        "ada-soc",
+        "cma-dm",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "tirzepatide",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "替尔泊肽 (GIP/GLP-1 双激动剂)",
+      "enName": "Tirzepatide",
+      "defaultSpec": "2.5 mg / 5 mg / 7.5 mg / 10 mg 预充笔",
+      "hospitalOverrideable": true,
+      "dosage": "起始 2.5 mg ih qw × 4 周（仅作适应量） → 第 5 周升至 5 mg qw；如仍需强化每至少 4 周以 2.5 mg 步长递增（7.5 → 10 → 12.5 → 15 mg qw）",
+      "titration": "切忌因追求快速减重越级跳档；HbA1c 降幅及减重效应居非胰岛素药物首位，合用胰岛素/磺脲启药当日需先减量防低血糖",
+      "maxDose": "15 mg ih qw",
+      "pk": "同时激活 GIP 与 GLP-1 受体，半衰期 ~5 天；每周固定一日注射（与进餐无关，漏注在 4 天/96 小时内可补）",
+      "adverseReactions": "① 胃肠道反应（恶心、腹泻、嗳气）：缓爬+清淡少餐，严重吐泻谨防脱水 AKI；② 减低口服避孕药吸收峰值：每次启药或增量后 4 周内加用非口服屏障避孕或换方式",
+      "ddi": "禁与 DPP-4i 或其他 GLP-1RA 联合；影响口服避孕药及窄治疗窗口服药首剂吸收；全麻/镇静内镜前遵循胃排空误吸麻醉规范",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调（严重呕吐脱水可触发 AKI，密嘱补水）",
+        "esrd": "谨慎观察胃肠反应"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调量（已获 MASH 脂肪性肝炎伴纤维化临床获益强证据）",
+      "pregnancy": "禁用，备孕至少提前 1–2 月停药",
+      "contraindications": "个人/家族 MTC 或 MEN2 绝对禁用！急性胰腺炎禁用；严重胃轻瘫慎忌",
+      "pearls": "目前指南唯一同时在 T2DM 极强控糖、超重肥胖减重（SURMOUNT/SURPASS）、阻塞性睡眠呼吸暂停 (OSA) 与 MASH 代谢性脂肪肝炎均证明强效突破的双靶点周制剂",
+      "orderTemplate": "替尔泊肽注射液 2.5mg ih qw ×4周（每周固定 ___ 注射，已核无 MTC/MEN2 及胰腺炎）",
+      "orderTemplates": [
+        {
+          "label": "起始适应 2.5mg",
+          "type": "long",
+          "text": "替尔泊肽注射液 2.5mg ih qw ×4周（4周后无明显胃肠反应改 5mg qw）"
+        },
+        {
+          "label": "常规维持 5mg",
+          "type": "long",
+          "text": "替尔泊肽注射液 5mg ih qw（每周固定一天注射，备孕前提前停用）"
+        }
+      ],
+      "sources": [
+        "ada-soc",
+        "cma-dm",
+        "nmpa-label",
+        "lexicomp-uptodate"
+      ]
+    },
+    {
+      "id": "linagliptin_dpp4i",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "利格列汀 / 西格列汀 (DPP-4i)",
+      "enName": "Linagliptin / Sitagliptin",
+      "defaultSpec": "利格 5 mg/片；西格 100 mg/片；沙格 5 mg/片；维格 50 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "利格列汀：5 mg po qd（全肾功免调量）；西格列汀：100 mg po qd；维格列汀：50 mg bid（单用或联双胍）",
+      "titration": "与进餐无关，低血糖风险极低且体重中性；极适合老年衰弱、高低血糖风险或轻中度住院调糖辅药（替代繁琐的单纯滑动标尺胰岛素）",
+      "maxDose": "利格 5 mg/d；西格 100 mg/d",
+      "pk": "可逆抑制 DPP-4 酶使内源性 GLP-1/GIP 浓度温和升高 2–3 倍（HbA1c 降约 0.5–0.8%）；利格主要经胆道粪便排泄，西格/沙格/阿格主要经肾排泄",
+      "adverseReactions": "耐受性极佳；极罕见急性胰腺炎、重度致残性关节痛及大疱性类天疱疮（如突发水疱皮疹立即停药！）",
+      "ddi": "严禁与 GLP-1RA (司美/度拉/替尔泊肽) 联用（同通路无额外降糖且增加胃肠副反应）；沙格列汀禁与强 CYP3A4 抑制剂（伊曲康唑等）大剂量同用",
+      "renalBands": {
+        "g60": "常规（利格 5 / 西格 100）",
+        "g45": "利格 5mg 免调；西格 50–100 mg",
+        "g30": "利格 5mg 免调；西格 50 mg qd",
+        "g15": "利格 5mg 免调；西格 25 mg qd",
+        "esrd": "利格 5mg 免调首选；西格 25 mg"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "利格/西格一般免调；维格列汀转氨酶 >3×ULN 禁用（前 1 年每 3 月查肝功）",
+      "pregnancy": "不用（改胰岛素）",
+      "contraindications": "合并或高危心衰避免使用沙格列汀（SAVOR-TIMI 53 增心衰住院）；急性胰腺炎史忌；禁与 GLP-1RA 合用",
+      "pearls": "透析及重度 CKD 病人不用查肾功换算剂量最省心的口服药是利格列汀 5 mg qd；但它没有心肾结局保护，合并 ASCVD/CKD/HF 不能拿它顶替 SGLT2i 或 GLP-1RA",
+      "orderTemplate": "利格列汀片 5mg po qd（全肾衰免调量，勿与 GLP-1RA 联用）",
+      "orderTemplates": [
+        {
+          "label": "利格免调量 5mg",
+          "type": "long",
+          "text": "利格列汀片 5mg po qd（全肾功能免调，低血糖风险极低）"
+        },
+        {
+          "label": "西格列汀 100mg",
+          "type": "long",
+          "text": "磷酸西格列汀片 100mg po qd（核对 CrCl ≥45，勿与 GLP-1RA 联用）"
+        }
+      ],
+      "sources": [
+        "ada-soc",
+        "cma-dm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "acarbose",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "阿卡波糖 (α-糖苷酶抑制剂)",
+      "enName": "Acarbose",
+      "defaultSpec": "50 mg/片；100 mg/片（另有伏格列波糖 0.2/0.3 mg/片）",
+      "hospitalOverrideable": true,
+      "dosage": "起始 50 mg po qd–bid 随第一口主食嚼服，1–2 周耐受后改 50 mg tid；按餐后血糖再渐增至 100 mg tid（伏格列波糖 0.2 mg tid 餐前即刻吞服）",
+      "titration": "切忌空腹服药（无效！）或饭后补服；必须随第一口碳水主食嚼碎同服，方可竞争性抑制小肠刷状缘 α-糖苷酶延缓淀粉/蔗糖吸收",
+      "maxDose": "300 mg/d（100 mg tid）",
+      "pk": "几乎不吸收入血，纯在肠腔局部发挥作用，主要降低餐后血糖峰值（降低餐后波动，对空腹影响小）；不单药引起低血糖",
+      "adverseReactions": "① 腹胀、肠鸣、排气增多（未吸收碳水至结肠发酵所致）：从 25–50 mg qd 缓慢加量、细嚼慢咽多在 2–4 周适应；② 高剂量 300 mg/d 偶致无症状可逆性肝酶升高",
+      "ddi": "考来烯胺、消化酶制剂（多酶片等）、肠道吸附剂可显著削弱阿卡波糖效力，避免同服；与磺脲/胰岛素联用发生低血糖时严禁喂蔗糖",
+      "renalBands": {
+        "g60": "常规 50–100 mg tid",
+        "g45": "常规 50–100 mg tid",
+        "g30": "eGFR ≥25–30 慎用",
+        "g15": "SCr >177 μmol/L (2 mg/dL) 或 eGFR <25 禁用",
+        "esrd": "禁用！"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝损、肝硬化腹水或明显门体分流禁用；长期大剂量每 3 月监测肝酶",
+      "pregnancy": "不用（优选胰岛素）",
+      "contraindications": "炎症性肠病、结肠溃疡、肠梗阻倾向、慢性消化吸收不良、大疝气（肠胀气恶化）或 SCr >177 μmol/L 禁用",
+      "pearls": "联用胰岛素/磺脲发生低血糖时，阿卡波糖已堵死蔗糖、馒头、米饭分解酶，喂白糖水救不回低血糖！必须口服纯葡萄糖片或静脉推注 50% 葡萄糖",
+      "orderTemplate": "阿卡波糖片 50mg po tid 随第一口主食嚼服（嘱低血糖须用纯葡萄糖救急）",
+      "orderTemplates": [
+        {
+          "label": "起始适应 50mg",
+          "type": "long",
+          "text": "阿卡波糖片 50mg po qn/bid 随第一口主食嚼服（适应 1–2 周防腹胀后调至 tid）"
+        },
+        {
+          "label": "三餐嚼服 50mg",
+          "type": "long",
+          "text": "阿卡波糖片 50mg po tid 随第一口主食嚼服（联用胰岛素低血糖时禁喂蔗糖，只服纯葡萄糖）"
+        }
+      ],
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "glimepiride_su",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "格列美脲 / 格列齐特缓释片（磺脲类）",
+      "enName": "Glimepiride / Gliclazide MR",
+      "defaultSpec": "格列美脲 1 mg / 2 mg 片；格列齐特缓释 30 mg / 60 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "格列美脲：1 mg po qd 早餐前即刻起，每 1–2 周加 1 mg（常用 2–4 mg/d）；格列齐特缓释：30 mg po qd 早餐时整片吞服，每 2–4 周加 30 mg（常用 30–90 mg qd）",
+      "titration": "绝对严禁跳过起始量直接开 4 mg 或 120 mg；不依血糖依赖性持续促胰岛素分泌，减食或运动当日必减半/停服防顽固低血糖",
+      "maxDose": "格列美脲 6–8 mg/d；格列齐特缓释 120 mg/d",
+      "pk": "格列美脲餐前服，半衰期 ~5–9h，其活性代谢产物经肾排泄；格列齐特缓释控制 24h 释放，相对同类中长效格列本脲（已基本淘汰！）低血糖风险更低",
+      "adverseReactions": "① 重度且迁延性低血糖（最大死线！老年人尤常无先兆直接昏迷且高糖推注后易再次反跳，至少需观察并静滴葡萄糖 24–48 小时）；② 体重增加 1–3 kg",
+      "ddi": "氟康唑、咪康唑、复方新诺明 (SMZ)、克拉霉素、华法林显著抑制代谢致暴发严重低血糖；严禁与格列奈类（瑞格列奈）联用；β 阻滞剂掩盖低血糖心悸",
+      "renalBands": {
+        "g60": "常规从小量起",
+        "g45": "小心减量（格列齐特相对优于格列美脲，仍防低血糖）",
+        "g30": "eGFR 30–44 极高低血糖风险，尽量停换 DPP-4i/格列奈或减至最低量",
+        "g15": "禁用（活性代谢产物蓄积致持久昏迷）",
+        "esrd": "绝对禁用！"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝功能不全禁用",
+      "pregnancy": "禁用（可过胎盘致新生儿顽固低血糖）",
+      "contraindications": "1 型糖尿病、DKA/HHS 危象、严重肝肾功能不全、妊娠哺乳、既往磺胺过敏者谨慎评估；禁与格列奈类同服",
+      "pearls": "急诊遇到高龄吃磺脲低血糖晕倒的病人，推一针 50% 葡萄糖清醒了绝对不能立刻放他回家！磺脲半衰期十余小时，常在几小时后再次昏迷，必留观输糖 24h 以上；MODY3 (*HNF1A*) 患者反而对极小剂量磺脲特效敏感",
+      "orderTemplate": "格列美脲片 1mg po qd 早餐前即服（嘱若进食显著减少停服防低血糖）",
+      "orderTemplates": [
+        {
+          "label": "格列美脲起始",
+          "type": "long",
+          "text": "格列美脲片 1mg po qd 早餐前即刻服（嘱务必规律进早餐，禁与瑞格列奈联用）"
+        },
+        {
+          "label": "格列齐特缓释",
+          "type": "long",
+          "text": "格列齐特缓释片 30mg po qd 早餐时整片吞服（勿掰碎，慎防迟发低血糖）"
+        }
+      ],
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "repaglinide",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "瑞格列奈（格列奈类餐时促泌剂）",
+      "enName": "Repaglinide",
+      "defaultSpec": "0.5 mg / 1 mg / 2 mg 片（另有那格列奈 120 mg 片）",
+      "hospitalOverrideable": true,
+      "dosage": "未用过降糖药或 HbA1c <8%：0.5 mg 餐前 0–15 min 服；否则 1 mg 餐前服，每 1–2 周调量（常用 0.5–2 mg tid，『不吃饭不吃药』）",
+      "titration": "进餐弹性极佳（不拘泥固定时刻，随餐前即服），以控餐后血糖为主；在 CKD 3–5 期无需像磺脲那样禁用，是肾衰少有的安全强效口服促泌选择",
+      "maxDose": "单次 4 mg，日极量 16 mg",
+      "pk": "起效 15–30 min，达峰 ~1 h，半衰期约 1 h、持续 3–4 h（极少留到夜间）；主要经肝脏 CYP2C8/CYP3A4 代谢由胆汁粪便排出，极少依赖肾清除",
+      "adverseReactions": "① 餐前提前过早服药或忘吃饭致轻中度低血糖；② 轻度体重增加",
+      "ddi": "绝对禁止与吉非贝齐合用（强抑制 CYP2C8 使瑞格列奈血药浓度暴增 8 倍，触发致命持久低血糖昏迷！）；氯吡格雷（CYP2C8 抑制）、环孢素、克拉霉素亦明显升高血浓度需大幅减量；禁与磺脲类同用",
+      "renalBands": {
+        "g60": "常规 0.5–2 mg 餐前",
+        "g45": "常规（主要经肝胆清除）",
+        "g30": "CKD 3b 期可用，从 0.5 mg 起按餐调整",
+        "g15": "CKD 4 期免大幅减量，从 0.5 mg 起小心低血糖",
+        "esrd": "透析可用（从 0.5 mg 起，不进餐不服药）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "中重度肝功能不全显著延长半衰期，须减半慎用或禁用",
+      "pregnancy": "不用（改胰岛素）",
+      "contraindications": "1 型糖尿病、DKA、重度肝损、严禁与吉非贝齐（以及尽量避开大剂量氯吡格雷）合用；禁联磺脲",
+      "pearls": "CKD 4–5 期不能吃二甲双胍和磺脲时，口服降糖常常依靠『利格列汀 + 瑞格列奈（0.5mg 随餐前，不吃不服）』平稳过渡，但开前一定核对医嘱单里有没有正在吃的氯吡格雷或吉非贝齐",
+      "orderTemplate": "瑞格列奈片 0.5mg po tid 餐前 15min 服（不进餐不服药；确认未联用吉非贝齐及磺脲）",
+      "orderTemplates": [
+        {
+          "label": "起始 0.5mg 随餐",
+          "type": "long",
+          "text": "瑞格列奈片 0.5mg po tid 三餐前 15min 服（严格执行不进餐不服药原则）"
+        },
+        {
+          "label": "CKD 患者降糖",
+          "type": "long",
+          "text": "瑞格列奈片 0.5mg po tid 餐前即刻（核对无吉非贝齐/氯吡格雷强效 DDI，防低血糖）"
+        }
+      ],
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "pioglitazone",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "吡格列酮（噻唑烷二酮类 TZD）",
+      "enName": "Pioglitazone",
+      "defaultSpec": "15 mg/片；30 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "起始 15 mg po qd（不受进餐时间影响），评估足量疗效至少需 4–12 周再酌情加至 30 mg qd（伴 MASH/极重胰岛素抵抗可用，低用量副作用更小）",
+      "titration": "绝对不可急于 1 周内盲目加量（PPAR-γ 核受体转录起效慢！）；合并明显水肿或与胰岛素联用体重猛增时减量至 15 mg 或停用",
+      "maxDose": "45 mg/d（临床常用 ≤30 mg/d 即可获绝大部分疗效且水肿骨折更少）",
+      "pk": "完全经肝脏代谢，半衰期长但发挥全面胰岛素增敏及改善脂代谢/肝脂肪变性效应需 4–12 周；不单药致低血糖，肾衰免调量",
+      "adverseReactions": "① 水钠潴留与外周凹陷性水肿（合用胰岛素时发生率倍增，可诱发隐匿性肺水肿心衰）；② 绝经后女性远端骨折风险升高（抑制成骨诱导骨脂化）；③ 体重增加",
+      "ddi": "吉非贝齐（CYP2C8 抑制）使吡格列酮浓度升高 3 倍，合用上限 ≤15 mg/d；利福平加速代谢；与胰岛素同用高度警惕液体潴留",
+      "renalBands": {
+        "g60": "常规 15–30 mg qd",
+        "g45": "免调量（警惕心衰容量负荷）",
+        "g30": "免调量（极其警惕 CKD 并发钠水潴留心衰！）",
+        "g15": "仅严格排除容量负荷与心衰后慎小量",
+        "esrd": "避免（水潴留加重容量负担）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "活动性肝病或基线 ALT >2.5×ULN 禁用；但非活动性 MASH 脂肪肝炎却是获益推荐适应证",
+      "pregnancy": "不用",
+      "contraindications": "NYHA II–IV 级心力衰竭绝对禁用！（黑框警告）；活动性膀胱癌或既往膀胱癌病史禁用；未愈合活动性黄斑水肿或重度骨质疏松高骨折风险慎忌",
+      "pearls": "面对严重腹型肥胖伴高甘油三酯、脂肪性肝炎 (MASH)、极度胰岛素抵抗（甚至 PCOS/缺血性卒中二级预防 IRIS 证据）但心功能完全正常且无骨松者，小剂量 15mg 吡格列酮依然是极具性价比的增敏王牌",
+      "orderTemplate": "盐酸吡格列酮片 15mg po qd（已核无心衰 NYHA II–IV 及膀胱癌史，监测双下肢水肿）",
+      "orderTemplates": [
+        {
+          "label": "增敏起始 15mg",
+          "type": "long",
+          "text": "盐酸吡格列酮片 15mg po qd（起效需 4–12 周；如现新发水肿气促立即停药排查心衰）"
+        }
+      ],
+      "sources": [
+        "ada-soc",
+        "cma-dm",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "levothyroxine",
+      "chapter": "ch04",
+      "subclass": "甲状腺激素与抗甲状腺药",
+      "name": "左甲状腺素钠 (L-T4)",
+      "enName": "Levothyroxine",
+      "defaultSpec": "50 μg / 100 μg 片",
+      "hospitalOverrideable": true,
+      "dosage": "健康年轻成人全替代约 1.6 μg/kg/d (50–100 μg qd 起)；高龄 (>60 岁) 或合并冠心病务必从 12.5–25 μg qd 极低起步，每 2–4 周加 12.5–25 μg；黏液水肿昏迷负荷静注前先予氢化可的松",
+      "titration": "TSH 半衰期长、L-T4 半衰期长达 ~7 天，每次改量后需等足 4–6 周再抽血调量；DTC 术后按高/中/低复发风险执行 TSH 抑制 (<0.1 / 0.1–0.5 / 0.5–2.0 mIU/L)",
+      "maxDose": "个体化压 TSH 达标（替代多 50–150 μg/d，DTC 抑制量略高但避医源甲亢心房颤）",
+      "pk": "主要在空肠回肠吸收（吸收率 60–80%，易受胃酸与食物阳离子螯合！）；血浆半衰期 6–7 天（达稳态需 4–6 周）",
+      "adverseReactions": "① 过量医源性甲状腺毒症：心悸、房颤、心绞痛诱发（老年冠心病起量过快致命！）及加速骨质疏松骨折",
+      "ddi": "钙片、铁剂、质子泵抑制剂 (PPI)、硫糖铝、考来烯胺、豆制品/浓咖啡严重阻断吸收——必须至少间隔 4 小时！利福平、苯妥英、卡马西平加速清除需增量；增强华法林抗凝效果",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调（注意与磷结合剂碳酸钙/司维拉姆间隔 4h!）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调",
+      "pregnancy": "安全必需！发现怀孕立即主动增量约 20–30%（每周多吃 2 天量）并每 4 周查 TSH",
+      "contraindications": "未纠正的急性心梗、未控制快速心律失常或未纠正的肾上腺皮质功能减退禁直接全量起步！并发垂体/APS-2 甲减必先予氢化可的松后再补 L-T4",
+      "pearls": "中枢性甲减（垂体病变/ICI 垂体炎）调节 L-T4 剂量只看 FT4 维持在正常参考中上 1/2 区间，绝不可看 TSH（中枢 TSH 本就一直极低甚至测不出）",
+      "orderTemplate": "左甲状腺素钠片 25μg po qd 清晨早餐前 30–60min 空腹单服（与钙/铁/PPI 间隔 ≥4h）",
+      "orderTemplates": [
+        {
+          "label": "高龄/冠心病低起",
+          "type": "long",
+          "text": "左甲状腺素钠片 12.5–25μg po qd 晨空腹温水单服（每 2–4 周增量 12.5–25μg 防心绞痛）"
+        },
+        {
+          "label": "成人常规替代",
+          "type": "long",
+          "text": "左甲状腺素钠片 50μg po qd 晨早餐前 30–60min 空腹单服（4–6 周后查 FT4/TSH）"
+        }
+      ],
+      "sources": [
+        "ata-endo",
+        "williams-endo",
+        "cn-consensus-irae",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "methimazole_atd",
+      "chapter": "ch04",
+      "subclass": "甲状腺激素与抗甲状腺药",
+      "name": "甲巯咪唑 (MMI · 甲亢首选一线)",
+      "enName": "Methimazole (Thiamazole)",
+      "defaultSpec": "10 mg/片（另有 5 mg 进口片，可掰分 2.5 mg）",
+      "hospitalOverrideable": true,
+      "dosage": "按基线 FT4 升高倍数精确起量：FT4 1–1.5×ULN 予 5–10 mg/d；1.5–2×ULN 予 10–20 mg/d；2–3×ULN 予 20–30 mg/d（重度可 30–40 mg 分次，一般 ≤30 mg 可 qd 单次）",
+      "titration": "用药头 4–6 周仅复查 FT3、FT4 与血常规/肝功（TSH 滞后受抑数月，切忌只盯 TSH 盲目加量！）；甲功入正常后每 4–6 周减 30–50% 至 2.5–10 mg/d 维持（长程低量维持可压至 2.5–5 mg/d 显著降复发）",
+      "maxDose": "常规 ≤30–40 mg/d（更高剂量显著推高粒缺与胆汁淤积风险而增效有限）",
+      "pk": "半衰期仅 4–6h 但甲状腺滤泡内浓集作用长达 24h，绝大多数患者每日一次 qd 顿服依从性极佳；不阻断外周 T4→T3，不引起直接暴发肝细胞坏死",
+      "adverseReactions": "① 轻度皮肤瘙痒皮疹：可不停药加抗组胺药观察，不耐受则换 PTU 或改碘治疗；② 轻中度白细胞减少 (WBC 2.5–3.5/ANC ≥1.0)：加利可君/鲨肝醇密复；③ 粒细胞缺乏 (ANC <0.5 伴高热咽痛)：立刻永久停药、隔离广谱抗感染+G-CSF，严禁换 PTU！④ 胆汁淤积性黄疸：停药护肝",
+      "ddi": "甲功恢复后华法林抗凝清除减慢，INR 可飙高须同步下调华法林；胺碘酮碘负荷抵抗；茶碱及洋地黄清除随甲亢好转而下降须防中毒",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "慎密测甲功防蓄积",
+        "g15": "酌情减量监测",
+        "esrd": "可用，注意监测"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "基线 ALT/AST >3–5×ULN 或直接胆红素升高慎忌（MMI 偶致胆汁淤积，通常可逆，停药恢复）",
+      "pregnancy": "孕早期 (前 3 月) 禁用防胚胎发育畸形（皮肤缺损等）；孕满 12–14 周及哺乳期 (≤20 mg/d 分次) 优选用回 MMI",
+      "contraindications": "基线 ANC <1.0×10⁹/L 或转氨酶 >3–5×ULN 禁启；既往因 MMI/PTU 发生过粒缺 (ANC <0.5) 或严重药肝者终身禁再用任一 ATD！破坏性甲状腺炎（亚甲炎/无痛炎/TRAb阴性 ICI 炎）绝对禁用",
+      "pearls": "务必在首日交待患者『三停准则』：突发高热咽痛、明显皮肤眼白发黄、或全身红疹时不等复诊先自行停药，当日急查血常规+肝功",
+      "orderTemplate": "甲巯咪唑片 10mg po bid（已查基线血常规/肝功，嘱发热咽痛或黄疸立刻停药急诊查血）",
+      "orderTemplates": [
+        {
+          "label": "中度初治 20mg",
+          "type": "long",
+          "text": "甲巯咪唑片 10mg po bid（按 FT4 2×ULN 起量，4周查 FT3/FT4/WBC/ALT，嘱发热咽痛即停）"
+        },
+        {
+          "label": "维持/轻度 5–10mg",
+          "type": "long",
+          "text": "甲巯咪唑片 5–10mg po qd（维持期平稳压控，每 2–3 个月复查甲功与血常规）"
+        }
+      ],
+      "sources": [
+        "ata-endo",
+        "williams-endo",
+        "shiyong-im",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "propylthiouracil",
+      "chapter": "ch04",
+      "subclass": "甲状腺激素与抗甲状腺药",
+      "name": "丙硫氧嘧啶 (PTU · 孕早与危象用)",
+      "enName": "Propylthiouracil (PTU)",
+      "defaultSpec": "50 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "仅限三大适应场景：① 妊娠早期前 3 月（孕 ≤12–14 周）：50–100 mg po tid（极轻 FT4 轻升可密切随访免药）；② 甲状腺危象：500–1000 mg 负荷后 250 mg q4h po/胃管（必须早于碘剂 ≥1 小时）；③ MMI 轻微过敏替代：100 mg po tid",
+      "titration": "因作用持续短必须每日分 3 次 q8h 给药；妊娠一旦满孕 12–14 周务必即刻切换回 MMI（避开后期肝损风险）；危象缓解平稳后亦尽早换回 MMI 维持",
+      "maxDose": "常规初治 ≤300–450 mg/d；危象极量 1500 mg/d 短期急救",
+      "pk": "半衰期短（~1–2h），不仅抑制甲状腺内 TPO 碘化偶联，且在高剂量时额外抑制外周 1 型脱碘酶阻断 T4 转化为活性更强的 T3（此即危象首选用 PTU 的核心药理依据）",
+      "adverseReactions": "① 黑框警告：特发性暴发性肝细胞坏死（多见用药头 2–3 月，ALT/AST 急骤升高甚至需肝移植）；② MPO-ANCA 相关性小血管炎（长服可致紫癜皮疹、血尿肾炎或肺泡出血）；③ 粒细胞缺乏（同 MMI 交叉）",
+      "ddi": "与 MMI 完全交叉引起粒缺（互换率极高）；加强华法林抗凝作用；长程大剂量干扰血细胞与免疫平衡",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "慎密监肝肾功能",
+        "g15": "减量监测",
+        "esrd": "可用，警惕尿常规血尿与 ANC"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "基线肝酶 >3×ULN 绝对禁用！用药期间如 ALT/AST 升超 3 倍上限立即永久停用（不可只观察减量）",
+      "pregnancy": "孕前至孕早期前 3 月唯一首选 ATD（致畸风险低于 MMI，仍应压最低有效量使 FT4 贴正常高限）；孕 12–14 周换回 MMI",
+      "contraindications": "非危象普通非孕成人不作首选（FDA 黑框肝毒性警示）；MMI 引起粒缺时绝对严禁换用 PTU；破坏性甲状腺炎禁用",
+      "pearls": "急诊甲亢危象来不及买或药房无 MMI 静注时，把 10–20 片 PTU 50mg 研碎经胃管或直肠灌入（可直肠保留灌肠吸收），抢抓外周阻断 T4→T3 的黄金 1 小时窗",
+      "orderTemplate": "丙硫氧嘧啶片 50mg po tid（限孕早期/危象/MMI过敏用；每 2–4 周查肝功与血常规）",
+      "orderTemplates": [
+        {
+          "label": "危象负荷急救",
+          "type": "rescue",
+          "text": "丙硫氧嘧啶 500mg po/胃管 st 负荷，继以 250mg q4h（务必晚 ≥1 小时再给复方碘溶液！）"
+        },
+        {
+          "label": "孕早期替代",
+          "type": "long",
+          "text": "丙硫氧嘧啶片 50mg po tid（监测 FT4 贴参考上限，满孕 12–14 周换回 MMI，盯转氨酶）"
+        }
+      ],
+      "sources": [
+        "ata-endo",
+        "williams-endo",
+        "shiyong-im",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "propranolol",
+      "chapter": "ch04",
+      "subclass": "甲状腺激素与抗甲状腺药",
+      "name": "普萘洛尔（非选择性 β 阻滞剂 · 甲亢控症）",
+      "enName": "Propranolol",
+      "defaultSpec": "10 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "普通甲亢控心悸震颤：10–40 mg po tid–q6h；低钾周期性麻痹 (TPP) 急性救治：20–40 mg po st 阻断胞内钾内移；甲亢危象：60–80 mg po q4–6h（危重 ICU 可改静泵艾司洛尔或静脉用 β 阻滞剂滴定）",
+      "titration": "以静态心率降至 70–90 次/分且收缩压平稳为度；待 ATD 起效甲功回落后即逐周撤停（注意不可突然骤停引起反跳性心动过速与心绞痛）",
+      "maxDose": "甲亢常规 160–240 mg/d；危象短期可达 320–480 mg/d（监血压心率）",
+      "pk": "脂溶性高，口服起效 30–60 min，半衰期 3–6 h，故需 q6–8h 给药；高剂量（≥160 mg/d）兼有轻微抑制外周 T4→T3 转化作用",
+      "adverseReactions": "① 诱发剧烈支气管痉挛（哮喘患者致命！）；② 心动过缓、传导阻滞与低血压；③ 掩盖合并糖尿病者低血糖的心慌手抖警报（但保留大汗淋漓表现）",
+      "ddi": "严禁与非二氢吡啶 CCB（维拉帕米/地尔硫卓静脉推注）叠加联用触发重度房室停搏；利福平加速普萘洛尔代谢",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "从 10mg tid 起",
+        "g15": "小量起防低血压心动过缓",
+        "esrd": "可用（脂溶性主要经肝清除，不易被透析洗出）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "高度经肝首过代谢，肝硬化门脉高压/肝损患者大幅减至 10 mg tid 起并盯心率血压",
+      "pregnancy": "症状明显时短程可用最低有效量（长期大剂量致胎儿宫内生长受限与新生儿低血糖心动过缓，分娩前宜酌减）",
+      "contraindications": "支气管哮喘、COPD 伴有明显气道痉挛（须换高度选择性美托洛尔小量或非二氢吡啶类钙拮抗剂地尔硫卓 30–60 mg tid！）；急性湿啰音失代偿心衰、窦缓 <50 或 II/III 度房室传导阻滞禁用",
+      "pearls": "亚洲青年男性突现下肢瘫软无法站立伴血钾 2.1 mmol/L，若盲目猛挂海量氯化钾常在数小时后出现反跳性致命高钾；补钾的同时立刻口服 20–40 mg 普萘洛尔闭锁 β₂ 受体驱动的 Na⁺/K⁺-ATP 酶，才是更快更安全救活 TPP 的绝招",
+      "orderTemplate": "普萘洛尔片 10–20mg po tid（已排支气管哮喘、II/III 度 AVB 及急性左心衰；控心率 <90）",
+      "orderTemplates": [
+        {
+          "label": "甲亢常规控心率",
+          "type": "long",
+          "text": "盐酸普萘洛尔片 20mg po tid（监测 HR ≥60 且无哮喘喘息，甲功正常后渐减停）"
+        },
+        {
+          "label": "低钾麻痹应急",
+          "type": "stat",
+          "text": "盐酸普萘洛尔片 40mg po st（阻断甲亢低钾周期性麻痹胞内移钾，防过量补钾反跳高钾）"
+        }
+      ],
+      "sources": [
+        "ata-endo",
+        "williams-endo",
+        "shiyong-im",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "lugol_iodine",
+      "chapter": "ch04",
+      "subclass": "甲状腺激素与抗甲状腺药",
+      "name": "复方碘溶液 (Lugol) / 饱和碘化钾",
+      "enName": "Lugol's Solution / SSKI",
+      "defaultSpec": "5% 复方碘溶液（Lugol 约 6–8 mg 碘/滴）；饱和碘化钾 SSKI（约 50 mg 碘/滴）",
+      "hospitalOverrideable": true,
+      "dosage": "Graves 术前准备（术前 7–14 天）：5% Lugol 5–7 滴 po tid（从 3–5 滴渐增至 10 滴 tid，冷水/牛奶/果汁稀释餐后服）；甲状腺危象急救：5% Lugol 8–10 滴 po q6–8h（或 SSKI 5 滴 q6h，必须晚于 PTU/MMI 给药至少 1 小时！）",
+      "titration": "仅作短期封闭：持续单用超过 10–14 天将发生『Wolff-Chaikoff 逃逸效应』导致甲亢反跳剧烈恶化！手术取消者务必即停碘剂",
+      "maxDose": "危象约 30–40 滴/日 Lugol 短期应用（5–7 天即撤）",
+      "pk": "高浓度无机碘立即抑制甲状腺过氧化物酶与蛋白水解酶（Wolff-Chaikoff 效应），数小时内大幅阻断已合成 T4/T3 向血中释放，并明显缩小甲状腺血运、使腺体变韧减少术中大出血",
+      "adverseReactions": "① 口腔金属异味、流涎肿痛、恶心腹痛（加水或牛奶随餐服减轻刺激）；② 碘疹、过敏热；③ 超过 2 周后甲亢反跳恶化",
+      "ddi": "用碘剂后数周至数月内大幅压低 ¹³¹I 摄碘率导致短期无法行 ¹³¹I 放射治疗（如计划核素治疗严禁提前喝碘！）",
+      "renalBands": {
+        "g60": "常规短期",
+        "g45": "常规短期",
+        "g30": "慎防高钾（使用碘化钾 SSKI 长期大量时略注意钾负荷）",
+        "g15": "短期监电解质",
+        "esrd": "短期按医嘱监血钾"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "可穿过胎盘长期大剂量致胎儿甲状腺肿与甲减！孕期仅限于严重危象极短期救命或术前数天",
+      "contraindications": "严禁在甲状腺危象中先于 PTU/MMI 单独首给碘剂！（先给碘等于供给合成原料火上浇油）；近期拟行 ¹³¹I 放射碘治疗或核医学摄碘检查禁用；碘过敏及慢性长期单用禁用",
+      "pearls": "病房无复方碘溶液但又急需危象抢救或替代碘剂时，在极特殊下口服胆影酸等含碘造影剂亦可阻断释放与外周转化；但国内正规三甲药房均备有 5% 复方碘溶液，务必随液体或果汁稀释后吸管/勺饮并及时漱口防牙染",
+      "orderTemplate": "5% 复方碘溶液 5 滴 po tid（冷水稀释餐后服，连用 7–10 天至手术；危象须晚于 PTU ≥1h）",
+      "orderTemplates": [
+        {
+          "label": "术前准备碘液",
+          "type": "long",
+          "text": "5% 复方碘溶液 5–7 滴 po tid 稀释后餐后服 × 7–14 天术前准备（若取消手术立刻停用）"
+        },
+        {
+          "label": "危象阻断释放",
+          "type": "rescue",
+          "text": "5% 复方碘溶液 10 滴 po/胃管 q6h（确认已给 PTU/MMI 满 ≥1 小时后再开始服碘！）"
+        }
+      ],
+      "sources": [
+        "ata-endo",
+        "williams-endo",
+        "shiyong-im",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "methylprednisolone_iv",
+      "chapter": "ch04",
+      "subclass": "糖皮质激素（等效换算）",
+      "name": "注射用甲泼尼龙琥珀酸钠（GO 冲击与抗炎）",
+      "enName": "Methylprednisolone Sodium Succinate",
+      "defaultSpec": "40 mg / 500 mg 粉针剂（等效抗炎：甲泼尼龙 4 mg ≈ 泼尼松 5 mg ≈ 氢化可的松 20 mg ≈ 地塞米松 0.75 mg）",
+      "hospitalOverrideable": true,
+      "dosage": "中重度活动期 Graves 眼病 (CAS ≥3) 标准 12 周脉冲：500 mg + NS 250 mL 缓慢静滴 (>1–2h) 每周 1 次 × 6 周，继以 250 mg 每周 1 次 × 6 周（总累积 4.5 g）；威胁视神经压迫危机 (DON)：500–1000 mg qd × 连续 3 天后按反应减量或减压手术",
+      "titration": "GO 静脉脉冲单一疗程总累积量严控 <8.0 g 且单次非 DON 勿超 750 mg/d，隔周密切复查转氨酶防罕见致死性暴发肝坏死！静滴速度切勿过快 (>60 min 防心律失常)",
+      "maxDose": "常规脉冲总累积 <8 g（高累积量急剧推高急性肝衰竭与无菌性股骨头坏死风险）",
+      "pk": "生物半衰期约 18–36 h（中效），几乎无盐皮质水钠潴留活性，水溶性琥珀酸钠起效快且与头孢哌酮等无乙醇双硫仑冲突；不依赖肝脏激活（优于泼尼松）",
+      "adverseReactions": "① 脉冲期间午后至睡前高血糖剧升（及时配餐时短效/NPH）；② 消化道出血（冲击常规联用 PPI 护胃）；③ 急性药肝、高血压波动、低钾及骨松（同期补钙+Vit D）",
+      "ddi": "利福平、卡马西平、苯妥英显著加速清除；与 NSAID 叠用剧增胃穿孔出血；与排钾利尿剂联用诱发重度低钾",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "不依赖肝激活故重度肝损可用，但活动性病毒性肝炎或脉冲前转氨酶 >2×ULN 未护肝/未用抗乙肝病毒药时禁用大剂量脉冲",
+      "pregnancy": "必要时由专科评估，非必需避开孕早大剂量脉冲",
+      "contraindications": "未控制活动性全身真菌/结核、活动性消化道大出血（保命抢救除外）、乙肝病毒高载量未启动抗病毒防再激活禁上大剂量冲击！快速大剂量静脉推注可触发骤停",
+      "pearls": "每次收治 GO 患者打 500 mg 脉冲前必走四项清单：① 乙肝五项+HBV-DNA（HBsAg+ 务必先服恩替卡韦/替诺福韦！）；② 肝功；③ T-SPOT/胸片；④ 空腹血糖+心电图",
+      "orderTemplate": "注射用甲泼尼龙琥珀酸钠 500mg + 0.9%NS 250mL ivgtt (≥90min) qw（GO 冲击前已筛乙肝/肝功/结核+护胃）",
+      "orderTemplates": [
+        {
+          "label": "GO 12周标准脉冲",
+          "type": "long",
+          "text": "甲泼尼龙琥珀酸钠 500mg + NS 250mL ivgtt (>90min) qw ×6周（配 PPI + 钙/D，查乙肝/肝功/血糖）"
+        },
+        {
+          "label": "视神经压迫急救",
+          "type": "rescue",
+          "text": "甲泼尼龙琥珀酸钠 500mg + NS 250mL ivgtt qd ×3天（急会诊眼科减压评估，严密监血糖血压肝酶）"
+        }
+      ],
+      "sources": [
+        "ata-endo",
+        "eular-acr",
+        "williams-endo",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "cholestyramine",
+      "chapter": "ch04",
+      "subclass": "甲状腺激素与抗甲状腺药",
+      "name": "考来烯胺（胆汁酸螯合剂 · 难治甲亢）",
+      "enName": "Cholestyramine",
+      "defaultSpec": "4 g/袋 散剂",
+      "hospitalOverrideable": true,
+      "dosage": "ATD 粒缺/重度肝损禁忌或甲亢危象/术前急降激素二线方案：4 g po tid–qid，用 120–150 mL 温水/果汁充分搅匀后于餐前或餐时饮服",
+      "titration": "绝对不可干吞散剂（易呛咳梗阻食管！）；停药或降阶梯随甲功回落、或与核素/手术完成衔接后撤除",
+      "maxDose": "16–24 g/d（通常 4 g tid–qid 已足阻断肠肝循环）",
+      "pk": "完全不被肠道吸收，在肠腔不可逆结合肝随胆汁排出的甲状腺素 (T4/T3) 使其随粪便排出，切断『甲状腺激素肠肝循环』从而额外压低血 T4/T3 20–40%",
+      "adverseReactions": "① 便秘、腹胀、恶心（嘱多饮水+膳食纤维，可配乳果糖）；② 长服 >数周干扰脂溶性维生素 (A/D/E/K) 及叶酸吸收致凝血指标上升；③ 高氯性酸中毒倾向（肾损极罕见）",
+      "ddi": "强效吸附几乎所有酸性与脂溶性口服药！左甲状腺素、华法林、地高辛、噻嗪类利尿剂、普萘洛尔、MMI、阿卡波糖等任何他药必须在本药之前 1 小时或之后 4–6 小时服用！",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "慎防高氯性酸中毒与便秘",
+        "esrd": "慎用并注意错开其他必服药 4h"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "完全胆道梗阻（无胆汁排入肠道）无效且禁用于完全胆道闭锁",
+      "pregnancy": "不被吸收，安全等级相对较高（注意长用需额外补充叶酸及脂溶性维生素）",
+      "contraindications": "完全性胆道梗阻、严重便秘/肠梗阻倾向；切忌在未错开间隔的情况下与其他急症口服药（如 PTU/华法林/普萘洛尔）同杯吞服导致所有药集体无效",
+      "pearls": "病房遇到『吃了甲巯咪唑粒细胞缺乏、转氨酶飙到 500，但 FT4 还是爆表等待做急诊手术或等血象恢复准备 ¹³¹I』的两难绝境——『普萘洛尔 + 考来烯胺 4g tid + 短程碘剂/氢可』就是经典救命组合拳",
+      "orderTemplate": "考来烯胺散 4g 温水 150mL 冲服 po tid（与其他所有口服药至少错开 2–4 小时服用！）",
+      "orderTemplates": [
+        {
+          "label": "难治甲亢降激素",
+          "type": "long",
+          "text": "考来烯胺散 4g 温水充分混匀 po tid 餐前服（其他药须提前 1h 或延后 4h 服！多饮水防便秘）"
+        }
+      ],
+      "sources": [
+        "ata-endo",
+        "williams-endo",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "hydrocortisone_steroids",
+      "chapter": "ch04",
+      "subclass": "糖皮质激素（等效换算）",
+      "name": "氢化可的松（等效换算 · 危象与替代）",
+      "enName": "Hydrocortisone",
+      "defaultSpec": "氢化可的松琥珀酸钠 100 mg/支；氢化可的松片 20 mg（醋酸可的松 25 mg）",
+      "hospitalOverrideable": true,
+      "dosage": "等效抗炎换算：氢可 20 mg ≈ 泼尼松 5 mg ≈ 甲泼尼龙 4 mg ≈ 地塞米松 0.75 mg；肾上腺/甲亢危象：琥珀酸钠 100 mg iv st，继以 200 mg/24h 静泵（或 50 mg iv q6h / 100 mg iv q8h）；慢性生理替代：15–25 mg/d 分早 2/3、下午 1/3（如 07:30 10mg + 14:30 5mg）",
+      "titration": "慢性维持尽量压在生理需要量 15–20 mg/d；长期超生理激素撤药须逐周缓减防 HPA 轴危象；感冒发热 >38℃ 启动 2–3 倍病假增量（呕吐口服归零改急诊注射 100 mg）",
+      "maxDose": "危象/脓毒休克：200–300 mg/24h；长期生理维持通常 ≤25 mg/d",
+      "pk": "口服起效快，血浆半衰期仅 1.5h、生物半衰期 8–12h，需早晚分服模拟生理皮质醇节律（末次不晚于 15:00–16:00 防失眠）；兼具显著盐皮质激素水钠潴留活性（100mg 氢可 ≈ 0.05mg 氟氢可的松）",
+      "adverseReactions": "① 超生理长程致满月脸、高血压、低钾、骨质疏松、消化溃疡及午后至睡前高血糖；② 含乙醇辅料普通氢可注射液合用头孢哌酮诱发双硫仑样反应（危象必选琥珀酸钠水溶性粉针！）",
+      "ddi": "利福平、卡马西平、苯妥英、米托坦强诱导 CYP3A4 加速皮质醇清除，联用时必须主动将氢化可的松日剂量翻至 2–3 倍防危象！",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调（注意水钠潴留与钾丢失）",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "无需肝脏转化为活性形式（重度肝损优于泼尼松）；重度肝硬化代谢略延",
+      "pregnancy": "较少通过胎盘（胎盘 11β-HSD2 可灭活），是母体肾上腺替代最安全选择；危象足量保命第一",
+      "contraindications": "急性肾上腺危象无任何绝对禁忌（抢救保命优先！）；非危机长期大剂量免疫抑制禁用于未控制全身真菌/活动性结核或未防复燃的高载量乙肝",
+      "pearls": "选注射液务必睁大眼看药名：老式『氢化可的松注射液 (100mg/20mL 或 25mg/5mL)』含 50% 乙醇必须稀释至 500mL 慢滴且禁止碰头孢哌酮/甲硝唑；『注射用氢化可的松琥珀酸钠 (100mg 粉针)』才能真正做到 30 秒直接静脉推注抢救危象",
+      "orderTemplate": "注射用氢化可的松琥珀酸钠 100mg iv st（先留一管皮质醇+ACTH 血样后立刻给药）",
+      "orderTemplates": [
+        {
+          "label": "危象急救 iv st+泵",
+          "type": "rescue",
+          "text": "注射用氢化可的松琥珀酸钠 100mg iv st（抽留血样即推），继以 200mg + 0.9%NS 50mL 微泵 24h 持续泵入"
+        },
+        {
+          "label": "慢性昼夜生理替代",
+          "type": "long",
+          "text": "氢化可的松片 早 07:30 10mg + 14:30 5mg po（感染发热 >38℃ 加倍；呕吐不耐受立即急诊静注 100mg）"
+        }
+      ],
+      "sources": [
+        "williams-endo",
+        "ssc-sepsis",
+        "eular-acr",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "zoledronic_acid",
+      "chapter": "ch04",
+      "subclass": "钙磷骨代谢与抗骨松药",
+      "name": "唑来膦酸 / 降钙素（高钙与骨松）",
+      "enName": "Zoledronic Acid / Calcitonin",
+      "defaultSpec": "唑来膦酸 4 mg (高钙/骨转移) / 5 mg (骨松) 瓶；降钙素 50 U 支",
+      "hospitalOverrideable": true,
+      "dosage": "高钙危象：充分 NS 水化后 降钙素 4–8 IU/kg ih q6–12h（48h 速降钙但很快快速耐受）+ 唑来膦酸 4 mg ivgtt (≥15 min)；骨质疏松：5 mg ivgtt 每年 1 次",
+      "titration": "注射前绝对必查：血钙、25-(OH)D、eGFR 及口腔牙科卫生！首次发烧酸痛多于 3 天内自限（可用对乙酰氨基酚）",
+      "maxDose": "骨松 5 mg/年；高钙 4 mg (间隔至少 7 天评估重打)",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "eGFR 35–59：骨松仍可慎用（高钙 4mg 按说明书微调速度）",
+        "g30": "eGFR <35 骨松禁用！恶性高钙可极谨权衡或换地舒单抗！",
+        "g15": "禁用（高致急性肾小管坏死）",
+        "esrd": "绝对禁用！（换地舒单抗严密防重度低钙）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "禁用！",
+      "contraindications": "CrCl <35 mL/min、现有低钙血症、严重缺 Vit D 未纠正禁用！用药后警惕下颌骨坏死（近期拔牙先停延）",
+      "pearls": "高钙危象治疗黄金顺序：① 0.9% NS 猛水化排钙 → ② 降钙素速效降钙（头 48h 桥接） → ③ 唑来膦酸（2–4 天起效并长效维持）！",
+      "orderTemplate": "唑来膦酸 4mg + 0.9%NS 100mL ivgtt (≥15–30min)（确认 CrCl ≥35 且已充分水化）",
+      "sources": [
+        "nccn-esmo",
+        "williams-endo",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "febuxostat",
+      "chapter": "ch04",
+      "subclass": "降尿酸与痛风治疗药",
+      "name": "非布司他 / 别嘌醇（降尿酸）",
+      "enName": "Febuxostat / Allopurinol",
+      "defaultSpec": "非布司他 40 mg/片；别嘌醇 100 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "非布司他：20 mg po qd 起（2–4 周后可增至 40–80 mg）至 UA <360/<300；别嘌醇：中国汉族必须先查 HLA-B*5801 阴性方从 50–100 mg qd 起！",
+      "titration": "痛风急性发作期切忌新启降尿酸药，亦忌停用原本规律在吃的降尿酸药！新启头 3–6 月常联小剂量秋水仙碱 0.5 mg qd 预防转移性发作",
+      "maxDose": "非布司他 ≤80 mg/d；别嘌醇一般 ≤600 mg/d (CKD 大幅减量)",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "非布司他免调优选；别嘌醇 ≤200 mg",
+        "g30": "非布司他 20–40 mg 仍可安全用！别嘌醇 ≤100 mg",
+        "g15": "非布司他慎用 (≤40 mg 胜过别嘌醇)；别嘌醇 ≤50–100 mg qod",
+        "esrd": "非布司他慎用或极小量别嘌醇"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝损慎用并盯 ALT",
+      "pregnancy": "禁用",
+      "contraindications": "合并已知严重 ASCVD 心衰高危人群使用非布司他须权衡（指南多首选无过敏基因的别嘌醇）；绝对禁止与硫唑嘌呤/巯嘌呤同服（黄嘌呤氧化酶被抑致致命全血骨髓衰竭！）",
+      "pearls": "东亚汉族人群 HLA-B*5801 阳性率高达 10–15%，不查基因盲目吃别嘌醇极易诱发致命剥脱性皮炎 SJS/TEN！",
+      "orderTemplate": "非布司他片 20mg po qd（待急性痛风止痛缓解 ≥2 周后启动，连用 0.5mg 秋水仙碱防发作）",
+      "sources": [
+        "cma-rheum",
+        "eular-acr",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "calcitriol",
+      "chapter": "ch04",
+      "subclass": "钙磷骨代谢与抗骨松药",
+      "name": "骨化三醇 (活性维生素 D)",
+      "enName": "Calcitriol",
+      "defaultSpec": "0.25 μg/粒",
+      "hospitalOverrideable": true,
+      "dosage": "甲状旁腺功能减退症：0.25 μg po qd/bid 起，常调至 0.25–0.5 μg bid（合元素钙 1000–2000 mg/d）；骨质疏松/CKD 低钙：0.25 μg po qd–bid",
+      "titration": "甲旁减患者缺乏 PTH 无法羟化普通 Vit D，必须直接用活性骨化三醇！目标校正血钙控制在正常低限 2.00–2.15 mmol/L，防高尿钙肾结石与肾钙化",
+      "maxDose": "一般 1.0–2.0 μg/d 分次（视血钙血磷及 24h 尿钙滴定）",
+      "renalBands": {
+        "g60": "常规按血钙调量",
+        "g45": "常规按血钙调量",
+        "g30": "CKD 3–4 期免绕过肾脏 1α-羟化，密查血钙血磷防高钙高磷",
+        "g15": "按 CKD-MBD 规范小量密查 Ca/P/PTH",
+        "esrd": "肾性骨病核心活性 D 制剂（防转移性血管钙化）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "甲旁减孕期需密切复查调整防低钙搐搦",
+      "contraindications": "现有高钙血症、维生素 D 中毒或伴严重高磷血症伴钙磷乘积显著升高时停用！",
+      "pearls": "半衰期仅数天（显著短于普通骨化二醇/胆钙化醇的数周至数月），一旦发生高钙血症停药 2–4 天即可明显回落；但务必每周–每月复查血钙与 24h 尿钙",
+      "orderTemplate": "骨化三醇胶丸 0.25μg po bid（配合钙剂，每 1–2 周复查血钙/血磷防高钙）",
+      "sources": [
+        "williams-endo",
+        "kdigo-ckd",
+        "pmph-im",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "desmopressin",
+      "chapter": "ch04",
+      "subclass": "下丘脑-垂体激素与类似物",
+      "name": "去氨加压素 (DDAVP)",
+      "enName": "Desmopressin",
+      "defaultSpec": "0.1 mg / 0.2 mg 片；4 μg/1 mL 针剂",
+      "hospitalOverrideable": true,
+      "dosage": "中枢性尿崩症 (AVP-D) 口服：0.05–0.1 mg po qd/bid 起，常调至 0.1–0.2 mg bid/tid；静注/皮下：1–2 μg q12–24h（约口服 1/10–1/20 量）；低钠过快矫正钳闭救治：2 μg iv q6–8h",
+      "titration": "个体差异大，先保『睡前足量控夜尿 + 白天留出 1 次轻微多尿逃逸窗（1–2 小时多尿）』，避免 24h 全天候抗利尿致稀释性低钠！",
+      "maxDose": "一般口服 ≤0.4–1.2 mg/d 分次",
+      "renalBands": {
+        "g60": "常规按尿量与血钠滴定",
+        "g45": "小心低钠风险",
+        "g30": "CrCl <30–50 中重度肾衰禁用（或仅专科密查血钠慎评估）",
+        "g15": "禁用",
+        "esrd": "禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "免调",
+      "pregnancy": "中枢性尿崩症孕期首选替代药物",
+      "contraindications": "习惯性/精神性多饮（必致水中毒低钠！）、中重度肾功能不全、低钠血症（仅作为矫正过快回撤 Clamp 除外）、失代偿心衰",
+      "pearls": "住院术后尿崩先留记每小时尿量+尿比重+血钠！垂体手术后常出现『三相尿崩』（一过尿崩→第 5–7 天抗利尿激素释放低钠→永久尿崩），绝不能死板按固定剂量连打 DDAVP",
+      "orderTemplate": "醋酸去氨加压素片 0.1mg po q12h（记 24h 出入量，嘱待轻微口渴多尿再服，防低钠血症）",
+      "sources": [
+        "williams-endo",
+        "pmph-im",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "cabergoline_bromocriptine",
+      "chapter": "ch04",
+      "subclass": "下丘脑-垂体激素与类似物",
+      "name": "卡麦角林 / 溴隐亭 (多巴胺激动剂)",
+      "enName": "Cabergoline / Bromocriptine",
+      "defaultSpec": "溴隐亭 2.5 mg/片；卡麦角林 0.5 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "溴隐亭：1.25 mg po qn 睡前随餐起，每 3–7 天加量至 2.5 mg bid/tid（常 2.5–15 mg/d）；卡麦角林：0.25 mg po biw（每周 2 次）起，每 4 周调至 0.5–1.0 mg biw",
+      "titration": "睡前随少量食物同服显著减轻恶心、鼻塞和体位性低血压；泌乳素微腺瘤/大腺瘤均首选药物而非直接手术",
+      "maxDose": "溴隐亭多 ≤15–20 mg/d；卡麦角林常规 ≤2 mg/周（大剂量 >2 mg/周需定期查心超排除瓣膜纤维化）",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "慎用密监血压",
+        "esrd": "慎用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝功能不全显著减少首过清除，卡麦角林禁用或减量",
+      "pregnancy": "备孕常用溴隐亭（妊娠证实确诊微腺瘤多可停药随访；大腺瘤视视野与专科权衡）",
+      "contraindications": "未控制高血压、妊娠期高血压/子痫前期（严禁麦角类防卒中危象！）、心瓣膜或腹膜后纤维化病史禁卡麦角林",
+      "pearls": "大垂体催乳素瘤快速缩瘤后偶可诱发『脑脊液鼻漏』，一旦出现清亮滴水状鼻涕立即低头测试并请神经外科会诊防颅内感染",
+      "orderTemplate": "甲磺酸溴隐亭片 1.25mg po qn 睡前随少量点心同服（防首剂体位性低血压与恶心）",
+      "sources": [
+        "williams-endo",
+        "intl-consensus-ese-eta",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "mecobalamin",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "甲钴胺（糖尿病周围神经病变营养神经）",
+      "enName": "Mecobalamin",
+      "defaultSpec": "0.5 mg 片/胶囊；0.5 mg 注射液",
+      "hospitalOverrideable": true,
+      "dosage": "口服：0.5 mg po tid(餐后)；住院重度 DPN：0.5 mg iv/im qd8 × 2 周后改口服",
+      "titration": "常与 α-硫辛酸或依帕司他联合用于糖尿病周围神经病变基础营养神经治疗",
+      "maxDose": "1.5 mg/d（常规）",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调",
+      "pregnancy": "权衡利弊可用",
+      "contraindications": "对钴胺素过敏者禁用",
+      "pearls": "长期服二甲双胍患者易伴维生素 B12 缺乏加重神经症状，定期复查血清 B12 并及时补充甲钴胺",
+      "orderTemplate": "甲钴胺片 0.5mg po tid(餐后)（DPN 营养神经基础用药）",
+      "startRegimen": {
+        "dose": "0.5",
+        "unit": "mg",
+        "route": "po",
+        "freq": "tid(餐后)"
+      },
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "alpha_lipoic_acid",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "α-硫辛酸（糖尿病周围神经病变抗氧化）",
+      "enName": "Alpha-Lipoic Acid",
+      "defaultSpec": "300 mg / 600 mg 注射液；300 mg 胶囊",
+      "hospitalOverrideable": true,
+      "dosage": "住院静滴：600 mg + 0.9%NS 100–250 mL ivgtt qd8（避光慢滴 ≥30 min）× 2–4 周",
+      "titration": "急性期静滴稳定后可序贯口服 600 mg qd(晨空腹)",
+      "maxDose": "600 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "谨慎观察",
+        "esrd": "慎用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "临床经验有限，慎用",
+      "contraindications": "过敏者禁用；仅可配伍生理盐水，严禁配葡萄糖/林格/含金属离子液体（会析出沉淀失效！）",
+      "pearls": "可增强胰岛素敏感性并偶致轻度血糖下降，滴注全程须避光操作",
+      "orderTemplate": "硫辛酸注射液 600mg + 0.9%NS 100mL ivgtt qd8（避光慢滴 ≥30min，禁配 GS）",
+      "startRegimen": {
+        "dose": "600",
+        "unit": "mg",
+        "route": "ivgtt",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-dm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "epalrestat",
+      "chapter": "ch04",
+      "subclass": "非胰岛素降糖药 (九大类)",
+      "name": "依帕司他（醛糖还原酶抑制剂 · DPN）",
+      "enName": "Epalrestat",
+      "defaultSpec": "50 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "50 mg po tid(餐前) 三餐前服用",
+      "titration": "连续服用 12 周评估麻木、针刺感及神经传导改善情况",
+      "maxDose": "150 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "谨慎监测",
+        "esrd": "慎用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "用药期间监测转氨酶，明显升高时停药",
+      "pregnancy": "权衡利弊慎用",
+      "contraindications": "过敏者禁用",
+      "pearls": "尿液可呈淡黄棕色属药物代谢正常现象，提前告知患者以免误认血尿焦虑",
+      "orderTemplate": "依帕司他片 50mg po tid(餐前)（DPN 对因治疗，偶见尿色变深）",
+      "startRegimen": {
+        "dose": "50",
+        "unit": "mg",
+        "route": "po",
+        "freq": "tid(餐前)"
+      },
+      "sources": [
+        "cma-dm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "calcium_vitd3",
+      "chapter": "ch04",
+      "subclass": "钙磷骨代谢与抗骨松药",
+      "name": "碳酸钙 D3 / 维生素 D3（基础补钙与骨松）",
+      "enName": "Calcium Carbonate + Vitamin D3",
+      "defaultSpec": "元素钙 600 mg + 维生素 D3 125 IU / 片",
+      "hospitalOverrideable": true,
+      "dosage": "常规 600 mg po qd8 或 bid(8-20) 随餐嚼服/吞服（每日总钙摄入 1000–1200 mg）",
+      "titration": "配合抗骨松药（双膦酸盐/地舒单抗）必须全程打底",
+      "maxDose": "元素钙 1500 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "关注血钙与血磷防高钙/血管钙化",
+        "g15": "低钙补用，密监 Ca/P/PTH",
+        "esrd": "肾科指导"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "安全常规补充",
+      "contraindications": "高钙血症、高钙尿症、活动性含钙肾结石慎禁",
+      "pearls": "碳酸钙需胃酸帮助解离，随餐口服吸收佳；与左甲状腺素 (L-T4) 及铁剂须间隔 ≥4 小时！",
+      "orderTemplate": "碳酸钙 D3 片 600mg po qd8 随餐口服（与 L-T4 间隔 ≥4h）",
+      "startRegimen": {
+        "dose": "600",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "williams-endo",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "alendronate",
+      "chapter": "ch04",
+      "subclass": "钙磷骨代谢与抗骨松药",
+      "name": "阿仑膦酸钠（口服双膦酸盐）",
+      "enName": "Alendronate",
+      "defaultSpec": "70 mg/片（周片）",
+      "hospitalOverrideable": true,
+      "dosage": "70 mg po qw 每周固定 1 日晨起空腹服",
+      "titration": "用 200 mL 白开水整片吞服，服药后至少保持直立 30 min 且禁食水",
+      "maxDose": "70 mg/周",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规（CrCl ≥35 可用）",
+        "g30": "CrCl <35 不推荐（改地舒单抗）！",
+        "g15": "禁用",
+        "esrd": "禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "免调",
+      "pregnancy": "禁用",
+      "contraindications": "食管狭窄/贲门失弛缓、无法直立/静坐 30 min、低钙血症及 eGFR <35 禁用！",
+      "pearls": "严禁睡前服或躺卧服（极易致食管溃疡穿孔！）；与钙片、咖啡、牛奶间隔 ≥30–60 min",
+      "orderTemplate": "阿仑膦酸钠片 70mg po qw（每周固定日晨起空腹 200mL 温水送服，直立 ≥30min）",
+      "startRegimen": {
+        "dose": "70",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qw"
+      },
+      "sources": [
+        "williams-endo",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "colchicine",
+      "chapter": "ch04",
+      "subclass": "降尿酸与痛风治疗药",
+      "name": "秋水仙碱（急性痛风一线抗炎）",
+      "enName": "Colchicine",
+      "defaultSpec": "0.5 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "急性痛风小剂量方案：首剂 1.0 mg，1 h 后再予 0.5 mg；12 h 后 0.5 mg po qd8–bid(8-20) 维持",
+      "titration": "痛风降尿酸初期预防发作：0.5 mg po qd8 × 3–6 个月",
+      "maxDose": "急性首日 1.5 mg（放弃旧大剂量方案！）",
+      "renalBands": {
+        "g60": "常规小剂量",
+        "g45": "预防量减为 0.5 mg qod 或慎减",
+        "g30": "急性期减量且避免反复疗程",
+        "g15": "禁用或极低量专科评估",
+        "esrd": "禁用！"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝病减量或避免",
+      "pregnancy": "权衡利弊（FMF 可用）",
+      "contraindications": "强 CYP3A4/P-gp 抑制剂（克拉霉素、环孢素、伊曲康唑）合用伴肾/肝损时绝对禁用（致死性骨髓抑制与多器官衰）！",
+      "pearls": "出现明显腹泻水样便立即停药减量；急性痛风发作期绝对勿急于新加或停用正在服的降尿酸药",
+      "orderTemplate": "秋水仙碱片 0.5mg po bid(8-20)（出现腹泻立即停药，查肝肾功与 DDI）",
+      "startRegimen": {
+        "dose": "0.5",
+        "unit": "mg",
+        "route": "po",
+        "freq": "bid(8-20)"
+      },
+      "sources": [
+        "eular-acr",
+        "cma-rheum",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "benzbromarone",
+      "chapter": "ch04",
+      "subclass": "降尿酸与痛风治疗药",
+      "name": "苯溴马隆（促尿酸排泄药）",
+      "enName": "Benzbromarone",
+      "defaultSpec": "50 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "起始 25–50 mg po qd8（早餐后服，目标血尿酸 <360，痛风石 <300 μmol/L）",
+      "titration": "全程每日饮水 ≥2000 mL 并碱化尿液（尿 pH 6.2–6.9）",
+      "maxDose": "100 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规（eGFR ≥20 可用但防结石）",
+        "g30": "慎用（eGFR <20–30 多改非布司他）",
+        "g15": "禁用",
+        "esrd": "禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "有暴发性肝坏死罕见警示，基线及定期监测肝酶！",
+      "pregnancy": "禁用",
+      "contraindications": "泌尿系尿酸结石史、尿酸生成过多型高尿酸血症及重度肝/肾功能不全禁用",
+      "pearls": "东亚人群 HLA-B*5801 阳性率高不适别嘌醇时，若无肾结石且肝功正常可作为促排泄选项",
+      "orderTemplate": "苯溴马隆片 50mg po qd8 早餐后（每日饮水 ≥2000mL + 监测肝酶）",
+      "startRegimen": {
+        "dose": "50",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-rheum",
+        "eular-acr",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "pip_tazo",
+      "chapter": "ch05",
+      "subclass": "青霉素与 β-内酰胺酶抑制剂",
+      "name": "哌拉西林他唑巴坦",
+      "enName": "Piperacillin / Tazobactam",
+      "defaultSpec": "4.5 g/瓶",
+      "hospitalOverrideable": true,
+      "dosage": "一般重症/HAP/腹腔/复杂尿感：4.5 g ivgtt q8h（铜绿/粒缺伴发热：4.5 g q6h，重症可考虑 3–4h 延长输注）",
+      "titration": "使用前确认青霉素皮试与近期阴性结果；每剂给药监测肾功（尤其联用万古霉素时）",
+      "maxDose": "18 g/d",
+      "renalBands": {
+        "g60": "4.5 g q6h–q8h",
+        "g45": "CrCl 20–40：减至 2.25 g q6h（铜绿 3.375 g q6h / 4.5g q8h）",
+        "g30": "CrCl 20–40：4.5 g q12h 或 2.25 g q6h",
+        "g15": "CrCl <20：2.25 g q8h（铜绿 q6h）",
+        "esrd": "血透 2.25 g q12h + 透后补 0.75 g"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "相对安全可用（B类）",
+      "contraindications": "青霉素严重过敏/休克史绝对禁用；⚠️ 严重警戒：多中心证实『哌拉西林他唑巴坦 + 万古霉素』联用显著叠加急性肾小管损伤 AKI！如必须覆盖耐药阳性菌优选换头孢吡肟/美罗培南或换利奈唑胺",
+      "pearls": "抗铜绿假单胞菌+厌氧菌+部分产酶革兰阴性杆广谱主力，但对产 ESBL 严重感染及中枢渗漏不佳；可能引起 GM 试验一过性假阳",
+      "orderTemplate": "注射用哌拉西林钠他唑巴坦钠 4.5g + 0.9%NS 100mL ivgtt q8h（确认无青霉素过敏，按 eGFR 复核）",
+      "sources": [
+        "sanford-abx",
+        "idsa-abx",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ceftriaxone",
+      "chapter": "ch05",
+      "subclass": "头孢菌素 (1–4 代)",
+      "name": "头孢曲松钠（三代）",
+      "enName": "Ceftriaxone",
+      "defaultSpec": "1.0 g / 2.0 g 瓶",
+      "hospitalOverrideable": true,
+      "dosage": "CAP / SBP / 复杂尿感：2.0 g ivgtt qd；急性细菌性脑膜炎：2.0 g ivgtt q12h！",
+      "titration": "不需按肌酐调量是最顺手优势；不覆盖铜绿假单胞菌及非典型菌",
+      "maxDose": "4.0 g/d（脑膜炎）",
+      "renalBands": {
+        "g60": "免调（胆肾双通道排泄）",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调（常规 ≤2 g/d，肝肾同衰慎防蓄积）",
+        "esrd": "免调（一般 ≤2 g/d）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "单纯肝损免调，肝肾同时严重衰竭总剂 ≤2 g/d",
+      "pregnancy": "常用安全（禁用于高胆红素新生儿）",
+      "contraindications": "⚠️ 绝对禁令：绝不可与任何含钙注射液（乳酸林格氏液、复方氯化钠、葡萄糖酸钙、含钙肠外营养）同路或同管混合，致致命钙盐沉淀！",
+      "pearls": "长半衰期可 qd 给药且能良好透过血脑屏障，但几乎对耐甲氧西林菌、肠球菌及铜绿完全无效",
+      "orderTemplate": "注射用头孢曲松钠 2.0g + 0.9%NS 100mL ivgtt qd（严禁与林格氏液或钙剂同瓶！）",
+      "sources": [
+        "sanford-abx",
+        "cma-resp",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ceftazidime",
+      "chapter": "ch05",
+      "subclass": "头孢菌素 (1–4 代)",
+      "name": "头孢他啶（抗假单胞三代头孢）",
+      "enName": "Ceftazidime",
+      "defaultSpec": "1.0 g / 2.0 g 瓶",
+      "hospitalOverrideable": true,
+      "dosage": "一般重症 / 铜绿感染：2.0 g ivgtt q8h",
+      "titration": "100% 经肾原形滤过排泄！肾衰绝不可不减量直接上 2g q8h，极易诱发难治性抗生素脑病与肌阵挛抽搐！",
+      "maxDose": "6.0 g/d",
+      "renalBands": {
+        "g60": "2.0 g q8h",
+        "g45": "CrCl 31–50：2.0 g q12h",
+        "g30": "CrCl 16–30：1.0–2.0 g q24h",
+        "g15": "CrCl 6–15：0.5–1.0 g q24h",
+        "esrd": "1.0 g 负荷后 1 g 每次血透后补（或 q48h）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "相对安全",
+      "contraindications": "头孢菌素严重过敏禁用；对金葡/链球菌革兰阳性菌活性弱于头孢曲松，经验性单用易漏掉阳性球菌",
+      "pearls": "老人肾功差用头孢他啶/头孢吡肟出现突发谵妄昏睡或肌阵挛抽搐，高度疑诊『β-内酰胺药物脑病』，立刻查肾功停药减量！",
+      "orderTemplate": "注射用头孢他啶 2.0g + 0.9%NS 100mL ivgtt q8h（肾衰 eGFR<50 必按档减频次）",
+      "sources": [
+        "sanford-abx",
+        "cma-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "meropenem",
+      "chapter": "ch05",
+      "subclass": "碳青霉烯与单环类",
+      "name": "美罗培南（碳青霉烯代表）",
+      "enName": "Meropenem",
+      "defaultSpec": "0.5 g / 1.0 g 瓶",
+      "hospitalOverrideable": true,
+      "dosage": "一般严重感染/ESBL：1.0 g ivgtt q8h（脓毒症重症首剂不减量！）；化脓性脑膜炎/中枢：2.0 g q8h；厄他培南不覆盖铜绿",
+      "titration": "⚠️ 首剂负荷给足 1.0 g，第 2 剂起按当前 eGFR 严格减频减量！",
+      "maxDose": "6.0 g/d（脑膜炎）",
+      "renalBands": {
+        "g60": "1.0 g q8h (首剂不减)",
+        "g45": "CrCl 26–50：1.0 g q12h",
+        "g30": "CrCl 26–50：1.0 g q12h",
+        "g15": "CrCl 10–25：0.5 g q12h",
+        "esrd": "CrCl <10/血透：0.5 g q24h（透后补给）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "重症权衡可用",
+      "contraindications": "⚠️ 致命相互作用：禁止与抗癫痫药『丙戊酸钠』合用！碳青霉烯可在 24–48h 内使丙戊酸血药浓度暴跌 >70–90%，立刻诱发癫痫大发作持续状态！",
+      "pearls": "产 ESBL 肠杆菌一线重炮，但对 MRSA、粪肠球菌、嗜麦芽窄食单胞菌完全无效；肾衰或中枢患者癫痫风险比亚胺培南低，故内/神内首选美罗培南",
+      "orderTemplate": "注射用美罗培南 1.0g + 0.9%NS 100mL ivgtt q8h (先留血培养! 首剂不减, 后续按 eGFR 调整; 核查未用丙戊酸!)",
+      "sources": [
+        "sanford-abx",
+        "idsa-abx",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "levofloxacin",
+      "chapter": "ch05",
+      "subclass": "氟喹诺酮类",
+      "name": "左氧氟沙星 / 莫西沙星",
+      "enName": "Levofloxacin / Moxifloxacin",
+      "defaultSpec": "左氧 0.5 g/100 mL；莫西 0.4 g/250 mL",
+      "hospitalOverrideable": true,
+      "dosage": "左氧：0.5 g (重症 0.75 g) qd po/iv；莫西：0.4 g qd po/iv（莫西经肝胆代谢不入尿路，绝对不可用于尿路感染！）",
+      "titration": "口服生物利用度 >95% 等同静脉，病情平稳尽早转口服序贯；莫西沙星全肾功免调量但左氧必须按 CrCl 调整！",
+      "maxDose": "左氧 750 mg/d；莫西 400 mg/d",
+      "renalBands": {
+        "g60": "左氧 0.5–0.75 g qd；莫西免调",
+        "g45": "CrCl 20–49：左氧 750 q48h 或 500 首后 250 q24h",
+        "g30": "CrCl 20–49：左氧首剂 500 后 250 q24h",
+        "g15": "CrCl 10–19：左氧首 500 后 250 q48h（莫西仍 0.4 qd 免调）",
+        "esrd": "左氧首 500 后 250 q48h"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝衰慎莫西沙星",
+      "pregnancy": "妊娠/哺乳及 <18 岁禁（软骨损害）",
+      "contraindications": "⚠️ 重大警戒：① 重症肌无力 (MG) 患者禁用（诱发肌无力危象窒息！）；② QTc 延长或联用胺碘酮致 TdP；③ 老年/用激素者跟腱炎断裂；④ 高龄 DM 罕见剧烈波动血糖（高低血糖均报）；⑤ 掩盖活动肺结核延误诊断",
+      "pearls": "口服注意与铝镁铁钙锌剂（如碳酸钙、琥珀酸亚铁）间隔 2h 防螯合失效！覆盖肺炎链球菌+非典型菌 (CAP 呼吸喹诺酮)",
+      "orderTemplate": "左氧氟沙星 0.5g ivgtt qd（已核无 MG/QT 延长/跟腱炎风险，按 eGFR 核对）",
+      "sources": [
+        "sanford-abx",
+        "cma-resp",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "vancomycin",
+      "chapter": "ch05",
+      "subclass": "糖肽与抗耐药革兰阳性菌",
+      "name": "万古霉素",
+      "enName": "Vancomycin",
+      "defaultSpec": "0.5 g / 1.0 g 瓶",
+      "hospitalOverrideable": true,
+      "dosage": "一般 1.0 g ivgtt q12h（15–20 mg/kg，重症首剂可负荷 25–30 mg/kg）；⚠️ 必须慢滴 ≥60–90 min 防组胺释放『红人综合征』！口服 125 mg qid 仅用于难辨梭菌伪膜性肠炎（静脉对肠炎无效！）",
+      "titration": "第 4 剂前抽『谷浓度』（普通目标 10–15 μg/mL，MRSA 重症肺炎/IE/脑膜炎目标 15–20 或 AUC/MIC 400–600）；每日查肌酐！",
+      "maxDose": "按体重及 TDM 血药谷浓度定",
+      "renalBands": {
+        "g60": "1.0 g (15–20mg/kg) q12h",
+        "g45": "CrCl 20–49：负荷后改 15 mg/kg q24h 并测谷浓度",
+        "g30": "15 mg/kg q24–48h 凭谷浓度给药",
+        "g15": "负荷 15–20 mg/kg 后严凭谷浓度 (<15–20) 补给！",
+        "esrd": "首剂负荷后仅在血透前后按浓度补给"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "重症 MRSA 权衡可用（监测浓度）",
+      "contraindications": "尽量避免与哌拉西林他唑巴坦、氨基糖苷或两性霉素 B 长期联用（剧增急性肾小管坏死 AKI！）；耳聋慎",
+      "pearls": "MRSA 经验覆盖主力；如已合并显著肾衰或血肌酐爬升，考虑换『利奈唑胺』（肺组织极好且肾功免调，但用超 2 周盯血小板降低及与 SSRI 防 5-HT 综合征！）",
+      "orderTemplate": "万古霉素 1.0g + 0.9%NS 250mL ivgtt (≥90min) q12h（第4剂前查谷浓度，避免与哌他联用）",
+      "sources": [
+        "sanford-abx",
+        "idsa-abx",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "fluconazole",
+      "chapter": "ch05",
+      "subclass": "抗真菌药与抗病毒药",
+      "name": "氟康唑（抗念珠菌基础）",
+      "enName": "Fluconazole",
+      "defaultSpec": "0.2 g / 100 mL 瓶或胶囊",
+      "hospitalOverrideable": true,
+      "dosage": "一般念珠菌感染：首剂负荷 400–800 mg，后 200–400 mg qd（光滑/克柔念珠菌天然低敏或耐药，重症换棘白菌素卡泊/米卡芬净！）",
+      "titration": "注意！对曲霉菌完全无效（曲霉选伏立康唑/艾沙康唑）",
+      "maxDose": "800 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "CrCl ≤50：维持剂量直接减半！(首剂负荷不减)",
+        "g30": "负荷后减半维持",
+        "g15": "负荷后减半 (或 50% 剂量)",
+        "esrd": "每次血透后给予 100% 常规剂量"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝损监测转氨酶",
+      "pregnancy": "孕期反复大剂量致畸避免",
+      "contraindications": "强力抑制 CYP2C9/3A4——合用华法林（INR 暴涨）、胺碘酮/喹诺酮（QTc 延长 TdP）、磺脲类（严重低血糖）务必警戒调药！",
+      "pearls": "单纯尿道无症状念珠菌定植（尤其留置导尿）拔管即可，切忌乱打抗真菌药",
+      "orderTemplate": "氟康唑氯化钠 0.4g ivgtt 首剂，后 0.2g qd（eGFR≤50 维持减半，防华法林/QTc 冲突）",
+      "sources": [
+        "sanford-abx",
+        "idsa-abx",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "amox_clav",
+      "chapter": "ch05",
+      "subclass": "青霉素与 β-内酰胺酶抑制剂",
+      "name": "阿莫西林克拉维酸钾",
+      "enName": "Amoxicillin / Clavulanate",
+      "defaultSpec": "口服 0.625 g / 1.0 g 片；注射 1.2 g 支",
+      "hospitalOverrideable": true,
+      "dosage": "门诊口服：0.625 g po tid(8-12-16) 或 1.0 g bid(8-20)；住院静滴：1.2 g ivgtt q8h",
+      "titration": "覆盖产酶流感嗜血杆菌、卡他莫拉菌、MSSA 及部分厌氧菌",
+      "maxDose": "静滴 3.6 g/d（常规）",
+      "renalBands": {
+        "g60": "常规 q8h/tid",
+        "g45": "常规（CrCl <30 改 q12h）",
+        "g30": "0.625 g bid 或 1.2 g q12h",
+        "g15": "0.625 g qd 或 1.2 g q24h",
+        "esrd": "血透后补 1 剂"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "既往使用后出现胆汁淤积性黄疸者禁用",
+      "pregnancy": "B 类相对安全可用",
+      "contraindications": "青霉素或 β-内酰胺类重度速发过敏史绝对禁用！传染性单核细胞增多症易发皮疹慎用",
+      "pearls": "餐前/随餐口服可减轻克拉维酸导致的腹泻与胃部不适；务必先核实患者过敏史",
+      "orderTemplate": "阿莫西林克拉维酸钾片 0.625g po tid(8-12-16)（确认无青霉素过敏史）",
+      "startRegimen": {
+        "dose": "0.625",
+        "unit": "g",
+        "route": "po",
+        "freq": "tid(8-12-16)"
+      },
+      "sources": [
+        "sanford-abx",
+        "idsa-abx",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "cefoperazone_sulbactam",
+      "chapter": "ch05",
+      "subclass": "头孢菌素 (1–4 代)",
+      "name": "头孢哌酮舒巴坦（舒普深）",
+      "enName": "Cefoperazone / Sulbactam",
+      "defaultSpec": "1.5 g / 3.0 g 支（2:1 复方）",
+      "hospitalOverrideable": true,
+      "dosage": "常规中重度感染：2–3 g + 0.9%NS 100 mL ivgtt q8h–q12h",
+      "titration": "覆盖铜绿假单胞菌及多数 ESBL 肠杆菌，适合院内肺炎及腹腔/胆道感染",
+      "maxDose": "舒巴坦 4 g/d（重症）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规（CrCl <30 舒巴坦减半）",
+        "g30": "舒巴坦 ≤1 g q12h（改 1–2 g q12h）",
+        "g15": "舒巴坦 ≤0.5 g q12h",
+        "esrd": "按肾功与透析后补充"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度胆道梗阻或肝衰时头孢哌酮总量 ≤4 g/d",
+      "pregnancy": "B 类相对安全可用",
+      "contraindications": "对头孢菌素过敏者禁用；用药期间及停药后 7 天严禁饮酒/含乙醇药（双硫仑样反应！）",
+      "pearls": "含 N-甲基硫代四唑基团可干扰凝血酶原合成，高龄/营养不良/连用 >5 天注意监测 PT/INR 并必要时补维生素 K1",
+      "orderTemplate": "头孢哌酮舒巴坦 3g + 0.9%NS 100mL ivgtt q8h（严禁饮酒，监测 INR）",
+      "startRegimen": {
+        "dose": "3",
+        "unit": "g",
+        "route": "ivgtt",
+        "freq": "q8h"
+      },
+      "sources": [
+        "sanford-abx",
+        "idsa-abx",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "cefuroxime",
+      "chapter": "ch05",
+      "subclass": "头孢菌素 (1–4 代)",
+      "name": "头孢呋辛钠（二代头孢）",
+      "enName": "Cefuroxime",
+      "defaultSpec": "0.75 g / 1.5 g 支；口服酯片 0.25 g / 0.5 g",
+      "hospitalOverrideable": true,
+      "dosage": "住院静滴：1.5 g + 0.9%NS 100 mL ivgtt q8h；门诊口服：0.25–0.5 g po bid(8-20)",
+      "titration": "适合轻中度社区获得性肺炎、AECOPD 及围术期预防",
+      "maxDose": "4.5 g/d（常规）",
+      "renalBands": {
+        "g60": "1.5 g q8h",
+        "g45": "1.5 g q8h",
+        "g30": "CrCl 10–20：0.75–1.5 g q12h",
+        "g15": "0.75 g q24h",
+        "esrd": "血透后补 1 剂"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "B 类相对安全可用",
+      "contraindications": "对头孢菌素过敏者禁用",
+      "pearls": "二代头孢抗菌谱较均衡，轻症社区肺炎经静脉好转 48–72h 可序贯口服头孢呋辛酯片",
+      "orderTemplate": "头孢呋辛钠 1.5g + 0.9%NS 100mL ivgtt q8h",
+      "startRegimen": {
+        "dose": "1.5",
+        "unit": "g",
+        "route": "ivgtt",
+        "freq": "q8h"
+      },
+      "sources": [
+        "sanford-abx",
+        "cma-resp",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "azithromycin_doxy",
+      "chapter": "ch05",
+      "subclass": "大环内酯与林可酰胺",
+      "name": "阿奇霉素 / 多西环素（非典型病原）",
+      "enName": "Azithromycin / Doxycycline",
+      "defaultSpec": "阿奇霉素 0.25 g / 0.5 g 片或针；多西环素 0.1 g 片/胶囊",
+      "hospitalOverrideable": true,
+      "dosage": "阿奇霉素 0.5 g po/ivgtt qd8（连用 3 天或首日 0.5g 后 0.25g×4d）；多西环素 0.1 g po bid(8-20)",
+      "titration": "覆盖支原体、衣原体、军团菌等非典型病原体（CAP 常联合 β-内酰胺）",
+      "maxDose": "阿奇霉素 0.5 g/d；多西环素 0.2 g/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "阿奇霉素重度肝病及胆汁淤积慎用",
+      "pregnancy": "阿奇霉素相对可用；多西环素孕期禁忌",
+      "contraindications": "阿奇霉素警惕 QTc 延长（避与胺碘酮/喹诺酮叠加）；多西环素禁用于 8 岁以下儿童及妊娠期",
+      "pearls": "口服多西环素须用足量温水送服且直立 30 min 防药物性食管炎；国内肺炎支原体耐阿奇霉素率高，成人优选多西环素或呼吸喹诺酮",
+      "orderTemplate": "阿奇霉素片 0.5g po qd8 × 3 天（排查 QTc 延长与肝酶）",
+      "startRegimen": {
+        "dose": "0.5",
+        "unit": "g",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "sanford-abx",
+        "cma-resp",
+        "idsa-abx",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "linezolid",
+      "chapter": "ch05",
+      "subclass": "糖肽与抗耐药革兰阳性菌",
+      "name": "利奈唑胺（MRSA / VRE 肺部渗透佳）",
+      "enName": "Linezolid",
+      "defaultSpec": "600 mg / 300 mL 输液袋；600 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "600 mg ivgtt 或 po q12h（口服生物利用度近 100%，免调肾功）",
+      "titration": "肺组织浓度优于万古霉素，适合 MRSA 肺炎或肾衰伴 MRSA 感染",
+      "maxDose": "1200 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调（肾损优选替代万古！）",
+        "g15": "免调（监测血小板）",
+        "esrd": "免调（血透后给药）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重度肝病注意血小板减少风险",
+      "pregnancy": "权衡利弊",
+      "contraindications": "严禁与 SSRI/SNRI（如度洛西汀/舍曲林）、曲马多等五羟色胺能药联用（5-HT 综合征高危！）",
+      "pearls": "连用 >7–10 天极易诱发血小板减少（尤见于肾损患者）及乳酸酸中毒，须每周至少 2 次查血常规；>28 天警惕视神经病变",
+      "orderTemplate": "利奈唑胺注射液 600mg ivgtt q12h（核查血小板与 5-HT 药 DDI）",
+      "startRegimen": {
+        "dose": "600",
+        "unit": "mg",
+        "route": "ivgtt",
+        "freq": "q12h"
+      },
+      "sources": [
+        "sanford-abx",
+        "idsa-abx",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "oseltamivir",
+      "chapter": "ch05",
+      "subclass": "抗真菌药与抗病毒药",
+      "name": "奥司他韦 / 玛巴洛沙韦（抗流感）",
+      "enName": "Oseltamivir / Baloxavir",
+      "defaultSpec": "奥司他韦 75 mg 胶囊；玛巴洛沙韦 20 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "奥司他韦 75 mg po bid(8-20) × 5 天（症状起病 48h 内启最佳）；玛巴洛沙韦 40 mg po st（体重≥80kg 用 80 mg）",
+      "titration": "重症住院或高危人群即便超过 48h 仍建议尽快启动抗流感",
+      "maxDose": "奥司他韦 150 mg/d",
+      "renalBands": {
+        "g60": "75 mg bid",
+        "g45": "CrCl 30–60：30 mg bid",
+        "g30": "CrCl 10–30：30 mg qd",
+        "g15": "按透析方案减量",
+        "esrd": "每次血透后 30 mg"
+      },
+      "renalFlags": {
+        "lt60": "adjust",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "轻中度免调",
+      "pregnancy": "奥司他韦为妊娠期流感首选抗病毒药",
+      "contraindications": "过敏者禁用；玛巴洛沙韦禁与含钙/铁/铝/镁制剂或牛奶同服（至少间隔 2–4h）",
+      "pearls": "轻度恶心呕吐常随餐服可缓解；住院伴流感重症肺炎警惕继发金黄色葡萄球菌/肺炎链球菌共感染",
+      "orderTemplate": "磷酸奥司他韦胶囊 75mg po bid(8-20) × 5 天",
+      "startRegimen": {
+        "dose": "75",
+        "unit": "mg",
+        "route": "po",
+        "freq": "bid(8-20)"
+      },
+      "sources": [
+        "sanford-abx",
+        "cma-resp",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "furosemide",
+      "chapter": "ch06",
+      "subclass": "袢利尿剂 / 噻嗪类 / 保钾与 MRA",
+      "name": "呋塞米（静脉 / 口服 / 微泵）",
+      "enName": "Furosemide",
+      "defaultSpec": "20 mg/2 mL 支；片剂 20 mg",
+      "hospitalOverrideable": true,
+      "dosage": "急性肺水肿 / 脱水：从未用者 20–40 mg iv（长期口服者给予等效 1–2.5 倍既往口服日剂量静脉！）；持续微泵：5–20 mg/h",
+      "titration": "静推后盯 2 小时尿量！若 2h 尿量 <100–150 mL/h 或钠尿 <50–70 则直接加倍至 40→80→120 mg；肾衰利尿常需更高剂量突破阈值！",
+      "maxDose": "重症单日可达 400–600 mg（静推速度 ≤4 mg/min 防耳毒性！）",
+      "renalBands": {
+        "g60": "常规 20–40 mg",
+        "g45": "常规至略高剂量",
+        "g30": "需增高单次阈值剂量 (40–80 mg+)",
+        "g15": "常需 80–160 mg 或静泵突破（仍无效则限液考虑透析）",
+        "esrd": "无尿期无效禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "肝硬化腹水过度单用呋塞米易致低钾碱中毒诱发肝性脑病，推荐螺内酯 100 : 呋塞米 40 mg 配比！",
+      "pregnancy": "非首选",
+      "contraindications": "梗阻性无尿（必须先超声/导尿排尿潴留！）、严重低容量休克及重度低钾/低钠禁用",
+      "pearls": "呋塞米引起高尿酸与显著低钾低镁；重度低白蛋白 (<20) 利尿效果差可先/同补白蛋白后推呋塞米",
+      "orderTemplate": "呋塞米注射液 20–40mg iv（记 24h 出入量，警惕低钾，确认非机械梗阻少尿）",
+      "sources": [
+        "cma-hf",
+        "kdigo-ckd",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "spironolactone_finerenone",
+      "chapter": "ch06",
+      "subclass": "袢利尿剂 / 噻嗪类 / 保钾与 MRA",
+      "name": "螺内酯 / 非奈利酮 (MRA)",
+      "enName": "Spironolactone / Finerenone",
+      "defaultSpec": "螺内酯 20 mg/片；非奈利酮 10 mg / 20 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "HFrEF 螺内酯 12.5–25 mg qd (max 50)；肝硬化腹水 40–100 mg qd 起；DKD 护肾优选非奈利酮：eGFR ≥60 用 20 mg qd，eGFR 25–59 用 10 mg qd",
+      "titration": "启用前必须确认『K⁺ ≤4.8–5.0 且 eGFR ≥25–30』！启药后 4 周复查 K⁺：K⁺ ≤4.8 可加量至 20 mg，K⁺ >5.5 立刻暂停！",
+      "maxDose": "螺内酯心衰 ≤50 mg (原醛/腹水 ≤400)；非奈利酮 20 mg qd",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "非奈利酮 10 mg qd 起；螺内酯盯 K⁺",
+        "g30": "螺内酯 eGFR<30 极高致高钾危险慎/避；非奈利酮可 eGFR ≥25 启 10 mg",
+        "g15": "eGFR <25/30 一般禁用！(极高致命高钾!)",
+        "esrd": "禁用！"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "肝硬化腹水基石但监肝肾与电解质",
+      "pregnancy": "禁用！",
+      "contraindications": "高钾血症 (>5.0–5.5)、无尿或严重肾衰 eGFR <25、Addison 病禁用！原醛 ARR 检查前须停螺内酯 4–6 周",
+      "pearls": "螺内酯常见男性乳房发育（可换依普利酮或非奈利酮）；非奈利酮高选择非甾体 MRA 无性激素副作用且 T2DM+DKD 心肾双重获益明确",
+      "orderTemplate": "非奈利酮 10mg (或螺内酯 20mg) po qd（确认 K⁺ ≤4.8、eGFR ≥25；4周复查血钾）",
+      "sources": [
+        "kdigo-ckd",
+        "cma-hf",
+        "cma-dm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "tolvaptan",
+      "chapter": "ch06",
+      "subclass": "V2 受体拮抗剂 (托伐普坦)",
+      "name": "托伐普坦（选择性排自由水）",
+      "enName": "Tolvaptan",
+      "defaultSpec": "15 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "顽固低钠 (SIADH/心衰/肝硬化)：7.5–15 mg po qd 起（切忌 30 mg 直接起步防纠钠太快!）",
+      "titration": "⚠️ 铁律：① 首剂给药后 6h、12h、24h 必复查血钠，24h 血钠升幅严禁 >8–10 mmol/L（否则停药给 5% GS 压回防渗透性脱髓鞘 ODS！）；② 服药第一天不要限制患者自主饮水!",
+      "maxDose": "30–60 mg/d（多囊肾除外短期 ≤30 天）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "有效但减弱",
+        "g15": "CrCl <10 / 无尿完全无效禁用",
+        "esrd": "无尿禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "avoid"
+      },
+      "hepatic": "⚠️ 严重肝损注意致药源肝损伤风险，连续用药忌超 30 天并监测 ALT",
+      "pregnancy": "禁用",
+      "contraindications": "低容量性低钠血症（先补 NS 而不是排水！）、无尿、口渴中枢受损不能自主饮水者禁用；忌与强效 CYP3A4 抑制剂合用",
+      "pearls": "顽固性利尿剂抵抗+低钠的心衰患者排水不排钠、改善症状极佳；仅在住院可 Q6H 查血钠环境下起始！",
+      "orderTemplate": "托伐普坦片 7.5mg po qd（不限水，给药后 6h、12h、24h 查血钠防升幅 >8 mmol/L）",
+      "sources": [
+        "cn-consensus-lytes",
+        "cma-hf",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "kcl_szc",
+      "chapter": "ch06",
+      "subclass": "补钾与降钾树脂",
+      "name": "氯化钾注射液 / 环硅酸锆钠 (SZC)",
+      "enName": "KCl & Sodium Zirconium Cyclosilicate",
+      "defaultSpec": "10% KCl 1 g/10 mL (13.4 mmol K⁺)；SZC 5 g / 10 g 袋",
+      "hospitalOverrideable": true,
+      "dosage": "1) 补钾红线：一般外周静滴浓度 ≤0.3%（500 mL 最多加 15 mL = 1.5 g KCl），速度 ≤10–20 mmol/h (约 0.75–1.5 g/h)，严禁直接静推！微泵高浓度走中心静脉并心电监护；2) 急性降钾 SZC：10 g po tid × 48h，维持 5–10 g qd/qod",
+      "titration": "见尿补钾 (>30–40 mL/h)；口服补钾 10% KCl 口服液/缓释片最安全",
+      "maxDose": "SZC 急性 30 g/d；外周单瓶严控 ≤0.3% KCl",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "补钾减量查 K⁺；SZC 免调",
+        "g30": "慎补钾防反跳高钾；SZC 免调!",
+        "g15": "极慎补钾（无尿禁常补）；SZC 安全降钾!",
+        "esrd": "SZC 可用于非透析日高钾维护（含少量钠防液体负荷）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调量",
+      "pregnancy": "SZC 几乎不吸收入血（权衡）；KCl 按指征补",
+      "contraindications": "10% KCl 严禁未经稀释直接静推（致死性心脏骤停！）；高钾血症或无尿停补钾",
+      "pearls": "CKD/心衰想保住 RASi 与非奈利酮不因血钾 >5.5 被迫停药，SZC 口服 1h 起效降钾是最稳现代方案（比降钾树脂安全性高、无肠坏死风险）",
+      "orderTemplate": "1) 补钾: 10% KCl 15mL + 0.9%NS 500mL ivgtt (严禁静推); 2) 降钾: 环硅酸锆钠 10g 混匀口服 tid ×2d",
+      "sources": [
+        "cn-consensus-lytes",
+        "cha-critical",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "sodium_bicarb_ca_gluconate",
+      "chapter": "ch06",
+      "subclass": "高渗盐、碳酸氢钠与钙镁补剂",
+      "name": "碳酸氢钠 / 10% 葡萄糖酸钙 / 3% 高渗盐",
+      "enName": "NaHCO₃ / Calcium Gluconate / 3% Hypertonic Saline",
+      "defaultSpec": "5% NaHCO₃ 125/250 mL；10% 葡酸钙 10 mL (1 g)；3% NS 100 mL",
+      "hospitalOverrideable": true,
+      "dosage": "1) 高钾 K⁺≥6.0 / ECG 改变：10% 葡酸钙 10–20 mL + 等量 5% GS 慢推 5–10 min 稳心肌膜（不降血钾！30min 无效可复）；2) 重度低钠惊厥/昏迷：3% NS 100–150 mL 20 min 急输升钠 4–6 mmol/L 后停！；3) 纠酸 NaHCO₃ 仅限 pH <7.15 或 DKA pH <6.9–7.0 慎重小剂",
+      "titration": "⚠️ 3% 高渗盐每 2–4 小时复查血钠，24h 严禁总升高超过 8 mmol/L 防不可逆 ODS！",
+      "maxDose": "葡酸钙急推后可复；3% NS 急症 24h 控升幅 ≤8 mmol/L",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "留意 5% NaHCO₃ 高钠负荷防肺水肿",
+        "g30": "葡酸钙免调；慎防容量超负荷",
+        "g15": "高钾稳心肌首推葡酸钙！",
+        "esrd": "心衰/无尿慎用 5% NaHCO₃ 液体负荷"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "抢救可用",
+      "contraindications": "10% 氯化钙刺激性极大易坏死（一般外周首选葡酸钙）；洋地黄中毒高钙禁忌直接猛推葡酸钙（可致骤停！）",
+      "pearls": "葡酸钙与碳酸氢钠严禁同管同瓶混用（立刻产生碳酸钙沉淀！）；低钙抽搐推钙无效必加 25% 硫酸镁 2–4 g 慢滴",
+      "orderTemplate": "高钾稳心肌：10% 葡萄糖酸钙 10mL + 5%GS 20mL iv 慢推 (>5min) + 心电监护",
+      "sources": [
+        "cn-consensus-lytes",
+        "intl-consensus-hgc",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "hydrochlorothiazide_indapamide",
+      "chapter": "ch06",
+      "subclass": "袢利尿剂 / 噻嗪类 / 保钾与 MRA",
+      "name": "氢氯噻嗪 / 吲达帕胺（噻嗪类利尿）",
+      "enName": "Hydrochlorothiazide / Indapamide",
+      "defaultSpec": "氢氯噻嗪 25 mg/片；吲达帕胺缓释片 1.5 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "吲达帕胺缓释片 1.5 mg po qd8；氢氯噻嗪 12.5–25 mg po qd8",
+      "titration": "高血压一线联合用药，常与 ACEI/ARB 或 CCB 组成单片复方",
+      "maxDose": "氢氯噻嗪 25 mg/d（常规降压）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规有效",
+        "g30": "eGFR <30 疗效骤减，多改袢利尿剂",
+        "g15": "无效/慎用（高尿素氮/痛风）",
+        "esrd": "停用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝病慎防诱发肝性脑病（低钾碱中毒）",
+      "pregnancy": "一般不作一线",
+      "contraindications": "急性痛风期、重度低钾/低钠血症、无尿及磺胺类重度过敏慎禁",
+      "pearls": "典型『四高一低』副作用：高尿酸、高血糖、高血脂、高血钙与低钾/低钠血症，用药 2–4 周查电解质与肾功",
+      "orderTemplate": "吲达帕胺缓释片 1.5mg po qd8（2–4周复查血钾、血钠、尿酸）",
+      "startRegimen": {
+        "dose": "1.5",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-htn",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "torasemide",
+      "chapter": "ch06",
+      "subclass": "袢利尿剂 / 噻嗪类 / 保钾与 MRA",
+      "name": "托拉塞米（长效强效袢利尿剂）",
+      "enName": "Torasemide",
+      "defaultSpec": "10 mg / 20 mg 注射液；10 mg / 20 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "起始 10–20 mg iv 或 po qd8（与呋塞米等效换算约 1:2–1:4）",
+      "titration": "口服生物利用度高达 80%–90%，肠壁水肿的慢性心衰患者效果比呋塞米更稳定",
+      "maxDose": "100 mg/d（急性心衰/肾病）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规（肾损仍有效）",
+        "g30": "按容量反应加量",
+        "g15": "按容量反应评估（最大 100–200 mg）",
+        "esrd": "有残余尿可用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "肝硬化腹水低钾风险较呋塞米略低，但仍须联螺内酯防肝昏迷",
+      "pregnancy": "权衡利弊",
+      "contraindications": "无尿、重度低血容量、重度低钾/低钠血症禁用",
+      "pearls": "作用时间长于呋塞米且兼有轻度抗醛固酮作用，难治性心衰/呋塞米抵抗时常换用托拉塞米",
+      "orderTemplate": "托拉塞米 10mg iv qd8（每日记出入量及称体重，监测 K⁺/SCr）",
+      "startRegimen": {
+        "dose": "10",
+        "unit": "mg",
+        "route": "iv",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-hf",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "calcium_polystyrene",
+      "chapter": "ch06",
+      "subclass": "补钾与降钾树脂",
+      "name": "聚苯乙烯磺酸钙（降钾散剂）",
+      "enName": "Calcium Polystyrene Sulfonate",
+      "defaultSpec": "5 g / 袋",
+      "hospitalOverrideable": true,
+      "dosage": "5 g po tid(8-12-16) 温水混悬口服（高钾急性控制也可保留灌肠）",
+      "titration": "起效较慢（数小时），急危高钾须先稳心肌 + 移钾后加用排钾",
+      "maxDose": "30 g/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "CKD 高钾常用（注意防便秘）",
+        "g15": "CKD/ESRD 常用",
+        "esrd": "常用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调",
+      "pregnancy": "权衡利弊",
+      "contraindications": "肠梗阻、严重便秘/结肠缺血史及高钙血症禁用！",
+      "pearls": "与含钠旧树脂相比不额外增加钠负荷（心衰/高血压更友好）；与其他口服药须间隔 ≥3 小时防吸附影响吸收",
+      "orderTemplate": "聚苯乙烯磺酸钙散 5g po tid(8-12-16)（与其他口服药间隔 ≥3h）",
+      "startRegimen": {
+        "dose": "5",
+        "unit": "g",
+        "route": "po",
+        "freq": "tid(8-12-16)"
+      },
+      "sources": [
+        "cn-consensus-lytes",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "budesonide_formoterol",
+      "chapter": "ch07",
+      "subclass": "短/长效 β2 激动剂与吸入激素 (ICS/LABA)",
+      "name": "布地奈德福莫特罗（哮喘/COPD 双控）",
+      "enName": "Budesonide / Formoterol",
+      "defaultSpec": "160/4.5 μg 都保粉雾剂；雾化布地奈德 1 mg/2 mL + 特布他林/沙丁胺醇",
+      "hospitalOverrideable": true,
+      "dosage": "急性雾化 (AECOPD/哮喘发作)：布地奈德 2 mg + 特布他林 5 mg (或沙丁胺醇 2.5 mg) + 异丙托溴铵 0.5 mg 氧/空气驱动雾化 q6–8h；慢性哮喘：160/4.5 μg 1–2 吸 bid 并可按需缓解!",
+      "titration": "吸入后必须深度含漱口咽部并吐掉防止口腔念珠菌（鹅口疮）及声嘶",
+      "maxDose": "福莫特罗每日 ≤8–12 吸 (72 μg)",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "极重度肝硬化增加全身吸收入血，注意库欣表现",
+      "pregnancy": "布地奈德为孕期哮喘最安全 ICS",
+      "contraindications": "⚠️ 哮喘严禁长期单用 LABA 不联用 ICS（增加哮喘致命风险!）；频发雾化 β2 激动剂需留意震颤、心悸、低钾血症与乳酸微升",
+      "pearls": "AECOPD 合并 CO₂ 潴留患者做雾化请尽量用『压缩空气雾化』或限时低流量氧驱动，严禁持续高流量 8–10 L/min 氧驱动雾化防 CO₂ 麻醉！",
+      "orderTemplate": "雾化吸入：布地奈德 2mg + 硫酸特布他林 5mg + 异丙托溴铵 0.5mg 空气压缩泵雾化 q8h",
+      "sources": [
+        "gina-gold",
+        "cma-resp",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "tiotropium",
+      "chapter": "ch07",
+      "subclass": "抗胆碱能支气管舒张剂 (SAMA/LAMA)",
+      "name": "噻托溴铵 / 异丙托溴铵",
+      "enName": "Tiotropium / Ipratropium",
+      "defaultSpec": "噻托 18 μg/粒或 2.5 μg 软雾剂；异丙托溴铵 0.5 mg/2 mL 雾化",
+      "hospitalOverrideable": true,
+      "dosage": "稳定期 COPD：噻托溴铵 18 μg (吸1粒) qd；急性发作：异丙托溴铵 0.5 mg 雾化 q6–8h",
+      "titration": "严禁直接吞服噻托胶囊！需配专用吸入器刺破深吸；COPD 嗜酸粒细胞 ≥300 合并反复急性加重者升级 ICS+LABA+LAMA 三联",
+      "maxDose": "噻托 18 μg/d (软雾 5 μg/d)",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "CrCl <50–60 密切观察抗胆碱尿潴留/口干副作用",
+        "g30": "慎用并盯前列腺/排尿",
+        "g15": "权衡防蓄积",
+        "esrd": "慎用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "慎用权衡",
+      "contraindications": "窄角型青光眼、严重前列腺增生尿潴留慎忌；雾化时严防药液喷入眼内诱发急性青光眼！",
+      "pearls": "雾化异丙托溴铵扣紧面罩避开眼睛，尤其配合激素雾化后立刻洗脸漱口",
+      "orderTemplate": "噻托溴铵粉吸入剂 18μg 经专用装置吸入 qd（告知胶囊严禁吞服）",
+      "sources": [
+        "gina-gold",
+        "cma-resp",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "aminophylline",
+      "chapter": "ch07",
+      "subclass": "茶碱类、祛痰镇咳与平喘靶向药",
+      "name": "氨茶碱 / 多索茶碱",
+      "enName": "Aminophylline / Doxofylline",
+      "defaultSpec": "氨茶碱 0.25 g/2 mL 支；多索茶碱 0.2 g/20 mL",
+      "hospitalOverrideable": true,
+      "dosage": "一般慎用（治疗窗窄!）：氨茶碱 0.25 g + 5%GS/NS 100–250 mL 极慢滴 (≤25 mg/min)，24h 总量 ≤0.75–1.0 g；多索茶碱 0.2–0.3 g ivgtt qd/bid（对心肌/腺苷影响更小）",
+      "titration": "首选多索茶碱替代传统氨茶碱；高龄、心衰、肝硬化及用大环内酯/环丙沙星时氨茶碱必须减半且优选监测血药浓度 (5–15 μg/mL)",
+      "maxDose": "氨茶碱一般 ≤0.75–1.0 g/d（高龄/心肺衰更低）",
+      "renalBands": {
+        "g60": "常规（多索更安全）",
+        "g45": "常规监测心率",
+        "g30": "慎防心律失常与恶心",
+        "g15": "减量慎用",
+        "esrd": "避免氨茶碱"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "肝硬化代谢半衰期倍增，必须减半以上！",
+      "pregnancy": "慎用",
+      "contraindications": "急性心梗、未控快速心律失常/室速、活动性消化性溃疡、癫痫病史禁用！",
+      "pearls": "⚠️ 氨茶碱静脉推注过快可直接导致心跳呼吸骤停！合用环丙沙星、克拉霉素、西咪替丁极易茶碱中毒（烦躁、呕吐、室速、惊厥）",
+      "orderTemplate": "多索茶碱 0.2g + 0.9%NS 100mL 慢速静滴 qd（心率>120 或室性心律失常停用）",
+      "sources": [
+        "gina-gold",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "acetylcysteine",
+      "chapter": "ch07",
+      "subclass": "茶碱类、祛痰镇咳与平喘靶向药",
+      "name": "乙酰半胱氨酸 / 氨溴索",
+      "enName": "N-Acetylcysteine / Ambroxol",
+      "defaultSpec": "NAC 雾化 0.3 g/3 mL 或泡腾片 0.6 g；氨溴索 30 mg/支",
+      "hospitalOverrideable": true,
+      "dosage": "祛痰：氨溴索 30 mg iv/ivgtt bid–tid；NAC 泡腾片 0.6 g po qd/bid（COPD 防急性加重/间质肺抗氧化）；急性对乙酰氨基酚中毒 NAC 解毒走专门负荷静脉方案",
+      "titration": "大咯血期禁用强镇咳药如可待因/右美沙芬（防血块窒息！）慎猛力祛痰",
+      "maxDose": "氨溴索常规 90–120 mg/d；NAC 常规祛痰 0.6–1.2 g/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "氨溴索重度肾衰考虑拉长间隔",
+        "esrd": "慎减频"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝病氨溴索谨慎减量；NAC 护肝解毒反可用",
+      "pregnancy": "孕早期避免氨溴索",
+      "contraindications": "氨溴索禁与强碱性溶液同瓶混合；哮喘高敏者直接雾化 NAC 偶诱发支气管痉挛（可联用 SABA）",
+      "pearls": "重度昏迷无咳痰能力时大量化痰可能因排不出痰加重气道淹溺，务必同步吸痰翻身拍背！",
+      "orderTemplate": "氨溴索注射液 30mg ivgtt bid（配合拍背排痰）",
+      "sources": [
+        "cma-resp",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "salbutamol_terbutaline",
+      "chapter": "ch07",
+      "subclass": "短/长效 β2 激动剂 (SABA/LABA)",
+      "name": "沙丁胺醇 / 特布他林（SABA 急救）",
+      "enName": "Salbutamol / Terbutaline",
+      "defaultSpec": "沙丁胺醇气雾剂 100 μg/揿；雾化溶液 2.5 mg/2.5 mL",
+      "hospitalOverrideable": true,
+      "dosage": "哮喘/COPD 急性发作雾化：沙丁胺醇 2.5–5 mg inh prn（每 20 min 可重复 3 次后改 q4h–q6h）；缓解期备气雾剂 1–2 揿 prn",
+      "titration": "急症中重度发作常联合异丙托溴铵 0.5 mg 同杯雾化",
+      "maxDose": "按发作频次严密监护心率与血钾",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调",
+      "pregnancy": "哮喘急性发作安全首选一线",
+      "contraindications": "过敏者禁用；未控快速心律失常、严重甲亢慎密监",
+      "pearls": "高频雾化可致明显心动过速、震颤及一过性低钾血症（高钾急救亦可用沙丁胺醇 10–20 mg 雾化辅助移钾）",
+      "orderTemplate": "硫酸沙丁胺醇雾化溶液 2.5mg inh prn（喘憋发作时，监测 HR/K⁺）",
+      "startRegimen": {
+        "dose": "2.5",
+        "unit": "mg",
+        "route": "inh",
+        "freq": "prn"
+      },
+      "sources": [
+        "gina-gold",
+        "cma-resp",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "montelukast",
+      "chapter": "ch07",
+      "subclass": "茶碱类、祛痰镇咳与平喘靶向药",
+      "name": "孟鲁司特钠（白三烯受体拮抗剂）",
+      "enName": "Montelukast",
+      "defaultSpec": "10 mg/片（成人）",
+      "hospitalOverrideable": true,
+      "dosage": "10 mg po qn 睡前口服",
+      "titration": "过敏性哮喘、运动诱发哮喘及伴变应性鼻炎患者的辅助维持治疗",
+      "maxDose": "10 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "轻中度免调，重度慎用",
+      "pregnancy": "权衡利弊（控制哮喘优先）",
+      "contraindications": "过敏者禁用；不可替代吸入激素 (ICS) 或用于急性哮喘发作急救",
+      "pearls": "关注神经精神不良反应黑框警示（噩梦、情绪波动、抑郁），出现明显异常立即停药",
+      "orderTemplate": "孟鲁司特钠片 10mg po qn（睡前口服，不可代替急性吸入急救）",
+      "startRegimen": {
+        "dose": "10",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qn"
+      },
+      "sources": [
+        "gina-gold",
+        "cma-resp",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "pantoprazole",
+      "chapter": "ch08",
+      "subclass": "抑酸药 (PPI / P-CAB / H2RA) 与黏膜保护",
+      "name": "泮托拉唑 / 艾司奥美拉唑 (PPI)",
+      "enName": "Pantoprazole / Esomeprazole",
+      "defaultSpec": "泮托拉唑 40 mg 粉针/肠溶片；艾司奥美拉唑 40 mg",
+      "hospitalOverrideable": true,
+      "dosage": "上消化道出血 (Forrest Ia–IIb)：首剂 80 mg iv 推注，后 8 mg/h 持续微泵 × 72h！普通应激性溃疡预防/消化性溃疡：40 mg qd–q12h po/iv（口服餐前 30 min 空腹！）",
+      "titration": "无机械通气/凝血障/消化道溃疡高危指征勿全病区『一刀切上静脉 PPI』——长期用 PPI 增难辨梭菌肠炎、骨质疏松骨折、低镁血症与 Vit B12 缺乏",
+      "maxDose": "出血 80 mg 负荷 + 8 mg/h 微泵",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重度肝硬化日总量减半至 ≤20–40 mg/d",
+      "pregnancy": "必要时奥美/泮托相对可用",
+      "contraindications": "⚠️ 服用『氯吡格雷』患者务必优选『泮托拉唑 / 雷贝拉唑』，避免奥美拉唑/艾司奥美拉唑抑制 CYP2C19 导致支架血栓！；口服抑酸剂会减低左甲状腺素与铁剂吸收 (间隔 4h)",
+      "pearls": "静脉改口服时若发现无再出血且可进食即可切回 40 mg po qd",
+      "orderTemplate": "泮托拉唑钠 40mg + 0.9%NS 100mL ivgtt q12h（出血重症按 80mg 负荷 + 8mg/h 泵入）",
+      "sources": [
+        "cma-gi",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "terlipressin_somatostatin",
+      "chapter": "ch08",
+      "subclass": "降门脉压与胰酶抑制药 (生长抑素/特利加压素)",
+      "name": "特利加压素 / 生长抑素",
+      "enName": "Terlipressin / Somatostatin",
+      "defaultSpec": "特利加压素 1 mg 粉针；生长抑素 3 mg 粉针",
+      "hospitalOverrideable": true,
+      "dosage": "1) 肝硬化静曲张破裂大出血：生长抑素 250 μg iv st 后 250 μg/h (3mg+NS至48mL 泵 4mL/h) 持续 3–5 天；或特利加压素 1–2 mg iv q4–6h；2) 肝肾综合征 HRS-AKI：特利加压素 1 mg q4–6h + 人血白蛋白 (20–40 g/d)",
+      "titration": "注意特利加压素可致严重缺血（肢端苍白/肠缺血/心绞痛）与低钠血症，严密查 ECG/指脉灌注与 Na⁺；生长抑素中途严禁停泵防门脉压反跳再出血!",
+      "maxDose": "特利加压素常规 2 mg q4h",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规（正是 HRS-AKI 适应证）",
+        "g30": "HRS-AKI 按应答微调",
+        "g15": "严密监呼吸与冠脉缺血（慎 ACLF 3级肺水肿！）",
+        "esrd": "慎用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "adjust"
+      },
+      "hepatic": "专为门脉高压设计；监测血钠与氧合",
+      "pregnancy": "禁用（缩子宫平滑肌！）",
+      "contraindications": "妊娠、严重冠心病不稳定心绞痛、未控制周围血管缺血坏死、严重低氧呼吸衰竭禁用特利加压素！",
+      "pearls": "肝硬化伴食管胃底静脉曲张大出血三大急救医嘱齐开：① 生长抑素/特利加压素 + ② PPI + ③ 头孢曲松 1–2g qd 防自发性细菌性腹膜炎!",
+      "orderTemplate": "生长抑素 3mg + 0.9%NS 至 48mL 微泵 4mL/h (250μg/h) 持续泵入（先 250μg iv 负荷）",
+      "sources": [
+        "aasld-easl",
+        "cma-gi",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "lactulose",
+      "chapter": "ch08",
+      "subclass": "保肝降酶、利胆与降血氨通便药",
+      "name": "乳果糖口服溶液（降氨/通便）",
+      "enName": "Lactulose",
+      "defaultSpec": "10 g/15 mL 袋或 300 mL 瓶",
+      "hospitalOverrideable": true,
+      "dosage": "肝性脑病：15–30 mL po bid–tid 起始（昏迷经胃管或 300 mL + 温水 700 mL 保留灌肠！），以保持每日『2–3 次软糊便』精确滴定；普通便秘：15–30 mL qd",
+      "titration": "绝对避免腹泻不止超过 4–5 次/日！过度腹泻致高钠脱水与低钾反使肝性脑病急剧恶化！",
+      "maxDose": "按每日 2–3 次软便目标灵活增减",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "肝性脑病首选基石一线药物",
+      "pregnancy": "安全可用",
+      "contraindications": "机械性肠梗阻、胃肠穿孔、半乳糖血症绝对禁用",
+      "pearls": "糖尿病患者常规小剂量乳果糖几乎不升高血糖（不被小肠吸收），放心使用！同时记住纠低钾与排查感染/出血诱因",
+      "orderTemplate": "乳果糖口服溶液 15–30mL po tid（调整至每日解 2–3 次软便为准，防脱水低钾）",
+      "sources": [
+        "aasld-easl",
+        "cma-gi",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "metoclopramide_ondansetron",
+      "chapter": "ch08",
+      "subclass": "止吐、促动力与解痉药",
+      "name": "昂丹司琼 / 甲氧氯普胺（胃复安）",
+      "enName": "Ondansetron / Metoclopramide",
+      "defaultSpec": "昂丹司琼 4 mg/8 mg 支；甲氧氯普胺 10 mg 支",
+      "hospitalOverrideable": true,
+      "dosage": "昂丹司琼：4–8 mg iv/ivgtt q8–12h（化放疗致吐与术后吐）；甲氧氯普胺：10 mg iv/im/po prn–tid（连用不超过 5 天防迟发锥体外系肌张力障碍！）",
+      "titration": "昂丹司琼静推需慢 (>2–5 min) 且注意大剂量 QTc 延长风险；甲氧氯普胺注意致『泌乳素 PRL 飙高』",
+      "maxDose": "昂丹司琼单剂 ≤16 mg (防 QT 延长)；甲氧氯普胺 ≤30 mg/d 且 ≤5 天",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "胃复安 CrCl <40 减半 (5 mg tid)!",
+        "g30": "胃复安减半；昂丹司琼免调",
+        "g15": "胃复安减至 25–50%",
+        "esrd": "昂丹司琼免调优选"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝衰昂丹司琼 ≤8 mg/d",
+      "pregnancy": "昂丹权衡 / 胃复安短期常用",
+      "contraindications": "甲氧氯普胺禁用于嗜铬细胞瘤（诱发高血压危象！）、帕金森病、癫痫、机械肠梗阻及泌乳素瘤；昂丹司琼忌与胺碘酮/氟喹诺酮叠加致 QTc 延长",
+      "pearls": "糖尿病胃轻瘫短期有效但防锥体外系反应与 PRL 飙升；突现斜颈动眼危象静推苯海拉明或肌注东莨菪碱",
+      "orderTemplate": "盐酸昂丹司琼 4mg iv 慢推 q12h prn (核查 QTc 正常)",
+      "sources": [
+        "nccn-esmo",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "hydrotalcite",
+      "chapter": "ch08",
+      "subclass": "抑酸药 (PPI / P-CAB / H2RA) 与黏膜保护",
+      "name": "铝碳酸镁咀嚼片（达喜 · 护胃中和）",
+      "enName": "Hydrotalcite",
+      "defaultSpec": "0.5 g / 片（咀嚼片）",
+      "hospitalOverrideable": true,
+      "dosage": "1 g po tid(餐后) 餐后 1–2 h 或睡前嚼碎口服",
+      "titration": "急慢性胃炎、反流性食管炎、消化性溃疡辅助护胃与胆汁反流症状缓解",
+      "maxDose": "6 g/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "避免大剂量长期使用",
+        "g30": "高镁/铝蓄积风险，慎减短期用",
+        "g15": "禁用或极短期监测血镁",
+        "esrd": "禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "免调",
+      "pregnancy": "短期对症相对安全",
+      "contraindications": "严重肾功能不全、低磷血症及过敏者禁用",
+      "pearls": "含铝镁离子，与喹诺酮、四环素、左甲状腺素 (L-T4)、铁剂及双膦酸盐须间隔 ≥2–4 小时服用！",
+      "orderTemplate": "铝碳酸镁咀嚼片 1g po tid(餐后)（与其他口服药间隔 ≥2h）",
+      "startRegimen": {
+        "dose": "1",
+        "unit": "g",
+        "route": "po",
+        "freq": "tid(餐后)"
+      },
+      "sources": [
+        "cma-gi",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ursodeoxycholic_acid",
+      "chapter": "ch08",
+      "subclass": "保肝降酶、利胆与降血氨通便药",
+      "name": "熊去氧胆酸 (UDCA · 利胆护肝)",
+      "enName": "Ursodeoxycholic Acid",
+      "defaultSpec": "250 mg / 胶囊；50 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "常规胆汁淤积/PBC：13–15 mg/kg/d 分次随餐服（常用 250 mg po tid(餐中)）",
+      "titration": "胆固醇性胆结石溶石常 8–10 mg/kg/d 晚间/分次随餐服",
+      "maxDose": "15 mg/kg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "原发性胆汁性胆管炎 (PBC) 长期一线；失代偿期肝硬化慎评",
+      "pregnancy": "妊娠期肝内胆汁淤积症 (ICP) 一线安全用药",
+      "contraindications": "急性胆囊炎/胆管炎发作、胆道完全梗阻及钙化型不透光胆结石禁用",
+      "pearls": "勿与考来烯胺/含铝抗酸药同服（会螯合失效，须间隔 ≥2h）",
+      "orderTemplate": "熊去氧胆酸胶囊 250mg po tid(餐中)（避开铝制剂同服）",
+      "startRegimen": {
+        "dose": "250",
+        "unit": "mg",
+        "route": "po",
+        "freq": "tid(餐中)"
+      },
+      "sources": [
+        "cma-gi",
+        "aasld-easl",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "mosapride",
+      "chapter": "ch08",
+      "subclass": "止吐、促动力与解痉药",
+      "name": "莫沙必利（胃轻瘫促胃肠动力）",
+      "enName": "Mosapride",
+      "defaultSpec": "5 mg / 片",
+      "hospitalOverrideable": true,
+      "dosage": "5 mg po tid(餐前) 三餐前 15–30 min 口服",
+      "titration": "适合糖尿病胃轻瘫、功能性消化不良及胃食管反流辅助促排空",
+      "maxDose": "15 mg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "谨慎观察",
+        "g15": "谨慎观察",
+        "esrd": "慎用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝功能不全慎用",
+      "pregnancy": "权衡利弊",
+      "contraindications": "消化道出血、机械性肠梗阻或穿孔禁用",
+      "pearls": "相较胃复安极少引起锥体外系反应，糖尿病胃轻瘫患者餐前用药改善腹胀早饱",
+      "orderTemplate": "枸橼酸莫沙必利片 5mg po tid(餐前)（排除肠梗阻与消化道出血）",
+      "startRegimen": {
+        "dose": "5",
+        "unit": "mg",
+        "route": "po",
+        "freq": "tid(餐前)"
+      },
+      "sources": [
+        "cma-gi",
+        "cma-dm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "entecavir_taf",
+      "chapter": "ch08",
+      "subclass": "保肝降酶、利胆与降血氨通便药",
+      "name": "恩替卡韦 / 丙酚替诺福韦 (TAF)",
+      "enName": "Entecavir / Tenofovir Alafenamide",
+      "defaultSpec": "恩替卡韦 0.5 mg/片；TAF 25 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "恩替卡韦 0.5 mg po qd(晨空腹)（餐前或餐后至少 2h）；TAF 25 mg po qd8 随餐服",
+      "titration": "乙肝再激活高危（化疗/大剂量激素/生物制剂前）务必预防性启动",
+      "maxDose": "恩替卡韦 1 mg/d（拉米夫定耐药者）",
+      "renalBands": {
+        "g60": "0.5 mg qd",
+        "g45": "CrCl 30–49：0.5 mg q48h（TAF 免调！）",
+        "g30": "CrCl 15–29：0.5 mg q72h（TAF eGFR≥15 免调！）",
+        "g15": "恩替卡韦 q7d（透析后）；TAF 一般可用",
+        "esrd": "血透后 0.5 mg q7d；血透期 TAF 透析日后给"
+      },
+      "renalFlags": {
+        "lt60": "adjust",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "失代偿乙肝肝硬化一线长期抗病毒",
+      "pregnancy": "妊娠期防母婴阻断优选 TDF（避恩替卡韦）",
+      "contraindications": "过敏者禁用；严禁擅自停药（易诱发重症肝炎再激活肝衰竭！）",
+      "pearls": "CKD 或骨松风险的慢性乙肝患者优先选 TAF（肾骨安全性显著优于 TDF）；恩替卡韦若与食物同服吸收降近 50%",
+      "orderTemplate": "恩替卡韦片 0.5mg po qd(晨空腹)（切勿擅自停药，定期查 HBV-DNA）",
+      "startRegimen": {
+        "dose": "0.5",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd(晨空腹)"
+      },
+      "sources": [
+        "cma-gi",
+        "aasld-easl",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "diazepam_valproate",
+      "chapter": "ch09",
+      "subclass": "抗癫痫与止惊药",
+      "name": "地西泮 / 丙戊酸钠 / 左乙拉西坦",
+      "enName": "Diazepam / Valproate / Levetiracetam",
+      "defaultSpec": "地西泮 10 mg/2 mL 支；丙戊酸 0.4 g 粉针；左乙拉西坦 0.5 g 瓶",
+      "hospitalOverrideable": true,
+      "dosage": "1) 癫痫持续状态一线：地西泮 10 mg iv 慢推 (2–5 mg/min，可复 1 次，备气管插管+吸痰防呼吸抑制)；2) 二线负荷：左乙拉西坦 1000–3000 mg (40–60 mg/kg) 或丙戊酸 20–40 mg/kg 10–15 min 静滴",
+      "titration": "先 30 秒查指尖血糖！低血糖抽搐靠地西泮止不住还会致不可逆脑损伤！",
+      "maxDose": "地西泮单次 10 mg 急性一般 ≤20 mg；丙戊酸首负荷 3000 mg",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "左乙拉西坦 500–1000 mg bid；丙戊酸免调",
+        "g30": "左乙拉西坦减至 250–750 mg bid",
+        "g15": "左乙拉西坦减至 250–500 mg bid；地西泮防嗜睡蓄积",
+        "esrd": "左乙拉西坦 500–1000 qd + 透后补 250–500"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "⚠️ 严重肝病或高血氨/线粒体病绝对禁用丙戊酸钠（首选左乙拉西坦!）",
+      "pregnancy": "丙戊酸致畸率极高育龄女禁首选（用左乙拉西坦/拉莫三嗪）",
+      "contraindications": "⚠️ 绝对配伍红线：正在用『丙戊酸钠』的患者严禁用美罗培南/亚胺培南等碳青霉烯（立刻暴降丙戊酸浓度诱发癫痫大发作！）",
+      "pearls": "地西泮静注禁稀释入普通盐水防浑浊析出，原液大血管慢推并用 NS 冲管",
+      "orderTemplate": "地西泮 10mg iv 慢推 st（已测血糖正常，床旁备气囊氧护呼吸）+ 左乙拉西坦 ___ mg ivgtt",
+      "sources": [
+        "pmph-im",
+        "cma-stroke",
+        "lexicomp-uptodate",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "dexmedetomidine_midazolam",
+      "chapter": "ch09",
+      "subclass": "镇静催眠与谵妄控制 (咪达唑仑/右美)",
+      "name": "右美托咪定 / 咪达唑仑",
+      "enName": "Dexmedetomidine / Midazolam",
+      "defaultSpec": "右美 200 μg/2 mL 支；咪达唑仑 5 mg/1 mL",
+      "hospitalOverrideable": true,
+      "dosage": "右美托咪定（无明显呼吸抑制，适用于无创通气/ICU 谵妄）：一般不建议危重高龄给负荷量！直接 0.2–0.7 μg/kg/h 微泵（400 μg + NS 至 50 mL = 8 μg/mL）；咪达唑仑：0.02–0.08 mg/kg/h 泵入",
+      "titration": "每日唤醒评估 RASS 评分维持 0 到 -2 浅镇静；右美紧盯窦性心动过缓与低血压!",
+      "maxDose": "右美 ≤1.4 μg/kg/h",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "右美免调；咪达唑仑活性产物经肾易蓄积慎长泵！",
+        "g30": "右美优先；咪达唑仑减量防深昏迷延苏醒",
+        "g15": "右美优先（慎血压心率）；避长用咪达唑仑",
+        "esrd": "优选丙泊酚或右美"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "两者均经肝清除，重度肝衰减量 50%",
+      "pregnancy": "ICU 权衡",
+      "contraindications": "右美禁用于严重窦缓 (<50) / II–III 度房室传导阻滞及休克未稳；咪达唑仑禁用于无通气保护的重症呼吸衰竭与重症肌无力",
+      "pearls": "夜班遇到呼吸衰竭高龄狂躁抓管：切忌一上来静推地西泮致呼吸骤停！先排低氧/尿潴留/低血糖/戒断，谨慎微泵小剂量右美更安全",
+      "orderTemplate": "右美托咪定 400μg + 0.9%NS 至 50mL (8μg/mL) 微泵 ___ mL/h (目标 RASS 0 至 -1，HR <50 停)",
+      "sources": [
+        "ssc-sepsis",
+        "pmph-pharm",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "morphine_oxycodone",
+      "chapter": "ch09",
+      "subclass": "三阶梯镇痛 (NSAIDs/阿片滴定)",
+      "name": "吗啡 / 羟考酮（强阿片止痛与心衰）",
+      "enName": "Morphine / Oxycodone",
+      "defaultSpec": "吗啡注射液 10 mg/支；吗啡即释片 10 mg；羟考酮缓释 10/40 mg",
+      "hospitalOverrideable": true,
+      "dosage": "1) 癌痛滴定：即释吗啡 5–10 mg po q4h 滴定 24h 总量后转缓释 q12h（爆发痛按 24h 总量 10–20% 备即释）；2) 急性肺水肿极度烦躁喘憋（慎用!）：小剂量 2–3 mg iv 慢推（严盯呼吸频率！）",
+      "titration": "⚠️ 用强阿片第一天必须常规联用通便药（乳果糖/聚乙二醇，便秘不耐受！）+ 止吐（最初 3–5 天）",
+      "maxDose": "癌痛无封顶剂量（以疼痛控制且无过深嗜睡呼吸抑制为限）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "吗啡代谢产物 M3G/M6G 易蓄积！改优选芬太尼/羟考酮慎用!",
+        "g30": "避免反复用吗啡（换芬太尼或极低小剂羟考酮拉长间隔）!",
+        "g15": "禁用常规吗啡！(致呼吸骤停与肌阵挛神经毒!)",
+        "esrd": "禁用吗啡（优选芬太尼）"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "重度肝衰减量防肝性脑病加重",
+      "pregnancy": "慎用权衡",
+      "contraindications": "⚠️ 现代心衰指南强烈提醒：急性肺水肿合并呼吸窘迫/COPD/低血压尽量不用吗啡（首选无创通气 + 硝酸甘油 + 呋塞米），防抑制呼吸增加插管率！",
+      "pearls": "出现针尖样瞳孔 + 呼吸 <8–10 次/分，立刻静推解毒药纳洛酮！缓释羟考酮严禁掰开研碎!",
+      "orderTemplate": "盐酸吗啡片 10mg po prn (NRS ≥4 爆发痛) + 乳果糖 15mL po bid 预防阿片性便秘",
+      "sources": [
+        "nccn-esmo",
+        "csco-heme-onco",
+        "cma-hf",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "mannitol",
+      "chapter": "ch09",
+      "subclass": "脱水降颅压与脑血管痉挛防治",
+      "name": "甘露醇（高渗脱水降颅压）",
+      "enName": "Mannitol 20%",
+      "defaultSpec": "20% 甘露醇 250 mL (50 g) 瓶",
+      "hospitalOverrideable": true,
+      "dosage": "急性颅高压 / 脑疝：0.25–1.0 g/kg（常见 125–250 mL 快速静滴 15–30 min 内滴完）q6–8h（脑出血慎控总量防肾损，或交替甘油果糖/3% NS）",
+      "titration": "严测渗透压（血浆渗透压 >320 mOsm/kg 暂停以免急性肾小管损害！）+ 每日肾功电解质；缓慢阶梯减停防颅压反跳",
+      "maxDose": "常见 20% 125 mL q6–8h",
+      "renalBands": {
+        "g60": "常规监测渗",
+        "g45": "尽量缩减疗程防渗透性肾病（改 3% 高渗盐更优）",
+        "g30": "高发 AKI 风险慎用（改高渗盐）",
+        "g15": "极易诱发肺水肿及无尿禁用！",
+        "esrd": "绝对禁用！"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "avoid"
+      },
+      "hepatic": "免调量（注意电解质紊乱）",
+      "pregnancy": "急危脑疝抢救",
+      "contraindications": "充血性急性左心衰肺水肿、活动性颅内正在扩大出血未稳定（慎评）、严重脱水及急性肾衰无尿绝对禁用！",
+      "pearls": "低温天气常见结晶沉淀，用前须热水温浴完全溶解；长期连用可致先稀释低钠继而浓缩性高钠 + 急性肾衰",
+      "orderTemplate": "20% 甘露醇注射液 125mL ivgtt (20min内快滴) q8h（每日复查肾功、电解质、计算血渗透压 ≤320）",
+      "sources": [
+        "cma-stroke",
+        "aha-asa-stroke",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "pregabalin_gabapentin",
+      "chapter": "ch09",
+      "subclass": "三阶梯镇痛 (NSAIDs/阿片滴定)",
+      "name": "普瑞巴林 / 加巴喷丁（痛性 DPN 一线）",
+      "enName": "Pregabalin / Gabapentin",
+      "defaultSpec": "普瑞巴林 75 mg / 150 mg 胶囊；加巴喷丁 0.1 g / 0.3 g 胶囊",
+      "hospitalOverrideable": true,
+      "dosage": "普瑞巴林起始 75 mg po bid(8-20)（高龄 75 mg qn），1 周后视疼痛及耐受加至 150 mg bid(8-20)",
+      "titration": "糖尿病痛性周围神经病变 (pDPN) 及带状疱疹后神经痛指南一线用药",
+      "maxDose": "普瑞巴林 300 mg/d（DPN常规，极量 600 mg/d）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "CrCl 30–60：减半（最大 300 mg/d，起始 75 mg qd）",
+        "g30": "CrCl 15–30：减至 25–150 mg/d qd",
+        "g15": "25–75 mg qd",
+        "esrd": "每次血透后补 25–100 mg"
+      },
+      "renalFlags": {
+        "lt60": "adjust",
+        "lt45": "adjust",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调（几乎不经肝代谢）",
+      "pregnancy": "权衡利弊慎用",
+      "contraindications": "过敏者禁用；与阿片类镇痛药/苯二氮卓联用警惕嗜睡与中枢呼吸抑制",
+      "pearls": "常见头晕、嗜睡、下肢水肿及体重增加；停药须至少 1 周逐渐减量（勿骤停防撤药焦虑失眠及惊厥）",
+      "orderTemplate": "普瑞巴林胶囊 75mg po bid(8-20)（注意防跌倒嗜睡，按 eGFR 调量）",
+      "startRegimen": {
+        "dose": "75",
+        "unit": "mg",
+        "route": "po",
+        "freq": "bid(8-20)"
+      },
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "duloxetine",
+      "chapter": "ch09",
+      "subclass": "三阶梯镇痛 (NSAIDs/阿片滴定)",
+      "name": "度洛西汀（DPN 神经病理性疼痛一线）",
+      "enName": "Duloxetine",
+      "defaultSpec": "30 mg / 60 mg 肠溶胶囊",
+      "hospitalOverrideable": true,
+      "dosage": "起始 30 mg po qd8（首周可防恶心），1–2 周后常规增至 60 mg po qd8",
+      "titration": "痛性糖尿病周围神经病变、慢性骨骼肌肉痛及伴焦虑抑郁患者优选",
+      "maxDose": "60 mg/d（>60 mg 很少增加镇痛获益）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "eGFR <30 避免使用！",
+        "g15": "避免使用",
+        "esrd": "禁用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "慢性肝病或大量饮酒者禁用（严重肝损风险）",
+      "pregnancy": "权衡利弊",
+      "contraindications": "MAOI 停药 <14 天、未控闭角型青光眼、严禁合用利奈唑胺/曲马多（5-HT 综合征！）",
+      "pearls": "整粒吞服勿掰开嚼碎；与 NSAIDs/抗栓药合用增加上消化道出血风险，必要时加 PPI",
+      "orderTemplate": "盐酸度洛西汀肠溶胶囊 30mg po qd8（整粒吞服，避开利奈唑胺/严重肾肝损）",
+      "startRegimen": {
+        "dose": "30",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-dm",
+        "ada-soc",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "celecoxib_etoricoxib",
+      "chapter": "ch09",
+      "subclass": "三阶梯镇痛 (NSAIDs/阿片滴定)",
+      "name": "塞来昔布 / 依托考昔（COX-2 抑制剂）",
+      "enName": "Celecoxib / Etoricoxib",
+      "defaultSpec": "塞来昔布 200 mg 胶囊；依托考昔 60 mg / 90 mg / 120 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "塞来昔布 200 mg po qd8 或 bid(8-20)；急性痛风依托考昔 120 mg po qd8（≤5–8 天）",
+      "titration": "最小有效剂量、最短疗程使用，避与其它 NSAIDs 叠加",
+      "maxDose": "塞来昔布 400 mg/d；依托考昔急性痛风 120 mg/d",
+      "renalBands": {
+        "g60": "短期谨慎",
+        "g45": "尽量避免（诱发 AKI 与高钾水肿！）",
+        "g30": "禁用！",
+        "g15": "禁用",
+        "esrd": "禁用"
+      },
+      "renalFlags": {
+        "lt60": "adjust",
+        "lt45": "avoid",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "Child-Pugh B 减半，C 禁用",
+      "pregnancy": "妊娠晚中期严格禁用（动脉导管早闭！）",
+      "contraindications": "磺胺过敏禁塞来昔布；缺血性心脏病、未控高血压、心衰、活动性消化道溃疡及 eGFR <30–60 慎禁！",
+      "pearls": "典型 SADMANS『三联雷』核心成员（勿与 ACEI/ARB + 利尿剂长期联用），务必查肌酐血压与心血管史",
+      "orderTemplate": "塞来昔布胶囊 200mg po qd8（短期对症，核实无心衰/溃疡/肾损/磺胺过敏）",
+      "startRegimen": {
+        "dose": "200",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-rheum",
+        "eular-acr",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "hcq_mtx",
+      "chapter": "ch10",
+      "subclass": "传统 DMARDs 与免疫抑制剂",
+      "name": "羟氯喹 / 甲氨蝶呤 (DMARDs)",
+      "enName": "Hydroxychloroquine / Methotrexate",
+      "defaultSpec": "羟氯喹 0.1/0.2 g 片；甲氨蝶呤 2.5 mg/片",
+      "hospitalOverrideable": true,
+      "dosage": "1) 羟氯喹 (SLE 全部基石!)：≤5 mg/kg/d (多 0.2 g bid)；2) 甲氨蝶呤 (RA 锚定药!)：⚠️ 每周仅服 1 次！7.5–15 mg po qw（固定每周某天，严禁写成 qd！）并配次日补充叶酸 5–10 mg qw!",
+      "titration": "甲氨蝶呤开启前与头 3 月每月查血常规+肝肾功；羟氯喹长用 >5 年每年查眼底 OCT+视野排视网膜黄斑毒性",
+      "maxDose": "HCQ ≤5 mg/kg/d (≤400 mg)；MTX 风湿常用 ≤20–25 mg/周",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "MTX 减量 25–50%；HCQ 常规",
+        "g30": "eGFR <30 绝对禁用甲氨蝶呤！(致命骨髓抑制全血减少!); HCQ 减量至 200 mg/d",
+        "g15": "MTX 禁用；HCQ 减半防眼毒性",
+        "esrd": "MTX 绝对禁用！"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "慢性肝炎/酒精肝禁用 MTX！",
+      "pregnancy": "HCQ 孕期继续安全保护 SLE（勿擅停!）；MTX 致畸提前停药 ≥3 个月!",
+      "contraindications": "⚠️ 致命开单错误防呆：开『甲氨蝶呤』务必再三核对频次是『qw (每周一次)』不是 qd，每天吃连吃 1 周即可致命骨髓抑制黏膜溃烂！（解救用亚叶酸钙）",
+      "pearls": "羟氯喹偶可增强胰岛素作用致轻微降血糖倾向，同时可延长 QTc；服用甲氨蝶呤遇严重感染时暂缓下一周剂量",
+      "orderTemplate": "甲氨蝶呤片 10mg po qw (固定每周 ___ 服，次日予叶酸 5mg po qw；确认非 qd 且 eGFR ≥30！)",
+      "sources": [
+        "eular-acr",
+        "cma-rheum",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "gcsf_filgrastim",
+      "chapter": "ch10",
+      "subclass": "粒细胞集落刺激因子 (G-CSF) 与升板",
+      "name": "重组人粒细胞刺激因子 (升白针)",
+      "enName": "Filgrastim / PEG-rhG-CSF",
+      "defaultSpec": "短效 150 μg / 300 μg 支；长效聚乙二醇 3 mg / 6 mg",
+      "hospitalOverrideable": true,
+      "dosage": "短效 rhG-CSF：5 μg/kg/d (常规成人 150–300 μg) ih qd 至 ANC ≥1.5–2.0×10⁹/L；长效：化疗结束后 24–48h 予 6 mg ih 1 次（勿与化疗药同日给！）",
+      "titration": "常见骨骼酸痛（胸骨/腰髂骨，可予对乙酰氨基酚/氯雷他定缓解，先排除真骨转移）",
+      "maxDose": "短效多 300–450 μg/d",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "免调",
+      "pregnancy": "权衡",
+      "contraindications": "⚠️ 急性髓系白血病 (AML) 未缓解或正在同步化放疗期间禁忌随便打升白针（促肿瘤克隆增殖+增加骨髓敏感损伤!）",
+      "pearls": "用于甲巯咪唑 (ATD) 诱发的重度粒细胞缺乏 (ANC <0.5) 同样有效并加速造血恢复（同步立刻停 ATD+抗菌）",
+      "orderTemplate": "重组人粒细胞刺激因子 300μg ih qd（每日复查血常规，ANC ≥2.0 停药）",
+      "sources": [
+        "nccn-esmo",
+        "csco-heme-onco",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "denosumab",
+      "chapter": "ch10",
+      "subclass": "骨相关事件 (SRE) 防治与化疗止吐",
+      "name": "地舒单抗（骨松 60 mg / 骨转移 120 mg）",
+      "enName": "Denosumab",
+      "defaultSpec": "60 mg/支 (Prolia 骨松)；120 mg/支 (Xgeva 骨转移/高钙)",
+      "hospitalOverrideable": true,
+      "dosage": "骨质疏松：60 mg ih q6m；肿瘤骨转移 / 恶性高钙（双膦酸失效或肾衰可用!）：120 mg ih q4w（头 1 月可 d1/8/15 负荷）",
+      "titration": "⚠️ 两大死律：① 肾衰可用但因此极易引发致命性严重低钙血症！注射前必查 Ca²⁺ + PTH + 25-(OH)D 并确保充足补钙+Vit D；② 60 mg q6m 停药不可断档（骤停数月发生反跳性多发椎体骨折！）",
+      "maxDose": "按规格 60 mg q6m 或 120 mg q4w",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "免调（可替代唑来膦酸）",
+        "g30": "免调！但强烈补钙+D 防重度低钙!",
+        "g15": "不蓄积免调（高发低钙危机，1–2 周密查 Ca²⁺!）",
+        "esrd": "谨慎补钙后可用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "免调",
+      "pregnancy": "禁用！",
+      "contraindications": "现有低钙血症未纠正前绝对禁用！近期未愈口腔颌面拔牙手术慎忌（下颌骨坏死 ONJ）",
+      "pearls": "CKD G4-G5 患者打完地舒单抗后第 7–14 天是最易发生重度低钙抽搐的时间窗，务必预约复查血钙",
+      "orderTemplate": "地舒单抗 60mg (或120mg) ih（确认基线血钙+25(OH)D 正常，同服碳酸钙D3；2周复查 Ca²⁺）",
+      "sources": [
+        "nccn-esmo",
+        "kdigo-ckd",
+        "williams-endo",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "mycophenolate",
+      "chapter": "ch10",
+      "subclass": "传统 DMARDs 与免疫抑制剂",
+      "name": "吗替麦考酚酯 (MMF · 狼疮肾炎一线)",
+      "enName": "Mycophenolate Mofetil",
+      "defaultSpec": "0.25 g / 0.5 g 胶囊或片",
+      "hospitalOverrideable": true,
+      "dosage": "狼疮性肾炎诱导/维持常用 0.5–1.0 g po bid(8-20) 空腹口服",
+      "titration": "结合白细胞计数、肾功与尿蛋白逐步调整（目标 1.5–2 g/d 分两次）",
+      "maxDose": "3 g/d（常规 ≤2 g/d）",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "常规",
+        "g30": "eGFR <25 总量一般 ≤2 g/d",
+        "g15": "减量并密监骨髓抑制",
+        "esrd": "慎减并防严重感染"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "重度肝病注意监测",
+      "pregnancy": "强致畸绝对禁用！（育龄男女须严格避孕，备孕前停药 ≥6 周–3 月）",
+      "contraindications": "妊娠期及哺乳期绝对禁用；活动性重症感染期暂缓",
+      "pearls": "常见腹泻、恶心及白细胞减少，定期复查血常规；PPI/铝镁抗酸剂及考来烯胺可显著降低其血药暴露",
+      "orderTemplate": "吗替麦考酚酯胶囊 0.5g po bid(8-20)（严格避孕，定期查血常规）",
+      "startRegimen": {
+        "dose": "0.5",
+        "unit": "g",
+        "route": "po",
+        "freq": "bid(8-20)"
+      },
+      "sources": [
+        "cma-rheum",
+        "eular-acr",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "leflunomide",
+      "chapter": "ch10",
+      "subclass": "传统 DMARDs 与免疫抑制剂",
+      "name": "来氟米特（类风湿关节炎 DMARD）",
+      "enName": "Leflunomide",
+      "defaultSpec": "10 mg / 20 mg 片",
+      "hospitalOverrideable": true,
+      "dosage": "常规维持 10–20 mg po qd8（多免用大剂量负荷以减轻胃肠及肝损）",
+      "titration": "甲氨蝶呤不耐受或联合治疗 RA 的核心口服传统 DMARD",
+      "maxDose": "20 mg/d",
+      "renalBands": {
+        "g60": "常规",
+        "g45": "慎用密切监测",
+        "g30": "慎用（无充分肾衰安全数据）",
+        "g15": "避免使用",
+        "esrd": "避免使用"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "adjust",
+        "lt30": "avoid",
+        "lt15": "avoid"
+      },
+      "hepatic": "显著肝毒性！活动性肝炎或转氨酶 >2×ULN 禁用",
+      "pregnancy": "强致畸绝对禁用！（半衰期极长达 2 年，备孕须考来烯胺洗脱）",
+      "contraindications": "严重免疫缺陷、重症感染、活动性肝病、妊娠及未采取严格避孕的育龄期患者禁用",
+      "pearls": "典型不良反应含高血压升高、脱发、皮疹及间质性肺病；监测血压、肝酶与血常规（首 6 月每月 1 次）",
+      "orderTemplate": "来氟米特片 10mg po qd8（监测肝酶、血压与血常规，严格避孕）",
+      "startRegimen": {
+        "dose": "10",
+        "unit": "mg",
+        "route": "po",
+        "freq": "qd8"
+      },
+      "sources": [
+        "cma-rheum",
+        "eular-acr",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "naloxone",
+      "chapter": "ch11",
+      "subclass": "阿片/苯二氮卓拮抗剂 (纳洛酮/氟马西尼)",
+      "name": "纳洛酮",
+      "enName": "Naloxone",
+      "defaultSpec": "0.4 mg/1 mL (或 0.8 mg/2 mL) 支",
+      "hospitalOverrideable": true,
+      "dosage": "阿片过量呼吸抑制（针尖瞳孔+呼吸 <10 次/分）：0.4 mg iv/im/鼻喷，每 2–3 min 可重复滴定至自主呼吸恢复（戒断反应勿过猛！）",
+      "titration": "⚠️ 纳洛酮半衰期仅 30–60 分钟（远短于美沙酮/羟考酮缓释剂！），病人醒后务必留抢救室观察 ≥4–6h 并可连续静泵防『二次昏迷呼吸骤停』！",
+      "maxDose": "可滴定至 2–10 mg 评估",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重度肝病首过减半但急诊正常滴定",
+      "pregnancy": "抢救可用",
+      "contraindications": "长期阿片镇痛患者大剂量骤推可促发剧痛、交感风暴肺水肿，故从小剂量 (0.04–0.4 mg) 滴定",
+      "pearls": "急诊不明原因昏迷查到针尖瞳孔+呼吸慢，一针纳洛酮常立刻起效苏醒",
+      "orderTemplate": "盐酸纳洛酮 0.4mg iv 慢推（呼吸恢复即可停，严密防 1h 后二次呼吸抑制！）",
+      "sources": [
+        "pmph-pharm",
+        "ucsf-hospitalist",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "flumazenil",
+      "chapter": "ch11",
+      "subclass": "阿片/苯二氮卓拮抗剂 (纳洛酮/氟马西尼)",
+      "name": "氟马西尼",
+      "enName": "Flumazenil",
+      "defaultSpec": "0.5 mg/5 mL 支",
+      "hospitalOverrideable": true,
+      "dosage": "明确单纯苯二氮卓过量（医源性麻醉胃镜/咪达唑仑过量）：首剂 0.2 mg iv (15s)，无效每 1 min 追加 0.1–0.2 mg 至累计 1–3 mg",
+      "titration": "同样半衰期短 (~40–50 min)，警惕长效安定再镇静！",
+      "maxDose": "单疗程累计 ≤1–3 mg",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "肝硬化代谢减半减后续追加",
+      "pregnancy": "权衡",
+      "contraindications": "⚠️ 致命红线：不明自杀混合服药中毒（若合并三环类抗抑郁药或长期服安定防癫痫者！）、癫痫病史控制颅高压期绝对禁止盲目用氟马西尼——极易立刻诱发致命癫痫持续状态与恶性室速！",
+      "pearls": "『无痛胃镜/医源性咪达唑仑过量』极安全；『急诊不明原因吞药自杀』宁可支持吸氧气管插管绝不乱推氟马西尼！",
+      "orderTemplate": "氟马西尼 0.2mg iv 慢推（严格确认无三环抗抑郁药混服及癫痫史！）",
+      "sources": [
+        "pmph-pharm",
+        "harrisons",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "vitamin_k1_protamine",
+      "chapter": "ch11",
+      "subclass": "抗凝逆转 (Vit K1/鱼精蛋白/PCC)",
+      "name": "维生素 K1 / 鱼精蛋白",
+      "enName": "Vitamin K1 / Protamine Sulfate",
+      "defaultSpec": "Vit K1 10 mg/支；鱼精蛋白 50 mg/5 mL",
+      "hospitalOverrideable": true,
+      "dosage": "1) 华法林过量/大出血：Vit K1 5–10 mg + 5%GS 慢滴 (≥20–30 min 避过敏！6–12h 生效，危急出血立刻同予四因子 PCC 25–50 IU/kg 或 FFP!)；无出血 INR 4.5–10 暂停华法林，≥10 予口服 Vit K1 2.5–5 mg；2) 肝素过量：鱼精蛋白 1 mg 中和 100 U 未清除肝素 (慢推 ≤50 mg/10min)",
+      "titration": "普通肝素停药每过 30–60 min 体内减半，据此折算所需鱼精蛋白；机械瓣非致命轻高 INR 尽量不用大剂量 Vit K1 防长期华法林抵抗卡瓣！",
+      "maxDose": "Vit K1 单次 ≤10 mg；鱼精蛋白单次 ≤50 mg",
+      "renalBands": {
+        "g60": "免调",
+        "g45": "免调",
+        "g30": "免调",
+        "g15": "免调",
+        "esrd": "免调"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "ok",
+        "lt15": "ok"
+      },
+      "hepatic": "重症肝病凝血因子合成乏力单用 Vit K1 常无效须输 FFP/PCC",
+      "pregnancy": "急危出血可用",
+      "contraindications": "⚠️ 严禁未稀释大剂量 Vit K1 快速静脉推注（可致致命性过敏样休克心脏骤停！）——必须慢速静脉滴注或口服！鱼精蛋白过敏风险（鱼精/既往用 NPH 胰岛素患者警惕）",
+      "pearls": "急诊华法林颅内出血等不了 Vit K1 起效的 6–12h：必须第一时间『PCC + Vit K1 慢滴』双管齐下！",
+      "orderTemplate": "维生素 K1 10mg + 5%GS 100mL ivgtt (慢滴 ≥30min，严禁静推！危重出血加用 PCC)",
+      "sources": [
+        "esc-guidelines",
+        "cma-af",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "crystalloids_ns_rl",
+      "chapter": "ch12",
+      "subclass": "等渗/低渗晶体液与平衡盐溶液",
+      "name": "0.9% 氯化钠 / 乳酸林格（平衡盐）",
+      "enName": "0.9% Normal Saline / Lactated Ringer's",
+      "defaultSpec": "0.9% NS 500 mL；乳酸林格 / 复方电解质 500 mL",
+      "hospitalOverrideable": true,
+      "dosage": "脓毒症低灌注复苏：平衡晶体液 30 mL/kg (前三小时，动态评估反应性！)；DKA/HHS 头 1–2h 扩容：0.9% NS 500–1000 mL/h，随后看『校正血钠』决定换 0.45% NS 或续 0.9% NS；急性胰腺炎：适度目标导向乳酸林格 1.5 mL/kg/h",
+      "titration": "大量单输 0.9% NS (Cl⁻ 154 mmol/L!) 极易引起高氯性代谢性酸中毒并增加 AKI 风险，大量复苏/胰腺炎优先用平衡盐/乳酸林格（但高钾危象/脑水肿用 0.9% NS！）",
+      "maxDose": "必须按每 500 mL 后听双肺啰音/看 IVC 塌陷度/尿量评估容量过负荷！",
+      "renalBands": {
+        "g60": "常规评估容量",
+        "g45": "平衡液含少量钾 (4–5 mmol/L) 少尿/无尿高钾注意改 NS！",
+        "g30": "严防容量过负荷肺水肿（尤其无尿少尿禁用乳酸林格防高钾！）",
+        "g15": "高钾/无尿首选 0.9% NS 并严格控制总液量",
+        "esrd": "严格限液"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "极重度休克高乳酸肝衰者乳酸林格乳酸清除慢可选醋酸林格/复方电解质",
+      "pregnancy": "安全可用",
+      "contraindications": "⚠️ 乳酸林格含有钙离子与钾离子：① 严禁与头孢曲松钠配伍；② 高钾血症 K⁺ >5.5 / 高钙危象禁止用乳酸林格（一律用 0.9% 生理盐水！）",
+      "pearls": "高钙危象唯一最快速急救降钙基础治疗就是大剂量 0.9% NS（增肾尿钙排泄，注意切勿用含钙林格！）",
+      "orderTemplate": "复方电解质注射液(或 0.9%NS) 500mL ivgtt（动态评估肺底湿啰音与尿量，禁超负荷）",
+      "sources": [
+        "ssc-sepsis",
+        "intl-consensus-hgc",
+        "cma-gi",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "human_albumin",
+      "chapter": "ch12",
+      "subclass": "胶体液 (人血白蛋白)",
+      "name": "人血白蛋白 (20% / 25%)",
+      "enName": "Human Albumin",
+      "defaultSpec": "10 g / 50 mL (20%) 瓶",
+      "hospitalOverrideable": true,
+      "dosage": "1) 肝硬化大量放腹水 (>4–5 L) 防循环崩溃 PICD：每放 1L 腹水补白蛋白 6–8 g；2) 自发性腹膜炎 (SBP)：d1 予 1.5 g/kg + d3 予 1.0 g/kg 显著降肾衰死亡率；3) HRS-AKI：1 g/kg/d (至多 100g/d) 冲击或 20–40 g/d 联用特利加压素",
+      "titration": "切勿把白蛋白当作普通『营养补充剂』（白蛋白半衰期长、氨基酸比例不全，营养靠肠内外营养！）",
+      "maxDose": "常规每日 10–40 g（SBP/HRS 依指南体重计）",
+      "renalBands": {
+        "g60": "常规指征用",
+        "g45": "常规（HRS-AKI 关键治疗）",
+        "g30": "留意急性扩容肺水肿（尤其合并心衰/无尿!）",
+        "g15": "慢速滴注监肺底啰音",
+        "esrd": "警惕容量超负荷肺水肿"
+      },
+      "renalFlags": {
+        "lt60": "ok",
+        "lt45": "ok",
+        "lt30": "adjust",
+        "lt15": "adjust"
+      },
+      "hepatic": "肝硬化失代偿 SBP/HRS/大量放腹水强循证指征",
+      "pregnancy": "权衡可用",
+      "contraindications": "严重急性肺水肿、充血性心衰容量过负荷、重度贫血或活动性脑水肿未控慎禁",
+      "pearls": "常规单纯慢性低白蛋白血症 (<30 g/L) 无水肿抵抗、非 SBP/HRS/放腹水无需盲目高价天天输白蛋白",
+      "orderTemplate": "人血白蛋白 10g ivgtt (慢滴 ≥60min，用于肝硬化放腹水/SBP/HRS 或极低 Alb 利尿辅助)",
+      "sources": [
+        "aasld-easl",
+        "ssc-sepsis",
+        "nmpa-label"
+      ]
+    }
+  ]
+}

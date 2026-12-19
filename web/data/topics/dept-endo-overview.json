@@ -1,0 +1,139 @@
+{
+  "id": "dept-endo-overview",
+  "title": "内分泌与代谢病科",
+  "kindLabel": "内分泌 · 入科生存包",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "pmph-im",
+    "williams-endo",
+    "xiehe-im",
+    "cma-dm",
+    "ada-soc"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "pmph-im": "第 10 版 (2024)",
+    "williams-endo": "15e (2024)",
+    "xiehe-im": "2023 版",
+    "cma-dm": "2024 年版",
+    "ada-soc": "2026"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>基础检验</strong>：血尿便常规、肝肾功电解质、空腹及餐后 2h 血糖、HbA1c、血脂四项、尿白蛋白肌酐比值 UACR。",
+        "<strong>专科必查</strong>：胸片或胸部 CT、12 导联心电图、甲状腺功能全套、双下肢血管与颈动脉超声、眼底筛查。",
+        "<strong>危急排雷</strong>：恶心呕吐或不明原因腹痛者先测指尖血糖、血酮与静脉血气，排除酮症酸中毒或肾上腺危象。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "核对三餐前、餐后 2h 与睡前指尖血糖波动，低血糖 <3.9 mmol/L 当日必须下调降糖方案",
+          "html": "核对三餐前、餐后 2h 与睡前指尖血糖波动，低血糖 <code>&lt;3.9 mmol/L</code> 当日必须下调降糖方案"
+        },
+        {
+          "raw": "排查发热、咽痛患者是否服用甲巯咪唑或丙硫氧嘧啶，立即停药查血常规中性粒细胞",
+          "html": "排查发热、咽痛患者是否服用甲巯咪唑或丙硫氧嘧啶，立即停药查血常规中性粒细胞"
+        },
+        {
+          "raw": "拟行 OGTT、地塞米松抑制试验或立位醛固酮肾素比值采血者，提前核对禁食及停药洗脱时间",
+          "html": "拟行 OGTT、地塞米松抑制试验或立位醛固酮肾素比值采血者，提前核对禁食及停药洗脱时间"
+        },
+        {
+          "raw": "肾功下降患者核对二甲双胍、SGLT2 抑制剂、双膦酸盐与对比剂水化医嘱",
+          "html": "肾功下降患者核对二甲双胍、SGLT2 抑制剂、双膦酸盐与对比剂水化医嘱"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "常见内分泌动态功能试验速查",
+      "anchorLabel": "常见内分泌动态功能试验速查",
+      "html": "常见内分泌动态功能试验速查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "试验名称",
+        "采血时间与前准备",
+        "核心判读阈值与临床注意"
+      ],
+      "rows": [
+        [
+          "<strong>75g OGTT + 胰岛素/C 肽</strong>",
+          "禁食 8–12h，无水葡萄糖 75g 溶于 300 mL 水 5 min 内服完；采 0/30/60/120/180 min",
+          "2h PG ≥11.1 mmol/L 诊断糖尿病；120–180 min 血糖 &lt;2.8 排查反应性低血糖；C 肽低平提示绝对缺乏"
+        ],
+        [
+          "<strong>皮质醇与 ACTH 节律</strong>",
+          "08:00、16:00、24:00 同步采血；ACTH 须冰浴预冷紫头管并 30 min 内低温离心",
+          "正常呈高→低谷节律；24:00 血清皮质醇 &gt;50–200 nmol/L 或节律消失提示库欣综合征；08:00 &lt;83 nmol/L 高度提示皮质减退"
+        ],
+        [
+          "<strong>1 mg 过夜地塞米松抑制试验</strong>",
+          "23:00 口服地塞米松 1 mg，次晨 08:00 采血查血清皮质醇（排外雌激素/CYP3A4 诱导剂）",
+          "次晨皮质醇 <code>&lt;50 nmol/L</code> (<code>&lt;1.8 μg/dL</code>) 基本排除库欣综合征；≥50 nmol/L 需进一步筛查"
+        ],
+        [
+          "<strong>立位 ARR 原醛筛查</strong>",
+          "补钾至 ≥3.5 mmol/L，停 MRA 4–6 周、停 ACEI/ARB/β 阻滞剂/利尿剂 2 周，早起非卧位 2h 后坐位采血",
+          "ARR 阳性后不得直接定手术，必须行 <strong>生理盐水负荷</strong> 或 <strong>卡托普利试验</strong> 确诊，再行 <strong>AVS 肾上腺静脉采血</strong> 分侧"
+        ],
+        [
+          "<strong>禁水-加压素试验</strong>",
+          "前夜禁水（中重度多饮改清晨 06:00 起严密监测体重与血钠，体重降 &gt;3% 或血钠 &gt;145 立即中止）",
+          "禁水后尿渗透压仍 &lt;300 且皮下注射 DDAVP 2 μg 后尿渗透压升 &gt;50% 支持完全性中枢性尿崩症"
+        ],
+        [
+          "<strong>250 μg ACTH 兴奋试验</strong>",
+          "08:00 采基线皮质醇+ACTH，静推/肌注戈那瑞林/替可克肽 250 μg，采 30 min、60 min 皮质醇",
+          "峰值皮质醇 <code>&lt;500 nmol/L</code> (<code>&lt;18 μg/dL</code>) 确诊原发性或长期继发性肾上腺皮质功能减退"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>激素置换顺序铁律</strong>：怀疑垂体功能减退伴继发甲减与皮质减退时，必须 <strong>先补足氢化可的松，再启动左甲状腺素</strong>，严禁倒置诱发肾上腺危象。",
+        "<strong>造影与手术前停药</strong>：择期增强 CT 前停二甲双胍 48h，大手术或禁食前 3–4 天停 SGLT2 抑制剂防正常血糖型酮症酸中毒（eDKA）。"
+      ]
+    }
+  ]
+}

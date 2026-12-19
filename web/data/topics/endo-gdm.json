@@ -1,0 +1,357 @@
+{
+  "id": "endo-gdm",
+  "title": "妊娠期糖尿病",
+  "kindLabel": "内分泌 · 糖代谢与低血糖",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "cma-dm",
+    "ada-soc",
+    "williams-endo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "cma-dm": "2024 年版",
+    "ada-soc": "2026",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "tdd"
+  ],
+  "relatedDrugs": [
+    "insulin_regular",
+    "insulin_glargine"
+  ],
+  "relatedScripts": [
+    "hypoglycemia"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>孕 <code>24–28 周</code> 一步法 75g OGTT 切点（达任一项即诊 GDM）</strong>：<strong>空腹 <code>≥5.1</code>、1h <code>≥10.0</code>、2h <code>≥8.5 mmol/L</code></strong>。",
+        "<strong>孕前显性糖尿病 (DIP / PGDM) 分界</strong>：早孕即见 <code>FPG ≥7.0</code>、<code>HbA1c ≥6.5%</code> 或随机 <code>≥11.1</code> 伴症状（胎儿致畸与微血管恶化风险显著高于 GDM，须立刻启动强控）。",
+        "<strong>孕期血糖控制金标准</strong>：<strong>空腹 <code>&lt;5.3</code>、餐后 1h <code>&lt;7.8</code>、餐后 2h <code>&lt;6.7 mmol/L</code></strong>，同时尿酮必须保持阴性。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床阶段",
+        "床旁标准化管理方案",
+        "产后与安全边界"
+      ],
+      "rows": [
+        [
+          "<strong>营养与运动基石</strong>",
+          "热量 <code>30–35 kcal/kg/d</code>（不低于 <code>1600–1800 kcal</code>），<strong>3 正餐 + 2–3 加餐（保留睡前加餐）</strong>",
+          "防夜间过度限食诱发饥饿性酮症"
+        ],
+        [
+          "<strong>饮食 1–2 周不达标一线用药</strong>",
+          "<strong>唯一首选皮下胰岛素</strong>（餐前速效/短效控餐后；睡前地特/NPH/甘精控空腹）",
+          "<strong>停用 ACEI/ARB、他汀、SGLT2i、GLP-1RA</strong>；孕期高血压改 <strong>拉贝洛尔 / 硝苯地平</strong>"
+        ],
+        [
+          "<strong>临产日与分娩后调整</strong>",
+          "产程中血糖维持 <code>4.0–7.0 mmol/L</code>；<strong>胎盘娩出当日 GDM 多可停胰岛素</strong>",
+          "PGDM 产后减至孕前 <code>50%</code>；<strong>产后 <code>4–12 周</code> 必复查 75g OGTT</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>CGM 持续血糖监测妊娠靶标（ADA 2026 &amp; 中国共识）</strong>：采用 CGM 管理的妊娠期 1 型或胰岛素治疗糖尿病患者，目标区间 <strong><code>3.5–7.8 mmol/L</code> 达标时间比 (TIR) 推荐 <code>&gt;70%</code></strong>，严防 <code>&lt;3.5</code> 低血糖比例超 <code>4%</code>；子痫前期高危孕妇从孕 <code>12–16 周</code> 起遵产科评估予小剂量阿司匹林预防。",
+        "<strong>孕期酮症高警惕更新</strong>：反复强调孕妇因妊娠加速饥饿机制与抵抗特性，<strong>血糖仅 <code>8–12 mmol/L</code> 仍可突发致命 eDKA</strong>，任何剧吐腹痛均须立刻测血酮。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "妊娠糖代谢五大临床禁忌",
+      "bodyHtml": "- 孕妇剧烈恶心呕吐但指尖血糖只有 <code>9–11 mmol/L</code> 就不查血酮与血气，极易漏诊致命妊娠期 eDKA 致胎死宫内。<br>- 备孕及早孕期继续服用 <strong>ACEI/ARB、他汀、SGLT2i 或 GLP-1RA</strong> 等具有明确胎儿致畸或生殖毒性药物。<br>- 分娩胎盘娩出后仍惯性续打孕晚期大剂量胰岛素，数小时内可酿成严重产后低血糖昏迷。<br>- 合并重度增殖性视网膜病变的 PGDM 孕妇未先眼科激光稳住眼底即迅速暴降 HbA1c，可诱发眼底出血失明恶化。<br>- 出院后忽略 <strong>产后 <code>4–12 周</code> 75g OGTT</strong> 复查，导致漏诊早期隐匿进展的糖尿病。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "妊娠期糖尿病是指妊娠前糖代谢正常、妊娠期才首次发生或发现的糖耐量异常（注意区分早孕即存在的孕前未诊显性糖尿病）。自孕中期起，胎盘逐渐成为核心内分泌器官，大量合成 <strong>胎盘生乳素 (hPL)、雌激素、孕激素、皮质醇及胎盘生长激素</strong> 拮抗胰岛素外周作用，使母体胰岛素敏感性在孕晚期下降约 <code>40%–60%</code>。当母体胰岛 β 细胞储备功能不足以完成代偿性高胰岛素分泌时即显现高血糖；而分娩后随着胎盘完整娩出，上述拮抗激素数小时内撤退，胰岛素抵抗随之断崖消退。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>母体常无显著自觉症状</strong>：多数仅在产检筛查发现，但高血糖经胎盘被动自由转运给胎儿，刺激胎儿胰岛 β 细胞过早增生分泌过量 <strong>胎儿高胰岛素</strong>（促生长合成效应）——导致 <strong>巨大儿（<code>≥4000 g</code>）、肩难产、羊水过多、子痫前期、手术产率飙升</strong>；同时高胰岛素延迟胎儿肺表面活性物质成熟增加 <strong>新生儿呼吸窘迫综合征 (RDS)</strong>，且出生断脐失去母体糖源瞬间发生 <strong>新生儿顽固性低血糖</strong>、低钙与高胆红素血症。",
+        "<strong>母体远期效应</strong>：曾患 GDM 的女性未来 <code>10–20 年</code> 进展为 2 型糖尿病的累积风险高达 <code>40%–60%</code>，心血管事件风险亦显著高于正常产妇。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>早孕首次产检筛查</strong>：优先查 FPG、HbA1c 或随机血糖，第一时间把原本已患病但未检出的 <strong>孕前显性糖尿病 (DIP)</strong> 筛出来立即纳管眼底与肾脏微血管基线评价；未达显性标准者均应于 <strong>孕 <code>24–28 周</code></strong> 行标准禁食 <code>8–12h</code> 后 <code>75g OGTT</code>。",
+        "<strong>孕晚期胎盘功能警示</strong>：孕 <code>34–38 周</code> 后若本来需要很大剂量胰岛素的孕妇突然频繁莫名发生低血糖或胰岛素需求莫名下降 <code>&gt;15%–20%</code>，需高度警惕 <strong>胎盘功能减退</strong>，应立刻产科行胎心监护与超声生物物理评分。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"首次产检早孕评估\"] --> B{\"FPG ≥7.0 / HbA1c ≥6.5% / 随机≥11.1+症状?\"}\n  B -- \"是\" --> C[\"孕前显性糖尿病 PGDM/DIP<br>立刻胰岛素控糖 + 眼底/UACR基线评估\"]\n  B -- \"否\" --> D[\"孕 24–28周 75g OGTT\"]\n  D -- \"5.1 / 10.0 / 8.5 任一达标\" --> E[\"确诊 GDM<br>MNT+分餐 → 1–2w未达标加皮下胰岛素\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别诊断要点</strong>：对于早孕即高血糖明显、偏瘦或合并自身免疫甲状腺病者，及时测定 <strong>GADA 抗体与 C 肽</strong>，警惕妊娠期首发的 <strong>1 型糖尿病</strong>（绝不能仅靠饮食等待观察）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>综合随访规范</strong>：产后 <strong><code>4–12 周</code></strong> 行 75g OGTT 重新分类（按非孕标准）；若恢复正常，此后仍需每 <code>1–3 年</code> 终身筛查空腹/OGTT/HbA1c，鼓励母乳喂养（母乳喂养本身能显著改善产后母体胰岛素敏感性并降低子代远期肥胖风险）。",
+        "<strong>跨科联动</strong>：<strong>产科</strong> 监测胎儿发育、羊水与择期适时终止妊娠时机；<strong>新生儿科</strong> 在高危新生儿生后 30 分钟–24 小时严密追踪血糖防范无症状低血糖脑损伤；<strong>眼科与心肾科</strong> 协同保障 PGDM 安全妊娠。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>孕 <code>24–28 周</code> 一步法 75g OGTT 切点（达任一项即诊 GDM）</strong>：<strong>空腹 <code>≥5.1</code>、1h <code>≥10.0</code>、2h <code>≥8.5 mmol/L</code></strong>。",
+        "<strong>孕前显性糖尿病 (DIP / PGDM) 分界</strong>：早孕即见 <code>FPG ≥7.0</code>、<code>HbA1c ≥6.5%</code> 或随机 <code>≥11.1</code> 伴症状（胎儿致畸与微血管恶化风险显著高于 GDM，须立刻启动强控）。",
+        "<strong>孕期血糖控制金标准</strong>：<strong>空腹 <code>&lt;5.3</code>、餐后 1h <code>&lt;7.8</code>、餐后 2h <code>&lt;6.7 mmol/L</code></strong>，同时尿酮必须保持阴性。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床阶段",
+        "床旁标准化管理方案",
+        "产后与安全边界"
+      ],
+      "rows": [
+        [
+          "<strong>营养与运动基石</strong>",
+          "热量 <code>30–35 kcal/kg/d</code>（不低于 <code>1600–1800 kcal</code>），<strong>3 正餐 + 2–3 加餐（保留睡前加餐）</strong>",
+          "防夜间过度限食诱发饥饿性酮症"
+        ],
+        [
+          "<strong>饮食 1–2 周不达标一线用药</strong>",
+          "<strong>唯一首选皮下胰岛素</strong>（餐前速效/短效控餐后；睡前地特/NPH/甘精控空腹）",
+          "<strong>停用 ACEI/ARB、他汀、SGLT2i、GLP-1RA</strong>；孕期高血压改 <strong>拉贝洛尔 / 硝苯地平</strong>"
+        ],
+        [
+          "<strong>临产日与分娩后调整</strong>",
+          "产程中血糖维持 <code>4.0–7.0 mmol/L</code>；<strong>胎盘娩出当日 GDM 多可停胰岛素</strong>",
+          "PGDM 产后减至孕前 <code>50%</code>；<strong>产后 <code>4–12 周</code> 必复查 75g OGTT</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>CGM 持续血糖监测妊娠靶标（ADA 2026 &amp; 中国共识）</strong>：采用 CGM 管理的妊娠期 1 型或胰岛素治疗糖尿病患者，目标区间 <strong><code>3.5–7.8 mmol/L</code> 达标时间比 (TIR) 推荐 <code>&gt;70%</code></strong>，严防 <code>&lt;3.5</code> 低血糖比例超 <code>4%</code>；子痫前期高危孕妇从孕 <code>12–16 周</code> 起遵产科评估予小剂量阿司匹林预防。",
+        "<strong>孕期酮症高警惕更新</strong>：反复强调孕妇因妊娠加速饥饿机制与抵抗特性，<strong>血糖仅 <code>8–12 mmol/L</code> 仍可突发致命 eDKA</strong>，任何剧吐腹痛均须立刻测血酮。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "妊娠糖代谢五大临床禁忌",
+      "bodyHtml": "- 孕妇剧烈恶心呕吐但指尖血糖只有 <code>9–11 mmol/L</code> 就不查血酮与血气，极易漏诊致命妊娠期 eDKA 致胎死宫内。<br>- 备孕及早孕期继续服用 <strong>ACEI/ARB、他汀、SGLT2i 或 GLP-1RA</strong> 等具有明确胎儿致畸或生殖毒性药物。<br>- 分娩胎盘娩出后仍惯性续打孕晚期大剂量胰岛素，数小时内可酿成严重产后低血糖昏迷。<br>- 合并重度增殖性视网膜病变的 PGDM 孕妇未先眼科激光稳住眼底即迅速暴降 HbA1c，可诱发眼底出血失明恶化。<br>- 出院后忽略 <strong>产后 <code>4–12 周</code> 75g OGTT</strong> 复查，导致漏诊早期隐匿进展的糖尿病。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "妊娠期糖尿病是指妊娠前糖代谢正常、妊娠期才首次发生或发现的糖耐量异常（注意区分早孕即存在的孕前未诊显性糖尿病）。自孕中期起，胎盘逐渐成为核心内分泌器官，大量合成 <strong>胎盘生乳素 (hPL)、雌激素、孕激素、皮质醇及胎盘生长激素</strong> 拮抗胰岛素外周作用，使母体胰岛素敏感性在孕晚期下降约 <code>40%–60%</code>。当母体胰岛 β 细胞储备功能不足以完成代偿性高胰岛素分泌时即显现高血糖；而分娩后随着胎盘完整娩出，上述拮抗激素数小时内撤退，胰岛素抵抗随之断崖消退。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>母体常无显著自觉症状</strong>：多数仅在产检筛查发现，但高血糖经胎盘被动自由转运给胎儿，刺激胎儿胰岛 β 细胞过早增生分泌过量 <strong>胎儿高胰岛素</strong>（促生长合成效应）——导致 <strong>巨大儿（<code>≥4000 g</code>）、肩难产、羊水过多、子痫前期、手术产率飙升</strong>；同时高胰岛素延迟胎儿肺表面活性物质成熟增加 <strong>新生儿呼吸窘迫综合征 (RDS)</strong>，且出生断脐失去母体糖源瞬间发生 <strong>新生儿顽固性低血糖</strong>、低钙与高胆红素血症。",
+        "<strong>母体远期效应</strong>：曾患 GDM 的女性未来 <code>10–20 年</code> 进展为 2 型糖尿病的累积风险高达 <code>40%–60%</code>，心血管事件风险亦显著高于正常产妇。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>早孕首次产检筛查</strong>：优先查 FPG、HbA1c 或随机血糖，第一时间把原本已患病但未检出的 <strong>孕前显性糖尿病 (DIP)</strong> 筛出来立即纳管眼底与肾脏微血管基线评价；未达显性标准者均应于 <strong>孕 <code>24–28 周</code></strong> 行标准禁食 <code>8–12h</code> 后 <code>75g OGTT</code>。",
+        "<strong>孕晚期胎盘功能警示</strong>：孕 <code>34–38 周</code> 后若本来需要很大剂量胰岛素的孕妇突然频繁莫名发生低血糖或胰岛素需求莫名下降 <code>&gt;15%–20%</code>，需高度警惕 <strong>胎盘功能减退</strong>，应立刻产科行胎心监护与超声生物物理评分。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"首次产检早孕评估\"] --> B{\"FPG ≥7.0 / HbA1c ≥6.5% / 随机≥11.1+症状?\"}\n  B -- \"是\" --> C[\"孕前显性糖尿病 PGDM/DIP<br>立刻胰岛素控糖 + 眼底/UACR基线评估\"]\n  B -- \"否\" --> D[\"孕 24–28周 75g OGTT\"]\n  D -- \"5.1 / 10.0 / 8.5 任一达标\" --> E[\"确诊 GDM<br>MNT+分餐 → 1–2w未达标加皮下胰岛素\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别诊断要点</strong>：对于早孕即高血糖明显、偏瘦或合并自身免疫甲状腺病者，及时测定 <strong>GADA 抗体与 C 肽</strong>，警惕妊娠期首发的 <strong>1 型糖尿病</strong>（绝不能仅靠饮食等待观察）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>综合随访规范</strong>：产后 <strong><code>4–12 周</code></strong> 行 75g OGTT 重新分类（按非孕标准）；若恢复正常，此后仍需每 <code>1–3 年</code> 终身筛查空腹/OGTT/HbA1c，鼓励母乳喂养（母乳喂养本身能显著改善产后母体胰岛素敏感性并降低子代远期肥胖风险）。",
+        "<strong>跨科联动</strong>：<strong>产科</strong> 监测胎儿发育、羊水与择期适时终止妊娠时机；<strong>新生儿科</strong> 在高危新生儿生后 30 分钟–24 小时严密追踪血糖防范无症状低血糖脑损伤；<strong>眼科与心肾科</strong> 协同保障 PGDM 安全妊娠。"
+      ]
+    }
+  ]
+}

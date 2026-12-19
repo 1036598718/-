@@ -1,0 +1,482 @@
+{
+  "topics": [
+    {
+      "id": "cardio-af",
+      "specialty": "cardio",
+      "subgroup": "心律失常与电生理",
+      "title": "心房颤动",
+      "tags": [
+        "房颤",
+        "CHA2DS2-VASc",
+        "华法林",
+        "DOAC",
+        "胺碘酮"
+      ]
+    },
+    {
+      "id": "cardio-hf",
+      "specialty": "cardio",
+      "subgroup": "心力衰竭",
+      "title": "心力衰竭",
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "利尿剂",
+        "四联治疗"
+      ]
+    },
+    {
+      "id": "cardio-htn",
+      "specialty": "cardio",
+      "subgroup": "高血压与主动脉",
+      "title": "高血压",
+      "tags": [
+        "降压靶标",
+        "继发高血压",
+        "高血压急症"
+      ]
+    },
+    {
+      "id": "emergency-poisoning",
+      "specialty": "emergency",
+      "subgroup": "中毒与物理损伤",
+      "title": "急性中毒",
+      "tags": [
+        "中毒",
+        "解毒剂",
+        "有机磷"
+      ]
+    },
+    {
+      "id": "emergency-septic-shock",
+      "specialty": "emergency",
+      "subgroup": "休克与血流动力学",
+      "title": "脓毒症与脓毒性休克",
+      "tags": [
+        "脓毒症",
+        "休克",
+        "去甲肾上腺素",
+        "qSOFA",
+        "乳酸"
+      ]
+    },
+    {
+      "id": "endo-adrenal-insufficiency",
+      "specialty": "endo",
+      "subgroup": "肾上腺疾病",
+      "title": "肾上腺皮质功能减退症",
+      "tags": [
+        "肾上腺皮质减退",
+        "Addison病",
+        "肾上腺危象",
+        "氢化可的松"
+      ]
+    },
+    {
+      "id": "endo-cushing",
+      "specialty": "endo",
+      "subgroup": "肾上腺疾病",
+      "title": "库欣综合征",
+      "tags": [
+        "库欣综合征",
+        "皮质醇节律",
+        "地塞米松抑制试验",
+        "库欣病"
+      ]
+    },
+    {
+      "id": "endo-dm-dka",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "title": "糖尿病",
+      "tags": [
+        "糖尿病",
+        "九大类降糖药",
+        "胰岛素TDD",
+        "DKA与HHS",
+        "围术期控糖"
+      ]
+    },
+    {
+      "id": "endo-gdm",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "title": "妊娠期糖尿病",
+      "tags": [
+        "妊娠期糖尿病",
+        "OGTT",
+        "胰岛素"
+      ]
+    },
+    {
+      "id": "endo-gonadal-pcos",
+      "specialty": "endo",
+      "subgroup": "性腺与MEN",
+      "title": "性腺疾病与多囊卵巢综合征",
+      "tags": [
+        "多囊卵巢综合征",
+        "性腺减退",
+        "高雄激素",
+        "胰岛素抵抗"
+      ]
+    },
+    {
+      "id": "endo-gout-dyslipidemia",
+      "specialty": "endo",
+      "subgroup": "血脂肥胖与痛风",
+      "title": "高尿酸血症、痛风与血脂异常",
+      "tags": [
+        "高尿酸血症",
+        "痛风",
+        "血脂异常",
+        "高甘油三酯血症"
+      ]
+    },
+    {
+      "id": "endo-hyperthyroidism",
+      "specialty": "endo",
+      "subgroup": "甲状腺疾病",
+      "title": "甲状腺功能亢进症",
+      "tags": [
+        "甲亢",
+        "Graves病",
+        "ATD分级处置",
+        "甲亢危象",
+        "Graves眼病"
+      ]
+    },
+    {
+      "id": "endo-hyponatremia",
+      "specialty": "endo",
+      "subgroup": "骨松与水盐代谢",
+      "title": "低钠血症与水盐代谢紊乱",
+      "tags": [
+        "低钠血症",
+        "SIADH",
+        "托伐普坦",
+        "渗透性脱髓鞘"
+      ]
+    },
+    {
+      "id": "endo-hypopituitarism-di",
+      "specialty": "endo",
+      "subgroup": "下丘脑-垂体",
+      "title": "腺垂体功能减退与尿崩症",
+      "tags": [
+        "腺垂体功能减退",
+        "尿崩症",
+        "席汉综合征",
+        "去氨加压素"
+      ]
+    },
+    {
+      "id": "endo-hypothyroidism",
+      "specialty": "endo",
+      "subgroup": "甲状腺疾病",
+      "title": "甲状腺功能减退症",
+      "tags": [
+        "甲减",
+        "左甲状腺素",
+        "亚临床甲减",
+        "黏液水肿昏迷"
+      ]
+    },
+    {
+      "id": "endo-men-incidentaloma",
+      "specialty": "endo",
+      "subgroup": "性腺与MEN",
+      "title": "多发性内分泌腺肿瘤与肾上腺意外瘤",
+      "tags": [
+        "肾上腺意外瘤",
+        "MEN1",
+        "MEN2",
+        "意外瘤评估"
+      ]
+    },
+    {
+      "id": "endo-obesity-ms",
+      "specialty": "endo",
+      "subgroup": "血脂肥胖与痛风",
+      "title": "肥胖症与代谢综合征",
+      "tags": [
+        "肥胖症",
+        "代谢综合征",
+        "GLP-1RA",
+        "减重手术"
+      ]
+    },
+    {
+      "id": "endo-osteoporosis",
+      "specialty": "endo",
+      "subgroup": "骨松与水盐代谢",
+      "title": "骨质疏松症",
+      "tags": [
+        "骨质疏松",
+        "DXA",
+        "唑来膦酸",
+        "地舒单抗"
+      ]
+    },
+    {
+      "id": "endo-parathyroid-calcium",
+      "specialty": "endo",
+      "subgroup": "甲状旁腺与钙磷",
+      "title": "甲状旁腺疾病与钙磷代谢紊乱",
+      "tags": [
+        "高钙血症",
+        "原发性甲旁亢",
+        "低钙血症",
+        "甲旁减"
+      ]
+    },
+    {
+      "id": "endo-pheochromocytoma",
+      "specialty": "endo",
+      "subgroup": "肾上腺疾病",
+      "title": "嗜铬细胞瘤与副神经节瘤",
+      "tags": [
+        "嗜铬细胞瘤",
+        "PPGL",
+        "α受体阻滞剂",
+        "阵发性高血压"
+      ]
+    },
+    {
+      "id": "endo-pituitary-adenoma",
+      "specialty": "endo",
+      "subgroup": "下丘脑-垂体",
+      "title": "垂体瘤与高泌乳素血症",
+      "tags": [
+        "垂体瘤",
+        "高泌乳素血症",
+        "垂体卒中",
+        "肢端肥大症"
+      ]
+    },
+    {
+      "id": "endo-primary-aldosteronism",
+      "specialty": "endo",
+      "subgroup": "肾上腺疾病",
+      "title": "原发性醛固酮增多症",
+      "tags": [
+        "原醛",
+        "继发性高血压",
+        "ARR",
+        "AVS"
+      ]
+    },
+    {
+      "id": "endo-thyroid-cancer",
+      "specialty": "endo",
+      "subgroup": "甲状腺疾病",
+      "title": "甲状腺结节与癌术后管理",
+      "tags": [
+        "甲状腺结节",
+        "甲状腺癌",
+        "TSH抑制",
+        "术后低钙"
+      ]
+    },
+    {
+      "id": "endo-thyroiditis",
+      "specialty": "endo",
+      "subgroup": "甲状腺疾病",
+      "title": "甲状腺炎",
+      "tags": [
+        "亚甲炎",
+        "桥本甲状腺炎",
+        "ICI甲状腺炎",
+        "产后甲状腺炎"
+      ]
+    },
+    {
+      "id": "gastro-pancreatitis",
+      "specialty": "gastro",
+      "subgroup": "肝胆胰急重症",
+      "title": "急性胰腺炎",
+      "tags": [
+        "胰腺炎",
+        "液体复苏",
+        "高甘油三酯"
+      ]
+    },
+    {
+      "id": "gastro-ugib",
+      "specialty": "gastro",
+      "subgroup": "消化道出血与溃疡",
+      "title": "上消化道出血",
+      "tags": [
+        "呕血",
+        "黑便",
+        "消化道出血",
+        "PPI微泵",
+        "生长抑素"
+      ]
+    },
+    {
+      "id": "heme-anemia",
+      "specialty": "heme",
+      "subgroup": "红细胞与贫血",
+      "title": "贫血",
+      "tags": [
+        "缺铁性贫血",
+        "溶血",
+        "输血指征"
+      ]
+    },
+    {
+      "id": "heme-febrile-neutropenia",
+      "specialty": "heme",
+      "subgroup": "血液肿瘤急症",
+      "title": "粒细胞缺乏伴发热",
+      "tags": [
+        "粒缺伴发热",
+        "ANC < 0.5",
+        "甲巯咪唑",
+        "升白针"
+      ]
+    },
+    {
+      "id": "infect-cap-sepsis",
+      "specialty": "infect",
+      "subgroup": "抗菌药物精用",
+      "title": "社区获得性肺炎",
+      "tags": [
+        "CAP",
+        "CURB-65",
+        "经验抗菌",
+        "血培养"
+      ]
+    },
+    {
+      "id": "infect-uti",
+      "specialty": "infect",
+      "subgroup": "抗菌药物精用",
+      "title": "尿路感染",
+      "tags": [
+        "尿路感染",
+        "肾盂肾炎",
+        "抗菌调量"
+      ]
+    },
+    {
+      "id": "nephro-aki",
+      "specialty": "nephro",
+      "subgroup": "急性肾损伤 (AKI)",
+      "title": "急性肾损伤",
+      "tags": [
+        "AKI",
+        "肾前性",
+        "造影剂肾病",
+        "SADMANS",
+        "高钾血症"
+      ]
+    },
+    {
+      "id": "nephro-ckd",
+      "specialty": "nephro",
+      "subgroup": "慢性肾脏病",
+      "title": "慢性肾脏病",
+      "tags": [
+        "CKD",
+        "DKD",
+        "SGLT2i",
+        "eGFR"
+      ]
+    },
+    {
+      "id": "neuro-ais",
+      "specialty": "neuro",
+      "subgroup": "脑血管病",
+      "title": "急性缺血性脑卒中",
+      "tags": [
+        "脑梗",
+        "溶栓",
+        "阿替普酶",
+        "血压红线"
+      ]
+    },
+    {
+      "id": "neuro-ich",
+      "specialty": "neuro",
+      "subgroup": "脑血管病",
+      "title": "脑出血",
+      "tags": [
+        "脑出血",
+        "降压目标",
+        "逆转抗凝"
+      ]
+    },
+    {
+      "id": "onco-cancer-pain",
+      "specialty": "onco",
+      "subgroup": "癌痛与姑息支持",
+      "title": "癌痛规范化管理",
+      "tags": [
+        "癌痛",
+        "三阶梯",
+        "阿片滴定"
+      ]
+    },
+    {
+      "id": "onco-hypercalcemia-tls",
+      "specialty": "onco",
+      "subgroup": "肿瘤急症",
+      "title": "肿瘤急症",
+      "tags": [
+        "高钙危象",
+        "TLS",
+        "irAE",
+        "垂体炎",
+        "暴发T1DM"
+      ]
+    },
+    {
+      "id": "pulm-aecopd",
+      "specialty": "pulm",
+      "subgroup": "慢阻肺与哮喘",
+      "title": "慢阻肺急性加重",
+      "tags": [
+        "AECOPD",
+        "控制性氧疗",
+        "无创通气",
+        "SpO2 88-92%"
+      ]
+    },
+    {
+      "id": "pulm-pe",
+      "specialty": "pulm",
+      "subgroup": "胸膜与肺血管",
+      "title": "急性肺栓塞",
+      "tags": [
+        "PE",
+        "D-二聚体",
+        "抗凝"
+      ]
+    },
+    {
+      "id": "rheum-gout",
+      "specialty": "rheum",
+      "subgroup": "关节炎与晶体病",
+      "title": "痛风",
+      "tags": [
+        "痛风",
+        "秋水仙碱",
+        "非布司他",
+        "别嘌醇",
+        "HLA-B*5801"
+      ]
+    },
+    {
+      "id": "rheum-sle",
+      "specialty": "rheum",
+      "subgroup": "结缔组织病",
+      "title": "系统性红斑狼疮",
+      "tags": [
+        "SLE",
+        "狼疮肾炎",
+        "羟氯喹"
+      ]
+    }
+  ]
+}

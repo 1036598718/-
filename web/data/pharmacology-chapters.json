@@ -1,0 +1,299 @@
+{
+  "version": "2.0",
+  "note": "药库主干严格遵循《药理学》标准 12 大章节排布，辅以『微泵配液站 / 安全与防雷 / 药理全景大图』3 个跨章实战视图。",
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": "Ch.01",
+      "title": "传出神经与血管活性药",
+      "file": "drugs/ch01-autonomic-vasoactive.json",
+      "subclasses": [
+        "α/β 受体激动升压强心药",
+        "M 胆碱受体阻断药",
+        "血管张力应急调节药"
+      ],
+      "relatedSpecialties": [
+        "emergency",
+        "cardio",
+        "pulm",
+        "infect"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "ssc-sepsis",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch02",
+      "number": "Ch.02",
+      "title": "心血管系统药物",
+      "file": "drugs/ch02-cardiovascular.json",
+      "subclasses": [
+        "RAAS 抑制剂 (ACEI/ARB/ARNI)",
+        "β 受体阻滞剂与 α 阻滞剂",
+        "钙通道阻滞剂 (CCB)",
+        "抗心律失常药 (I–IV 类)",
+        "硝酸酯与肺血管扩张药",
+        "调脂稳斑药物"
+      ],
+      "relatedSpecialties": [
+        "cardio",
+        "nephro",
+        "endo",
+        "neuro",
+        "emergency"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "cma-htn",
+        "cma-hf",
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch03",
+      "number": "Ch.03",
+      "title": "血液与抗栓系统药物",
+      "file": "drugs/ch03-hematology-antithrombotic.json",
+      "subclasses": [
+        "抗血小板药",
+        "口服抗凝药 (华法林 / DOAC)",
+        "肠外抗凝药 (肝素 / LMWH)",
+        "溶栓药",
+        "造血与止血药 (铁剂 / ESA / 止血)"
+      ],
+      "relatedSpecialties": [
+        "cardio",
+        "heme",
+        "neuro",
+        "nephro",
+        "emergency"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "esc-guidelines",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch04",
+      "number": "Ch.04",
+      "title": "内分泌与代谢系统药物",
+      "file": "drugs/ch04-endocrine-metabolic.json",
+      "subclasses": [
+        "胰岛素全品系",
+        "非胰岛素降糖药 (九大类)",
+        "甲状腺激素与抗甲状腺药",
+        "糖皮质激素（等效换算）",
+        "钙磷骨代谢与抗骨松药",
+        "降尿酸与痛风治疗药"
+      ],
+      "relatedSpecialties": [
+        "endo",
+        "cardio",
+        "nephro",
+        "rheum",
+        "onco"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "cma-dm",
+        "ada-soc",
+        "ata-endo",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch05",
+      "number": "Ch.05",
+      "title": "抗菌与抗微生物药物",
+      "file": "drugs/ch05-antimicrobials.json",
+      "subclasses": [
+        "青霉素与 β-内酰胺酶抑制剂",
+        "头孢菌素 (1–4 代)",
+        "碳青霉烯与单环类",
+        "氟喹诺酮类",
+        "大环内酯与林可酰胺",
+        "糖肽与抗耐药革兰阳性菌",
+        "抗真菌药与抗病毒药"
+      ],
+      "relatedSpecialties": [
+        "infect",
+        "pulm",
+        "nephro",
+        "emergency",
+        "heme",
+        "gastro"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "sanford-abx",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch06",
+      "number": "Ch.06",
+      "title": "利尿剂与水电解质酸碱药",
+      "file": "drugs/ch06-diuretics-electrolytes.json",
+      "subclasses": [
+        "袢利尿剂 / 噻嗪类 / 保钾与 MRA",
+        "V2 受体拮抗剂 (托伐普坦)",
+        "补钾与降钾树脂",
+        "高渗盐、碳酸氢钠与钙镁补剂"
+      ],
+      "relatedSpecialties": [
+        "nephro",
+        "cardio",
+        "endo",
+        "gastro",
+        "emergency"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "cma-hf",
+        "kdigo-ckd",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch07",
+      "number": "Ch.07",
+      "title": "呼吸系统药物",
+      "file": "drugs/ch07-respiratory.json",
+      "subclasses": [
+        "短/长效 β2 激动剂 (SABA/LABA)",
+        "抗胆碱能支气管舒张剂 (SAMA/LAMA)",
+        "吸入糖皮质激素 (ICS) 及复方",
+        "茶碱类、祛痰镇咳与平喘靶向药"
+      ],
+      "relatedSpecialties": [
+        "pulm",
+        "emergency",
+        "cardio"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "gina-gold",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch08",
+      "number": "Ch.08",
+      "title": "消化系统药物",
+      "file": "drugs/ch08-gastrointestinal.json",
+      "subclasses": [
+        "抑酸药 (PPI / P-CAB / H2RA) 与黏膜保护",
+        "止吐、促动力与解痉药",
+        "降门脉压与胰酶抑制药 (生长抑素/特利加压素)",
+        "保肝降酶、利胆与降血氨通便药"
+      ],
+      "relatedSpecialties": [
+        "gastro",
+        "infect",
+        "emergency",
+        "onco"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "pmph-im",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch09",
+      "number": "Ch.09",
+      "title": "中枢神经与镇痛镇静药",
+      "file": "drugs/ch09-cns-analgesia.json",
+      "subclasses": [
+        "抗癫痫与止惊药",
+        "镇静催眠与谵妄控制 (咪达唑仑/右美)",
+        "三阶梯镇痛 (NSAIDs/阿片滴定)",
+        "脱水降颅压与脑血管痉挛防治"
+      ],
+      "relatedSpecialties": [
+        "neuro",
+        "emergency",
+        "onco",
+        "rheum"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "pmph-im",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch10",
+      "number": "Ch.10",
+      "title": "免疫调节与抗风湿/肿瘤支持",
+      "file": "drugs/ch10-immune-oncology-support.json",
+      "subclasses": [
+        "传统 DMARDs 与免疫抑制剂",
+        "生物制剂与 JAK 抑制剂",
+        "粒细胞集落刺激因子 (G-CSF) 与升板",
+        "骨相关事件 (SRE) 防治与化疗止吐"
+      ],
+      "relatedSpecialties": [
+        "rheum",
+        "onco",
+        "heme",
+        "nephro"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "pmph-im",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch11",
+      "number": "Ch.11",
+      "title": "急救解毒与特效拮抗药",
+      "file": "drugs/ch11-antidotes-emergency.json",
+      "subclasses": [
+        "阿片/苯二氮卓拮抗剂 (纳洛酮/氟马西尼)",
+        "抗凝逆转 (Vit K1/鱼精蛋白/PCC)",
+        "毒物解毒 (NAC/亚甲蓝/解磷定/亚叶酸钙)"
+      ],
+      "relatedSpecialties": [
+        "emergency",
+        "heme",
+        "cardio",
+        "gastro"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "chp-clinical",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "ch12",
+      "number": "Ch.12",
+      "title": "液体治疗与临床营养",
+      "file": "drugs/ch12-fluids-nutrition.json",
+      "subclasses": [
+        "等渗/低渗晶体液与平衡盐溶液",
+        "胶体液 (人血白蛋白)",
+        "肠内营养配方与肠外营养热量计算"
+      ],
+      "relatedSpecialties": [
+        "emergency",
+        "gastro",
+        "nephro",
+        "endo",
+        "onco"
+      ],
+      "sources": [
+        "pmph-pharm",
+        "ssc-sepsis",
+        "chp-clinical"
+      ]
+    }
+  ]
+}

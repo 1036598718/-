@@ -1,0 +1,72 @@
+{
+  "id": "neuro-ich",
+  "title": "脑出血",
+  "kindLabel": "神内 · 脑血管病",
+  "deptTitle": "神内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-stroke",
+    "aha-asa-stroke",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "cma-stroke": "2023 版",
+    "aha-asa-stroke": "2024 Update",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [
+    "gcs",
+    "pump"
+  ],
+  "relatedDrugs": [
+    "urapidil",
+    "mannitol"
+  ],
+  "relatedScripts": [
+    "hypertensive-emergency"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第 1 小时核心</strong>：头颅 CT 确诊脑出血后 <strong>1 小时内平稳将收缩压降至 130–140 mmHg</strong>（如入院 SBP &gt;220 mmHg 避免 1 小时骤降超过 90 mmHg），优选静脉 <strong>乌拉地尔 / 尼卡地平</strong> 微泵控制波动。",
+        "<strong>即刻逆转抗凝</strong>：用华法林（INR ≥1.4）立刻予 <strong>维生素 K1 10 mg iv + 凝血酶原复合物 PCC</strong>；用达比加群予 <strong>依达赛珠单抗</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>复查时机</strong>：发病 24 小时内极易血肿扩大（30% 发生于前 6 小时），意识下降或瞳孔不等大立刻复查头颅 CT 并请神经外科评估血肿清除指征（小脑出血 &gt;3 cm 或脑室铸型梗阻积水）。",
+        "<strong>脱水降颅压</strong>：甘露醇 125 mL q6–8h 快速静滴（30 min 内滴完），密切查血钠、渗透压与肌酐；合并严重心衰或肾衰改甘油果糖/高渗盐水。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "脑出血四大红线",
+      "bodyHtml": "1. 急性期绝对严禁使用任何抗血小板或肝素类药物。<br>2. 血压控制避免剧烈上下波动，每 15 分钟记录一次调整降压泵速。<br>3. 昏迷或 GCS ≤8 分提前行气管插管保护气道，抬高床头 30 度保持头正中位。<br>4. 发病 24–48 小时无活跃再出血后可予间歇充气加压装置预防下肢深静脉血栓。"
+    }
+  ]
+}

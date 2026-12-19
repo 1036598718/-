@@ -1,0 +1,120 @@
+{
+  "id": "script-acls",
+  "rawId": "acls",
+  "title": "心脏骤停",
+  "kindLabel": "夜班抢救剧本 · 极危抢救",
+  "isScript": true,
+  "isSymptom": false,
+  "timerMinutes": 2,
+  "timerLoop": true,
+  "timerLabel": "ACLS 2min 换人按压/评估心律",
+  "sources": [
+    "acc-aha",
+    "pmph-im",
+    "ucsf-hospitalist"
+  ],
+  "verifiedEditions": {
+    "acc-aha": "2025 Update",
+    "pmph-im": "第 10 版 (2024)",
+    "ucsf-hospitalist": "2024 Online/Print"
+  },
+  "relatedCalcs": [
+    "pump"
+  ],
+  "relatedDrugs": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "anchor": "sec-0",
+      "raw": "🚨 「医生，XX 床突然叫不醒、没呼吸、大动脉摸不到搏动！」（ACLS）",
+      "anchorLabel": "「医生，XX 床突然叫不醒、没呼吸、大动脉摸不到搏动！」",
+      "html": "🚨 「医生，XX 床突然叫不醒、没呼吸、大动脉摸不到搏动！」（ACLS）"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第 10 秒确认</strong>：拍肩大喊无反应 + 无正常呼吸（喘息=无呼吸）+ 颈动脉搏动消失 (5–10s) → <strong>立刻高呼团队 + 推除颤仪 + 开始胸外按压</strong>！",
+        "<strong>可除颤节律 (VF / 无脉 VT)</strong>：立刻双向波 <code>200 J</code> 除颤 → 继续 CPR <code>2 min</code> → 2次电击后给 <strong>肾上腺素 1 mg iv</strong> (每 3–5 min) → 3次电击后给 <strong>胺碘酮 300 mg iv</strong> (需用 5%GS 稀释)。",
+        "<strong>不可除颤节律 (PEA / 心室停搏)</strong>：不电击！立刻尽早 <strong>肾上腺素 1 mg iv (q3–5min)</strong> + 疯狂排查 <strong>5H5T</strong> 可逆病因！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "✅ 抢救室操作 Checklist（可逐项勾选带时间戳）",
+      "anchorLabel": "抢救室操作 Checklist",
+      "html": "✅ 抢救室操作 Checklist（可逐项勾选带时间戳）"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "0 min 启动 CPR：按压深度 5–6 cm、频率 100–120 次/分、保证胸廓充分回弹、减少中断；开通 2 条粗大静脉通路，连接心电/除颤电极。",
+          "html": "<strong>0 min 启动 CPR</strong>：按压深度 5–6 cm、频率 100–120 次/分、保证胸廓充分回弹、减少中断；开通 2 条粗大静脉通路，连接心电/除颤电极。"
+        },
+        {
+          "raw": "打开 2 min 循环节拍计时器：每 2 分钟换人按压并在 10 秒内快速读心律决定是否电击。",
+          "html": "<strong>打开 2 min 循环节拍计时器</strong>：每 2 分钟换人按压并在 10 秒内快速读心律决定是否电击。"
+        },
+        {
+          "raw": "建立高级气道：球囊面罩 30:2 过渡；一旦气管插管后改为持续按压 + 每 6 秒 1 次通气（10 次/分，忌过度通气！）。",
+          "html": "<strong>建立高级气道</strong>：球囊面罩 30:2 过渡；一旦气管插管后改为持续按压 + 每 6 秒 1 次通气（10 次/分，忌过度通气！）。"
+        },
+        {
+          "raw": "药物时机（按压中给药并推 NS 20 mL 冲管举肢）：",
+          "html": "<strong>药物时机（按压中给药并推 NS 20 mL 冲管举肢）</strong>："
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "肾上腺素 <code>1 mg</code> iv q3–5min",
+        "顽固 VF/无脉 VT：胺碘酮首剂 <code>300 mg</code> iv（第二剂 <code>150 mg</code>）或利多卡因 <code>1–1.5 mg/kg</code>"
+      ]
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "5H5T 可逆病因逐条排除：",
+          "html": "<strong>5H5T 可逆病因逐条排除</strong>："
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>5H</strong>：低血容量、低氧、<strong>酸中毒 (H⁺)</strong>、<strong>高低钾 (K⁺ 急查血气!)</strong>、低体温",
+        "<strong>5T</strong>：张力性气胸（穿刺减压）、<strong>心脏压塞</strong>（心包穿刺）、中毒、肺栓塞、心肌梗死"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "ACLS 致命禁忌",
+      "bodyHtml": "- 严禁停下按压超过 10 秒反复触摸脉搏或等住院总/上级！<br>- 严禁对心室停搏 (直线) 进行电击除颤（立刻检查导联是否脱落并确认两个导联均为直线）。<br>- 自主循环恢复 (ROSC) 后立刻防低血压 (MAP ≥65)、防高热 (TTM 32–36℃/控温 &lt;37.5℃) 与防低血糖。"
+    }
+  ]
+}

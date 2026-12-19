@@ -1,0 +1,244 @@
+{
+  "version": "2.0",
+  "note": "14 种高频静脉微泵配液标准参考（默认配法均可在客户端覆写为本院药房规格）。",
+  "pumps": [
+    {
+      "id": "pump-ne",
+      "name": "去甲肾上腺素",
+      "category": "升压/休克",
+      "defaultMg": 12,
+      "defaultMl": 50,
+      "unitType": "ug_kg_min",
+      "defaultDose": 0.1,
+      "rangeText": "0.05–0.5 μg/kg/min (极危 1–2)",
+      "maxWarn": 1,
+      "lineRule": "首选中心静脉；外周渗漏立刻酚妥拉明局部封闭",
+      "solvent": "首选 5% 葡萄糖（NS 亦见，防氧化微避光）",
+      "sources": [
+        "ssc-sepsis",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "pump-da",
+      "name": "多巴胺",
+      "category": "升压/休克",
+      "defaultMg": 100,
+      "defaultMl": 50,
+      "unitType": "ug_kg_min",
+      "defaultDose": 5,
+      "rangeText": "5–20 μg/kg/min",
+      "maxWarn": 20,
+      "lineRule": "中心静脉优选；突发快速室率/室早即切去甲肾",
+      "solvent": "0.9% NS 或 5% GS",
+      "sources": [
+        "pmph-pharm",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "pump-dob",
+      "name": "多巴酚丁胺",
+      "category": "强心",
+      "defaultMg": 100,
+      "defaultMl": 50,
+      "unitType": "ug_kg_min",
+      "defaultDose": 5,
+      "rangeText": "2.5–10 μg/kg/min (max 20)",
+      "maxWarn": 15,
+      "lineRule": "低血压心衰常需联去甲肾；HOCM 禁用",
+      "solvent": "5% GS 或 0.9% NS",
+      "sources": [
+        "cma-hf",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "pump-epi",
+      "name": "肾上腺素微泵",
+      "category": "升压/休克",
+      "defaultMg": 5,
+      "defaultMl": 50,
+      "unitType": "ug_kg_min",
+      "defaultDose": 0.05,
+      "rangeText": "0.02–0.3 μg/kg/min",
+      "maxWarn": 0.5,
+      "lineRule": "强升压强心易致乳酸升高与室性心律失常",
+      "solvent": "5% GS 或 0.9% NS",
+      "sources": [
+        "ssc-sepsis",
+        "acc-aha"
+      ]
+    },
+    {
+      "id": "pump-ntg",
+      "name": "硝酸甘油",
+      "category": "扩血管/心衰",
+      "defaultMg": 25,
+      "defaultMl": 50,
+      "unitType": "ug_min",
+      "defaultDose": 20,
+      "rangeText": "5–100 μg/min",
+      "maxWarn": 200,
+      "lineRule": "SBP <95 减停；下壁右室心梗与 24h 内 PDE5i 禁用！",
+      "solvent": "5% GS 或 0.9% NS（非 PVC 避光管优选）",
+      "sources": [
+        "cma-hf",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "pump-snp",
+      "name": "硝普钠",
+      "category": "高血压危象",
+      "defaultMg": 50,
+      "defaultMl": 50,
+      "unitType": "ug_kg_min",
+      "defaultDose": 0.5,
+      "rangeText": "0.3–3.0 μg/kg/min (max 10)",
+      "maxWarn": 5,
+      "lineRule": "⚠️ 全程严密黑袋避光！只用 5% GS！连用 >48–72h 防氰化物中毒",
+      "solvent": "仅限 5% 葡萄糖（严禁盐水或混杂）",
+      "sources": [
+        "cma-htn",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "pump-urapidil",
+      "name": "乌拉地尔 (压宁定)",
+      "category": "高血压危象",
+      "defaultMg": 100,
+      "defaultMl": 50,
+      "unitType": "mg_h",
+      "defaultDose": 10,
+      "rangeText": "6–30 mg/h（可先 12.5–25 mg 慢推）",
+      "maxWarn": 40,
+      "lineRule": "不升高颅压、不增加心率，脑出血/肺水肿极常用",
+      "solvent": "0.9% NS 或 5% GS",
+      "sources": [
+        "cma-htn",
+        "cma-stroke"
+      ]
+    },
+    {
+      "id": "pump-nicardipine",
+      "name": "尼卡地平",
+      "category": "高血压/卒中",
+      "defaultMg": 20,
+      "defaultMl": 50,
+      "unitType": "mg_h",
+      "defaultDose": 3,
+      "rangeText": "2.5–15 mg/h",
+      "maxWarn": 15,
+      "lineRule": "脑血管与嗜铬首选静脉降压之一，外周久输换血管",
+      "solvent": "0.9% NS 或 5% GS",
+      "sources": [
+        "cma-stroke",
+        "aha-asa-stroke"
+      ]
+    },
+    {
+      "id": "pump-amiodarone",
+      "name": "胺碘酮微泵",
+      "category": "抗心律失常",
+      "defaultMg": 300,
+      "defaultMl": 50,
+      "unitType": "mg_min",
+      "defaultDose": 1,
+      "rangeText": "1.0 mg/min × 6h → 0.5 mg/min × 18h",
+      "maxWarn": 1.5,
+      "lineRule": "⚠️ 只准用 5% 葡萄糖配液！中心静脉防静脉炎",
+      "solvent": "严禁 0.9% NS，仅限 5% GS",
+      "sources": [
+        "cma-af",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "pump-esmolol",
+      "name": "艾司洛尔",
+      "category": "主动脉夹层/降率",
+      "defaultMg": 500,
+      "defaultMl": 50,
+      "unitType": "ug_kg_min",
+      "defaultDose": 50,
+      "rangeText": "50–200 μg/kg/min",
+      "maxWarn": 300,
+      "lineRule": "主动脉夹层先降心率至 ≤60 次/分，半衰期 9 min",
+      "solvent": "0.9% NS 或 5% GS",
+      "sources": [
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    },
+    {
+      "id": "pump-insulin",
+      "name": "常规胰岛素 (DKA/HHS/ICU)",
+      "category": "危重调糖",
+      "defaultMg": 50,
+      "defaultMl": 50,
+      "unitType": "u_kg_h",
+      "defaultDose": 0.1,
+      "rangeText": "DKA 0.1 U/kg/h ｜ HHS 0.05 U/kg/h ｜ ICU 1–4 U/h",
+      "maxWarn": 0.15,
+      "lineRule": "⚠️ 先确认血钾 ≥3.5！配液先冲管 30 mL 降吸附",
+      "solvent": "0.9% NS (50 U + NS 至 50 mL = 1 U/mL)",
+      "sources": [
+        "intl-consensus-hgc",
+        "ada-soc"
+      ]
+    },
+    {
+      "id": "pump-kcl",
+      "name": "10% 氯化钾高浓深静脉泵",
+      "category": "重症补钾",
+      "defaultMg": 3000,
+      "defaultMl": 50,
+      "unitType": "g_h",
+      "defaultDose": 1,
+      "rangeText": "常配 10% KCl 30 mL (3 g) + NS 20 mL → 0.75–1.5 g/h",
+      "maxWarn": 1.5,
+      "lineRule": "⚠️ 严格中心静脉+持续心电监护！严禁经普通外周推注",
+      "solvent": "0.9% NS（禁单配纯高糖防反降钾）",
+      "sources": [
+        "cn-consensus-lytes",
+        "cha-critical"
+      ]
+    },
+    {
+      "id": "pump-furosemide",
+      "name": "呋塞米持续微泵",
+      "category": "心衰脱水",
+      "defaultMg": 200,
+      "defaultMl": 50,
+      "unitType": "mg_h",
+      "defaultDose": 10,
+      "rangeText": "5–20 mg/h（可先静推 20–40 mg 负荷）",
+      "maxWarn": 40,
+      "lineRule": "避光保存（变黄废弃），严盯尿量与低钾血症",
+      "solvent": "0.9% NS（禁与酸性药混）",
+      "sources": [
+        "cma-hf",
+        "chp-clinical"
+      ]
+    },
+    {
+      "id": "pump-heparin",
+      "name": "普通肝素微泵",
+      "category": "抗凝",
+      "defaultMg": 12500,
+      "defaultMl": 50,
+      "unitType": "u_kg_h",
+      "defaultDose": 12,
+      "rangeText": "ACS 12 U/kg/h (PE/VTE 18 U/kg/h)，盯 APTT 1.5–2.5×",
+      "maxWarn": 20,
+      "lineRule": "每 6 小时查 APTT 调速，紧盯血小板警惕 HIT",
+      "solvent": "0.9% NS (12500 U + NS 至 50 mL = 250 U/mL)",
+      "sources": [
+        "esc-guidelines",
+        "nmpa-label"
+      ]
+    }
+  ]
+}

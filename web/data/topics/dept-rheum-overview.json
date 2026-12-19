@@ -1,0 +1,87 @@
+{
+  "id": "dept-rheum-overview",
+  "title": "风湿免疫科",
+  "kindLabel": "风湿 · 入科生存包",
+  "deptTitle": "风湿",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "cma-rheum",
+    "eular-acr",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "cma-rheum": "2024 版",
+    "eular-acr": "2024",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>免疫谱系</strong>：ANA、dsDNA、ENA 抗体谱、补体 C3/C4、类风湿因子 RF、抗 CCP、ANCA、抗磷脂抗体三项及免疫球蛋白定量。",
+        "<strong>炎症与脏器受累</strong>：血沉 ESR、CRP、血常规三系、肝肾功、肌酶 CK、24 小时尿蛋白与尿沉渣。",
+        "<strong>感染与骨保护基线</strong>：使用生物制剂或中大剂量激素前必查乙肝两对半/HBV-DNA、丙肝、T-SPOT、胸片及骨密度。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "发热需优先区分狼疮或血管炎活动与免疫抑制后机会性感染",
+          "html": "发热需优先区分狼疮或血管炎活动与免疫抑制后机会性感染"
+        },
+        {
+          "raw": "激素治疗患者监测血糖、血压、血钾，并核对钙剂、维生素 D 与护胃医嘱",
+          "html": "激素治疗患者监测血糖、血压、血钾，并核对钙剂、维生素 D 与护胃医嘱"
+        },
+        {
+          "raw": "使用甲氨蝶呤者核实每周一次给药频次及叶酸补充，严防误作每日口服导致重度骨髓抑制",
+          "html": "使用甲氨蝶呤者核实每周一次给药频次及叶酸补充，严防误作每日口服导致重度骨髓抑制"
+        },
+        {
+          "raw": "警惕咯血伴血尿急进性肾损，及时排查肺出血与弥漫性血管炎",
+          "html": "警惕咯血伴血尿急进性肾损，及时排查肺出血与弥漫性血管炎"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>抗磷脂抗体三阳性</strong>：动静脉血栓抗凝只能选用华法林，禁忌直接口服抗凝药。",
+        "<strong>痛风急性期</strong>：先控制关节红肿热痛，避免在急性发炎期骤然启停降尿酸药物。"
+      ]
+    }
+  ]
+}

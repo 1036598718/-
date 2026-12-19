@@ -1,0 +1,87 @@
+{
+  "id": "dept-emergency-overview",
+  "title": "急诊与重症医学科",
+  "kindLabel": "急诊ICU · 入科生存包",
+  "deptTitle": "急诊ICU",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "ucsf-hospitalist",
+    "ssc-sepsis",
+    "acc-aha"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "ucsf-hospitalist": "2024 Online/Print",
+    "ssc-sepsis": "2021 (Latest Full Edition)",
+    "acc-aha": "2025 Update"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "接诊黄金法则",
+      "anchorLabel": "接诊黄金法则",
+      "html": "接诊黄金法则"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>气道与呼吸</strong>：优先评估气道通畅度、呼吸频率与指脉氧，昏迷或无保护反射立即开放气道。",
+        "<strong>循环与灌注</strong>：迅速双侧上肢测血压、开两条以上粗大静脉通路、查动脉血气乳酸与床旁 12 导联心电图。",
+        "<strong>致命五筛</strong>：胸痛先排急性心梗、主动脉夹层、肺栓塞与张力性气胸；意识障碍首测指尖血糖。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "抢救室交接核对",
+      "anchorLabel": "抢救室交接核对",
+      "html": "抢救室交接核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "核对心电血压指脉氧监护报警上下限设置合理",
+          "html": "核对心电血压指脉氧监护报警上下限设置合理"
+        },
+        {
+          "raw": "脓毒症患者确认 1 小时内完成血培养留取、广谱抗菌药首剂及 30 mL/kg 晶体液复苏",
+          "html": "脓毒症患者确认 1 小时内完成血培养留取、广谱抗菌药首剂及 30 mL/kg 晶体液复苏"
+        },
+        {
+          "raw": "升压药、镇痛镇静及胰岛素微泵核对浓配浓度与换泵时机，防血压剧烈波动",
+          "html": "升压药、镇痛镇静及胰岛素微泵核对浓配浓度与换泵时机，防血压剧烈波动"
+        },
+        {
+          "raw": "全部危急值在病历及医嘱中形成闭环处置与复查记录",
+          "html": "全部危急值在病历及医嘱中形成闭环处置与复查记录"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>急诊气道</strong>：备好吸痰、球囊面罩与可视喉镜；氧合持续恶化或 GCS ≤8 分提前启动气管插管。",
+        "<strong>超声引导穿刺</strong>：中心静脉置管与胸腹腔穿刺优先使用床旁超声定位，大幅降低气胸和误穿动脉风险。"
+      ]
+    }
+  ]
+}

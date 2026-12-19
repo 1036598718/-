@@ -1,0 +1,225 @@
+{
+  "version": "2.0",
+  "note": "8 大床旁临床公式 + 6 大高频多专科评分，全部支持从当前管床患者一键自动填参。",
+  "formulas": [
+    {
+      "id": "corrNa",
+      "name": "高血糖校正血钠",
+      "short": "校正 Na⁺",
+      "icon": "🧂",
+      "formula": "实测 Na⁺ + 0.288 × (血糖 mmol/L - 5.6)",
+      "patientFields": [
+        "na",
+        "glu"
+      ],
+      "sources": [
+        "intl-consensus-hgc",
+        "pmph-im"
+      ]
+    },
+    {
+      "id": "osm",
+      "name": "有效血浆渗透压",
+      "short": "有效渗透压",
+      "icon": "🧪",
+      "formula": "2 × (Na⁺ + K⁺) + 血糖 (mmol/L) [正常 280–310; ≥320 HHS]",
+      "patientFields": [
+        "na",
+        "k",
+        "glu"
+      ],
+      "sources": [
+        "intl-consensus-hgc",
+        "ada-soc"
+      ]
+    },
+    {
+      "id": "corrCa",
+      "name": "白蛋白校正血钙",
+      "short": "校正 Ca²⁺",
+      "icon": "🦴",
+      "formula": "实测 Ca²⁺ + 0.02 × (40 - 白蛋白 g/L) [>3.5 高钙危象]",
+      "patientFields": [
+        "ca",
+        "alb"
+      ],
+      "sources": [
+        "williams-endo",
+        "harrisons"
+      ]
+    },
+    {
+      "id": "ag",
+      "name": "血清阴离子间隙",
+      "short": "AG 间隙",
+      "icon": "⚖️",
+      "formula": "Na⁺ - (Cl⁻ + HCO₃⁻) [正常 8–16; 白蛋白校正 +0.25×(40-Alb)]",
+      "patientFields": [
+        "na",
+        "cl",
+        "hco3",
+        "alb"
+      ],
+      "sources": [
+        "brenner-kidney",
+        "intl-consensus-hgc"
+      ]
+    },
+    {
+      "id": "egfr",
+      "name": "肾功 eGFR & CrCl (调药)",
+      "short": "eGFR/CrCl",
+      "icon": "🫘",
+      "formula": "CKD-EPI 2021 (SCr/年龄/性别) & Cockcroft-Gault 调药肌酐清除率",
+      "patientFields": [
+        "scr",
+        "age",
+        "sex",
+        "weight"
+      ],
+      "sources": [
+        "kdigo-ckd",
+        "sanford-abx"
+      ]
+    },
+    {
+      "id": "tdd",
+      "name": "住院胰岛素 TDD / ISF / ICR",
+      "short": "胰岛素 TDD",
+      "icon": "💉",
+      "formula": "TDD = 体重(kg) × 系数 (0.25/0.4/0.55); 基础50% + 餐时50%; ISF≈100/TDD",
+      "patientFields": [
+        "weight"
+      ],
+      "sources": [
+        "ada-soc",
+        "cma-dm"
+      ]
+    },
+    {
+      "id": "freeWater",
+      "name": "自由水缺失量 / 补钠速率",
+      "short": "补钠/自由水",
+      "icon": "💧",
+      "formula": "自由水缺失(L) = TBW × (实测Na/140 - 1); Adrogue 1L 输注预期血钠变化",
+      "patientFields": [
+        "na",
+        "weight",
+        "sex"
+      ],
+      "sources": [
+        "cn-consensus-lytes",
+        "brenner-kidney"
+      ]
+    },
+    {
+      "id": "pump",
+      "name": "急救微泵双向速算",
+      "short": "微泵 mL/h",
+      "icon": "⏱️",
+      "formula": "泵速 (mL/h) = (目标剂量 × 60 × 体重) ÷ 药液浓度 (μg/mL)",
+      "patientFields": [
+        "weight"
+      ],
+      "sources": [
+        "chp-clinical",
+        "ssc-sepsis"
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "id": "cha2ds2",
+      "name": "CHA₂DS₂-VASc 房颤卒中评分",
+      "short": "CHA₂DS₂-VASc",
+      "icon": "❤️",
+      "purpose": "房颤抗凝启动决策 (男≥2 / 女≥3 强推荐抗凝; 男1/女2 考虑)",
+      "patientFields": [
+        "age",
+        "sex",
+        "diagnosis"
+      ],
+      "sources": [
+        "cma-af",
+        "esc-guidelines"
+      ]
+    },
+    {
+      "id": "hasbled",
+      "name": "HAS-BLED 出血风险评分",
+      "short": "HAS-BLED",
+      "icon": "🩸",
+      "purpose": "≥3 提示高出血风险，提示积极纠可逆危险因素而非停用抗凝",
+      "patientFields": [
+        "age",
+        "diagnosis",
+        "inr"
+      ],
+      "sources": [
+        "cma-af",
+        "esc-guidelines"
+      ]
+    },
+    {
+      "id": "curb65",
+      "name": "CURB-65 社区肺炎分层",
+      "short": "CURB-65",
+      "icon": "🫁",
+      "purpose": "0–1 门诊; 2 住院; 3–5 重症/ICU 评估",
+      "patientFields": [
+        "age",
+        "bun",
+        "sbp",
+        "dbp",
+        "rr"
+      ],
+      "sources": [
+        "cma-resp",
+        "idsa-abx"
+      ]
+    },
+    {
+      "id": "gcs",
+      "name": "GCS 格拉斯哥昏迷评分",
+      "short": "GCS 昏迷",
+      "icon": "🧠",
+      "purpose": "E(1–4) + V(1–5) + M(1–6) = 3–15 分；≤8 昏迷须考虑气道保护",
+      "patientFields": [],
+      "sources": [
+        "pmph-im",
+        "cma-stroke"
+      ]
+    },
+    {
+      "id": "childPugh",
+      "name": "Child-Pugh 肝功能分级",
+      "short": "Child-Pugh",
+      "icon": "🧪",
+      "purpose": "5–6 分 A 级; 7–9 分 B 级; 10–15 分 C 级（直接决定诸多药物禁用/减量）",
+      "patientFields": [
+        "tbil",
+        "alb",
+        "inr"
+      ],
+      "sources": [
+        "aasld-easl",
+        "cma-gi"
+      ]
+    },
+    {
+      "id": "qsofa",
+      "name": "qSOFA 床旁脓毒症预警",
+      "short": "qSOFA",
+      "icon": "🚨",
+      "purpose": "RR ≥22、意识改变、SBP ≤100 占 ≥2 项立刻深入筛查器官衰竭",
+      "patientFields": [
+        "rr",
+        "sbp"
+      ],
+      "sources": [
+        "ssc-sepsis",
+        "intl-consensus-sepsis"
+      ]
+    }
+  ]
+}

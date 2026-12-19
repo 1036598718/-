@@ -1,0 +1,77 @@
+{
+  "id": "emergency-poisoning",
+  "title": "急性中毒",
+  "kindLabel": "急诊ICU · 中毒与物理损伤",
+  "deptTitle": "急诊ICU",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "ucsf-hospitalist",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "ucsf-hospitalist": "2024 Online/Print",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [
+    "gcs",
+    "ag"
+  ],
+  "relatedDrugs": [
+    "atropine",
+    "naloxone"
+  ],
+  "relatedScripts": [
+    "acls"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>生命支持第一</strong>：昏迷保护气道、抽搐镇静（地西泮）、休克补液升压、测指尖血糖与心电图 QT 间期。",
+        "<strong>核心特效解毒剂速查</strong>：",
+        "<strong>有机磷农药</strong>：立刻 <strong>阿托品</strong> 静脉达到阿托品化 + <strong>氯解磷定</strong> 复能胆碱酯酶。",
+        "<strong>阿片类过量</strong>：呼吸 &lt;10 次/分立刻 <strong>纳洛酮</strong> 0.4 mg iv 小步滴定。",
+        "<strong>对乙酰氨基酚</strong>：立刻 <strong>N-乙酰半胱氨酸 NAC</strong>（最佳时间窗 8 小时内）。",
+        "<strong>苯二氮䓬类</strong>：呼吸抑制或深昏迷备 <strong>氟马西尼</strong>（慎用于合用三环抗抑郁药者，防诱发难治性癫痫）。",
+        "<strong>一氧化碳中毒</strong>：高流量纯氧或高压氧舱，警惕 2–40 天迟发性脑病。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>洗胃窗口</strong>：清醒无禁忌吞毒 <strong>1 小时内</strong> 洗胃最有效，强酸强碱腐蚀剂、昏迷未插管及百草枯极晚期的剧烈刺激严格禁忌。",
+        "<strong>渗透压与 AG 线索</strong>：高阴离子间隙代酸伴高渗透压间隙警惕 <strong>甲醇、乙二醇中毒</strong>。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "急性中毒三大禁忌",
+      "bodyHtml": "1. <strong>强酸、强碱腐蚀性毒物</strong> 绝对禁忌洗胃与催吐，防食管胃穿孔。<br>2. <strong>百草枯中毒</strong> 禁忌常规高浓度吸氧（会加速肺纤维化），仅在 PaO₂ &lt;40 mmHg 时低流量给氧。<br>3. <strong>阿托品化指征</strong> 应看皮肤干、肺部湿啰音消失、心率 90–100 次/分，切忌仅凭瞳孔散大过量致阿托品中毒谵妄。"
+    }
+  ]
+}

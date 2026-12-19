@@ -1,0 +1,136 @@
+{
+  "id": "script-dka-hhs",
+  "rawId": "dka-hhs",
+  "title": "高血糖危象",
+  "kindLabel": "夜班抢救剧本 · 内分泌危象",
+  "isScript": true,
+  "isSymptom": false,
+  "timerMinutes": 60,
+  "timerLoop": false,
+  "timerLabel": "DKA/HHS 每 1h 复测血糖 · 2h 复查血钾血气",
+  "sources": [
+    "intl-consensus-hgc",
+    "ada-soc",
+    "cma-dm",
+    "cn-consensus-hgc-bg"
+  ],
+  "verifiedEditions": {
+    "intl-consensus-hgc": "2024 International Consensus",
+    "ada-soc": "2026",
+    "cma-dm": "2024 年版",
+    "cn-consensus-hgc-bg": "2024 共识"
+  },
+  "relatedCalcs": [
+    "corrNa",
+    "osm",
+    "ag",
+    "pump"
+  ],
+  "relatedDrugs": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "anchor": "sec-0",
+      "raw": "🚨 「医生，XX 床血糖爆表测不出 (HI)、呼吸深快 / 意识模糊！」（DKA / HHS）",
+      "anchorLabel": "「医生，XX 床血糖爆表测不出 (HI)、呼吸深快 / 意识模糊！」",
+      "html": "🚨 「医生，XX 床血糖爆表测不出 (HI)、呼吸深快 / 意识模糊！」（DKA / HHS）"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "分型",
+        "血糖切点",
+        "血酮与渗透压",
+        "胰岛素起始速度"
+      ],
+      "rows": [
+        [
+          "<strong>DKA / eDKA</strong>",
+          "<strong>≥11.1</strong> mmol/L（<strong>用 SGLT2i 正常血糖 eDKA 可仅 8–13!</strong>）",
+          "<strong>β-OHB ≥3.0</strong> + <strong>pH &lt;7.3 或 HCO₃⁻ &lt;18</strong>",
+          "确认 K⁺ ≥3.5 后 <strong>0.1 U/kg/h</strong>"
+        ],
+        [
+          "<strong>HHS</strong>",
+          "<strong>≥33.3</strong> mmol/L",
+          "β-OHB &lt;3.0，pH ≥7.3，<strong>有效血渗 ≥320</strong>",
+          "先充分扩容！确认 K⁺ ≥3.5 后减半 <strong>0.05 U/kg/h</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "✅ 抢救室操作 Checklist",
+      "anchorLabel": "抢救室操作 Checklist",
+      "html": "✅ 抢救室操作 Checklist"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "第 1 分钟抽血 + MOVE：吸氧、心电、建双路静脉；急查 动脉血气 (pH/K⁺/Lac) + 血酮 β-OHB + 生化电解质 + 血常规 + 降钙素原 + 12导联ECG（排查感染/心梗诱因！）。",
+          "html": "<strong>第 1 分钟抽血 + MOVE</strong>：吸氧、心电、建双路静脉；急查 <strong>动脉血气 (pH/K⁺/Lac) + 血酮 β-OHB + 生化电解质 + 血常规 + 降钙素原 + 12导联ECG</strong>（排查感染/心梗诱因！）。"
+        },
+        {
+          "raw": "第 1 小时先扩容补液：首小时 0.9% NS 500–1000 mL（休克加重扩；高龄心衰慢扩听肺啰音）。计算『校正血钠』决定第 2 小时起换 0.45% NS 还是继续 0.9% NS。",
+          "html": "<strong>第 1 小时先扩容补液</strong>：首小时 <strong>0.9% NS 500–1000 mL</strong>（休克加重扩；高龄心衰慢扩听肺啰音）。计算『校正血钠』决定第 2 小时起换 0.45% NS 还是继续 0.9% NS。"
+        },
+        {
+          "raw": "守死血钾红线再开胰岛素！：",
+          "html": "<strong>守死血钾红线再开胰岛素！</strong>："
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<code>K⁺ &lt;3.5 mmol/L</code>：<strong>严禁启胰岛素！</strong>立刻先每小时补钾 <code>10–20 mmol/h</code> 至 <code>≥3.5</code>；",
+        "<code>K⁺ 3.5–5.2</code>：每升液加 <code>10% KCl 15–20 mL (1.5–2.0 g)</code> 同步静滴维持 <code>K⁺ 4.0–5.0</code>；",
+        "<code>K⁺ ≥5.3</code>：暂不补钾，每 2h 复查一旦降至 <code>&lt;5.2</code> 立刻补钾。"
+      ]
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "启常规胰岛素微泵 (50 U + 0.9% NS 至 50 mL = 1 U/mL)：DKA 0.1 U/kg/h / HHS 0.05 U/kg/h，控制降糖速度 3–4 mmol/L/h。",
+          "html": "<strong>启常规胰岛素微泵</strong> (<code>50 U + 0.9% NS 至 50 mL = 1 U/mL</code>)：DKA <code>0.1 U/kg/h</code> / HHS <code>0.05 U/kg/h</code>，控制降糖速度 <code>3–4 mmol/L/h</code>。"
+        },
+        {
+          "raw": "糖降到切点及时加糖防酮症反跳：DKA 血糖降至 ≤13.9（HHS ≤16.7）时，液体加 5% 葡萄糖（或糖盐） 并将胰岛素泵速调小至 0.02–0.05 U/kg/h，保持血糖 8.3–11.1 直至血酮 <0.6、AG ≤12、HCO₃⁻ ≥18。",
+          "html": "<strong>糖降到切点及时加糖防酮症反跳</strong>：DKA 血糖降至 <code>≤13.9</code>（HHS <code>≤16.7</code>）时，液体加 <strong>5% 葡萄糖（或糖盐）</strong> 并将胰岛素泵速调小至 <code>0.02–0.05 U/kg/h</code>，保持血糖 <code>8.3–11.1</code> 直至血酮 <code>&lt;0.6</code>、AG <code>≤12</code>、HCO₃⁻ <code>≥18</code>。"
+        },
+        {
+          "raw": "停泵闭环防反跳：已能进食且酮症酸中毒解除，必须先皮下注射基础+餐时胰岛素，重叠 1–2 小时 后才能关闭静脉胰岛素泵！",
+          "html": "<strong>停泵闭环防反跳</strong>：已能进食且酮症酸中毒解除，<strong>必须先皮下注射基础+餐时胰岛素，重叠 <code>1–2 小时</code> 后才能关闭静脉胰岛素泵！</strong>"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "DKA / HHS 三大死线",
+      "bodyHtml": "- <strong>低钾未补禁开泵</strong> → 致死性室颤！<br>- <strong>勿轻易推碳酸氢钠</strong> → 仅成人动脉 <code>pH &lt;6.9–7.0</code> 慎重小量，过度纠酸反致脑水肿、反跳低钾及加重组织缺氧！<br>- <strong>单看指尖血糖好转切勿立刻关泵</strong> → 酮体未清关泵立刻二次酸中毒！"
+    }
+  ]
+}

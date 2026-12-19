@@ -1,0 +1,53 @@
+name: Build Unsigned iOS IPA
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+        run: command -v xcodegen >/dev/null || brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build unsigned Release app
+        run: |
+          xcodebuild \
+            -project ClinicalRotation.xcodeproj \
+            -scheme ClinicalRotation \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            build
+
+      - name: Package ClinicalRotation.ipa
+        run: |
+          APP_PATH="build/Build/Products/Release-iphoneos/ClinicalRotation.app"
+          test -d "$APP_PATH"
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -qry ClinicalRotation.ipa Payload
+          ls -lh ClinicalRotation.ipa
+
+      - name: Upload ClinicalRotation.ipa artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ClinicalRotation-ipa
+          path: ClinicalRotation.ipa
+          retention-days: 90

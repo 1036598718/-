@@ -1,0 +1,121 @@
+{
+  "id": "rheum-gout",
+  "title": "痛风",
+  "kindLabel": "风湿 · 关节炎与晶体病",
+  "deptTitle": "风湿",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-rheum",
+    "eular-acr",
+    "cecil"
+  ],
+  "verifiedEditions": {
+    "cma-rheum": "2024 版",
+    "eular-acr": "2024",
+    "cecil": "27e (2024)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "febuxostat",
+    "hydrocortisone_steroids"
+  ],
+  "relatedScripts": [],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>急性发作首诊两大『绝不能干』</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>发作期绝对不要新启降尿酸药</strong>（别嘌醇/非布司他/苯溴马隆），也不能把原先一直按时在吃的降尿酸药突然全停掉！（血尿酸剧烈波动均会拉长加剧发作！）",
+        "<strong>约 30% 急性痛风发作当晚测血尿酸正常 (<code>&lt;420</code>)</strong>——绝不能因为当时尿酸正常就否定痛风！"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>急性期一线止痛（起病 24h 内启动最快）</strong>三选一（看肾功/胃肠）：",
+        "<strong>秋水仙碱小剂量方案</strong>：首剂 <code>1.0 mg</code>，1 小时后 <code>0.5 mg</code>，之后每日 <code>0.5 mg qd/bid</code>（<strong>彻底废弃老旧每小时吃到呕吐腹泻的高毒写法！eGFR &lt;30 避免！</strong>）；",
+        "<strong>短期 NSAIDs</strong>：如依托考昔 <code>120 mg qd × 3–5d</code>（CKD/消化溃疡/心衰慎忌！）；",
+        "<strong>口服短程糖皮质激素</strong>（<strong>CKD/肾衰/胃溃疡首选最安全！</strong>）：泼尼松 <code>30 mg/d × 3–5 天</code> 或肌注复方倍他米松 1 支，盯血糖！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 长期降尿酸目标与筛查",
+      "anchorLabel": "长期降尿酸目标与筛查",
+      "html": "📖 长期降尿酸目标与筛查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "患者分层",
+        "长期血尿酸达标靶值",
+        "选药与筛查铁律"
+      ],
+      "rows": [
+        [
+          "<strong>一般反复痛风患者</strong>",
+          "<strong><code>&lt; 360 μmol/L</code></strong>",
+          "急性控制稳定 <strong>2 周后</strong> 小剂量起步降尿酸；头 3–6 月联小剂秋水仙碱 <code>0.5 mg qd</code> 防『溶晶转移发作』"
+        ],
+        [
+          "<strong>合并痛风石 / 慢性关节破坏 / 频繁发作</strong>",
+          "<strong><code>&lt; 300 μmol/L</code></strong> (最低不建议 <code>&lt;180</code>)",
+          "注意别嘌醇前汉族 <strong>必查 HLA-B*5801</strong> 基因！防致命剥脱性皮炎！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "痛风用药四大致命禁区",
+      "bodyHtml": "- <strong>正在用硫唑嘌呤 / 巯嘌呤的移植/风湿患者开非布司他或别嘌醇</strong> → 致命全血骨髓衰竭！<br>- <strong>CKD 合并高尿酸急性关节炎开依托考昔/双氯芬酸</strong> → 瞬间诱发急性肾衰加重 + 消化道出血（优选短程口服泼尼松！）。<br>- <strong>汉族患者不查 HLA-B*5801 直接 100 mg tid 猛吃别嘌醇</strong> → 高发致死性超敏综合征 SJS/TEN！<br>- <strong>忽略诱因排查</strong>：急性发作常与饮酒/海鲜、大汗脱水及住院新加 <strong>氢氯噻嗪/呋塞米</strong> 利尿剂密切相关。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动肾内科（CKD 选非布司他避开 NSAIDs）、内分泌科（高尿酸与肥胖/糖尿病/IR 共管及激素调糖）。"
+      ]
+    }
+  ]
+}

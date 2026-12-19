@@ -1,0 +1,130 @@
+{
+  "id": "cardio-af",
+  "title": "心房颤动",
+  "kindLabel": "心内 · 心律失常与电生理",
+  "deptTitle": "心内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-af",
+    "esc-guidelines",
+    "braunwald",
+    "ata-endo"
+  ],
+  "verifiedEditions": {
+    "cma-af": "2023 版",
+    "esc-guidelines": "2024–2025",
+    "braunwald": "12e (2022)",
+    "ata-endo": "2023–2025"
+  },
+  "relatedCalcs": [
+    "cha2ds2",
+    "hasbled",
+    "egfr",
+    "pump"
+  ],
+  "relatedDrugs": [
+    "amiodarone",
+    "rivaroxaban",
+    "dabigatran",
+    "warfarin",
+    "metoprolol_succinate"
+  ],
+  "relatedScripts": [
+    "acls",
+    "acute-heart-failure"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>新发房颤入院必排三大可逆病因</strong>：<strong>查 <code>TSH/FT4</code> 排甲亢</strong>、查电解质 <code>K⁺/Mg²⁺</code>、查心超看<strong>瓣膜（尤其二尖瓣狭窄！）与左房大小</strong>及<strong>急性感染/饮酒/PE</strong>。",
+        "<strong>夜班快室率房颤 (HR 150–170 次/分)</strong>：",
+        "<strong>血流动力学不稳</strong>（低血压休克 / 急性肺水肿 / 剧烈胸痛意识模糊）→ 镇静后立刻 <strong>同步电复律 (<code>120–200 J</code>)</strong>！",
+        "<strong>稳定无心衰/低血压</strong> → <strong>静脉 β 阻滞剂（美托洛尔/艾司洛尔）</strong> 或地尔硫卓降室率；<strong>合并 HFrEF/失代偿心衰</strong> → <strong>西地兰 (去乙酰毛花苷 <code>0.2–0.4 mg iv</code>)</strong> 或 <strong>胺碘酮 (<code>150 mg + 5%GS 慢推</code>)</strong>！",
+        "<strong>抗凝铁律</strong>：非瓣膜性房颤 <code>CHA₂DS₂-VASc</code> 男 <code>≥2</code> / 女 <code>≥3</code> 强推荐抗凝（ESC 2024 已提倡去性别 <code>CHA₂DS₂-VA ≥2</code>），首选 <strong>DOAC (利伐沙班/达比加群/阿哌沙班)</strong>；<strong>中重度二尖瓣狭窄与机械瓣置换绝对只能用华法林 (<code>INR 2.0–3.0/2.5–3.5</code>)！</strong>"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "📖 诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>抗凝前 2 分钟双评分</strong>：同时算 <strong><code>CHA₂DS₂-VASc</code>（算卒中血栓风险）</strong> 与 <strong><code>HAS-BLED</code>（算出血风险，≥3 只代表『更积极控制高血压、停掉无关 NSAIDs、监测肾功』而非放弃抗凝！）</strong>。",
+        "<strong>复律前『48 小时红线』</strong>：持续或未知持续时间 <strong><code>≥24–48h</code></strong> 未规范抗凝的房颤，禁止直接药物或电复律（血栓脱落即刻脑栓塞！）——必须 <strong>规范抗凝满 3 周</strong> 或行 <strong>经食管心超 (TEE) 排除左心耳血栓</strong>，复律后再连续抗凝至少 <strong>4 周</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "💊 治疗方案",
+      "anchorLabel": "治疗方案",
+      "html": "💊 治疗方案"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>长期节律与室率目标</strong>：一般宽松静息心率 <strong><code>&lt;110 次/分</code></strong>（症状明显或心动过速心肌病压至 <code>&lt;80</code>）；早年阵发/持续 AF 积极心内科评估导管射频/脉冲场消融 (<code>PFA</code>) 获益明确。",
+        "<strong>常用抗凝按肾功选择</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>利伐沙班</strong>：CrCl ≥50 用 <code>20 mg qd</code> 晚饭中同服；<code>15–49</code> 用 <code>15 mg qd</code>；<code>&lt;15</code> 禁；",
+        "<strong>达比加群</strong>：<code>150 mg bid</code>（≥80岁 / CrCl 30–49 / HAS-BLED ≥3 用 <code>110 mg bid</code>）；<code>CrCl &lt;30</code> <strong>绝对禁用</strong>，不可拆胶囊！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "房颤四大陷阱",
+      "bodyHtml": "- <strong>预激综合征 (WPW) 合并宽 QRS 不规则快房颤</strong> → <strong>绝对禁用地高辛、维拉帕米、地尔硫卓、腺苷与普通静脉 β 阻滞</strong>（阻断房室结加速旁路前传立变室颤！首选电复律或普鲁卡因胺/伊布利特）。<br>- <strong>机械瓣膜 / 中重度风湿二尖瓣狭窄开利伐沙班/达比加群</strong> → 极易瓣膜血栓卡瓣与致命卒中！<br>- <strong>胺碘酮用 0.9% 生理盐水稀释</strong> → 析出浑浊失效，必须 <code>5% 葡萄糖</code> 配液！<br>- <strong>未查 TEE/未抗凝足 3 周直接给超过 48h 房颤推胺碘酮转窦律</strong> → 转律脱落致大面积脑梗！"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-4",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动神经内科『房颤合并急性脑梗后 1-3-6-12 天抗凝重启窗』及内分泌科『甲亢心房颤 / 胺碘酮致甲功异常 (AIT/AIH) 3–6 月监测』。"
+      ]
+    }
+  ]
+}

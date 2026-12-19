@@ -1,0 +1,57 @@
+{
+  "id": "sym-fever-sepsis",
+  "title": "急性发热与寒战高热分流",
+  "kindLabel": "急诊主诉分流 SOP",
+  "isScript": false,
+  "isSymptom": true,
+  "sources": [
+    "ssc-sepsis",
+    "idsa-abx",
+    "csco-heme-onco"
+  ],
+  "verifiedEditions": {
+    "ssc-sepsis": "2021 (Latest Full Edition)",
+    "idsa-abx": "2024 AMR / IDSA",
+    "csco-heme-onco": "2025 版"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 问诊核心四查",
+      "anchorLabel": "问诊核心四查",
+      "html": "⚡ 问诊核心四查"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>服药与免疫史</strong>：是否在吃 <strong>甲巯咪唑/PTU (查 ANC 排粒缺!)</strong>、近期化疗、生物制剂或大剂量激素？",
+        "<strong>植入物与导管</strong>：有无深静脉导管/输液港、人工瓣膜、泌尿置管或人工关节？",
+        "<strong>逐一扫描灶点</strong>：咳嗽脓痰 (肺)、尿痛腰痛/梗阻结石 (泌尿脓毒)、右上腹痛黄疸 (急性胆管炎)、颈强头痛 (颅内感染)、皮肤蜂窝织炎 (糖尿病足/坏死性筋膜炎)。",
+        "<strong>评估 qSOFA / 休克</strong>：RR ≥22、神志差、SBP ≤100、皮肤花斑。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "💊 首诊规范",
+      "anchorLabel": "首诊规范",
+      "html": "💊 首诊规范"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>抗菌药之前留双套血培养 + 降钙素原 PCT + 血常规 ANC + 血气乳酸 + 对应影像</strong>。",
+        "<strong>发热粒缺 (ANC &lt;0.5)</strong> 或 <strong>脓毒性休克</strong> 必须在 <strong>60 分钟内</strong> 用上首剂全量广谱抗菌药。",
+        "<strong>重要避坑</strong>：勿见发热未查明直接猛推地塞米松退热掩盖病情与加重潜在播散感染！"
+      ]
+    }
+  ]
+}

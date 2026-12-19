@@ -1,0 +1,87 @@
+{
+  "id": "dept-gastro-overview",
+  "title": "消化内科",
+  "kindLabel": "消化 · 入科生存包",
+  "deptTitle": "消化",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "pmph-im",
+    "sleisenger-gi",
+    "cma-gi",
+    "aasld-easl"
+  ],
+  "verifiedEditions": {
+    "pmph-im": "第 10 版 (2024)",
+    "sleisenger-gi": "11e (2021)",
+    "cma-gi": "2023–2024 版",
+    "aasld-easl": "2024"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "入院常规检查",
+      "anchorLabel": "入院常规检查",
+      "html": "入院常规检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>常规评估</strong>：血常规与网织红、大便常规加潜血、肝肾功、前白蛋白、血氨、淀粉酶与脂肪酶、凝血与血型交叉配血。",
+        "<strong>病因与肿瘤</strong>：乙肝两对半、丙肝抗体、AFP、CEA、CA19-9、幽门螺杆菌检测。",
+        "<strong>影像检查</strong>：腹部超声、腹部增强 CT、肝硬化患者查胃镜与肝弹性测定。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "每日查房核对",
+      "anchorLabel": "每日查房核对",
+      "html": "每日查房核对"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "活动性出血及急性胰腺炎患者核对禁食水、液体复苏及血压尿量趋势",
+          "html": "活动性出血及急性胰腺炎患者核对禁食水、液体复苏及血压尿量趋势"
+        },
+        {
+          "raw": "肝硬化患者关注性格行为改变及扑翼样震颤，预防肝性脑病并保持每日排便通畅",
+          "html": "肝硬化患者关注性格行为改变及扑翼样震颤，预防肝性脑病并保持每日排便通畅"
+        },
+        {
+          "raw": "核查腹水穿刺或肝硬化出血患者白蛋白、特利加压素及预防性抗菌药应用",
+          "html": "核查腹水穿刺或肝硬化出血患者白蛋白、特利加压素及预防性抗菌药应用"
+        },
+        {
+          "raw": "非甾体抗炎药或双抗用药者评估胃镜检查及质子泵抑制剂保护指征",
+          "html": "非甾体抗炎药或双抗用药者评估胃镜检查及质子泵抑制剂保护指征"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "核心操作要点",
+      "anchorLabel": "核心操作要点",
+      "html": "核心操作要点"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>诊断性腹腔穿刺</strong>：疑自发性细菌性腹膜炎必须先行腹水常规、生化及床旁注入血培养瓶，计算血清-腹水白蛋白梯度 SAAG。",
+        "<strong>内镜前准备</strong>：上消化道出血稳定循环、禁食并静脉应用 PPI，必要时予红霉素促胃排空改善视野。"
+      ]
+    }
+  ]
+}

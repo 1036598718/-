@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="auto" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+  <title>临床轮转口袋助手</title>
+  <link rel="stylesheet" href="./app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-nav">
+      <div class="nav-left" id="navLeft"></div>
+      <div class="nav-title" id="navTitle">急救</div>
+      <div class="nav-right" id="navRight"></div>
+    </header>
+
+    <div id="floatingTimerBar" class="floating-timer-bar" hidden></div>
+
+    <main class="app-main" id="appMain">
+      <div class="empty-state">加载中…</div>
+    </main>
+
+    <nav class="tab-bar" id="tabBar">
+      <button class="tab-item" data-tab="emergency" type="button">
+        <span class="tab-ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6.2v5.6c0 4.9 3.2 8.9 7.5 10.2 4.3-1.3 7.5-5.3 7.5-10.2V6.2L12 3z"/><path d="M7.5 12.2h2.2l1.4-3.2 1.8 6 1.4-2.8h2.2"/></svg></span>
+        <span>急救</span>
+      </button>
+      <button class="tab-item" data-tab="departments" type="button">
+        <span class="tab-ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4v18"/><path d="M19 21V11l-7-4"/><path d="M8.5 9.5h.01M8.5 13h.01M8.5 16.5h.01"/></svg></span>
+        <span>科室</span>
+      </button>
+      <button class="tab-item" data-tab="patients" type="button">
+        <span class="tab-ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h20"/><path d="M2 12v7"/><path d="M22 14v5"/><path d="M6 12h12a4 4 0 0 1 4 4v1H2v-3a2 2 0 0 1 2-2z"/><circle cx="7" cy="8.8" r="2"/></svg></span>
+        <span>管床</span>
+      </button>
+      <button class="tab-item" data-tab="drugs" type="button">
+        <span class="tab-ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 20.5 3.5 13.5a4.95 4.95 0 1 1 7-7l7 7a4.95 4.95 0 1 1-7 7Z"/><path d="m8.5 8.5 7 7"/></svg></span>
+        <span>药库</span>
+      </button>
+      <button class="tab-item" data-tab="tools" type="button">
+        <span class="tab-ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/></svg></span>
+        <span>工具</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- 通用抽屉弹窗（检验临床意义 / 循证文献详情 / OCR 识别核对 / 医嘱快速录入） -->
+  <div id="hbModal" class="hb-modal" hidden>
+    <div class="hb-modal-backdrop" id="hbModalBackdrop"></div>
+    <div class="hb-modal-sheet">
+      <div class="hb-modal-head">
+        <div class="hb-modal-title" id="hbModalTitle">详情</div>
+        <button class="hb-modal-close" id="hbModalClose" type="button">✕</button>
+      </div>
+      <div class="hb-modal-body" id="hbModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 双指捏合缩放全屏灯箱 -->
+  <div id="lightbox" class="lightbox" hidden>
+    <div class="lb-topbar">
+      <div class="lb-caption" id="lbCaption">医学图谱</div>
+      <span class="lb-zoom-pct" id="lbZoomPct">100%</span>
+      <button class="lb-close" id="lbClose" type="button">✕</button>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <img class="lb-media" id="lbMedia" alt="医学高清图谱">
+    </div>
+    <div class="lb-toolbar">
+      <button class="lb-tool-btn" id="lbZoomOut" type="button">－</button>
+      <button class="lb-tool-btn" id="lbFit" type="button">适应屏</button>
+      <button class="lb-tool-btn" id="lbReset" type="button">放大看</button>
+      <button class="lb-tool-btn" id="lbZoomIn" type="button">＋</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="./vendor/mermaid.min.js" defer></script>
+  <script src="./core.js" defer></script>
+  <script src="./drug-mech-maps.js" defer></script>
+  <script src="./clinical-views.js" defer></script>
+  <script src="./workbench-views.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

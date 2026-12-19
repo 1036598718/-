@@ -1,0 +1,1170 @@
+{
+  "version": "2.0",
+  "note": "全院通用医学核心名词与指南缩略词 A–Z 速查词典（超过 110 条高频临床缩写）。",
+  "terms": [
+    {
+      "abbr": "2hPG",
+      "en": "2-Hour Plasma Glucose",
+      "zh": "糖负荷后 2 小时血糖",
+      "note": "75g OGTT 2h ≥11.1 诊断糖尿病，7.8–11.0 为 IGT"
+    },
+    {
+      "abbr": "ABG",
+      "en": "Arterial Blood Gas",
+      "zh": "动脉血气分析",
+      "note": "急诊 30 秒必看三项：pH、K⁺、Lac；评估 I/II 型呼衰与 AG 代酸"
+    },
+    {
+      "abbr": "ABI",
+      "en": "Ankle-Brachial Index",
+      "zh": "踝肱指数",
+      "note": "正常 0.91–1.30；≤0.90 提示下肢动脉狭窄，>1.30 提示动脉钙化"
+    },
+    {
+      "abbr": "ACEI",
+      "en": "Angiotensin-Converting Enzyme Inhibitor",
+      "zh": "血管紧张素转换酶抑制剂",
+      "note": "护心肾基石；与 ARNI 切换须停药 ≥36h 防血管水肿；查 ARR 致假阴性"
+    },
+    {
+      "abbr": "ACLS",
+      "en": "Advanced Cardiovascular Life Support",
+      "zh": "高级心血管生命支持",
+      "note": "高质量 CPR 每 2 min 换人 + 早除颤 + 肾上腺素/胺碘酮 + 5H5T 排可逆病因"
+    },
+    {
+      "abbr": "ACS",
+      "en": "Acute Coronary Syndrome",
+      "zh": "急性冠脉综合征",
+      "note": "含 STEMI/NSTEMI/UA；胸痛 10 min 拉 ECG，先排主动脉夹层再双抗"
+    },
+    {
+      "abbr": "ACTH",
+      "en": "Adrenocorticotropic Hormone",
+      "zh": "促肾上腺皮质激素",
+      "note": "须预冷 EDTA 管冰浴 30 min 内送检！08:00 最高，鉴别原发 vs 垂体性肾皮减"
+    },
+    {
+      "abbr": "AD",
+      "en": "Aortic Dissection",
+      "zh": "主动脉夹层",
+      "note": "突发撕裂胸背痛/双臂压差 >20；先艾司洛尔控心率后控压，严禁抗栓溶栓！"
+    },
+    {
+      "abbr": "ADA",
+      "en": "American Diabetes Association",
+      "zh": "美国糖尿病学会",
+      "note": "每年 1 月发诊疗标准：非重症住院控糖 7.8–10.0 mmol/L"
+    },
+    {
+      "abbr": "AECOPD",
+      "en": "Acute Exacerbation of COPD",
+      "zh": "慢阻肺急性加重",
+      "note": "控制性氧疗 SpO₂ 88%–92%，pH <7.35 伴高碳酸血症尽早无创通气"
+    },
+    {
+      "abbr": "AF",
+      "en": "Atrial Fibrillation",
+      "zh": "心房颤动",
+      "note": "依 CHA₂DS₂-VASc 抗凝；瓣膜/机械瓣仅用华法林，其余优选 DOAC"
+    },
+    {
+      "abbr": "AG",
+      "en": "Anion Gap",
+      "zh": "阴离子间隙",
+      "note": "Na⁺ - (Cl⁻ + HCO₃⁻) 正常 8–16；低白蛋白每降 10 g/L 校正 AG +2.5"
+    },
+    {
+      "abbr": "AKI",
+      "en": "Acute Kidney Injury",
+      "zh": "急性肾损伤",
+      "note": "48h SCr 升 ≥26.5 μmol/L 或 7d 升 ≥1.5 倍基线或尿量 <0.5 mL/kg/h ×6h"
+    },
+    {
+      "abbr": "ALT / AST",
+      "en": "Alanine / Aspartate Aminotransferase",
+      "zh": "丙氨酸氨基转移酶 / 天门冬氨酸氨基转移酶",
+      "note": "孤立 AST 升查 CK 排横纹肌溶解；Hy's 法则警惕重症药肝"
+    },
+    {
+      "abbr": "ANCA",
+      "en": "Anti-Neutrophil Cytoplasmic Antibodies",
+      "zh": "抗中性粒细胞胞浆抗体",
+      "note": "RPGN 伴咯血立查 MPO/PR3；PTU 长期使用可诱发药物性 ANCA 血管炎"
+    },
+    {
+      "abbr": "ANC",
+      "en": "Absolute Neutrophil Count",
+      "zh": "中性粒细胞绝对值",
+      "note": "<0.5 ×10⁹/L 为粒缺红线：立刻停可疑药(ATD/化疗)，发热 60min 内抗菌"
+    },
+    {
+      "abbr": "APS",
+      "en": "Antiphospholipid Syndrome",
+      "zh": "抗磷脂综合征",
+      "note": "三阳性高危动静脉血栓只能用华法林（禁 DOAC!）"
+    },
+    {
+      "abbr": "APTT",
+      "en": "Activated Partial Thromboplastin Time",
+      "zh": "活化部分凝血活酶时间",
+      "note": "监测普通肝素（目标 1.5–2.5×）；1:1 纠正试验鉴别狼疮抗凝物"
+    },
+    {
+      "abbr": "ARB",
+      "en": "Angiotensin Receptor Blocker",
+      "zh": "血管紧张素 II 受体拮抗剂",
+      "note": "DKD/高血压/心衰核心护肾降压药，与 ACEI 禁忌双阻断"
+    },
+    {
+      "abbr": "ARDS",
+      "en": "Acute Respiratory Distress Syndrome",
+      "zh": "急性呼吸窘迫综合征",
+      "note": "氧合指数 PaO₂/FiO₂ ≤300，肺保护小潮气量通气"
+    },
+    {
+      "abbr": "ARNI",
+      "en": "Angiotensin Receptor-Neprilysin Inhibitor",
+      "zh": "血管紧张素受体脑啡肽酶抑制剂",
+      "note": "沙库巴曲缬沙坦；ACEI 转 ARNI 停 ≥36h；评估疗效改查 NT-proBNP"
+    },
+    {
+      "abbr": "ARR",
+      "en": "Aldosterone-to-Renin Ratio",
+      "zh": "血浆醛固酮/肾素比值",
+      "note": "原醛筛查试验；测前补钾 ≥3.5 并洗脱螺内酯/RASi/β阻滞，立位 2h"
+    },
+    {
+      "abbr": "ASCVD",
+      "en": "Atherosclerotic Cardiovascular Disease",
+      "zh": "动脉粥样硬化性心血管疾病",
+      "note": "极高危 LDL-C 严控 <1.4 mmol/L 且降幅 ≥50%"
+    },
+    {
+      "abbr": "ATD",
+      "en": "Antithyroid Drug",
+      "zh": "抗甲状腺药物 (MMI/PTU)",
+      "note": "发高热咽痛立刻停药查血常规排粒缺；破坏性甲状腺炎禁用"
+    },
+    {
+      "abbr": "AVB",
+      "en": "Atrioventricular Block",
+      "zh": "房室传导阻滞",
+      "note": "二度 II 型/三度伴症状阿托品多无效，立刻经皮起搏或异丙肾"
+    },
+    {
+      "abbr": "BALF",
+      "en": "Bronchoalveolar Lavage Fluid",
+      "zh": "支气管肺泡灌洗液",
+      "note": "侵袭曲霉查 GM、PCP 与结核病原敏感性远超痰液"
+    },
+    {
+      "abbr": "β-OHB",
+      "en": "Beta-Hydroxybutyrate",
+      "zh": "血 β-羟丁酸",
+      "note": "≥3.0 mmol/L 诊断 DKA 酮症金标准；比尿酮更准反映缓解"
+    },
+    {
+      "abbr": "BNP",
+      "en": "B-Type Natriuretic Peptide",
+      "zh": "B 型利钠肽",
+      "note": "急诊 <100 pg/mL 基本排除急性心衰；用 ARNI 期间会反升"
+    },
+    {
+      "abbr": "BUN",
+      "en": "Blood Urea Nitrogen",
+      "zh": "血尿素氮",
+      "note": "上消化道出血、高分解或脱水时不成比例升高；CURB-65 >7 计 1 分"
+    },
+    {
+      "abbr": "CA-AKI",
+      "en": "Contrast-Associated Acute Kidney Injury",
+      "zh": "造影剂相关急性肾损伤",
+      "note": "eGFR <30 (或 <45 伴 DM/HF) 术前后 NS 1 mL/kg/h 水化并停二甲双胍"
+    },
+    {
+      "abbr": "CAG",
+      "en": "Coronary Angiography",
+      "zh": "冠状动脉造影",
+      "note": "ACS 确诊与介入治疗金标准"
+    },
+    {
+      "abbr": "CAP",
+      "en": "Community-Acquired Pneumonia",
+      "zh": "社区获得性肺炎",
+      "note": "按 CURB-65 评估收住，常规覆盖链球菌+非典型病原体"
+    },
+    {
+      "abbr": "CCB",
+      "en": "Calcium Channel Blocker",
+      "zh": "钙通道阻滞剂",
+      "note": "二氢吡啶类扩血管降压少干扰 ARR；非二氢吡啶忌联 β 阻滞或 HFrEF"
+    },
+    {
+      "abbr": "CGM",
+      "en": "Continuous Glucose Monitoring",
+      "zh": "持续葡萄糖监测",
+      "note": "目标 TIR(3.9–10.0) >70%，TBR(<3.9) <4%，变异 CV ≤36%"
+    },
+    {
+      "abbr": "CHA2DS2-VASc",
+      "en": "AF Stroke Risk Score",
+      "zh": "房颤脑卒中风险评分",
+      "note": "男性 ≥2 分、女性 ≥3 分强推荐长期抗凝"
+    },
+    {
+      "abbr": "Child-Pugh",
+      "en": "Child-Turcotte-Pugh Score",
+      "zh": "肝功能储备分级",
+      "note": "TBil+Alb+INR+腹水+肝性脑病；B/C 级诸多药物须减量或禁用"
+    },
+    {
+      "abbr": "CK / CK-MB",
+      "en": "Creatine Kinase (-MB)",
+      "zh": "肌酸激酶（同工酶）",
+      "note": "CK ≥5×ULN 防横纹肌溶解 AKI；无痛轻高排查甲减"
+    },
+    {
+      "abbr": "CKD",
+      "en": "Chronic Kidney Disease",
+      "zh": "慢性肾脏病",
+      "note": "eGFR <60 或 UACR ≥30 持续 ≥3 个月，按 G1–G5 与 A1–A3 分层"
+    },
+    {
+      "abbr": "CKD-MBD",
+      "en": "CKD Mineral & Bone Disorder",
+      "zh": "慢性肾病矿物质骨代谢异常",
+      "note": "监测 Ca/P/iPTH/25-(OH)D；血透 iPTH 维持正常上限 2–9 倍"
+    },
+    {
+      "abbr": "CRS",
+      "en": "Cardiorenal Syndrome",
+      "zh": "心肾综合征",
+      "note": "心衰充分脱水利尿期间 SCr 轻升 ≤30% 若无低灌注不宜贸然停利尿"
+    },
+    {
+      "abbr": "CSII",
+      "en": "Continuous Subcutaneous Insulin Infusion",
+      "zh": "持续皮下胰岛素输注（胰岛素泵）",
+      "note": "基础量+餐前大剂量精细调糖；突停致极快高血糖酮症"
+    },
+    {
+      "abbr": "CTA / CTPA",
+      "en": "CT Angiography (Pulmonary)",
+      "zh": "CT 血管造影（肺动脉）",
+      "note": "高危夹层/肺栓塞直接检查金标准，勿苦等 D-二聚体"
+    },
+    {
+      "abbr": "CURB-65",
+      "en": "Confusion/Urea/RR/BP/Age≥65",
+      "zh": "肺炎严重度评分",
+      "note": "0–1 门诊，2 住院，≥3 评估重症监护"
+    },
+    {
+      "abbr": "CysC",
+      "en": "Cystatin C",
+      "zh": "血清胱抑素 C",
+      "note": "不受肌肉量影响，适合肌少症/老人/肝硬化早期评估真 eGFR"
+    },
+    {
+      "abbr": "DAPT",
+      "en": "Dual Antiplatelet Therapy",
+      "zh": "双联抗血小板治疗",
+      "note": "阿司匹林 ≤100mg/d + P2Y12 抑制剂 (替格瑞洛/氯吡格雷)"
+    },
+    {
+      "abbr": "DDI",
+      "en": "Drug-Drug Interaction",
+      "zh": "药物相互作用",
+      "note": "典型致死组合：碳青霉烯+丙戊酸、ACEI+ARNI、硝酸酯+西地那非"
+    },
+    {
+      "abbr": "DIC",
+      "en": "Disseminated Intravascular Coagulation",
+      "zh": "弥散性血管内凝血",
+      "note": "PLT 骤降 + D-二聚体飙升 + PT 延长 + FIB 消耗下降"
+    },
+    {
+      "abbr": "DKA",
+      "en": "Diabetic Ketoacidosis",
+      "zh": "糖尿病酮症酸中毒",
+      "note": "血糖 ≥11.1 + β-OHB ≥3.0 + pH <7.3/HCO₃⁻ <18；K⁺ ≥3.5 才开胰岛素"
+    },
+    {
+      "abbr": "DKD",
+      "en": "Diabetic Kidney Disease",
+      "zh": "糖尿病肾脏病",
+      "note": "四大支柱：RASi + SGLT2i + 非奈利酮 + GLP-1RA"
+    },
+    {
+      "abbr": "DOAC",
+      "en": "Direct Oral Anticoagulant",
+      "zh": "直接口服抗凝药 (利伐沙班/达比加群/阿哌沙班/艾多沙班)",
+      "note": "禁用于机械瓣、中重度二尖瓣狭窄及三阳性 APS；必按 CrCl 调量"
+    },
+    {
+      "abbr": "DPP-4i",
+      "en": "Dipeptidyl Peptidase-4 Inhibitor",
+      "zh": "二肽基肽酶 4 抑制剂",
+      "note": "利格列汀全肾衰免调量；禁止与 GLP-1RA 联用"
+    },
+    {
+      "abbr": "DST",
+      "en": "Dexamethasone Suppression Test",
+      "zh": "地塞米松抑制试验",
+      "note": "1mg 过夜晨 Cor >50 nmol/L (1.8 μg/dL) 阳性筛查库欣或 MACS"
+    },
+    {
+      "abbr": "DTC",
+      "en": "Differentiated Thyroid Cancer",
+      "zh": "分化型甲状腺癌",
+      "note": "术后按复发风险行 TSH 抑制并监测 Tg + TgAb"
+    },
+    {
+      "abbr": "DVT",
+      "en": "Deep Vein Thrombosis",
+      "zh": "深静脉血栓形成",
+      "note": "下肢肿胀压痛查 D-二聚体+血管超声；严防肺栓塞"
+    },
+    {
+      "abbr": "ECG",
+      "en": "Electrocardiogram",
+      "zh": "心电图",
+      "note": "胸痛 10min 内完成；高钾看高尖 T/QRS 增宽；下壁心梗加拉右室 V3R–V5R"
+    },
+    {
+      "abbr": "eDKA",
+      "en": "Euglycemic DKA",
+      "zh": "正常血糖型 DKA",
+      "note": "常见于 SGLT2i 围术期/禁食/感染或妊娠，血糖仅 8–13 mmol/L 但已重度酮症酸中毒！"
+    },
+    {
+      "abbr": "eGFR",
+      "en": "Estimated Glomerular Filtration Rate",
+      "zh": "估算肾小球滤过率",
+      "note": "抗菌药/降糖药/DOAC 剂量调整与造影安全基线基准"
+    },
+    {
+      "abbr": "ESA",
+      "en": "Erythropoiesis-Stimulating Agent",
+      "zh": "促红细胞生成素制剂",
+      "note": "CKD 贫血补足铁储后启用，目标 Hb 100–115 g/L，切忌 >130"
+    },
+    {
+      "abbr": "ESC",
+      "en": "European Society of Cardiology",
+      "zh": "欧洲心脏病学会",
+      "note": "全球权威心血管诊疗指南发布机构"
+    },
+    {
+      "abbr": "ESR",
+      "en": "Erythrocyte Sedimentation Rate",
+      "zh": "红细胞沉降率（血沉）",
+      "note": "亚急性甲状腺炎及风湿血管炎显著飙高"
+    },
+    {
+      "abbr": "ESRD",
+      "en": "End-Stage Renal Disease",
+      "zh": "终末期肾病",
+      "note": "eGFR <15；提前 6–12 月规划动静脉内瘘 (AVF) 或腹透通路"
+    },
+    {
+      "abbr": "FNA",
+      "en": "Fine-Needle Aspiration",
+      "zh": "细针穿刺活检",
+      "note": "甲状腺结节定性确诊金标准 (Bethesda 分级)"
+    },
+    {
+      "abbr": "FPG",
+      "en": "Fasting Plasma Glucose",
+      "zh": "空腹静脉血糖",
+      "note": "≥7.0 mmol/L 诊断切点；6.1–6.9 (中国) / 5.6–6.9 (ADA) 为 IFG"
+    },
+    {
+      "abbr": "GA",
+      "en": "Glycated Albumin",
+      "zh": "糖化白蛋白",
+      "note": "反映近 2–3 周控糖，贫血/肾衰透析替代 HbA1c"
+    },
+    {
+      "abbr": "GAD-Ab",
+      "en": "Glutamic Acid Decarboxylase Antibody",
+      "zh": "谷氨酸脱羧酶抗体",
+      "note": "T1DM 与成人 LADA 最常用稳定自身抗体"
+    },
+    {
+      "abbr": "GCS",
+      "en": "Glasgow Coma Scale",
+      "zh": "格拉斯哥昏迷评分",
+      "note": "3–15 分；≤8 分昏迷气道丧失保护能力需考虑气管插管"
+    },
+    {
+      "abbr": "GDM",
+      "en": "Gestational Diabetes Mellitus",
+      "zh": "妊娠期糖尿病",
+      "note": "75g OGTT 0h≥5.1 / 1h≥10.0 / 2h≥8.5 任一达标即诊；治疗空腹 <5.3 餐后2h <6.7"
+    },
+    {
+      "abbr": "GLP-1RA",
+      "en": "GLP-1 Receptor Agonist",
+      "zh": "胰高血糖素样肽-1 受体激动剂",
+      "note": "ASCVD/减重优选；禁用于 MTC/MEN2，全麻/胃镜前评估延缓排空停药"
+    },
+    {
+      "abbr": "HAS-BLED",
+      "en": "AF Bleeding Risk Score",
+      "zh": "房颤抗凝出血评分",
+      "note": "≥3 提示纠正可控高血压/饮酒/合药而非轻易放弃抗凝"
+    },
+    {
+      "abbr": "HbA1c",
+      "en": "Glycated Hemoglobin",
+      "zh": "糖化血红蛋白",
+      "note": "反映近 2–3 月均糖；≥6.5% 确诊 DM；贫血/透析/孕中晚失真"
+    },
+    {
+      "abbr": "HFrEF / HFpEF",
+      "en": "Heart Failure w/ Reduced/Preserved EF",
+      "zh": "射血分数降低/保留型心衰",
+      "note": "HFrEF LVEF ≤40% 上新四联；HFpEF ≥50% 基石 SGLT2i+利尿控共病"
+    },
+    {
+      "abbr": "HHS",
+      "en": "Hyperosmolar Hyperglycemic State",
+      "zh": "高渗性高血糖状态",
+      "note": "血糖 ≥33.3 + 有效渗透压 ≥320 mOsm/kg；胰岛素半速 0.05 U/kg/h 先补水"
+    },
+    {
+      "abbr": "HIT",
+      "en": "Heparin-Induced Thrombocytopenia",
+      "zh": "肝素诱导血小板减少症",
+      "note": "用肝素 5–10 天 PLT 骤降 >50% 反伴动静脉血栓，立刻停一切肝素"
+    },
+    {
+      "abbr": "HOCM",
+      "en": "Hypertrophic Obstructive Cardiomyopathy",
+      "zh": "肥厚型梗阻性心肌病",
+      "note": "禁用强心/硝甘/大幅利尿降前负荷，优选 β 阻滞剂"
+    },
+    {
+      "abbr": "HRS-AKI",
+      "en": "Hepatorenal Syndrome AKI",
+      "zh": "肝肾综合征急性肾损伤",
+      "note": "肝硬化腹水少尿停利尿+白蛋白+特利加压素"
+    },
+    {
+      "abbr": "hs-cTn",
+      "en": "High-Sensitivity Cardiac Troponin",
+      "zh": "高敏心肌肌钙蛋白",
+      "note": "看 0h→1h/2h 动态升降鉴别 ACS vs CKD/心衰慢性微高"
+    },
+    {
+      "abbr": "ICH",
+      "en": "Intracerebral Hemorrhage",
+      "zh": "脑出血",
+      "note": "急查头颅 CT 确立，急性期平滑将 SBP 压至 ~140 mmHg"
+    },
+    {
+      "abbr": "ICR / ISF",
+      "en": "Insulin Carb Ratio / Sensitivity Factor",
+      "zh": "碳水系数 / 胰岛素敏感系数",
+      "note": "经验估算 ICR≈500/TDD (g/U)，ISF≈100/TDD (mmol/L/U)"
+    },
+    {
+      "abbr": "INR",
+      "en": "International Normalized Ratio",
+      "zh": "国际标准化比值",
+      "note": "华法林房颤目标 2.0–3.0；机械二尖瓣 2.5–3.5"
+    },
+    {
+      "abbr": "irAE",
+      "en": "Immune-Related Adverse Events",
+      "zh": "免疫检查点抑制剂相关不良反应",
+      "note": "内分泌高频：甲状腺炎、垂体炎孤立 ACTH 缺乏低钠、暴发 T1DM"
+    },
+    {
+      "abbr": "KDIGO",
+      "en": "Kidney Disease: Improving Global Outcomes",
+      "zh": "改善全球肾脏病预后组织",
+      "note": "肾脏病学 G/A 分期、AKI 与 DKD 国际最高权威指南"
+    },
+    {
+      "abbr": "LADA",
+      "en": "Latent Autoimmune Diabetes in Adults",
+      "zh": "成人隐匿性自身免疫性糖尿病",
+      "note": "非肥胖起病常 GAD-Ab 阳性，尽早保护胰岛启动胰岛素勿用磺脲"
+    },
+    {
+      "abbr": "LDL-C",
+      "en": "Low-Density Lipoprotein Cholesterol",
+      "zh": "低密度脂蛋白胆固醇",
+      "note": "降脂核心靶点；ASCVD <1.4；TG >4.5 看非 HDL-C"
+    },
+    {
+      "abbr": "LVEF",
+      "en": "Left Ventricular Ejection Fraction",
+      "zh": "左室射血分数",
+      "note": "心衰核心超声分型参数 (≤40% / 41–49% / ≥50%)"
+    },
+    {
+      "abbr": "MAP",
+      "en": "Mean Arterial Pressure",
+      "zh": "平均动脉压",
+      "note": "(SBP + 2×DBP) / 3；休克急救普遍维护 ≥65 mmHg"
+    },
+    {
+      "abbr": "MASLD",
+      "en": "Metabolic Dysfunction-Associated Steatotic Liver Disease",
+      "zh": "代谢相关脂肪性肝病",
+      "note": "优选 GLP-1RA / 替尔泊肽 / 吡格列酮 / SGLT2i 综合减重改善"
+    },
+    {
+      "abbr": "MEN",
+      "en": "Multiple Endocrine Neoplasia",
+      "zh": "多发性内分泌腺瘤病",
+      "note": "MEN1 (垂体/甲旁腺/胰腺)；MEN2 (MTC/嗜铬/甲旁亢，先排切嗜铬!)"
+    },
+    {
+      "abbr": "MODY",
+      "en": "Maturity-Onset Diabetes of the Young",
+      "zh": "青少年起病的成人型糖尿病",
+      "note": "常染色体显性家族史 + 3 代发病 + 抗体阴性 + C 肽保留"
+    },
+    {
+      "abbr": "MRA",
+      "en": "Mineralocorticoid Receptor Antagonist",
+      "zh": "盐皮质激素受体拮抗剂",
+      "note": "螺内酯 / 非奈利酮；严防与 RASi 叠加 K⁺ >5.5"
+    },
+    {
+      "abbr": "NIV",
+      "en": "Non-Invasive Ventilation",
+      "zh": "无创正压通气",
+      "note": "AECOPD 呼酸 pH <7.35 与急性心源性肺水肿一线呼吸支持"
+    },
+    {
+      "abbr": "NT-proBNP",
+      "en": "N-terminal pro-BNP",
+      "zh": "N 末端 B 型利钠肽前体",
+      "note": "不受 ARNI 干扰；急性排除 <300，年龄确诊切点 450/900/1800"
+    },
+    {
+      "abbr": "ODS",
+      "en": "Osmotic Demyelination Syndrome",
+      "zh": "渗透性脱髓鞘综合征",
+      "note": "慢性低钠 24h 补钠超过 8–10 mmol/L 致不可逆脑桥损伤瘫痪！"
+    },
+    {
+      "abbr": "OGTT",
+      "en": "Oral Glucose Tolerance Test",
+      "zh": "口服葡萄糖耐量试验",
+      "note": "空腹 8–12h 吞服 75g 无水葡萄糖查 0h 及 2h 静脉血糖"
+    },
+    {
+      "abbr": "PA",
+      "en": "Primary Aldosteronism",
+      "zh": "原发性醛固酮增多症",
+      "note": "难治高血压/低钾必查 ARR，先补钾停干扰药；高发心肾靶器官损害"
+    },
+    {
+      "abbr": "PCT",
+      "en": "Procalcitonin",
+      "zh": "降钙素原",
+      "note": "细菌感染/脓毒症灵敏标 (>0.5–2.0)；<0.25 辅助停降抗生素"
+    },
+    {
+      "abbr": "PE",
+      "en": "Pulmonary Embolism",
+      "zh": "肺血栓栓塞症",
+      "note": "Wells 评估，低危用年龄×10 校正 D-二聚体排除，中高危直上 CTPA"
+    },
+    {
+      "abbr": "PPI",
+      "en": "Proton Pump Inhibitor",
+      "zh": "质子泵抑制剂",
+      "note": "合氯吡格雷优选泮托拉唑；长用增加难辨梭菌、低镁及 B12 缺乏"
+    },
+    {
+      "abbr": "PTH",
+      "en": "Parathyroid Hormone",
+      "zh": "甲状旁腺激素",
+      "note": "务必联合同管血校正血钙判读鉴别原发/继发甲旁亢与恶性高钙"
+    },
+    {
+      "abbr": "qSOFA",
+      "en": "Quick SOFA",
+      "zh": "快速序贯器官衰竭预警",
+      "note": "RR ≥22、意识改变、SBP ≤100 占 ≥2 项警惕脓毒症恶化"
+    },
+    {
+      "abbr": "RPGN",
+      "en": "Rapidly Progressive Glomerulonephritis",
+      "zh": "急进性肾小球肾炎",
+      "note": "数周内肌酐飙升伴畸形血尿+管型，立刻查 ANCA/GBM/dsDNA+肾穿"
+    },
+    {
+      "abbr": "RTA",
+      "en": "Renal Tubular Acidosis",
+      "zh": "肾小管酸中毒",
+      "note": "正常 AG 高氯代酸伴尿 pH >5.5（I型低钾）或高钾（IV型糖尿病肾病常见）"
+    },
+    {
+      "abbr": "SADMANS",
+      "en": "Sick-Day Drug Hold Mnemonic",
+      "zh": "病假/脱水/造影停药助记符",
+      "note": "SGLT2i/磺脲, ACEI, 利尿剂, 二甲双胍, ARB/ARNI, NSAIDs"
+    },
+    {
+      "abbr": "SBP",
+      "en": "Systolic Blood Pressure / Spontaneous Bacterial Peritonitis",
+      "zh": "收缩压 / 自发性细菌性腹膜炎",
+      "note": "腹水 PMN ≥250/mm³ 即诊断 SBP 予头孢三代 + 人血白蛋白"
+    },
+    {
+      "abbr": "SGLT2i",
+      "en": "SGLT2 Inhibitor",
+      "zh": "钠-葡萄糖协同转运蛋白 2 抑制剂",
+      "note": "护心肾全谱一线；手术前 3–4 天、禁食吐泻停药防 eDKA"
+    },
+    {
+      "abbr": "SIADH",
+      "en": "Syndrome of Inappropriate Antidiuretic Hormone",
+      "zh": "抗利尿激素不适当分泌综合征",
+      "note": "低钠低血渗 + 尿渗 >100 + 尿钠 >30 + 正常容量，一线严格限水"
+    },
+    {
+      "abbr": "SLE",
+      "en": "Systemic Lupus Erythematosus",
+      "zh": "系统性红斑狼疮",
+      "note": "ANA+dsDNA+补体降；CRP 骤高警戒感染；均基础加羟氯喹"
+    },
+    {
+      "abbr": "STEMI / NSTEMI",
+      "en": "ST / Non-ST Elevation MI",
+      "zh": "ST / 非 ST 段抬高型心肌梗死",
+      "note": "STEMI 争分夺秒 PPCI/溶栓；NSTEMI 危险分层行早介入"
+    },
+    {
+      "abbr": "SZC",
+      "en": "Sodium Zirconium Cyclosilicate",
+      "zh": "环硅酸锆钠",
+      "note": "1h 快速口服降血钾，辅助守卫心衰/DKD 的 RASi 与 MRA 治疗"
+    },
+    {
+      "abbr": "TDD",
+      "en": "Total Daily Dose",
+      "zh": "胰岛素每日总剂量",
+      "note": "住院估算 0.25–0.55 U/kg/d，基础 50% + 三餐 50%"
+    },
+    {
+      "abbr": "TdP",
+      "en": "Torsades de Pointes",
+      "zh": "尖端扭转型室性心动过速",
+      "note": "QTc 延长诱发（低钾低镁+胺碘酮/喹诺酮），静推硫酸镁 2 g 首选！"
+    },
+    {
+      "abbr": "TLS",
+      "en": "Tumor Lysis Syndrome",
+      "zh": "肿瘤溶解综合征",
+      "note": "高尿酸、高钾、高磷、低钙；高肿瘤负荷化疗水化+别嘌醇/拉布立酶"
+    },
+    {
+      "abbr": "TRAb",
+      "en": "TSH Receptor Antibody",
+      "zh": "促甲状腺素受体抗体",
+      "note": "Graves 病确诊金标准；区分破坏性甲状腺炎避免误开 ATD"
+    },
+    {
+      "abbr": "TSH",
+      "en": "Thyroid-Stimulating Hormone",
+      "zh": "促甲状腺激素",
+      "note": "原发甲功最灵敏指标；中枢性甲减/亚甲炎不可单靠 TSH 须看 FT4"
+    },
+    {
+      "abbr": "UACR",
+      "en": "Urine Albumin-to-Creatinine Ratio",
+      "zh": "尿白蛋白/肌酐比值",
+      "note": "<30(A1) / 30–300(A2) / ≥300(A3)；早期筛查 DKD 与肾损伤金标准"
+    },
+    {
+      "abbr": "VTE",
+      "en": "Venous Thromboembolism",
+      "zh": "静脉血栓栓塞症",
+      "note": "包含 DVT 与肺栓塞 PE"
+    },
+    {
+      "abbr": "17-OHP",
+      "en": "17-Hydroxyprogesterone",
+      "zh": "17-羟孕酮",
+      "note": "晨 08:00 筛查 21-羟化酶缺乏症 (NCCAH) 鉴别高雄激素与 PCOS"
+    },
+    {
+      "abbr": "21-OHAb",
+      "en": "21-Hydroxylase Antibody",
+      "zh": "21-羟化酶自身抗体",
+      "note": "自身免疫性原发性肾上腺皮质功能减退 (Addison 病) 确诊金标准抗体"
+    },
+    {
+      "abbr": "ACC",
+      "en": "Adrenocortical Carcinoma",
+      "zh": "肾上腺皮质癌",
+      "note": "肾上腺占位 >4–6 cm、边界不清或洗脱不良须警惕恶性，多学科切除评估"
+    },
+    {
+      "abbr": "AMH",
+      "en": "Anti-Müllerian Hormone",
+      "zh": "抗缪勒管激素",
+      "note": "成人 PCOS 辅助评估卵泡储备及替代超声明确多囊卵巢形态"
+    },
+    {
+      "abbr": "ATA",
+      "en": "American Thyroid Association",
+      "zh": "美国甲状腺学会",
+      "note": "甲亢、甲减与甲状腺结节/癌核心国际循证指南制定机构"
+    },
+    {
+      "abbr": "ATC",
+      "en": "Anaplastic Thyroid Cancer",
+      "zh": "甲状腺未分化癌",
+      "note": "高度恶性进展极快，疑似需立刻 BRAF 检测及急诊气道评估与多学科干预"
+    },
+    {
+      "abbr": "AVP-D",
+      "en": "Arginine Vasopressin Deficiency",
+      "zh": "精氨酸加压素缺乏症 (中枢性尿崩症)",
+      "note": "烦渴多尿低渗尿；垂体减退合用氢化可的松补齐皮质醇后方显露症状"
+    },
+    {
+      "abbr": "AVS",
+      "en": "Adrenal Venous Sampling",
+      "zh": "双侧肾上腺静脉采血",
+      "note": "原醛确诊且意愿手术者定位单侧优势 vs 双侧增生分泌的金标准"
+    },
+    {
+      "abbr": "BIPSS",
+      "en": "Bilateral Inferior Petrosal Sinus Sampling",
+      "zh": "双侧岩下窦静脉采血",
+      "note": "ACTH 依赖性库欣病垂体 MRI <6–10 mm 或阴性时鉴别垂体 vs 异位分泌"
+    },
+    {
+      "abbr": "BWPS",
+      "en": "Burch-Wartofsky Point Scale",
+      "zh": "Burch-Wartofsky 甲状腺危象评分",
+      "note": "≥45 分确诊甲状腺危象、25–44 分危象前期，按体温/中枢/心衰等 7 项计分"
+    },
+    {
+      "abbr": "CAS",
+      "en": "Clinical Activity Score",
+      "zh": "Graves 眼病临床活动度评分",
+      "note": "7 项各 1 分：CAS ≥3/7 判定活动期需激素/免疫治疗；视力骤降警惕 DON"
+    },
+    {
+      "abbr": "CCCR",
+      "en": "Calcium-to-Creatinine Clearance Ratio",
+      "zh": "24h 尿钙/肌酐清除率比值",
+      "note": "PTH 未受抑高钙必查：>0.02 支持 PHPT，<0.01 排查家族性低尿钙高钙血症 (FHH)"
+    },
+    {
+      "abbr": "CPT-1",
+      "en": "Carnitine Palmitoyltransferase 1",
+      "zh": "肉碱脂酰转移酶 1",
+      "note": "丙二酰辅酶 A 下降后解除对其抑制，脂酰 CoA 涌入线粒体引发酮体爆增"
+    },
+    {
+      "abbr": "CrCl",
+      "en": "Creatinine Clearance",
+      "zh": "肌酐清除率",
+      "note": "Cockcroft-Gault 估算；多种抗凝药 DOAC 与双膦酸盐 (CrCl <35 禁用) 用药基准"
+    },
+    {
+      "abbr": "CV",
+      "en": "Coefficient of Variation",
+      "zh": "血糖变异系数",
+      "note": "CGM 波动度指标：控制目标 ≤36%，高于此值提示低血糖风险显升"
+    },
+    {
+      "abbr": "DIP",
+      "en": "Diabetes in Pregnancy",
+      "zh": "妊娠期显性糖尿病",
+      "note": "早孕查达非孕期糖尿病标准，提示孕前已存在的未诊糖尿病，需立刻规范控糖与靶器官评估"
+    },
+    {
+      "abbr": "DON",
+      "en": "Dysthyroid Optic Neuropathy",
+      "zh": "甲状腺相关视神经病变",
+      "note": "Graves 眼病致盲急症 (视力骤降/色觉减退/RAPD)，立刻大剂量静脉甲泼尼龙冲击 + 眶减压"
+    },
+    {
+      "abbr": "DXA",
+      "en": "Dual-Energy X-Ray Absorptiometry",
+      "zh": "双能 X 线骨密度仪",
+      "note": "腰椎/全髋/股骨颈 T-score ≤-2.5 确立骨质疏松诊断"
+    },
+    {
+      "abbr": "EASD",
+      "en": "European Association for the Study of Diabetes",
+      "zh": "欧洲糖尿病研究学会",
+      "note": "与 ADA 联合制定 T2DM 管理与高血糖危象国际共识"
+    },
+    {
+      "abbr": "ESS",
+      "en": "Euthyroid Sick Syndrome",
+      "zh": "正常甲状腺病态综合征 (低 T3 综合征)",
+      "note": "危重症应激致 FT3/T3↓、rT3↑，不可误诊甲减贸然予高剂 L-T4"
+    },
+    {
+      "abbr": "FHH",
+      "en": "Familial Hypocalciuric Hypercalcemia",
+      "zh": "家族性低尿钙性高钙血症",
+      "note": "常显 CaSR 失活突变，CCCR <0.01，通常无症状切忌盲目切除甲状旁腺"
+    },
+    {
+      "abbr": "FIB-4",
+      "en": "Fibrosis-4 Index",
+      "zh": "肝纤维化-4 指数",
+      "note": "年龄/AST/ALT/PLT 估算：筛查 MASLD 进展期肝纤维化 (>1.3 需进一步弹力评估)"
+    },
+    {
+      "abbr": "FRAX",
+      "en": "Fracture Risk Assessment Tool",
+      "zh": "10 年骨折风险评估工具",
+      "note": "计算主要骨松骨折 (≥20%) 与髋部骨折 (≥3%) 概率辅助用药决策"
+    },
+    {
+      "abbr": "FT3",
+      "en": "Free Triiodothyronine",
+      "zh": "游离三碘甲状腺原氨酸",
+      "note": "甲状腺毒症灵敏指标，T3 型甲亢可仅见 FT3 升高伴 TSH 受抑"
+    },
+    {
+      "abbr": "FT4",
+      "en": "Free Thyroxine",
+      "zh": "游离甲状腺素",
+      "note": "诊断甲亢/中枢甲减及评价 L-T4/ATD 调量的核心指标 (中枢甲减只盯 FT4)"
+    },
+    {
+      "abbr": "FTC",
+      "en": "Follicular Thyroid Carcinoma",
+      "zh": "甲状腺滤泡癌",
+      "note": "分化型甲状腺癌之一，较易血行骨/肺转移，FNA 难辨良恶常需手术病理确认"
+    },
+    {
+      "abbr": "GADA",
+      "en": "Glutamic Acid Decarboxylase Autoantibody",
+      "zh": "谷氨酸脱羧酶抗体",
+      "note": "排查成人隐匿性自身免疫糖尿病 (LADA) 首选高灵敏胰岛自身抗体"
+    },
+    {
+      "abbr": "GIP",
+      "en": "Glucose-Dependent Insulinotropic Polypeptide",
+      "zh": "葡萄糖依赖性促胰岛素多肽",
+      "note": "替尔泊肽等 GIP/GLP-1 双受体激动剂显著强化降糖与减重效果"
+    },
+    {
+      "abbr": "GIOP",
+      "en": "Glucocorticoid-Induced Osteoporosis",
+      "zh": "糖皮质激素性骨质疏松",
+      "note": "预期用泼尼松等效 ≥2.5–7.5 mg/d 超 3 个月即须评估钙/D 与抗骨松治疗"
+    },
+    {
+      "abbr": "GLUT4",
+      "en": "Glucose Transporter Type 4",
+      "zh": "葡萄糖转运蛋白 4",
+      "note": "胰岛素信号促使骨骼肌/脂肪细胞内 GLUT4 转位上膜完成葡萄糖摄取"
+    },
+    {
+      "abbr": "HSL",
+      "en": "Hormone-Sensitive Lipase",
+      "zh": "激素敏感性脂肪酶",
+      "note": "胰岛素极缺或重度拮抗时激活 HSL 大量分解脂肪产 FFA 引发酮症酸中毒"
+    },
+    {
+      "abbr": "IA-2A",
+      "en": "Insulinoma-Associated Protein-2 Antibody",
+      "zh": "蛋白酪氨酸磷酸酶抗体",
+      "note": "联合 GADA 提高 T1DM 与 LADA 自身免疫分型检出率"
+    },
+    {
+      "abbr": "ICI",
+      "en": "Immune Checkpoint Inhibitor",
+      "zh": "免疫检查点抑制剂",
+      "note": "诱发破坏性甲状腺炎 (禁用 ATD)、孤立 ACTH 缺乏低钠与暴发 1 型糖尿病"
+    },
+    {
+      "abbr": "IFG",
+      "en": "Impaired Fasting Glucose",
+      "zh": "空腹血糖受损",
+      "note": "糖尿病前期 (中国 6.1–6.9 / ADA 5.6–6.9 mmol/L)，须生活方式干预防进展"
+    },
+    {
+      "abbr": "IGT",
+      "en": "Impaired Glucose Tolerance",
+      "zh": "糖耐量减低",
+      "note": "75g OGTT 2h 血糖 7.8–11.0 mmol/L，心脑血管及糖尿病高危前驱状态"
+    },
+    {
+      "abbr": "iPTH",
+      "en": "Intact Parathyroid Hormone",
+      "zh": "全段甲状旁腺激素",
+      "note": "串联校正血钙鉴别甲状旁腺亢进、CKD-MBD 继发甲旁亢及恶性高钙"
+    },
+    {
+      "abbr": "JBDS",
+      "en": "Joint British Diabetes Societies",
+      "zh": "英国糖尿病学会联合工作组",
+      "note": "制定 DKA、HHS 与住院/围术期控糖核心国际实践共识"
+    },
+    {
+      "abbr": "MACS",
+      "en": "Mild Autonomous Cortisol Secretion",
+      "zh": "轻度自主皮质醇分泌",
+      "note": "肾上腺意外瘤 1mg 过夜地米 >50 nmol/L 伴无典型库欣外貌，推升高血压与糖尿病"
+    },
+    {
+      "abbr": "MASH",
+      "en": "Metabolic Dysfunction-Associated Steatohepatitis",
+      "zh": "代谢功能障碍相关脂肪性肝炎",
+      "note": "伴肝脏炎症气球样变，推荐 GLP-1RA/GIP 双激动剂、吡格列酮协同保护"
+    },
+    {
+      "abbr": "MMI",
+      "en": "Methimazole",
+      "zh": "甲巯咪唑",
+      "note": "非孕及孕中晚期甲亢一线 ATD；警惕粒缺 (ANC <1.0) 与严重肝损"
+    },
+    {
+      "abbr": "MN",
+      "en": "Metanephrine",
+      "zh": "甲氧基肾上腺素",
+      "note": "儿茶酚胺稳定代谢物，平卧查血或 24h 尿游离 MN ≥2–3×ULN 确诊嗜铬细胞瘤"
+    },
+    {
+      "abbr": "MNT",
+      "en": "Medical Nutrition Therapy",
+      "zh": "医学营养治疗",
+      "note": "糖尿病及 GDM 确诊后基石一线处方，控制总热量与碳水餐后波动"
+    },
+    {
+      "abbr": "MSU",
+      "en": "Monosodium Urate",
+      "zh": "尿酸钠结晶",
+      "note": "偏振光显微镜下呈负性双折光针状结晶为确诊急性痛风金标准"
+    },
+    {
+      "abbr": "MTC",
+      "en": "Medullary Thyroid Carcinoma",
+      "zh": "甲状腺髓样癌",
+      "note": "源于滤泡旁 C 细胞，查降钙素与 RET 胚系基因；手术前必先排查嗜铬细胞瘤！"
+    },
+    {
+      "abbr": "NCCAH",
+      "en": "Non-Classic Congenital Adrenal Hyperplasia",
+      "zh": "非经典型先天性肾上腺皮质增生",
+      "note": "多因 21-羟化酶部分缺陷，17-OHP 显著升高，易伪装成 PCOS"
+    },
+    {
+      "abbr": "NIS",
+      "en": "Sodium-Iodide Symporter",
+      "zh": "钠-碘同向转运体",
+      "note": "甲状腺滤泡细胞基底膜摄碘门户，受 TSHR 刺激及高浓度碘短暂 Wolff-Chaikoff 抑制"
+    },
+    {
+      "abbr": "NMN",
+      "en": "Normetanephrine",
+      "zh": "甲氧基去甲肾上腺素",
+      "note": "嗜铬细胞瘤与副神经节瘤敏感生化指标；需排钙拮抗剂/三环类等轻度干扰"
+    },
+    {
+      "abbr": "NSAID",
+      "en": "Non-Steroidal Anti-Inflammatory Drug",
+      "zh": "非甾体抗炎药",
+      "note": "痛风/亚甲炎缓解症状用药；CKD/心衰/活动溃疡或高危肾前脱水禁用 (属 SADMANS)"
+    },
+    {
+      "abbr": "ODST",
+      "en": "Overnight Dexamethasone Suppression Test",
+      "zh": "过夜地塞米松抑制试验",
+      "note": "睡前 23:00 口服地米 1 mg 查次晨 08:00 血皮质醇，>50 nmol/L 为抑制失败阳性"
+    },
+    {
+      "abbr": "PCOM",
+      "en": "Polycystic Ovarian Morphology",
+      "zh": "多囊卵巢形态",
+      "note": "经阴超声单侧小卵泡增多或体积增大，诊断 PCOS 核心形态指标之一"
+    },
+    {
+      "abbr": "PCOS",
+      "en": "Polycystic Ovary Syndrome",
+      "zh": "多囊卵巢综合征",
+      "note": "排卵稀发+高雄+PCOM/AMH，确诊前必先排除妊娠/甲减/高泌乳素/库欣/NCCAH"
+    },
+    {
+      "abbr": "PGDM",
+      "en": "Pre-Gestational Diabetes Mellitus",
+      "zh": "孕前糖尿病",
+      "note": "孕前已知或早孕即达 DM 切点者，控糖全程改胰岛素并同步评估眼底与肾脏"
+    },
+    {
+      "abbr": "PGL",
+      "en": "Paraganglioma",
+      "zh": "副神经节瘤",
+      "note": "肾上腺外交感链肿瘤，恶性及多发转移风险高，全员建议 SDHx 等胚系基因检测"
+    },
+    {
+      "abbr": "PHPT",
+      "en": "Primary Hyperparathyroidism",
+      "zh": "原发性甲状旁腺功能亢进症",
+      "note": "高血钙伴 PTH 未受抑且 CCCR >0.02，警惕肾结石、低磷及纤维囊性骨炎"
+    },
+    {
+      "abbr": "PRL",
+      "en": "Prolactin",
+      "zh": "泌乳素",
+      "note": "垂体分泌受多巴胺抑制；高 PRL 先排妊娠、药物及甲减，巨泌乳素瘤小心 Hook 效应"
+    },
+    {
+      "abbr": "PSG",
+      "en": "Polysomnography",
+      "zh": "多导睡眠监测",
+      "note": "肥胖与代谢综合征伴鼾症日间嗜睡确诊阻塞性睡眠呼吸暂停 (OSA) 金标准"
+    },
+    {
+      "abbr": "PTC",
+      "en": "Papillary Thyroid Carcinoma",
+      "zh": "甲状腺乳头状癌",
+      "note": "最常见分化型甲状腺癌 (>85%)，预后总体极好，术后依复发分层设定 TSH 目标"
+    },
+    {
+      "abbr": "PTU",
+      "en": "Propylthiouracil",
+      "zh": "丙硫氧嘧啶",
+      "note": "阻断 T4→T3 外周脱碘，用于妊娠早期及甲状腺危象；长期 hepatotoxicity 与 ANCA 风险更高"
+    },
+    {
+      "abbr": "RASi",
+      "en": "Renin-Angiotensin System Inhibitor",
+      "zh": "肾素-血管紧张素系统抑制剂 (ACEI/ARB)",
+      "note": "降压护肾减蛋白尿基石；血钾 >5.5、双肾动脉狭窄或妊娠禁用，急症脱水暂时停用"
+    },
+    {
+      "abbr": "SBAR",
+      "en": "Situation-Background-Assessment-Recommendation",
+      "zh": "现状-背景-评估-建议交班模式",
+      "note": "标准化临床交班与夜班危重患者汇报框架"
+    },
+    {
+      "abbr": "SCr",
+      "en": "Serum Creatinine",
+      "zh": "血肌酐",
+      "note": "评估肾功能及计算 CKD-EPI eGFR 核心参数，48h 升高 ≥26.5 提示 AKI"
+    },
+    {
+      "abbr": "SHBG",
+      "en": "Sex Hormone-Binding Globulin",
+      "zh": "性激素结合球蛋白",
+      "note": "胰岛素抵抗与肥胖下调 SHBG 升高游离睾酮，参与 PCOS 高雄表现"
+    },
+    {
+      "abbr": "T1DM",
+      "en": "Type 1 Diabetes Mellitus",
+      "zh": "1 型糖尿病",
+      "note": "胰岛β细胞绝对破坏需终身胰岛素，切忌单用口服用药或停基础胰岛素防 DKA"
+    },
+    {
+      "abbr": "T2DM",
+      "en": "Type 2 Diabetes Mellitus",
+      "zh": "2 型糖尿病",
+      "note": "胰岛素抵抗伴进行性β细胞减退，依 ASCVD/心衰/CKD/肥胖共病分层优先护靶药"
+    },
+    {
+      "abbr": "T3cDM",
+      "en": "Type 3c (Pancreatogenic) Diabetes",
+      "zh": "胰源性糖尿病 (3c 型)",
+      "note": "继发于胰腺炎/胰切除/胰癌，伴胰高糖素同缺导致血糖脆性大、极易致命低血糖"
+    },
+    {
+      "abbr": "TBR",
+      "en": "Time Below Range",
+      "zh": "低于目标血糖时间百分比 (<3.9)",
+      "note": "CGM 核心安全性指标：一般成人严控 <4%，衰弱老人 <1%"
+    },
+    {
+      "abbr": "Tg",
+      "en": "Thyroglobulin",
+      "zh": "甲状腺球蛋白",
+      "note": "DTC 术后肿瘤复发监测标；必须同步测 TgAb 排除抗体干扰"
+    },
+    {
+      "abbr": "TgAb",
+      "en": "Thyroglobulin Antibody",
+      "zh": "抗甲状腺球蛋白抗体",
+      "note": "阳性时会压低血清 Tg 检测假阴性，故随访须同步监测 TgAb 升降趋势"
+    },
+    {
+      "abbr": "TIR",
+      "en": "Time in Range",
+      "zh": "目标血糖范围内时间 (3.9–10.0 mmol/L)",
+      "note": "CGM 达标核心指标：多数非孕成人目标 >70%"
+    },
+    {
+      "abbr": "TMNG",
+      "en": "Toxic Multinodular Goiter",
+      "zh": "毒性多结节性甲状腺肿",
+      "note": "TRAb 阴性且伴多发自主热结节甲亢，罕自发缓解，首选 ¹³¹I 放射碘或手术根治"
+    },
+    {
+      "abbr": "TPO",
+      "en": "Thyroid Peroxidase",
+      "zh": "甲状腺过氧化物酶",
+      "note": "甲状腺激素氧化碘化与偶联核心酶，受甲巯咪唑/丙硫氧嘧啶直接抑制"
+    },
+    {
+      "abbr": "TPOAb",
+      "en": "Thyroid Peroxidase Antibody",
+      "zh": "抗甲状腺过氧化物酶抗体",
+      "note": "桥本甲状腺炎与无痛/产后甲状腺炎自身免疫标志，提示进展为永久甲减高风"
+    },
+    {
+      "abbr": "TPP",
+      "en": "Thyrotoxic Periodic Paralysis",
+      "zh": "甲状腺毒症低钾周期性麻痹",
+      "note": "东亚青壮年男性高发，甲亢+低钾+对称肌无力；补钾防反跳高钾并合普萘洛尔"
+    },
+    {
+      "abbr": "TRH",
+      "en": "Thyrotropin-Releasing Hormone",
+      "zh": "促甲状腺激素释放激素",
+      "note": "下丘脑分泌刺激垂体 TSH 释放，调控 HPT 轴中心"
+    },
+    {
+      "abbr": "TSHR",
+      "en": "TSH Receptor",
+      "zh": "促甲状腺素受体",
+      "note": "Graves 病中受刺激型抗体 (TSAb/TRAb) 持续伪装激活导致激素过度合成释放"
+    },
+    {
+      "abbr": "TTE",
+      "en": "Transthoracic Echocardiography",
+      "zh": "经胸超声心动图",
+      "note": "床旁迅速评价 LVEF、瓣膜、室壁运动、心包填塞及下腔静脉容量状态"
+    },
+    {
+      "abbr": "ULN",
+      "en": "Upper Limit of Normal",
+      "zh": "正常参考值上限",
+      "note": "如 ALT >3×ULN、CK >5×ULN、MN ≥2–3×ULN 均是停药或确诊核心门槛"
+    },
+    {
+      "abbr": "UNa",
+      "en": "Urine Sodium Concentration",
+      "zh": "随机尿钠浓度",
+      "note": "真性低渗低钠鉴别要点：<20 提示有效容量不足，>30 结合等容支持 SIADH"
+    },
+    {
+      "abbr": "Uosm",
+      "en": "Urine Osmolality",
+      "zh": "尿渗透压",
+      "note": "低钠分流核心：≤100 为原发多饮/低溶质，>100 提示 AVP 持续激活"
+    }
+  ]
+}

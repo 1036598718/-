@@ -1,0 +1,429 @@
+{
+  "id": "endo-thyroid-cancer",
+  "title": "甲状腺结节与癌术后管理",
+  "kindLabel": "内分泌 · 甲状腺疾病",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "ata-endo",
+    "williams-endo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "ata-endo": "2023–2025",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "corrCa"
+  ],
+  "relatedDrugs": [
+    "levothyroxine",
+    "sodium_bicarb_ca_gluconate"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>评估结节第一步同步查 TSH + 高清超声</strong>：若 <strong>TSH 低于正常下限</strong>，先做核素显像排除「高功能热结节」（绝大多数良性，不优先行穿刺）。",
+        "<strong>C-TIRADS 超声穿刺门槛</strong>：4A 类直径 <strong><code>≥1.5 cm</code></strong> 建议 FNA 细针穿刺；4B–5 类直径 <strong><code>≥1.0 cm</code></strong> 积极 FNA（<code>0.5–1.0 cm</code> 贴近被膜、气管或伴可疑淋巴结亦行穿刺）。",
+        "<strong>术后麻木搐搦立刻查血钙 + PTH + 血镁</strong>：术后甲状旁腺缺血/误伤致低钙高发，不可漏查血镁与同期蛋白校正。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "场景 / 分层",
+        "床旁标准处理方案",
+        "核心目标与监测指标"
+      ],
+      "rows": [
+        [
+          "<strong>DTC 高复发风险</strong>",
+          "L-T4 抑制治疗（低危副作用者 <strong><code>TSH &lt;0.1</code></strong>；高龄/房颤/骨松放宽至 <strong><code>0.1–0.5</code></strong>）",
+          "每 <code>4–6 周</code> 调量至稳态；复查颈超声 + <strong>Tg 与 TgAb 成对监测</strong>"
+        ],
+        [
+          "<strong>DTC 中 / 低复发风险</strong>",
+          "中危 <strong><code>TSH 0.1–0.5</code></strong>（高龄高副作用 <strong><code>0.5–2.0</code></strong>）；低危极佳反应维持 <strong><code>0.5–2.0 mIU/L</code></strong>",
+          "现行指南明确不再对低危患者死压 TSH 到测不出"
+        ],
+        [
+          "<strong>术后急性手足搐搦</strong>",
+          "<code>10% 葡萄糖酸钙 10–20 mL</code> + <code>5% GS</code> 缓推 <code>≥10 min</code>，随后持续微泵并 <strong>补镁</strong>",
+          "避免与碳酸氢钠/磷剂同管混注"
+        ],
+        [
+          "<strong>术后慢性甲旁减替代</strong>",
+          "元素钙 <code>1000–2000 mg/d</code> 分次随餐 + <strong>骨化三醇 <code>0.25–0.5 μg po bid</code></strong>",
+          "校正血钙维持在 <strong>正常低限 (<code>2.00–2.15 mmol/L</code>)</strong> 防肾结石"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>低危分化型甲状腺癌（DTC）全面降级保守（ATA + 中国指南最新更新）</strong>：对 <code>≤1 cm</code> 单发低危甲状腺乳头状微小癌（无被膜/气管外侵、无淋巴结转移、非高危亚型），指南充分支持 <strong>单侧腺叶切除</strong> 或合规严格条件下的 <strong>主动监测 (Active Surveillance)</strong>；术后治疗反应极佳 (ER) 者不再强行长期 TSH 抑制。",
+        "<strong>FNA 不确定结节分子检测</strong>：Bethesda III / IV 类细胞学结节术前联合 <em>BRAF V600E、RAS、TERT、RET/PTC</em> 多基因检测可有效避免约半数不必要诊断性切除。",
+        "<strong>靶向新药革新</strong>：<em>RET</em> 突变甲状腺髓样癌 (MTC) 或进展期癌可使用高选择性 <em>RET</em> 抑制剂（塞普替尼）；未分化癌必查 <em>BRAF V600E</em> 启动达拉非尼+曲美替尼联合治疗。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "甲状腺结节与癌管理五大致命禁忌",
+      "bodyHtml": "- 拟手术治疗 <strong>甲状腺髓样癌 (MTC)</strong> 前未查血/尿 MN/NMN 排除嗜铬细胞瘤（MEN2），麻醉诱导可即刻引爆致命高血压危象。<br>- 低危乳头状癌合并房颤、冠心病或重度骨松的老年人术后仍长期将 TSH 强行压至 <code>&lt;0.1</code>，显著增加卒中、心衰与骨折死亡率。<br>- 随访分化型甲状腺癌仅测血清 Tg 却不测 <strong>TgAb</strong>，约 20–25% 阳性 TgAb 会造成 Tg 假阴性而漏诊复发转移。<br>- 把髓样癌 (MTC) 或未分化癌当成 DTC 术后超量喂 L-T4 抑制 TSH 或送去做 ¹³¹I 治疗（滤泡旁 C 细胞既无 TSH 受体也不摄碘）。<br>- 术后永久性甲旁减低钙只给普通维生素 D3 却不给活性 <strong>骨化三醇</strong>，因缺乏 PTH 激活 1α-羟化酶导致血钙极难纠稳。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状腺结节极常见（成人高分辨超声检出率高达 <code>20%–60%+</code>），但恶性肿瘤仅占约 <code>5%–15%</code>。电离辐射（尤其儿童期头颈放射暴露）、碘摄入极端失衡及 <em>BRAF、RAS、RET/PTC、TERT、PAX8-PPARG</em> 等体细胞驱动基因突变或家族遗传突变 (<em>RET</em> 胚系突变) 是关键致病机制。"
+    },
+    {
+      "type": "paragraph",
+      "html": "按组织学起源决定完全不同的临床与随访路径："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>分化型甲状腺癌 (DTC, <code>&gt;90%</code>)</strong>：含 <strong>乳头状癌 (PTC)</strong> 与 <strong>滤泡状癌 (FTC)</strong>，源于滤泡上皮细胞，保留摄碘、合成 Tg 及受 TSH 刺激增殖的特性；",
+        "<strong>甲状腺髓样癌 (MTC, <code>2–5%</code>)</strong>：源于滤泡旁降钙素分泌 <strong>C 细胞</strong>，约 <code>25%</code> 属常染色体显性 <strong>MEN2A/2B</strong> 综合征；",
+        "<strong>未分化癌 (ATC, <code>&lt;2%</code>)</strong>：极低分化高度侵袭，中位生存期极短，属肿瘤急症。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>早期多无自觉症状</strong>，常因体检触及或超声偶发。恶性警示征象包括：<strong>结节短期迅速增大、质地坚硬固定、伴同侧声带麻痹声嘶、吞咽梗阻、呼吸困难或颈侧区肿大融合质硬淋巴结</strong>。",
+        "<strong>髓样癌特殊症候</strong>：可伴顽固性水样腹泻与面部潮红（肿瘤释放降钙素及血管活性肠肽所致），如属 MEN2 则伴双侧肾上腺嗜铬高血压危象或高钙表现。",
+        "<strong>术后近期风险</strong>：术后 24 小时内谨防颈部活动性出血血肿窒息；声嘶提示喉返神经牵拉或损伤；口周指端麻木提示甲状旁腺功能减退。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "检测项目",
+        "临床适用场景",
+        "解读要点与注意事项"
+      ],
+      "rows": [
+        [
+          "<strong>TSH + 超声 (C-TIRADS)</strong>",
+          "所有新发现结节初诊",
+          "<code>TSH &lt; 下限</code> 先行核素显像排除热结节；按 C-TIRADS 决定 FNA 穿刺"
+        ],
+        [
+          "<strong>血清 Tg + TgAb</strong>",
+          "DTC 全切 ± ¹³¹I 术后随访",
+          "<strong>必须成对测定</strong>：TgAb 升高或持续上升本身即可提示复发且干扰 Tg 读数"
+        ],
+        [
+          "<strong>血清降钙素 + CEA</strong>",
+          "疑诊/确诊 MTC 术前与随访",
+          "降钙素倍增时间 (<code>&lt;6 个月</code>) 强预测远处进展速度"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"超声发现甲状腺结节 + 查血清 TSH\"] --> B{\"TSH 是否低于正常下限?\"}\n  B -- \"是\" --> C[\"核素显像排除自主高功能热结节<br>热结节几乎良性不优先FNA\"]\n  B -- \"否 (TSH正常或偏高)\" --> D[\"依据 C-TIRADS 尺寸决定 FNA\"]\n  D -- \"Bethesda V/VI 确认恶变\" --> E[\"评估病理类型 (PTC/FTC vs MTC/ATC)<br>制定手术范围及术后双风险 TSH 目标\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>动态反应评估 (Dynamic Risk Stratification)</strong>：DTC 术后并非一劳永逸按首次分期定终身，需在随访 <code>1–2 年</code> 内依据受抑/刺激 Tg、TgAb 及颈部超声影像动态归类为 <strong>疗效极佳 (ER)</strong>、<strong>生化不完全 (BIR)</strong> 或 <strong>结构性不完全 (SIR)</strong>，从而决定后续是否可安全放松 TSH 抑制减轻心脏与骨骼负担。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>综合治疗序列</strong>：DTC 采用“外科精准切除 + 选择性 ¹³¹I 清除残余/转移病灶 + 个体化 L-T4 TSH 抑制治疗”；多数低中危乳头状癌 <code>10 年</code> 疾病特异性生存率高达 <code>95%–99%</code>。",
+        "<strong>跨科联动</strong>：<strong>甲乳外科与核医学科</strong> 联合评估 ¹³¹I 清甲指征及术后声嘶/低钙康复；<strong>心血管与骨松团队</strong> 共管长期 TSH 抑制患者的房颤、心室重构与骨密度丢失；<strong>肿瘤科</strong> 协调碘难治性进展期 DTC 与晚期 MTC 的靶向治疗及药物血压/蛋白尿管理。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>评估结节第一步同步查 TSH + 高清超声</strong>：若 <strong>TSH 低于正常下限</strong>，先做核素显像排除「高功能热结节」（绝大多数良性，不优先行穿刺）。",
+        "<strong>C-TIRADS 超声穿刺门槛</strong>：4A 类直径 <strong><code>≥1.5 cm</code></strong> 建议 FNA 细针穿刺；4B–5 类直径 <strong><code>≥1.0 cm</code></strong> 积极 FNA（<code>0.5–1.0 cm</code> 贴近被膜、气管或伴可疑淋巴结亦行穿刺）。",
+        "<strong>术后麻木搐搦立刻查血钙 + PTH + 血镁</strong>：术后甲状旁腺缺血/误伤致低钙高发，不可漏查血镁与同期蛋白校正。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "场景 / 分层",
+        "床旁标准处理方案",
+        "核心目标与监测指标"
+      ],
+      "rows": [
+        [
+          "<strong>DTC 高复发风险</strong>",
+          "L-T4 抑制治疗（低危副作用者 <strong><code>TSH &lt;0.1</code></strong>；高龄/房颤/骨松放宽至 <strong><code>0.1–0.5</code></strong>）",
+          "每 <code>4–6 周</code> 调量至稳态；复查颈超声 + <strong>Tg 与 TgAb 成对监测</strong>"
+        ],
+        [
+          "<strong>DTC 中 / 低复发风险</strong>",
+          "中危 <strong><code>TSH 0.1–0.5</code></strong>（高龄高副作用 <strong><code>0.5–2.0</code></strong>）；低危极佳反应维持 <strong><code>0.5–2.0 mIU/L</code></strong>",
+          "现行指南明确不再对低危患者死压 TSH 到测不出"
+        ],
+        [
+          "<strong>术后急性手足搐搦</strong>",
+          "<code>10% 葡萄糖酸钙 10–20 mL</code> + <code>5% GS</code> 缓推 <code>≥10 min</code>，随后持续微泵并 <strong>补镁</strong>",
+          "避免与碳酸氢钠/磷剂同管混注"
+        ],
+        [
+          "<strong>术后慢性甲旁减替代</strong>",
+          "元素钙 <code>1000–2000 mg/d</code> 分次随餐 + <strong>骨化三醇 <code>0.25–0.5 μg po bid</code></strong>",
+          "校正血钙维持在 <strong>正常低限 (<code>2.00–2.15 mmol/L</code>)</strong> 防肾结石"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>低危分化型甲状腺癌（DTC）全面降级保守（ATA + 中国指南最新更新）</strong>：对 <code>≤1 cm</code> 单发低危甲状腺乳头状微小癌（无被膜/气管外侵、无淋巴结转移、非高危亚型），指南充分支持 <strong>单侧腺叶切除</strong> 或合规严格条件下的 <strong>主动监测 (Active Surveillance)</strong>；术后治疗反应极佳 (ER) 者不再强行长期 TSH 抑制。",
+        "<strong>FNA 不确定结节分子检测</strong>：Bethesda III / IV 类细胞学结节术前联合 <em>BRAF V600E、RAS、TERT、RET/PTC</em> 多基因检测可有效避免约半数不必要诊断性切除。",
+        "<strong>靶向新药革新</strong>：<em>RET</em> 突变甲状腺髓样癌 (MTC) 或进展期癌可使用高选择性 <em>RET</em> 抑制剂（塞普替尼）；未分化癌必查 <em>BRAF V600E</em> 启动达拉非尼+曲美替尼联合治疗。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "甲状腺结节与癌管理五大致命禁忌",
+      "bodyHtml": "- 拟手术治疗 <strong>甲状腺髓样癌 (MTC)</strong> 前未查血/尿 MN/NMN 排除嗜铬细胞瘤（MEN2），麻醉诱导可即刻引爆致命高血压危象。<br>- 低危乳头状癌合并房颤、冠心病或重度骨松的老年人术后仍长期将 TSH 强行压至 <code>&lt;0.1</code>，显著增加卒中、心衰与骨折死亡率。<br>- 随访分化型甲状腺癌仅测血清 Tg 却不测 <strong>TgAb</strong>，约 20–25% 阳性 TgAb 会造成 Tg 假阴性而漏诊复发转移。<br>- 把髓样癌 (MTC) 或未分化癌当成 DTC 术后超量喂 L-T4 抑制 TSH 或送去做 ¹³¹I 治疗（滤泡旁 C 细胞既无 TSH 受体也不摄碘）。<br>- 术后永久性甲旁减低钙只给普通维生素 D3 却不给活性 <strong>骨化三醇</strong>，因缺乏 PTH 激活 1α-羟化酶导致血钙极难纠稳。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状腺结节极常见（成人高分辨超声检出率高达 <code>20%–60%+</code>），但恶性肿瘤仅占约 <code>5%–15%</code>。电离辐射（尤其儿童期头颈放射暴露）、碘摄入极端失衡及 <em>BRAF、RAS、RET/PTC、TERT、PAX8-PPARG</em> 等体细胞驱动基因突变或家族遗传突变 (<em>RET</em> 胚系突变) 是关键致病机制。"
+    },
+    {
+      "type": "paragraph",
+      "html": "按组织学起源决定完全不同的临床与随访路径："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>分化型甲状腺癌 (DTC, <code>&gt;90%</code>)</strong>：含 <strong>乳头状癌 (PTC)</strong> 与 <strong>滤泡状癌 (FTC)</strong>，源于滤泡上皮细胞，保留摄碘、合成 Tg 及受 TSH 刺激增殖的特性；",
+        "<strong>甲状腺髓样癌 (MTC, <code>2–5%</code>)</strong>：源于滤泡旁降钙素分泌 <strong>C 细胞</strong>，约 <code>25%</code> 属常染色体显性 <strong>MEN2A/2B</strong> 综合征；",
+        "<strong>未分化癌 (ATC, <code>&lt;2%</code>)</strong>：极低分化高度侵袭，中位生存期极短，属肿瘤急症。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>早期多无自觉症状</strong>，常因体检触及或超声偶发。恶性警示征象包括：<strong>结节短期迅速增大、质地坚硬固定、伴同侧声带麻痹声嘶、吞咽梗阻、呼吸困难或颈侧区肿大融合质硬淋巴结</strong>。",
+        "<strong>髓样癌特殊症候</strong>：可伴顽固性水样腹泻与面部潮红（肿瘤释放降钙素及血管活性肠肽所致），如属 MEN2 则伴双侧肾上腺嗜铬高血压危象或高钙表现。",
+        "<strong>术后近期风险</strong>：术后 24 小时内谨防颈部活动性出血血肿窒息；声嘶提示喉返神经牵拉或损伤；口周指端麻木提示甲状旁腺功能减退。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "检测项目",
+        "临床适用场景",
+        "解读要点与注意事项"
+      ],
+      "rows": [
+        [
+          "<strong>TSH + 超声 (C-TIRADS)</strong>",
+          "所有新发现结节初诊",
+          "<code>TSH &lt; 下限</code> 先行核素显像排除热结节；按 C-TIRADS 决定 FNA 穿刺"
+        ],
+        [
+          "<strong>血清 Tg + TgAb</strong>",
+          "DTC 全切 ± ¹³¹I 术后随访",
+          "<strong>必须成对测定</strong>：TgAb 升高或持续上升本身即可提示复发且干扰 Tg 读数"
+        ],
+        [
+          "<strong>血清降钙素 + CEA</strong>",
+          "疑诊/确诊 MTC 术前与随访",
+          "降钙素倍增时间 (<code>&lt;6 个月</code>) 强预测远处进展速度"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"超声发现甲状腺结节 + 查血清 TSH\"] --> B{\"TSH 是否低于正常下限?\"}\n  B -- \"是\" --> C[\"核素显像排除自主高功能热结节<br>热结节几乎良性不优先FNA\"]\n  B -- \"否 (TSH正常或偏高)\" --> D[\"依据 C-TIRADS 尺寸决定 FNA\"]\n  D -- \"Bethesda V/VI 确认恶变\" --> E[\"评估病理类型 (PTC/FTC vs MTC/ATC)<br>制定手术范围及术后双风险 TSH 目标\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>动态反应评估 (Dynamic Risk Stratification)</strong>：DTC 术后并非一劳永逸按首次分期定终身，需在随访 <code>1–2 年</code> 内依据受抑/刺激 Tg、TgAb 及颈部超声影像动态归类为 <strong>疗效极佳 (ER)</strong>、<strong>生化不完全 (BIR)</strong> 或 <strong>结构性不完全 (SIR)</strong>，从而决定后续是否可安全放松 TSH 抑制减轻心脏与骨骼负担。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>综合治疗序列</strong>：DTC 采用“外科精准切除 + 选择性 ¹³¹I 清除残余/转移病灶 + 个体化 L-T4 TSH 抑制治疗”；多数低中危乳头状癌 <code>10 年</code> 疾病特异性生存率高达 <code>95%–99%</code>。",
+        "<strong>跨科联动</strong>：<strong>甲乳外科与核医学科</strong> 联合评估 ¹³¹I 清甲指征及术后声嘶/低钙康复；<strong>心血管与骨松团队</strong> 共管长期 TSH 抑制患者的房颤、心室重构与骨密度丢失；<strong>肿瘤科</strong> 协调碘难治性进展期 DTC 与晚期 MTC 的靶向治疗及药物血压/蛋白尿管理。"
+      ]
+    }
+  ]
+}

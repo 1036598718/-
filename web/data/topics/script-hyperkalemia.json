@@ -1,0 +1,125 @@
+{
+  "id": "script-hyperkalemia",
+  "rawId": "hyperkalemia",
+  "title": "重度高钾血症",
+  "kindLabel": "夜班抢救剧本 · 电解质危象",
+  "isScript": true,
+  "isSymptom": false,
+  "timerMinutes": 60,
+  "timerLoop": false,
+  "timerLabel": "高钾处置 1h 复查血钾与血糖",
+  "sources": [
+    "cn-consensus-lytes",
+    "cha-critical",
+    "kdigo-ckd",
+    "ucsf-hospitalist"
+  ],
+  "verifiedEditions": {
+    "cn-consensus-lytes": "2024 共识",
+    "cha-critical": "2024 版",
+    "kdigo-ckd": "2024–2025",
+    "ucsf-hospitalist": "2024 Online/Print"
+  },
+  "relatedCalcs": [
+    "egfr",
+    "osm"
+  ],
+  "relatedDrugs": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "anchor": "sec-0",
+      "raw": "🚨 「医生，XX 床急查血钾报危急值 6.8 mmol/L！」（高钾四步急救）",
+      "anchorLabel": "「医生，XX 床急查血钾报危急值 6.8 mmol/L！」",
+      "html": "🚨 「医生，XX 床急查血钾报危急值 <code>6.8 mmol/L</code>！」（高钾四步急救）"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第 10 秒</strong>：一边喊护士推抢救车拉 <strong>12 导联 ECG</strong>（看高尖 T 波 → PR 延长 → QRS 增宽正弦波），一边核实标本未溶血且停用一切含钾液/RASi/MRA！",
+        "<strong>核心四步顺序</strong>：① <strong>稳心肌膜（钙剂）</strong> → ② <strong>移钾入胞（胰岛素+高糖 / 沙丁胺醇）</strong> → ③ <strong>排钾出体外（呋塞米 / SZC / 透析）</strong> → ④ <strong>1h 复查防高糖后低血糖！</strong>"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "✅ 抢救室操作 Checklist",
+      "anchorLabel": "抢救室操作 Checklist",
+      "html": "✅ 抢救室操作 Checklist"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "① 稳定心肌膜（30 秒内起效，不降血钾！）：只要 ECG 异常或 K⁺ ≥6.5，立刻 10% 葡萄糖酸钙 10–20 mL + 等量 5% GS 缓慢静推 5–10 min（持续心电监护，30 min 后心电仍宽可复推 1 次；⚠️ 洋地黄中毒者禁忌！）。",
+          "html": "<strong>① 稳定心肌膜（30 秒内起效，不降血钾！）</strong>：只要 ECG 异常或 <code>K⁺ ≥6.5</code>，立刻 <strong>10% 葡萄糖酸钙 <code>10–20 mL</code> + 等量 5% GS 缓慢静推 <code>5–10 min</code></strong>（持续心电监护，30 min 后心电仍宽可复推 1 次；⚠️ 洋地黄中毒者禁忌！）。"
+        },
+        {
+          "raw": "② 促进钾向细胞内转移（15–30 min 起效，维持 2–4h）：",
+          "html": "<strong>② 促进钾向细胞内转移（15–30 min 起效，维持 2–4h）</strong>："
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>常规胰岛素 <code>10 U</code> + <code>50% 葡萄糖 50 mL</code> (25 g 糖)</strong> 静推/快滴（⚠️ 若患者本就血糖 <code>&gt;13.9</code> 可只用生理盐水不加糖；<strong>若肾衰患者清除了胰岛素慢，建议加糖增至 50g 并严防 2–4h 后迟发低血糖！</strong>）；",
+        "联合 <strong>沙丁胺醇 <code>10–20 mg</code> 雾化吸入</strong>（注意快心律失常心绞痛慎）；",
+        "仅合并严重代谢性酸中毒 (<code>HCO₃⁻ &lt;18–20</code>) 时辅助 <strong>5% NaHCO₃ <code>125 mL</code></strong> 静滴（勿与葡酸钙同管！）。"
+      ]
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "③ 真正排出体外：",
+          "html": "<strong>③ 真正排出体外</strong>："
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "有尿者：<strong>呋塞米 <code>40–80 mg</code> iv</strong> + 0.9% NS（禁含钾平衡盐！）；",
+        "口服速降钾：<strong>环硅酸锆钠 (SZC) <code>10 g</code></strong> 冲服（1h 起效，可用于慢肾病维持）；",
+        "<strong>终极武器</strong>：无尿、少尿利尿无效或心电正弦波恶化，<strong>第一时间床旁请肾内科急诊血液透析 (CRRT/IHD)！</strong>"
+      ]
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "④ 停源头 + 挂 1h 复查计时器：停 RASi/螺内酯/NSAIDs/含钾食液，1–2h 复测 K⁺ 及指尖血糖！",
+          "html": "<strong>④ 停源头 + 挂 1h 复查计时器</strong>：停 RASi/螺内酯/NSAIDs/含钾食液，1–2h 复测 <code>K⁺</code> 及<strong>指尖血糖</strong>！"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "致命盲区",
+      "bodyHtml": "- <strong>葡酸钙与碳酸氢钠严禁同管混合</strong> → 立生白色碳酸钙沉淀！<br>- <strong>只给糖+胰岛素不排钾不透析</strong> → 4 小时后钾全部退回血液再次骤停！<br>- <strong>高钾用 RI 忘复查血糖</strong> → 夜间肾衰患者极易因迟发严重低血糖致昏迷！"
+    }
+  ]
+}

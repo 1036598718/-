@@ -1,0 +1,54 @@
+{
+  "id": "sym-dyspnea",
+  "title": "急性呼吸困难 / 喘憋分流",
+  "kindLabel": "急诊主诉分流 SOP",
+  "isScript": false,
+  "isSymptom": true,
+  "sources": [
+    "gina-gold",
+    "cma-hf",
+    "esc-guidelines"
+  ],
+  "verifiedEditions": {
+    "gina-gold": "2025",
+    "cma-hf": "2024 版",
+    "esc-guidelines": "2024–2025"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 快速病因分流",
+      "anchorLabel": "快速病因分流",
+      "html": "⚡ 快速病因分流"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>看三音辨三类</strong>：双肺哮鸣音 → <strong>哮喘 / AECOPD / 过敏喉喘鸣</strong>；双肺底湿啰音/粉红泡沫痰 → <strong>急性左心衰肺水肿</strong>；肺部异常清音无呼吸音+突低氧 → <strong>肺栓塞 / 大量气胸</strong>。",
+        "<strong>警惕非心肺原因（内分泌/代谢）</strong>：<strong>DKA / 乳酸性酸中毒 / 水杨酸中毒</strong> 表现为呼吸深大 (Kussmaul) 但肺部听诊完全清晰、血氧往往正常！立刻看 ABG pH + β-OHB + 乳酸！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "💊 首诊开单与氧疗铁律",
+      "anchorLabel": "首诊开单与氧疗铁律",
+      "html": "💊 首诊开单与氧疗铁律"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>开单</strong>：指脉氧 + <strong>动脉血气 (ABG)</strong> + <strong>ECG + BNP/NT-proBNP + D-二聚体 + 床旁胸片/肺超声</strong>。",
+        "<strong>吸氧红线</strong>：COPD / 慢呼衰史严格 <strong>SpO₂ 88%–92%</strong> 低流量吸氧，切勿一概高流量纯氧！"
+      ]
+    }
+  ]
+}

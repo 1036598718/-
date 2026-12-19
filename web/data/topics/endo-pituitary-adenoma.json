@@ -1,0 +1,429 @@
+{
+  "id": "endo-pituitary-adenoma",
+  "title": "垂体瘤与高泌乳素血症",
+  "kindLabel": "内分泌 · 下丘脑-垂体",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "williams-endo",
+    "xiehe-im",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "williams-endo": "15e (2024)",
+    "xiehe-im": "2023 版",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "osm"
+  ],
+  "relatedDrugs": [
+    "cabergoline_bromocriptine",
+    "hydrocortisone_steroids"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>双维度同步评估</strong>：所有鞍区占位均须完成 <strong>内分泌功能轴</strong>（PRL、IGF-1、<code>08:00 皮质醇/ACTH</code>、FT4+TSH、LH/FSH+性激素）与 <strong>视神经压迫评估</strong>（鞍区动态增强 MRI + 眼科视野）。",
+        "<strong>高 PRL 先排 3 大伪装</strong>：见高 PRL 立即排查 <strong>妊娠（查 hCG）</strong>、<strong>致高 PRL 药物</strong>（胃复安、多潘立酮、抗精神病药）与 <strong>原发甲减</strong>；若见 <code>3–4 cm</code> 巨大垂体瘤而 PRL 仅 <code>30–80 ng/mL</code>，必须加做 <strong><code>1:100</code> 血清稀释</strong> 排除“钩状效应”。",
+        "<strong>垂体卒中急诊识别</strong>：突发炸裂头痛伴视力骤降、复视、眼睑下垂或低血压休克，即按垂体卒中抢救。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "疾病类型",
+        "首选床旁治疗方案",
+        "剂量与关键监测"
+      ],
+      "rows": [
+        [
+          "<strong>泌乳素瘤 (微/大腺瘤均首选药物)</strong>",
+          "<strong>溴隐亭</strong> <code>1.25 mg po qn</code>（随小点心睡前服）起；或 <strong>卡麦角林</strong> <code>0.25 mg po biw</code> 起",
+          "每 <code>3–7 天</code>（溴隐亭）或 <code>4 周</code>（卡麦角林）递增至 PRL 正常与缩瘤"
+        ],
+        [
+          "<strong>垂体卒中急救</strong>",
+          "<strong>氢化可的松 <code>100 mg iv st</code></strong>，继以 <code>50 mg iv q6h</code> + 急诊鞍区 MRI",
+          "第一时间联动神经外科评估急诊经鼻蝶减压挽救视力"
+        ],
+        [
+          "<strong>GH / ACTH / 有压迫无功能瘤</strong>",
+          "首选神经外科经鼻蝶微创切除；未缓解肢大用长效生长抑素类似物",
+          "术后第 1 周监测垂体前叶功能减退与尿崩症三相反应"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>WHO 垂体肿瘤新命名与治疗</strong>：新版分类统一称为垂体神经内分泌肿瘤 (<strong>PitNET</strong>)，强调按转录因子谱精准分型；<strong>不论肿瘤大小及是否压迫视交叉，泌乳素瘤一线首选均为多巴胺激动剂</strong>而非手术。",
+        "<strong>PRL 瘤安全撤药新共识</strong>：经多巴胺激动剂治疗后血 PRL 恢复正常且 MRI 肿瘤消失或明显萎缩稳定 <strong>满 <code>≥2 年</code></strong> 者，可尝试逐步减量试停药；微腺瘤患者确诊妊娠后常规立即停药随访视野与症状。",
+        "<strong>无症状偶发微腺瘤 (<code>&lt;10 mm</code>)</strong>：激素正常且无视交叉压迫者只需定期 MRI 随访，不建议过度手术。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "垂体瘤与高 PRL 诊疗四项死线",
+      "bodyHtml": "- 巨大垂体占位（<code>&gt;3 cm</code>）PRL 仅报几十却不做 <code>1:100</code> 血清稀释就盲目开颅，可能误将对溴隐亭高度敏感的大 PRL 瘤错误手术（Hook 效应）。<br>- 垂体卒中只当偏头痛止痛而不立刻静推大剂量氢化可的松，数小时内可死于急性 ACTH 缺乏休克。<br>- 未查 hCG 与 FT4/TSH 排除妊娠与原发甲减就对高 PRL 女性盲目开启药物或增强 MRI 检查。<br>- 卡麦角林/溴隐亭缩瘤后出现清亮滴水样鼻涕当作过敏性鼻炎，高度提示脑脊液鼻漏，延误修补可致致命化脓性脑膜炎。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "垂体腺瘤绝大多数为起源于腺垂体单个前体细胞的良性单克隆肿瘤，目前分类按肿瘤最大径分为 <strong>微腺瘤 (<code>&lt;10 mm</code>)</strong>、<strong>大腺瘤 (<code>≥10 mm</code>)</strong> 与 <strong>巨大腺瘤 (<code>≥40 mm</code>)</strong>；按功能分为泌乳素瘤（最常见，约 <code>40–50%</code>）、无功能腺瘤 (<code>25–35%</code>)、生长激素瘤、促肾上腺皮质激素瘤及罕见促甲状腺激素瘤。"
+    },
+    {
+      "type": "paragraph",
+      "html": "高泌乳素血症并非等价于泌乳素瘤：正常状态下，下丘脑分泌的多巴胺经垂体门脉系统持续抑制垂体泌乳素细胞分泌。任何 <strong>阻断多巴胺合成、受体或门脉输送</strong> 的因素均可致血 PRL 升高——包括胃肠动力药（甲氧氯普胺、多潘立酮）、多巴胺受体拮抗剂类抗精神病药（利培酮、奥氮平、氟哌啶醇）、原发性甲减所致高 TRH 刺激、以及大无功能腺瘤向上压迫垂体柄阻断多巴胺下行通路所致的 <strong>“垂体柄效应（茎效应）”</strong>。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>激素异常症候群</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高 PRL 血症</strong>：女性典型表现为闭经、溢乳与不孕；男性就诊时多已发展为大腺瘤，表现为性欲减退、勃起障碍与视野缺损。",
+        "<strong>肢端肥大症（GH 瘤）</strong>：骨骼闭合后呈手足粗大、鞋码戒号增大、面容粗陋、下颌前突、巨舌打鼾（睡眠呼吸暂停）、皮肤多汗、腕管综合征、继发糖尿病、心肌肥厚心衰及结肠息肉发病率明显升高。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>鞍区占位与神经压迫</strong>：肿瘤向鞍上突破鞍膈压迫视交叉，典型产生 <strong>双颞侧偏盲</strong>（早期常先累及双颞上象限）；向两侧侵犯海绵窦则引起第 III、IV、VI 对颅神经麻痹（上睑下垂、复视及眼球外展受限）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "检测项目",
+        "临床判读阈值与含义",
+        "常见误差与排除手段"
+      ],
+      "rows": [
+        [
+          "<strong>血清 PRL</strong>",
+          "<code>25–100 ng/mL</code> 多见于药物、甲减或垂体柄压迫；<code>&gt;200–250</code> 强烈指向分泌型 PRL 瘤",
+          "巨大占位伴低 PRL 疑 <strong>钩状效应</strong> → 必做 <strong><code>1:100</code> 血清稀释复测</strong>"
+        ],
+        [
+          "<strong>血清 IGF-1</strong>",
+          "肢端肥大症最优初筛指标（无脉冲波动）",
+          "需按性别及年龄匹配参考上限；肝衰/营养不良/口服雌激素可致假低"
+        ],
+        [
+          "<strong>75g 糖负荷 GH 抑制试验</strong>",
+          "肢大确诊标准：服糖后 <code>0–120 min</code> GH 谷值不能被压低至 <strong><code>&lt;0.4–1.0 ng/mL</code></strong>",
+          "未控糖尿病或急性应激状态下不宜强行解读"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"高 PRL 血症或鞍区占位\"] --> B[\"排外妊娠 / 药物 / 原发甲减 / Hook 效应\"]\n  B -- \"确认 PRL 腺瘤\" --> C[\"一线多巴胺激动剂: 卡麦角林 / 溴隐亭\"]\n  B -- \"GH / ACTH / 压迫性无功能大腺瘤\" --> D[\"经鼻蝶垂体微创切除为主<br>同步排查多轴前叶减退\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：临床需细致区分 <strong>大无功能腺瘤伴垂体柄压迫</strong>（PRL 一般 <code>&lt;100–150 ng/mL</code>，药物虽可降 PRL 但不能明显缩小肿瘤）与 <strong>真正大 PRL 瘤</strong>（经 <code>1:100</code> 稀释后 PRL 常高达数千，口服多巴胺激动剂数月内即可见显著缩瘤）。此外，空泡蝶鞍综合征多无手术指征，重在定期评估垂体轴功能及视力。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>分型治疗与复发随访</strong>：PRL 瘤一线首选药物（卡麦角林疗效更优、胃肠道副作用更少；长期高剂量 <code>&gt;2 mg/周</code> 者应每 1–2 年查心超评估心脏瓣膜返流风险；溴隐亭具有最长期孕前安全循证）。GH 瘤及无功能大腺瘤手术未完全切除或术后复发者，可联用生长抑素类似物（奥曲肽 LAR、兰瑞肽）、培维索孟或立体定向放疗。",
+        "<strong>长期靶器官保护</strong>：肢端肥大症缓解期患者仍须常规随访 <strong>睡眠呼吸监测、口服糖耐量、心脏超声及结肠镜</strong> 筛查结直肠息肉；<strong>跨科联动</strong>包括神经外科（经鼻蝶手术、卒中急诊减压与脑脊液漏修补）、眼科（定量视野追踪）及妇产科。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>双维度同步评估</strong>：所有鞍区占位均须完成 <strong>内分泌功能轴</strong>（PRL、IGF-1、<code>08:00 皮质醇/ACTH</code>、FT4+TSH、LH/FSH+性激素）与 <strong>视神经压迫评估</strong>（鞍区动态增强 MRI + 眼科视野）。",
+        "<strong>高 PRL 先排 3 大伪装</strong>：见高 PRL 立即排查 <strong>妊娠（查 hCG）</strong>、<strong>致高 PRL 药物</strong>（胃复安、多潘立酮、抗精神病药）与 <strong>原发甲减</strong>；若见 <code>3–4 cm</code> 巨大垂体瘤而 PRL 仅 <code>30–80 ng/mL</code>，必须加做 <strong><code>1:100</code> 血清稀释</strong> 排除“钩状效应”。",
+        "<strong>垂体卒中急诊识别</strong>：突发炸裂头痛伴视力骤降、复视、眼睑下垂或低血压休克，即按垂体卒中抢救。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "疾病类型",
+        "首选床旁治疗方案",
+        "剂量与关键监测"
+      ],
+      "rows": [
+        [
+          "<strong>泌乳素瘤 (微/大腺瘤均首选药物)</strong>",
+          "<strong>溴隐亭</strong> <code>1.25 mg po qn</code>（随小点心睡前服）起；或 <strong>卡麦角林</strong> <code>0.25 mg po biw</code> 起",
+          "每 <code>3–7 天</code>（溴隐亭）或 <code>4 周</code>（卡麦角林）递增至 PRL 正常与缩瘤"
+        ],
+        [
+          "<strong>垂体卒中急救</strong>",
+          "<strong>氢化可的松 <code>100 mg iv st</code></strong>，继以 <code>50 mg iv q6h</code> + 急诊鞍区 MRI",
+          "第一时间联动神经外科评估急诊经鼻蝶减压挽救视力"
+        ],
+        [
+          "<strong>GH / ACTH / 有压迫无功能瘤</strong>",
+          "首选神经外科经鼻蝶微创切除；未缓解肢大用长效生长抑素类似物",
+          "术后第 1 周监测垂体前叶功能减退与尿崩症三相反应"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>WHO 垂体肿瘤新命名与治疗</strong>：新版分类统一称为垂体神经内分泌肿瘤 (<strong>PitNET</strong>)，强调按转录因子谱精准分型；<strong>不论肿瘤大小及是否压迫视交叉，泌乳素瘤一线首选均为多巴胺激动剂</strong>而非手术。",
+        "<strong>PRL 瘤安全撤药新共识</strong>：经多巴胺激动剂治疗后血 PRL 恢复正常且 MRI 肿瘤消失或明显萎缩稳定 <strong>满 <code>≥2 年</code></strong> 者，可尝试逐步减量试停药；微腺瘤患者确诊妊娠后常规立即停药随访视野与症状。",
+        "<strong>无症状偶发微腺瘤 (<code>&lt;10 mm</code>)</strong>：激素正常且无视交叉压迫者只需定期 MRI 随访，不建议过度手术。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "垂体瘤与高 PRL 诊疗四项死线",
+      "bodyHtml": "- 巨大垂体占位（<code>&gt;3 cm</code>）PRL 仅报几十却不做 <code>1:100</code> 血清稀释就盲目开颅，可能误将对溴隐亭高度敏感的大 PRL 瘤错误手术（Hook 效应）。<br>- 垂体卒中只当偏头痛止痛而不立刻静推大剂量氢化可的松，数小时内可死于急性 ACTH 缺乏休克。<br>- 未查 hCG 与 FT4/TSH 排除妊娠与原发甲减就对高 PRL 女性盲目开启药物或增强 MRI 检查。<br>- 卡麦角林/溴隐亭缩瘤后出现清亮滴水样鼻涕当作过敏性鼻炎，高度提示脑脊液鼻漏，延误修补可致致命化脓性脑膜炎。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "垂体腺瘤绝大多数为起源于腺垂体单个前体细胞的良性单克隆肿瘤，目前分类按肿瘤最大径分为 <strong>微腺瘤 (<code>&lt;10 mm</code>)</strong>、<strong>大腺瘤 (<code>≥10 mm</code>)</strong> 与 <strong>巨大腺瘤 (<code>≥40 mm</code>)</strong>；按功能分为泌乳素瘤（最常见，约 <code>40–50%</code>）、无功能腺瘤 (<code>25–35%</code>)、生长激素瘤、促肾上腺皮质激素瘤及罕见促甲状腺激素瘤。"
+    },
+    {
+      "type": "paragraph",
+      "html": "高泌乳素血症并非等价于泌乳素瘤：正常状态下，下丘脑分泌的多巴胺经垂体门脉系统持续抑制垂体泌乳素细胞分泌。任何 <strong>阻断多巴胺合成、受体或门脉输送</strong> 的因素均可致血 PRL 升高——包括胃肠动力药（甲氧氯普胺、多潘立酮）、多巴胺受体拮抗剂类抗精神病药（利培酮、奥氮平、氟哌啶醇）、原发性甲减所致高 TRH 刺激、以及大无功能腺瘤向上压迫垂体柄阻断多巴胺下行通路所致的 <strong>“垂体柄效应（茎效应）”</strong>。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>激素异常症候群</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高 PRL 血症</strong>：女性典型表现为闭经、溢乳与不孕；男性就诊时多已发展为大腺瘤，表现为性欲减退、勃起障碍与视野缺损。",
+        "<strong>肢端肥大症（GH 瘤）</strong>：骨骼闭合后呈手足粗大、鞋码戒号增大、面容粗陋、下颌前突、巨舌打鼾（睡眠呼吸暂停）、皮肤多汗、腕管综合征、继发糖尿病、心肌肥厚心衰及结肠息肉发病率明显升高。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>鞍区占位与神经压迫</strong>：肿瘤向鞍上突破鞍膈压迫视交叉，典型产生 <strong>双颞侧偏盲</strong>（早期常先累及双颞上象限）；向两侧侵犯海绵窦则引起第 III、IV、VI 对颅神经麻痹（上睑下垂、复视及眼球外展受限）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "检测项目",
+        "临床判读阈值与含义",
+        "常见误差与排除手段"
+      ],
+      "rows": [
+        [
+          "<strong>血清 PRL</strong>",
+          "<code>25–100 ng/mL</code> 多见于药物、甲减或垂体柄压迫；<code>&gt;200–250</code> 强烈指向分泌型 PRL 瘤",
+          "巨大占位伴低 PRL 疑 <strong>钩状效应</strong> → 必做 <strong><code>1:100</code> 血清稀释复测</strong>"
+        ],
+        [
+          "<strong>血清 IGF-1</strong>",
+          "肢端肥大症最优初筛指标（无脉冲波动）",
+          "需按性别及年龄匹配参考上限；肝衰/营养不良/口服雌激素可致假低"
+        ],
+        [
+          "<strong>75g 糖负荷 GH 抑制试验</strong>",
+          "肢大确诊标准：服糖后 <code>0–120 min</code> GH 谷值不能被压低至 <strong><code>&lt;0.4–1.0 ng/mL</code></strong>",
+          "未控糖尿病或急性应激状态下不宜强行解读"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"高 PRL 血症或鞍区占位\"] --> B[\"排外妊娠 / 药物 / 原发甲减 / Hook 效应\"]\n  B -- \"确认 PRL 腺瘤\" --> C[\"一线多巴胺激动剂: 卡麦角林 / 溴隐亭\"]\n  B -- \"GH / ACTH / 压迫性无功能大腺瘤\" --> D[\"经鼻蝶垂体微创切除为主<br>同步排查多轴前叶减退\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：临床需细致区分 <strong>大无功能腺瘤伴垂体柄压迫</strong>（PRL 一般 <code>&lt;100–150 ng/mL</code>，药物虽可降 PRL 但不能明显缩小肿瘤）与 <strong>真正大 PRL 瘤</strong>（经 <code>1:100</code> 稀释后 PRL 常高达数千，口服多巴胺激动剂数月内即可见显著缩瘤）。此外，空泡蝶鞍综合征多无手术指征，重在定期评估垂体轴功能及视力。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>分型治疗与复发随访</strong>：PRL 瘤一线首选药物（卡麦角林疗效更优、胃肠道副作用更少；长期高剂量 <code>&gt;2 mg/周</code> 者应每 1–2 年查心超评估心脏瓣膜返流风险；溴隐亭具有最长期孕前安全循证）。GH 瘤及无功能大腺瘤手术未完全切除或术后复发者，可联用生长抑素类似物（奥曲肽 LAR、兰瑞肽）、培维索孟或立体定向放疗。",
+        "<strong>长期靶器官保护</strong>：肢端肥大症缓解期患者仍须常规随访 <strong>睡眠呼吸监测、口服糖耐量、心脏超声及结肠镜</strong> 筛查结直肠息肉；<strong>跨科联动</strong>包括神经外科（经鼻蝶手术、卒中急诊减压与脑脊液漏修补）、眼科（定量视野追踪）及妇产科。"
+      ]
+    }
+  ]
+}

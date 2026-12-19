@@ -1,0 +1,381 @@
+{
+  "id": "endo-osteoporosis",
+  "title": "骨质疏松症",
+  "kindLabel": "内分泌 · 骨松与水盐代谢",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "williams-endo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "corrCa",
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "zoledronic_acid",
+    "denosumab",
+    "calcitriol"
+  ],
+  "relatedScripts": [
+    "hyperkalemia"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>两大确诊金标准（满足其一即诊重度骨松/骨松）</strong>：① 中轴骨 DXA 骨密度 <strong><code>T-score ≤ -2.5</code></strong>（绝经后女性 / <code>≥50 岁</code> 男性）；② <strong>发生过髋部或椎体脆性骨折</strong>（无需等 DXA 达 <code>-2.5</code> 直接确立抗骨松治疗指征！）。",
+        "<strong>开药前必做继发排雷包</strong>：查 <strong>校正血钙、血磷、PTH、25-(OH)D、AKP、eGFR</strong>；高龄腰背剧痛伴贫血/高球蛋白/肾损者必查 <strong>血尿 M 蛋白</strong> 排除多发性骨髓瘤，并排除原发甲旁亢、甲亢与库欣/MACS。",
+        "<strong>两项生死用药边界</strong>：① <strong><code>CrCl &lt;35 mL/min</code> 绝对禁用双膦酸盐（改用地舒单抗）</strong>；② <strong>地舒单抗绝不能裸停</strong>——停药时务必无缝序贯双膦酸盐！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "风险分层 / 药物",
+        "床旁标准处方",
+        "关键执行细则与序贯要求"
+      ],
+      "rows": [
+        [
+          "<strong>营养与防跌倒基石（全员）</strong>",
+          "总钙 <code>1000–1200 mg/d</code> + <strong>维生素 D <code>800–1200 IU/d</code></strong>",
+          "目标血清 <code>25-(OH)D ≥30 ng/mL (75 nmol/L)</code>"
+        ],
+        [
+          "<strong>口服/静脉双膦酸盐</strong>",
+          "<strong>阿仑膦酸钠 <code>70 mg po qw</code></strong>；或 <strong>唑来膦酸 <code>5 mg ivgtt qy</code></strong>",
+          "阿仑须清晨空腹 <code>200 mL</code> 纯水吞服并 <strong>直立 <code>≥30 min</code></strong>；唑来需 <strong><code>CrCl ≥35</code> 且水化，滴注 <code>≥15–30 min</code></strong>"
+        ],
+        [
+          "<strong>RANKL 单抗（CKD 肾损优选）</strong>",
+          "<strong>地舒单抗 <code>60 mg ih q6m</code></strong>",
+          "CKD 4–5 期给药后 <strong><code>1–2 周</code> 必复查血钙防重度低钙</strong>；停药满 <code>6 月</code> 必须接续双膦酸盐"
+        ],
+        [
+          "<strong>极高骨折风险序贯</strong>",
+          "先 <strong>特立帕肽 / 罗莫佐单抗</strong> 促骨形成 <code>1–2 年</code> → 后序贯抗骨吸收锁定",
+          "适用近期新发脆性骨折、多发骨折、<code>T ≤ -3.0</code> 或大剂量激素"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>极高骨折风险“先促形成、后防吸收”序贯金标准（2023–2025 国际与中国原发骨松指南）</strong>：大量头对头试验证明，先用促骨形成药（特立帕肽或罗莫佐单抗）再转双膦酸/地舒单抗的骨密度涨幅远超反向给药或单药维持，已列为极高危骨折患者首选路线。",
+        "<strong>地舒单抗反跳椎体骨折警示持续升级</strong>：再次严格强调地舒单抗 <strong>没有“药物假期”</strong>，只要中断或延期给药未衔接唑来膦酸/阿仑膦酸钠，破骨细胞会在 <code>7–18 个月</code> 内反跳激活诱发灾难性多节段自发椎体塌陷。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "骨质疏松治疗五大临床死线",
+      "bodyHtml": "- 现有低钙血症或重度缺乏维生素 D 未先纠正就直接给地舒单抗或唑来膦酸，数日内可暴发致命低钙喉痉挛与室颤。<br>- 直接裸停地舒单抗而不按时序贯双膦酸盐，极易引发多发反跳性椎体压缩骨折。<br>- <code>CrCl &lt;35 mL/min</code> 的慢性肾衰患者仍静脉滴注唑来膦酸，可直接加重急性肾小管坏死。<br>- 对高龄腰背剧痛 + <code>T ≤ -2.5</code> 不排查多发性骨髓瘤或肿瘤骨转移就直接按原发骨松开药。<br>- 近期刚拔牙、口腔种植或存在未愈合颌骨感染即启用强效抗骨吸收药物，显著诱发下颌骨坏死 (ONJ)。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "骨质疏松症是以骨量低下、骨微结构损坏、骨脆性增加及易发生骨折为特征的全身性骨病。"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>原发性骨质疏松症</strong>：<strong>绝经后 (I 型)</strong> 源于雌激素撤退解除对破骨细胞 RANKL 通路的抑制，导致破骨吸收剧烈超越成骨重建，以松质骨（椎体）快速流失为主；<strong>老年性 (II 型)</strong> 源于随增龄出现的成骨细胞功能衰退、肾脏 1α-羟化减弱导致肠钙吸收下降及继发性轻度甲状旁腺功能亢进，皮质骨与松质骨同步流失。",
+        "<strong>继发性骨质疏松症</strong>：临床极具可纠正价值——包括 <strong>糖皮质激素性骨质疏松 (GIOP)</strong>（抑制成骨细胞凋亡、增加破骨存活，长期等效 <strong>泼尼松 <code>≥2.5–7.5 mg/d</code> 超过 3 个月</strong> 即造成快速早期骨流失）、内分泌疾病（库欣/MACS、甲亢及过度 TSH 抑制、甲旁亢、性腺减退、糖尿病）、肿瘤骨病（多发性骨髓瘤）、消化吸收不良及长程 PPI/芳香化酶抑制剂应用。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>早期“静默进展”</strong>：骨量丢失过程毫无痛感，典型表现为 <strong>身高较年轻峰值缩短 <code>≥3–4 cm</code></strong>、渐进性驼背（多发胸腰椎隐匿性楔形压缩骨折！）及慢性腰背酸痛（久站负重加重）。",
+        "<strong>脆性骨折高危危害</strong>：站立高度或更轻微外力下即发生 <strong>胸腰椎压缩骨折、髋部（股骨颈/粗隆间）骨折（1 年内病死率可高达 <code>20%</code>、永久致残率极高）及桡骨远端 Colles 骨折</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>DXA 检测精确部位</strong>：标准以 <strong>腰椎 L1–L4</strong>、<strong>股骨颈</strong> 及 <strong>全髋部</strong> 三处最低 T 值作为诊断依据；老年严重脊柱退变骨赘增生与主动脉钙化会假性抬高腰椎读数，此时应优先看股骨颈/全髋（必要时查非优势侧前臂桡骨远端 1/3）；所有慢性背痛或身高变矮患者加做 <strong>胸腰椎正侧位 X 线片 / VFA 椎体评估</strong>。",
+        "<strong>骨转换标志物 (BTMs)</strong>：空腹测定血清 <strong>PINP（骨形成指标）</strong> 与 <strong>β-CTX（骨吸收指标）</strong>——既有助于排除骨髓瘤/溶骨转移引起的极端破坏，更是评估双膦酸盐/地舒单抗用药 <code>3–6 个月</code> 后患者服药依从性与药效达标的敏捷工具！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"T-score ≤ -2.5 或发生过脆性骨折\"] --> B[\"全员继发排雷 + 基线验血<br>校正钙+磷+PTH+25(OH)D+eGFR+M蛋白\"]\n  B -- \"确定原发/GIOP 且已纠低钙与VitD\" --> C{\"评估骨折风险层级 & eGFR\"}\n  C -- \"高危且 CrCl≥35\" --> D[\"阿仑膦酸钠 / 唑来膦酸 / 地舒单抗\"]\n  C -- \"极高危 (近期新骨折/T≤-3.0)\" --> E[\"促骨形成(特立帕肽/罗莫佐单抗) → 序贯抗骨吸收\"]\n  C -- \"CrCl <35 mL/min\" --> F[\"禁用双膦酸盐; 补足钙+D后选地舒单抗并严防低钙\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别诊断重点：骨软化症 vs 原发骨质疏松</strong>：严重缺乏 Vit D 或慢性低磷（如肿瘤性骨软化症 TIO 测 FGF23）患者同样全身骨痛多发“骨折”但实属矿化障碍假骨折（Looser 带），血清典型呈 <strong>“AKP 显著升高 + 低磷/低钙”</strong>——如不纠磷纠 D 直接上抗骨吸收药反而阻断钙动员引发危重低钙！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>双膦酸盐“药物假期” vs 长期管理</strong>：低中危患者规范连续口服双膦酸 <code>5 年</code> 或静滴唑来 <code>3 年</code> 后，若髋部 T 值升至 <code>&gt;-2.5</code> 且期间无新发骨折，可经专家评估暂停进入 <code>1–2 年</code> 药物假期（显著降低非典型股骨骨折 AFF 及下颌骨坏死 ONJ 风险）；<strong>而极高危与髋部骨折史患者需继续维持或换药，地舒单抗绝不适用药物假期</strong>。",
+        "<strong>跨科联动</strong>：<strong>风湿与呼吸科</strong> 针对长程大剂量糖皮质激素患者早期同步 GIOP 预防；<strong>骨科与康复科</strong> 联合完成脆性骨折术后尽早防二次骨折干预闭环；<strong>肾内科</strong> 协助 CKD-MBD 患者鉴别无动力骨病后慎重决策用药。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>两大确诊金标准（满足其一即诊重度骨松/骨松）</strong>：① 中轴骨 DXA 骨密度 <strong><code>T-score ≤ -2.5</code></strong>（绝经后女性 / <code>≥50 岁</code> 男性）；② <strong>发生过髋部或椎体脆性骨折</strong>（无需等 DXA 达 <code>-2.5</code> 直接确立抗骨松治疗指征！）。",
+        "<strong>开药前必做继发排雷包</strong>：查 <strong>校正血钙、血磷、PTH、25-(OH)D、AKP、eGFR</strong>；高龄腰背剧痛伴贫血/高球蛋白/肾损者必查 <strong>血尿 M 蛋白</strong> 排除多发性骨髓瘤，并排除原发甲旁亢、甲亢与库欣/MACS。",
+        "<strong>两项生死用药边界</strong>：① <strong><code>CrCl &lt;35 mL/min</code> 绝对禁用双膦酸盐（改用地舒单抗）</strong>；② <strong>地舒单抗绝不能裸停</strong>——停药时务必无缝序贯双膦酸盐！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "风险分层 / 药物",
+        "床旁标准处方",
+        "关键执行细则与序贯要求"
+      ],
+      "rows": [
+        [
+          "<strong>营养与防跌倒基石（全员）</strong>",
+          "总钙 <code>1000–1200 mg/d</code> + <strong>维生素 D <code>800–1200 IU/d</code></strong>",
+          "目标血清 <code>25-(OH)D ≥30 ng/mL (75 nmol/L)</code>"
+        ],
+        [
+          "<strong>口服/静脉双膦酸盐</strong>",
+          "<strong>阿仑膦酸钠 <code>70 mg po qw</code></strong>；或 <strong>唑来膦酸 <code>5 mg ivgtt qy</code></strong>",
+          "阿仑须清晨空腹 <code>200 mL</code> 纯水吞服并 <strong>直立 <code>≥30 min</code></strong>；唑来需 <strong><code>CrCl ≥35</code> 且水化，滴注 <code>≥15–30 min</code></strong>"
+        ],
+        [
+          "<strong>RANKL 单抗（CKD 肾损优选）</strong>",
+          "<strong>地舒单抗 <code>60 mg ih q6m</code></strong>",
+          "CKD 4–5 期给药后 <strong><code>1–2 周</code> 必复查血钙防重度低钙</strong>；停药满 <code>6 月</code> 必须接续双膦酸盐"
+        ],
+        [
+          "<strong>极高骨折风险序贯</strong>",
+          "先 <strong>特立帕肽 / 罗莫佐单抗</strong> 促骨形成 <code>1–2 年</code> → 后序贯抗骨吸收锁定",
+          "适用近期新发脆性骨折、多发骨折、<code>T ≤ -3.0</code> 或大剂量激素"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>极高骨折风险“先促形成、后防吸收”序贯金标准（2023–2025 国际与中国原发骨松指南）</strong>：大量头对头试验证明，先用促骨形成药（特立帕肽或罗莫佐单抗）再转双膦酸/地舒单抗的骨密度涨幅远超反向给药或单药维持，已列为极高危骨折患者首选路线。",
+        "<strong>地舒单抗反跳椎体骨折警示持续升级</strong>：再次严格强调地舒单抗 <strong>没有“药物假期”</strong>，只要中断或延期给药未衔接唑来膦酸/阿仑膦酸钠，破骨细胞会在 <code>7–18 个月</code> 内反跳激活诱发灾难性多节段自发椎体塌陷。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "骨质疏松治疗五大临床死线",
+      "bodyHtml": "- 现有低钙血症或重度缺乏维生素 D 未先纠正就直接给地舒单抗或唑来膦酸，数日内可暴发致命低钙喉痉挛与室颤。<br>- 直接裸停地舒单抗而不按时序贯双膦酸盐，极易引发多发反跳性椎体压缩骨折。<br>- <code>CrCl &lt;35 mL/min</code> 的慢性肾衰患者仍静脉滴注唑来膦酸，可直接加重急性肾小管坏死。<br>- 对高龄腰背剧痛 + <code>T ≤ -2.5</code> 不排查多发性骨髓瘤或肿瘤骨转移就直接按原发骨松开药。<br>- 近期刚拔牙、口腔种植或存在未愈合颌骨感染即启用强效抗骨吸收药物，显著诱发下颌骨坏死 (ONJ)。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "骨质疏松症是以骨量低下、骨微结构损坏、骨脆性增加及易发生骨折为特征的全身性骨病。"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>原发性骨质疏松症</strong>：<strong>绝经后 (I 型)</strong> 源于雌激素撤退解除对破骨细胞 RANKL 通路的抑制，导致破骨吸收剧烈超越成骨重建，以松质骨（椎体）快速流失为主；<strong>老年性 (II 型)</strong> 源于随增龄出现的成骨细胞功能衰退、肾脏 1α-羟化减弱导致肠钙吸收下降及继发性轻度甲状旁腺功能亢进，皮质骨与松质骨同步流失。",
+        "<strong>继发性骨质疏松症</strong>：临床极具可纠正价值——包括 <strong>糖皮质激素性骨质疏松 (GIOP)</strong>（抑制成骨细胞凋亡、增加破骨存活，长期等效 <strong>泼尼松 <code>≥2.5–7.5 mg/d</code> 超过 3 个月</strong> 即造成快速早期骨流失）、内分泌疾病（库欣/MACS、甲亢及过度 TSH 抑制、甲旁亢、性腺减退、糖尿病）、肿瘤骨病（多发性骨髓瘤）、消化吸收不良及长程 PPI/芳香化酶抑制剂应用。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>早期“静默进展”</strong>：骨量丢失过程毫无痛感，典型表现为 <strong>身高较年轻峰值缩短 <code>≥3–4 cm</code></strong>、渐进性驼背（多发胸腰椎隐匿性楔形压缩骨折！）及慢性腰背酸痛（久站负重加重）。",
+        "<strong>脆性骨折高危危害</strong>：站立高度或更轻微外力下即发生 <strong>胸腰椎压缩骨折、髋部（股骨颈/粗隆间）骨折（1 年内病死率可高达 <code>20%</code>、永久致残率极高）及桡骨远端 Colles 骨折</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>DXA 检测精确部位</strong>：标准以 <strong>腰椎 L1–L4</strong>、<strong>股骨颈</strong> 及 <strong>全髋部</strong> 三处最低 T 值作为诊断依据；老年严重脊柱退变骨赘增生与主动脉钙化会假性抬高腰椎读数，此时应优先看股骨颈/全髋（必要时查非优势侧前臂桡骨远端 1/3）；所有慢性背痛或身高变矮患者加做 <strong>胸腰椎正侧位 X 线片 / VFA 椎体评估</strong>。",
+        "<strong>骨转换标志物 (BTMs)</strong>：空腹测定血清 <strong>PINP（骨形成指标）</strong> 与 <strong>β-CTX（骨吸收指标）</strong>——既有助于排除骨髓瘤/溶骨转移引起的极端破坏，更是评估双膦酸盐/地舒单抗用药 <code>3–6 个月</code> 后患者服药依从性与药效达标的敏捷工具！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"T-score ≤ -2.5 或发生过脆性骨折\"] --> B[\"全员继发排雷 + 基线验血<br>校正钙+磷+PTH+25(OH)D+eGFR+M蛋白\"]\n  B -- \"确定原发/GIOP 且已纠低钙与VitD\" --> C{\"评估骨折风险层级 & eGFR\"}\n  C -- \"高危且 CrCl≥35\" --> D[\"阿仑膦酸钠 / 唑来膦酸 / 地舒单抗\"]\n  C -- \"极高危 (近期新骨折/T≤-3.0)\" --> E[\"促骨形成(特立帕肽/罗莫佐单抗) → 序贯抗骨吸收\"]\n  C -- \"CrCl <35 mL/min\" --> F[\"禁用双膦酸盐; 补足钙+D后选地舒单抗并严防低钙\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别诊断重点：骨软化症 vs 原发骨质疏松</strong>：严重缺乏 Vit D 或慢性低磷（如肿瘤性骨软化症 TIO 测 FGF23）患者同样全身骨痛多发“骨折”但实属矿化障碍假骨折（Looser 带），血清典型呈 <strong>“AKP 显著升高 + 低磷/低钙”</strong>——如不纠磷纠 D 直接上抗骨吸收药反而阻断钙动员引发危重低钙！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>双膦酸盐“药物假期” vs 长期管理</strong>：低中危患者规范连续口服双膦酸 <code>5 年</code> 或静滴唑来 <code>3 年</code> 后，若髋部 T 值升至 <code>&gt;-2.5</code> 且期间无新发骨折，可经专家评估暂停进入 <code>1–2 年</code> 药物假期（显著降低非典型股骨骨折 AFF 及下颌骨坏死 ONJ 风险）；<strong>而极高危与髋部骨折史患者需继续维持或换药，地舒单抗绝不适用药物假期</strong>。",
+        "<strong>跨科联动</strong>：<strong>风湿与呼吸科</strong> 针对长程大剂量糖皮质激素患者早期同步 GIOP 预防；<strong>骨科与康复科</strong> 联合完成脆性骨折术后尽早防二次骨折干预闭环；<strong>肾内科</strong> 协助 CKD-MBD 患者鉴别无动力骨病后慎重决策用药。"
+      ]
+    }
+  ]
+}

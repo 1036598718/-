@@ -1,0 +1,1912 @@
+{
+  "version": "2.0",
+  "note": "对照国家医保放射/超声/内镜/病理/功能立项指南整理的 8 大类独立规范辅助检查（无跨检查拼盘，支持搜索、量化指标格与快捷结论词）。",
+  "sources": [
+    "pmph-im",
+    "harrisons",
+    "ucsf-hospitalist"
+  ],
+  "categories": [
+    {
+      "id": "ecg",
+      "name": "心电与电生理检查",
+      "shortName": "心电·电生理",
+      "icon": "📈",
+      "items": [
+        {
+          "id": "ecg12",
+          "name": "12导联心电图",
+          "abbr": "ECG",
+          "py": "xdt",
+          "aliases": [
+            "心电图",
+            "常规心电图",
+            "床旁心电图",
+            "12导ECG",
+            "12导"
+          ],
+          "template": "心律/心率：___ 次/分\n电轴：___｜PR/QRS/QTc：___ ms\nST-T改变：___\n特殊提示：___",
+          "quickFindings": [
+            {
+              "text": "窦性心律，未见明显ST-T改变",
+              "status": "normal"
+            },
+            {
+              "text": "心房颤动伴快心室率",
+              "status": "abnormal"
+            },
+            {
+              "text": "ST段抬高，警惕急性心梗",
+              "status": "crit"
+            },
+            {
+              "text": "QTc延长",
+              "status": "abnormal"
+            },
+            {
+              "text": "T波高尖，警惕高钾血症",
+              "status": "crit"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "hr",
+              "label": "心率",
+              "unit": "bpm"
+            },
+            {
+              "key": "qtc",
+              "label": "QTc",
+              "unit": "ms"
+            }
+          ]
+        },
+        {
+          "id": "holter",
+          "name": "24小时动态心电图",
+          "abbr": "Holter",
+          "py": "dtxdt",
+          "aliases": [
+            "动态心电图",
+            "24h心电图",
+            "霍尔特"
+          ],
+          "template": "总心搏数：___｜平均/最慢/最快心率：___ bpm\n房早/房速/房颤负荷：___\n室早数/室速/最长停搏：___",
+          "quickFindings": [
+            {
+              "text": "全程窦性心律，偶发房/室早",
+              "status": "normal"
+            },
+            {
+              "text": "频发室性早搏",
+              "status": "abnormal"
+            },
+            {
+              "text": "阵发性心房颤动",
+              "status": "abnormal"
+            },
+            {
+              "text": "长R-R间期停搏 >2.0s",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "avgHr",
+              "label": "平均心率",
+              "unit": "bpm"
+            },
+            {
+              "key": "pvcCount",
+              "label": "24h室早",
+              "unit": "次"
+            }
+          ]
+        },
+        {
+          "id": "abpm",
+          "name": "24小时动态血压",
+          "abbr": "ABPM",
+          "py": "dtxy",
+          "aliases": [
+            "动态血压",
+            "24h血压监测"
+          ],
+          "template": "24h平均BP：___ mmHg｜日间：___｜夜间：___\n血压节律：___",
+          "quickFindings": [
+            {
+              "text": "24h血压达标，杓型节律",
+              "status": "normal"
+            },
+            {
+              "text": "非杓型血压节律",
+              "status": "abnormal"
+            },
+            {
+              "text": "反杓型/夜间血压升高",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "sbp24",
+              "label": "24h收缩压",
+              "unit": "mmHg"
+            },
+            {
+              "key": "dbp24",
+              "label": "24h舒张压",
+              "unit": "mmHg"
+            }
+          ]
+        },
+        {
+          "id": "emg",
+          "name": "肌电图与神经传导",
+          "abbr": "EMG/NCV",
+          "py": "jdt",
+          "aliases": [
+            "肌电图",
+            "神经传导速度",
+            "NCV",
+            "EMG"
+          ],
+          "template": "受累神经感觉/运动传导速度与波幅：___\n提示：___",
+          "quickFindings": [
+            {
+              "text": "双下肢周围神经源性损害",
+              "status": "abnormal"
+            },
+            {
+              "text": "感觉/运动神经传导未见异常",
+              "status": "normal"
+            },
+            {
+              "text": "轴索及髓鞘混合性损害",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "eeg",
+          "name": "脑电图",
+          "abbr": "EEG",
+          "py": "ndt",
+          "aliases": [
+            "脑电图",
+            "视频脑电图",
+            "动态脑电图",
+            "EEG"
+          ],
+          "template": "背景节律：___\n局灶/全面性慢波或痫样放电：___",
+          "quickFindings": [
+            {
+              "text": "背景节律大致正常，未见痫样放电",
+              "status": "normal"
+            },
+            {
+              "text": "局灶性慢波活动",
+              "status": "abnormal"
+            },
+            {
+              "text": "见棘波/棘慢复合波发放",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "ultrasound",
+      "name": "超声检查",
+      "shortName": "超声",
+      "icon": "🔊",
+      "items": [
+        {
+          "id": "tte",
+          "name": "经胸心脏彩超",
+          "abbr": "TTE",
+          "py": "xc",
+          "aliases": [
+            "心超",
+            "心脏彩超",
+            "心脏超声",
+            "超声心动图",
+            "Echo",
+            "UCG"
+          ],
+          "template": "LVEF：___ %｜LVDd：___ mm｜LA：___ mm\n室壁运动：___\n瓣膜反流/狭窄：___\nPASP：___ mmHg｜心包积液：___",
+          "quickFindings": [
+            {
+              "text": "左室收缩功能正常，未见明显节段性室壁运动异常",
+              "status": "normal"
+            },
+            {
+              "text": "左室射血分数减低(HFrEF)",
+              "status": "abnormal"
+            },
+            {
+              "text": "肺动脉高压征象",
+              "status": "abnormal"
+            },
+            {
+              "text": "心包积液",
+              "status": "abnormal"
+            },
+            {
+              "text": "二/三尖瓣轻度反流",
+              "status": "normal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "lvef",
+              "label": "LVEF",
+              "unit": "%"
+            },
+            {
+              "key": "lvdd",
+              "label": "LVDd",
+              "unit": "mm"
+            },
+            {
+              "key": "pasp",
+              "label": "估测 PASP",
+              "unit": "mmHg"
+            }
+          ]
+        },
+        {
+          "id": "tee",
+          "name": "经食管心脏彩超",
+          "abbr": "TEE",
+          "py": "jsgxc",
+          "aliases": [
+            "食管超声",
+            "经食道心超",
+            "TEE"
+          ],
+          "template": "左心耳血栓排查：___\n瓣膜赘生物/人工瓣功能：___\n卵圆孔未闭/房间隔缺损：___",
+          "quickFindings": [
+            {
+              "text": "左心耳未见明确血栓回声",
+              "status": "normal"
+            },
+            {
+              "text": "见左心耳血栓/自发显影",
+              "status": "crit"
+            },
+            {
+              "text": "见瓣膜赘生物，警惕IE",
+              "status": "crit"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "lvef",
+              "label": "LVEF",
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "id": "abd_us",
+          "name": "腹部彩超（肝胆胰脾）",
+          "abbr": "腹超",
+          "py": "fc",
+          "aliases": [
+            "腹部超声",
+            "肝胆胰脾彩超",
+            "肝胆彩超",
+            "B超"
+          ],
+          "template": "肝脏回声与占位：___\n胆囊/胆总管内径：___ mm｜结石：___\n胰腺/脾脏厚径：___｜腹腔积液：___",
+          "quickFindings": [
+            {
+              "text": "肝胆胰脾未见明显异常",
+              "status": "normal"
+            },
+            {
+              "text": "脂肪肝改变",
+              "status": "abnormal"
+            },
+            {
+              "text": "胆囊结石/胆囊壁增厚",
+              "status": "abnormal"
+            },
+            {
+              "text": "脾脏肿大",
+              "status": "abnormal"
+            },
+            {
+              "text": "腹腔积液",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "renal_us",
+          "name": "泌尿系彩超",
+          "abbr": "肾超",
+          "py": "mnxc",
+          "aliases": [
+            "双肾超声",
+            "泌尿系超声",
+            "双肾输尿管膀胱",
+            "肾脏B超"
+          ],
+          "template": "左肾大小：___ mm｜右肾大小：___ mm｜皮质回声/厚度：___\n集合系统分离（积水）：___｜膀胱残余尿：___ mL",
+          "quickFindings": [
+            {
+              "text": "双肾大小形态正常，无积水",
+              "status": "normal"
+            },
+            {
+              "text": "肾皮质回声增强，提示慢性肾病改变",
+              "status": "abnormal"
+            },
+            {
+              "text": "肾积水/输尿管扩张",
+              "status": "abnormal"
+            },
+            {
+              "text": "肾结石/肾囊肿",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "renal_art_us",
+          "name": "肾动脉彩超",
+          "abbr": "肾动脉US",
+          "py": "sdmc",
+          "aliases": [
+            "肾血管彩超",
+            "肾动脉超声",
+            "双肾动脉"
+          ],
+          "template": "双肾动脉血流速度与阻力指数(RI)：___\n有无狭窄/加速时间延长：___",
+          "quickFindings": [
+            {
+              "text": "双肾动脉血流通畅，RI正常",
+              "status": "normal"
+            },
+            {
+              "text": "提示肾动脉狭窄可能",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "ri",
+              "label": "阻力指数 RI",
+              "unit": ""
+            }
+          ]
+        },
+        {
+          "id": "thyroid_us",
+          "name": "甲状腺彩超",
+          "abbr": "甲超",
+          "py": "jzxc",
+          "aliases": [
+            "甲状腺超声",
+            "甲状腺B超",
+            "甲状腺及颈部淋巴结"
+          ],
+          "template": "腺体大小/实质回声：___\n结节位置/最大径：___ mm｜C-TIRADS 分级：___\n颈部异常淋巴结：___",
+          "quickFindings": [
+            {
+              "text": "甲状腺形态大小正常，未见结节",
+              "status": "normal"
+            },
+            {
+              "text": "甲状腺弥漫性病变（血流丰富/减低）",
+              "status": "abnormal"
+            },
+            {
+              "text": "甲状腺结节 C-TIRADS 3类",
+              "status": "normal"
+            },
+            {
+              "text": "甲状腺结节 C-TIRADS 4类，建议随访/FNA",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "noduleMm",
+              "label": "最大结节径",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "parathyroid_us",
+          "name": "甲状旁腺彩超",
+          "abbr": "旁腺US",
+          "py": "jzpxc",
+          "aliases": [
+            "甲状旁腺超声",
+            "甲状旁腺B超"
+          ],
+          "template": "甲状腺背侧甲状旁腺区有无低回声占位及血供：___\n最大径：___ mm",
+          "quickFindings": [
+            {
+              "text": "甲状旁腺区未见明确异常占位",
+              "status": "normal"
+            },
+            {
+              "text": "见甲状旁腺区低回声结节，考虑腺瘤可能",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "noduleMm",
+              "label": "占位最大径",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "carotid_us",
+          "name": "颈部血管彩超",
+          "abbr": "颈动脉US",
+          "py": "jdmx",
+          "aliases": [
+            "颈动脉彩超",
+            "颈部动脉超声",
+            "颈椎动脉超声"
+          ],
+          "template": "双侧颈动脉IMT：___ mm｜斑块回声性质：___\n管腔狭窄率：___ %",
+          "quickFindings": [
+            {
+              "text": "双侧颈动脉内中膜光滑，无斑块",
+              "status": "normal"
+            },
+            {
+              "text": "颈动脉粥样硬化斑块形成（无明显狭窄）",
+              "status": "abnormal"
+            },
+            {
+              "text": "颈动脉中-重度狭窄",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "imt",
+              "label": "IMT厚度",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "lower_vein_us",
+          "name": "下肢静脉彩超",
+          "abbr": "下肢静脉US",
+          "py": "xzjmc",
+          "aliases": [
+            "双下肢静脉超声",
+            "DVT筛查",
+            "深静脉超声",
+            "静脉血栓超声"
+          ],
+          "template": "股/腘/胫后/肌间静脉管腔压缩性及血流信号：___\n有无血栓：___",
+          "quickFindings": [
+            {
+              "text": "双下肢深静脉血流通畅，未见DVT",
+              "status": "normal"
+            },
+            {
+              "text": "肌间静脉血栓形成",
+              "status": "abnormal"
+            },
+            {
+              "text": "下肢深静脉血栓(DVT)",
+              "status": "crit"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "lower_art_us",
+          "name": "下肢动脉彩超",
+          "abbr": "下肢动脉US",
+          "py": "xzdmc",
+          "aliases": [
+            "双下肢动脉超声",
+            "下肢血管彩超"
+          ],
+          "template": "股/腘/胫前/胫后/足背动脉内径、斑块与频谱：___\n有无狭窄/闭塞：___",
+          "quickFindings": [
+            {
+              "text": "双下肢动脉血流通畅",
+              "status": "normal"
+            },
+            {
+              "text": "下肢动脉硬化伴斑块",
+              "status": "abnormal"
+            },
+            {
+              "text": "远端动脉狭窄/闭塞",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "pocus",
+          "name": "床旁急诊超声",
+          "abbr": "POCUS",
+          "py": "cpcs",
+          "aliases": [
+            "床旁超声",
+            "急诊超声",
+            "IVC超声",
+            "肺超声"
+          ],
+          "template": "下腔静脉(IVC)内径及塌陷度：___\n肺部B线/胸水/气胸征象：___\n心包压塞/腹盆腔游离液：___",
+          "quickFindings": [
+            {
+              "text": "IVC塌陷率>50%，容量偏低",
+              "status": "abnormal"
+            },
+            {
+              "text": "IVC增宽固定，容量负荷重",
+              "status": "abnormal"
+            },
+            {
+              "text": "双肺弥漫B线，提示肺水肿",
+              "status": "abnormal"
+            },
+            {
+              "text": "胸腔/腹腔积液可定位穿刺",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "ivcMm",
+              "label": "IVC内径",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ct",
+      "name": "CT 平扫与增强 / CTA",
+      "shortName": "CT / CTA",
+      "icon": "🩻",
+      "items": [
+        {
+          "id": "chest_ct",
+          "name": "胸部CT平扫",
+          "abbr": "胸CT",
+          "py": "xct",
+          "aliases": [
+            "胸部CT",
+            "肺CT",
+            "肺部CT",
+            "CT平扫胸部"
+          ],
+          "template": "肺实质渗出/实变/磨玻璃/结节：___\n胸腔积液（单/双侧）：___\n纵隔淋巴结/心包大血管：___",
+          "quickFindings": [
+            {
+              "text": "双肺未见明显活动性病变",
+              "status": "normal"
+            },
+            {
+              "text": "肺部炎性渗出/实变影",
+              "status": "abnormal"
+            },
+            {
+              "text": "胸腔积液",
+              "status": "abnormal"
+            },
+            {
+              "text": "肺结节，建议定期随访",
+              "status": "abnormal"
+            },
+            {
+              "text": "肺淤血/肺水肿征象",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "noduleMm",
+              "label": "最大结节/病灶",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "chest_hrct",
+          "name": "胸部高分辨CT",
+          "abbr": "HRCT",
+          "py": "gfbct",
+          "aliases": [
+            "高分辨CT",
+            "肺HRCT",
+            "薄层肺CT",
+            "间质肺CT"
+          ],
+          "template": "小叶间隔增厚/网格/蜂窝影/牵拉性支扩：___\n磨玻璃分布特征及间质性肺病(ILD)分型倾向：___",
+          "quickFindings": [
+            {
+              "text": "双肺间质未见明显异常",
+              "status": "normal"
+            },
+            {
+              "text": "磨玻璃伴网格影，提示间质性肺病",
+              "status": "abnormal"
+            },
+            {
+              "text": "支气管扩张伴感染",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "chest_ct_enh",
+          "name": "胸部CT增强",
+          "abbr": "增强胸CT",
+          "py": "zqxct",
+          "aliases": [
+            "增强胸部CT",
+            "肺部增强CT"
+          ],
+          "template": "肺部/纵隔占位强化特点：___\n纵隔/肺门肿大淋巴结及大血管侵犯：___",
+          "quickFindings": [
+            {
+              "text": "未见明显异常强化占位及肿大淋巴结",
+              "status": "normal"
+            },
+            {
+              "text": "见不均匀强化占位，警惕恶性",
+              "status": "abnormal"
+            },
+            {
+              "text": "纵隔/肺门淋巴结肿大",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "noduleMm",
+              "label": "占位最大径",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "head_ct",
+          "name": "头颅CT平扫",
+          "abbr": "头CT",
+          "py": "tlct",
+          "aliases": [
+            "头部CT",
+            "脑CT",
+            "颅脑CT",
+            "急诊头CT"
+          ],
+          "template": "高密度出血灶（部位与估算量 mL）：___\n早期缺血征象（大脑中动脉高密度征/脑沟变浅）：___\n中线移位/脑室受压/脑积水：___",
+          "quickFindings": [
+            {
+              "text": "颅内未见明显出血及急性大面积梗死征象",
+              "status": "normal"
+            },
+            {
+              "text": "颅内出血灶",
+              "status": "crit"
+            },
+            {
+              "text": "低密度梗死灶",
+              "status": "abnormal"
+            },
+            {
+              "text": "陈旧性腔隙性梗死/脑萎缩",
+              "status": "normal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "hemMl",
+              "label": "估算出血量",
+              "unit": "mL"
+            }
+          ]
+        },
+        {
+          "id": "head_cta",
+          "name": "头颈部CTA",
+          "abbr": "头颈CTA",
+          "py": "tjcta",
+          "aliases": [
+            "脑血管CTA",
+            "颈动脉CTA",
+            "颅内血管CTA"
+          ],
+          "template": "颈内/椎基底/大脑前中后动脉狭窄或闭塞：___\n颅内动脉瘤/夹层/侧支代偿：___",
+          "quickFindings": [
+            {
+              "text": "头颈部大血管未见明显狭窄或闭塞",
+              "status": "normal"
+            },
+            {
+              "text": "责任血管重度狭窄/闭塞",
+              "status": "crit"
+            },
+            {
+              "text": "颅内动脉瘤",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "abd_ct",
+          "name": "腹部CT平扫",
+          "abbr": "腹CT",
+          "py": "fct",
+          "aliases": [
+            "全腹CT平扫",
+            "上腹CT",
+            "腹部平扫CT"
+          ],
+          "template": "肝胆胰脾肾形态及密度：___\n肠管积气液平/游离气体/腹盆腔积液：___",
+          "quickFindings": [
+            {
+              "text": "腹盆腔未见明显急性病变",
+              "status": "normal"
+            },
+            {
+              "text": "胰腺肿胀伴周围渗出",
+              "status": "abnormal"
+            },
+            {
+              "text": "肠梗阻征象",
+              "status": "abnormal"
+            },
+            {
+              "text": "腹盆腔积液",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "abd_ct_enh",
+          "name": "全腹CT增强",
+          "abbr": "增强腹CT",
+          "py": "zqffct",
+          "aliases": [
+            "腹部增强CT",
+            "肝三期增强",
+            "胰腺增强CT",
+            "全腹增强"
+          ],
+          "template": "肝/胰/肾占位动脉期及门脉期强化特征：___\n胰腺坏死范围/CTSI评分：___\n门静脉血栓/淋巴结肿大：___",
+          "quickFindings": [
+            {
+              "text": "实质脏器未见明显异常强化灶",
+              "status": "normal"
+            },
+            {
+              "text": "胰腺局部无强化坏死区",
+              "status": "crit"
+            },
+            {
+              "text": "肝脏占位，典型快进快出",
+              "status": "abnormal"
+            },
+            {
+              "text": "门静脉/肠系膜血管血栓",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "adrenal_ct",
+          "name": "肾上腺薄层CT（平扫+增强）",
+          "abbr": "肾上腺CT",
+          "py": "ssxct",
+          "aliases": [
+            "肾上腺CT",
+            "肾上腺洗脱CT",
+            "肾上腺增强CT"
+          ],
+          "template": "侧别与大小：___ mm｜平扫 CT 值 (HU)：___\n增强绝对/相对洗脱率：___\n对侧肾上腺形态：___",
+          "quickFindings": [
+            {
+              "text": "双侧肾上腺形态未见异常",
+              "status": "normal"
+            },
+            {
+              "text": "低密度结节(≤10HU)，考虑良性腺瘤",
+              "status": "abnormal"
+            },
+            {
+              "text": "肾上腺占位增强显著，警惕嗜铬细胞瘤",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "hu",
+              "label": "平扫 CT 值",
+              "unit": "HU"
+            },
+            {
+              "key": "noduleMm",
+              "label": "占位最大径",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "ctpa",
+          "name": "肺动脉CTA",
+          "abbr": "CTPA",
+          "py": "fcta",
+          "aliases": [
+            "肺动脉造影CT",
+            "肺CTA",
+            "肺栓塞CTA",
+            "胸部CTA",
+            "PE CTA"
+          ],
+          "template": "肺动脉主干/叶段分支充盈缺损：___\n右心室/左心室径比(RV/LV)：___\n肺梗死/胸水征象：___",
+          "quickFindings": [
+            {
+              "text": "双侧肺动脉未见明显充盈缺损（排除PE）",
+              "status": "normal"
+            },
+            {
+              "text": "肺动脉分支充盈缺损，诊断肺栓塞",
+              "status": "crit"
+            },
+            {
+              "text": "右心负荷增大(RV/LV>1)",
+              "status": "crit"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "rvLv",
+              "label": "RV/LV比值",
+              "unit": ""
+            }
+          ]
+        },
+        {
+          "id": "aorta_cta",
+          "name": "主动脉CTA",
+          "abbr": "主动脉CTA",
+          "py": "zdmcta",
+          "aliases": [
+            "全主动脉CTA",
+            "夹层CTA",
+            "胸腹主动脉CTA"
+          ],
+          "template": "主动脉夹层破口、真假腔范围(Stanford A/B)：___\n动脉瘤最大径：___ mm\n心包积血/重要分支灌注：___",
+          "quickFindings": [
+            {
+              "text": "主动脉全程未见夹层或动脉瘤",
+              "status": "normal"
+            },
+            {
+              "text": "Stanford A型主动脉夹层",
+              "status": "crit"
+            },
+            {
+              "text": "Stanford B型主动脉夹层",
+              "status": "crit"
+            },
+            {
+              "text": "主动脉瘤样扩张",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "aortaMm",
+              "label": "最大管径",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "coronary_cta",
+          "name": "冠状动脉CTA",
+          "abbr": "冠脉CTA",
+          "py": "gmcta",
+          "aliases": [
+            "冠脉CTA",
+            "心脏CTA",
+            "CCTA"
+          ],
+          "template": "钙化积分：___｜LM / LAD / LCX / RCA 狭窄程度：___ %\n支架或桥血管通畅度：___",
+          "quickFindings": [
+            {
+              "text": "冠脉未见明显狭窄",
+              "status": "normal"
+            },
+            {
+              "text": "冠脉轻度斑块/狭窄(<50%)",
+              "status": "normal"
+            },
+            {
+              "text": "冠脉中-重度狭窄(≥50%/≥70%)",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "cac",
+              "label": "钙化积分",
+              "unit": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mri",
+      "name": "核磁共振 (MRI / MRA / MRCP)",
+      "shortName": "核磁 MRI",
+      "icon": "🧲",
+      "items": [
+        {
+          "id": "brain_mri",
+          "name": "头颅MRI平扫+DWI",
+          "abbr": "头MRI",
+          "py": "tlmri",
+          "aliases": [
+            "脑MRI",
+            "头颅核磁",
+            "颅脑MRI",
+            "DWI"
+          ],
+          "template": "DWI/ADC 急性弥散受限梗死灶部位：___\n陈旧腔梗/微出血/脑白质病变/脱髓鞘：___",
+          "quickFindings": [
+            {
+              "text": "DWI未见明显急性弥散受限梗死灶",
+              "status": "normal"
+            },
+            {
+              "text": "急性脑梗死灶(DWI高信号)",
+              "status": "crit"
+            },
+            {
+              "text": "脑白质高信号/陈旧腔梗",
+              "status": "normal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "brain_mra",
+          "name": "头颅MRA血管成像",
+          "abbr": "头MRA",
+          "py": "tlmra",
+          "aliases": [
+            "脑血管MRA",
+            "颅内MRA"
+          ],
+          "template": "颈内动脉虹吸段、大脑前中后及椎基底动脉狭窄/闭塞/动脉瘤：___",
+          "quickFindings": [
+            {
+              "text": "颅内主要动脉显影清晰，未见明显狭窄",
+              "status": "normal"
+            },
+            {
+              "text": "颅内动脉局限性狭窄/闭塞",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "pituitary_mri",
+          "name": "垂体动态增强MRI",
+          "abbr": "垂体MRI",
+          "py": "ctmri",
+          "aliases": [
+            "垂体核磁",
+            "鞍区MRI",
+            "垂体增强"
+          ],
+          "template": "鞍区占位大小（微腺瘤<10mm/大腺瘤≥10mm）：___ mm\n视交叉受压/海绵窦侵袭(Knosp)/垂体柄偏移：___\nT1WI后叶高信号/卒中出血：___",
+          "quickFindings": [
+            {
+              "text": "垂体形态正常，未见占位",
+              "status": "normal"
+            },
+            {
+              "text": "垂体微腺瘤",
+              "status": "abnormal"
+            },
+            {
+              "text": "垂体大腺瘤伴视交叉受压",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "noduleMm",
+              "label": "腺瘤最大径",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "abd_mri",
+          "name": "腹部MRI平扫+增强",
+          "abbr": "腹MRI",
+          "py": "fmri",
+          "aliases": [
+            "肝脏MRI",
+            "腹部核磁",
+            "普美显MRI"
+          ],
+          "template": "肝脏/胰腺/脾肾异常信号与强化方式：___\n有无扩散受限/门脉侵犯：___",
+          "quickFindings": [
+            {
+              "text": "肝脏及腹部实质脏器未见明显异常强化",
+              "status": "normal"
+            },
+            {
+              "text": "肝脏占位灶，建议结合AFP/病理",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "mrcp",
+          "name": "磁共振胰胆管成像",
+          "abbr": "MRCP",
+          "py": "mrcp",
+          "aliases": [
+            "胆道MRCP",
+            "胰胆管核磁",
+            "MRCP"
+          ],
+          "template": "肝内外胆管扩张程度/充盈缺损/胆总管结石：___\n胰管扩张或狭窄：___",
+          "quickFindings": [
+            {
+              "text": "肝内外胆管及胰管未见扩张或结石",
+              "status": "normal"
+            },
+            {
+              "text": "胆总管结石伴近端胆管扩张",
+              "status": "abnormal"
+            },
+            {
+              "text": "胆管狭窄/截断，警惕占位",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "cbdMm",
+              "label": "胆总管内径",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "id": "spine_mri",
+          "name": "脊柱MRI",
+          "abbr": "脊柱MRI",
+          "py": "jzmri",
+          "aliases": [
+            "腰椎MRI",
+            "颈椎MRI",
+            "胸椎MRI",
+            "椎体核磁"
+          ],
+          "template": "扫描节段：___\n椎体骨髓水肿/压缩骨折/占位：___\n椎管狭窄与脊髓压迫：___",
+          "quickFindings": [
+            {
+              "text": "椎体信号正常，无脊髓受压",
+              "status": "normal"
+            },
+            {
+              "text": "椎体压缩性骨折伴骨髓水肿",
+              "status": "abnormal"
+            },
+            {
+              "text": "椎管狭窄/脊髓受压",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "cmr",
+          "name": "心脏磁共振",
+          "abbr": "CMR",
+          "py": "xzmri",
+          "aliases": [
+            "心脏核磁",
+            "心肌MRI",
+            "LGE"
+          ],
+          "template": "LVEF/RVEF：___\n心肌水肿(T2WI)与延迟强化(LGE)分布特征：___",
+          "quickFindings": [
+            {
+              "text": "未见心肌水肿及异常延迟强化",
+              "status": "normal"
+            },
+            {
+              "text": "见心外膜下/肌壁间LGE，提示心肌炎/心肌病",
+              "status": "abnormal"
+            },
+            {
+              "text": "心内膜下透壁性LGE（梗死瘢痕）",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "lvef",
+              "label": "LVEF",
+              "unit": "%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xray-nuclear",
+      "name": "X 线 · 造影 · 核医学 · 骨密度",
+      "shortName": "X线·造影·DXA",
+      "icon": "☢️",
+      "items": [
+        {
+          "id": "cxr",
+          "name": "胸部X线平片",
+          "abbr": "胸片",
+          "py": "xp",
+          "aliases": [
+            "床旁胸片",
+            "胸正侧位",
+            "DR胸片",
+            "X线胸片"
+          ],
+          "template": "肺野渗出/实变/纹理：___\n气胸肺压缩 %/胸腔积液/心影大小：___",
+          "quickFindings": [
+            {
+              "text": "心肺膈未见明显异常",
+              "status": "normal"
+            },
+            {
+              "text": "肺部渗出影/肺淤血",
+              "status": "abnormal"
+            },
+            {
+              "text": "胸腔积液（肋膈角变钝）",
+              "status": "abnormal"
+            },
+            {
+              "text": "气胸",
+              "status": "crit"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "axr",
+          "name": "腹部立位X线平片",
+          "abbr": "腹平片",
+          "py": "fpp",
+          "aliases": [
+            "立位腹平片",
+            "腹部X线",
+            "腹部平片"
+          ],
+          "template": "膈下游离气体：___\n肠管扩张及气液平面：___\n阳性结石影：___",
+          "quickFindings": [
+            {
+              "text": "未见膈下游离气体及气液平面",
+              "status": "normal"
+            },
+            {
+              "text": "见多发肠管气液平面（肠梗阻）",
+              "status": "abnormal"
+            },
+            {
+              "text": "见膈下游离气体，警惕穿孔",
+              "status": "crit"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "cag_pci",
+          "name": "冠状动脉造影",
+          "abbr": "CAG",
+          "py": "gmzy",
+          "aliases": [
+            "冠造",
+            "冠脉造影",
+            "PCI",
+            "支架植入"
+          ],
+          "template": "主支狭窄(LM/LAD/LCX/RCA %)：___\nTIMI血流分级：___｜介入处理/支架：___\n穿刺口与抗栓医嘱：___",
+          "quickFindings": [
+            {
+              "text": "冠脉未见明显狭窄",
+              "status": "normal"
+            },
+            {
+              "text": "单支/多支血管重度狭窄",
+              "status": "abnormal"
+            },
+            {
+              "text": "已完成PCI支架植入，TIMI 3级",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "dxa",
+          "name": "双能X线骨密度",
+          "abbr": "DXA",
+          "py": "gmd",
+          "aliases": [
+            "骨密度",
+            "DEXA",
+            "骨质疏松检查"
+          ],
+          "template": "腰椎(L1-L4) T值：___｜股骨颈 T值：___｜全髋 T值：___\n结论：___",
+          "quickFindings": [
+            {
+              "text": "骨量正常(T≥-1.0)",
+              "status": "normal"
+            },
+            {
+              "text": "骨量减少(-2.5<T<-1.0)",
+              "status": "abnormal"
+            },
+            {
+              "text": "骨质疏松(T≤-2.5)",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "tScore",
+              "label": "最低 T 值",
+              "unit": "SD"
+            }
+          ]
+        },
+        {
+          "id": "pet_ct",
+          "name": "全身PET-CT",
+          "abbr": "PET-CT",
+          "py": "petct",
+          "aliases": [
+            "PET",
+            "FDG显像",
+            "全身PET"
+          ],
+          "template": "高代谢灶部位与 SUVmax：___\n代谢活跃淋巴结及远端转移评估：___",
+          "quickFindings": [
+            {
+              "text": "全身未见明显异常高代谢病灶",
+              "status": "normal"
+            },
+            {
+              "text": "见异常高代谢灶，警惕肿瘤/活动性炎症",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "suvMax",
+              "label": "最高 SUVmax",
+              "unit": ""
+            }
+          ]
+        },
+        {
+          "id": "thyroid_uptake",
+          "name": "甲状腺摄碘率与核素显像",
+          "abbr": "摄碘率",
+          "py": "sdl",
+          "aliases": [
+            "甲状腺吸碘率",
+            "甲状腺核素显像",
+            "RAIU",
+            "ECT甲状腺"
+          ],
+          "template": "3h/24h 摄碘率：___ %｜核素分布（热/温/凉/冷结节）：___",
+          "quickFindings": [
+            {
+              "text": "摄碘率显著升高（Graves病支持）",
+              "status": "abnormal"
+            },
+            {
+              "text": "摄碘率明显减低（甲状腺炎分离现象）",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "raiu24",
+              "label": "24h摄碘率",
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "id": "parathyroid_mibi",
+          "name": "甲状旁腺MIBI显像",
+          "abbr": "MIBI",
+          "py": "mibi",
+          "aliases": [
+            "旁腺核素显像",
+            "MIBI",
+            "甲旁腺显像"
+          ],
+          "template": "早期/延迟显像有无持续核素浓聚灶及定位：___",
+          "quickFindings": [
+            {
+              "text": "延迟显像未见异常持续浓聚",
+              "status": "normal"
+            },
+            {
+              "text": "延迟显像见持续浓聚，定位甲状旁腺腺瘤",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "bone_scan",
+          "name": "全身骨显像",
+          "abbr": "ECT骨扫",
+          "py": "gs",
+          "aliases": [
+            "骨扫描",
+            "全身骨ECT",
+            "核素骨显像"
+          ],
+          "template": "全身骨骼放射性浓聚灶部位与分布：___",
+          "quickFindings": [
+            {
+              "text": "全身骨骼未见明确骨转移征象",
+              "status": "normal"
+            },
+            {
+              "text": "见多发核素浓聚灶，警惕骨转移",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "endoscopy",
+      "name": "内镜检查",
+      "shortName": "内镜",
+      "icon": "🔬",
+      "items": [
+        {
+          "id": "egd",
+          "name": "电子胃镜",
+          "abbr": "胃镜",
+          "py": "wj",
+          "aliases": [
+            "胃镜",
+            "上消化道内镜",
+            "镜下止血",
+            "EGD"
+          ],
+          "template": "食管静脉曲张分级及红色征：___\n胃/十二指肠溃疡部位及 Forrest 分级：___\nHP快检/镜下处理：___",
+          "quickFindings": [
+            {
+              "text": "慢性非萎缩性胃炎，未见溃疡出血",
+              "status": "normal"
+            },
+            {
+              "text": "消化性溃疡伴近期出血征象",
+              "status": "crit"
+            },
+            {
+              "text": "食管胃底静脉曲张",
+              "status": "abnormal"
+            },
+            {
+              "text": "已行镜下钛夹/套扎止血",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "colonoscopy",
+          "name": "电子结肠镜",
+          "abbr": "肠镜",
+          "py": "cj",
+          "aliases": [
+            "结肠镜",
+            "肠镜",
+            "下消化道内镜"
+          ],
+          "template": "进镜深度：___｜肠道准备评分(BBPS)：___\n息肉/溃疡/肿物位置形态与活检：___",
+          "quickFindings": [
+            {
+              "text": "全程结肠黏膜未见明显异常",
+              "status": "normal"
+            },
+            {
+              "text": "结肠息肉（已行切除/活检）",
+              "status": "abnormal"
+            },
+            {
+              "text": "结肠溃疡/黏膜糜烂",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "bronchoscopy",
+          "name": "纤维支气管镜",
+          "abbr": "支气管镜",
+          "py": "zqgj",
+          "aliases": [
+            "支气管镜",
+            "纤支镜",
+            "BALF",
+            "肺泡灌洗"
+          ],
+          "template": "各段支气管管腔通畅度/新生物/分泌物：___\n灌洗液(BALF)及活检送检项目：___",
+          "quickFindings": [
+            {
+              "text": "气道通畅，已留取BALF送病原/mNGS",
+              "status": "normal"
+            },
+            {
+              "text": "气道内见脓性分泌物/痰栓（已吸除）",
+              "status": "abnormal"
+            },
+            {
+              "text": "管腔新生物/狭窄，已活检",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "ercp",
+          "name": "经内镜逆行胰胆管造影",
+          "abbr": "ERCP",
+          "py": "ercp",
+          "aliases": [
+            "ERCP",
+            "内镜取石",
+            "胰胆管造影"
+          ],
+          "template": "乳头开口/胆胰管造影所见：___\n取石/支架置入/引流情况：___",
+          "quickFindings": [
+            {
+              "text": "成功取石并放置鼻胆管引流(ENBD)",
+              "status": "abnormal"
+            },
+            {
+              "text": "胆管支架引流通畅",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "functional",
+      "name": "专科功能与血管/眼底筛查",
+      "shortName": "功能·眼底",
+      "icon": "👁️",
+      "items": [
+        {
+          "id": "fundus",
+          "name": "免散瞳眼底照相",
+          "abbr": "眼底",
+          "py": "ydzx",
+          "aliases": [
+            "眼底照相",
+            "眼底检查",
+            "糖网筛查",
+            "眼底彩照"
+          ],
+          "template": "左/右眼微动脉瘤、渗出、出血或新生血管：___\n糖网分期：___",
+          "quickFindings": [
+            {
+              "text": "双眼未见明显糖尿病视网膜病变",
+              "status": "normal"
+            },
+            {
+              "text": "非增殖期糖网(NPDR)",
+              "status": "abnormal"
+            },
+            {
+              "text": "增殖期糖网(PDR)",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "oct",
+          "name": "光学相干断层扫描",
+          "abbr": "OCT",
+          "py": "oct",
+          "aliases": [
+            "眼底OCT",
+            "黄斑OCT",
+            "视网膜OCT"
+          ],
+          "template": "黄斑中心凹厚度及水肿(DME)/渗出评估：___",
+          "quickFindings": [
+            {
+              "text": "黄斑形态正常，无水肿",
+              "status": "normal"
+            },
+            {
+              "text": "提示糖尿病黄斑水肿(DME)",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "pft",
+          "name": "肺功能检查",
+          "abbr": "PFT",
+          "py": "fgn",
+          "aliases": [
+            "肺功能",
+            "通气功能",
+            "支气管舒张试验",
+            "DLCO"
+          ],
+          "template": "FEV1/FVC（吸药后）：___ %｜FEV1 占预计值：___ %\n舒张试验（FEV1 增 >12% 且 >200mL）：___\nDLCO 弥散功能：___ %",
+          "quickFindings": [
+            {
+              "text": "肺通气功能正常",
+              "status": "normal"
+            },
+            {
+              "text": "阻塞性通气功能障碍，舒张试验阴性（COPD支持）",
+              "status": "abnormal"
+            },
+            {
+              "text": "支气管舒张试验阳性（哮喘支持）",
+              "status": "abnormal"
+            },
+            {
+              "text": "限制性通气/弥散功能减低",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "fev1Fvc",
+              "label": "FEV1/FVC",
+              "unit": "%"
+            },
+            {
+              "key": "fev1Pct",
+              "label": "FEV1%pred",
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "id": "abi",
+          "name": "踝肱指数",
+          "abbr": "ABI",
+          "py": "hgzs",
+          "aliases": [
+            "ABI",
+            "下肢动脉筛查",
+            "踝臂指数"
+          ],
+          "template": "左侧 ABI：___｜右侧 ABI：___（正常 0.91–1.30；≤0.90 狭窄；>1.30 钙化）",
+          "quickFindings": [
+            {
+              "text": "双侧ABI正常(0.91-1.30)",
+              "status": "normal"
+            },
+            {
+              "text": "ABI≤0.90，提示下肢动脉狭窄(PAD)",
+              "status": "abnormal"
+            },
+            {
+              "text": "ABI>1.30，提示血管壁钙化僵硬",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "abiMin",
+              "label": "较低侧 ABI",
+              "unit": ""
+            }
+          ]
+        },
+        {
+          "id": "neuro_screen",
+          "name": "糖尿病足震动觉与神经筛查",
+          "abbr": "足筛查",
+          "py": "zsc",
+          "aliases": [
+            "震动觉",
+            "10g尼龙丝",
+            "VPT",
+            "糖尿病足筛查",
+            "周围神经筛查"
+          ],
+          "template": "10g尼龙丝压觉：___｜128Hz音叉震动觉：___｜VPT：___ V",
+          "quickFindings": [
+            {
+              "text": "双足保护性感觉正常",
+              "status": "normal"
+            },
+            {
+              "text": "震动觉/压觉减退（糖尿病神经病变风险）",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "vpt",
+              "label": "VPT震动阈值",
+              "unit": "V"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology",
+      "name": "穿刺 · 体液检验 · 组织病理",
+      "shortName": "穿刺·病理",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "csf_exam",
+          "name": "腰椎穿刺与脑脊液检查",
+          "abbr": "腰穿/CSF",
+          "py": "yc",
+          "aliases": [
+            "腰穿",
+            "脑脊液",
+            "CSF",
+            "腰椎穿刺"
+          ],
+          "template": "初压/外观：___｜有核细胞数及单/多核比例：___\n蛋白(g/L)：___｜糖/同期血糖：___\n培养/抗酸/墨汁/病原：___",
+          "quickFindings": [
+            {
+              "text": "脑脊液压力及常规生化正常",
+              "status": "normal"
+            },
+            {
+              "text": "细胞数及蛋白升高、糖降低（警惕细菌/结核）",
+              "status": "crit"
+            },
+            {
+              "text": "蛋白-细胞分离征象",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "pressure",
+              "label": "脑脊液初压",
+              "unit": "mmH2O"
+            }
+          ]
+        },
+        {
+          "id": "pleural_fluid",
+          "name": "胸腔穿刺与胸水检查",
+          "abbr": "胸穿/胸水",
+          "py": "xch",
+          "aliases": [
+            "胸穿",
+            "胸腔穿刺",
+            "胸水",
+            "胸腔积液检查"
+          ],
+          "template": "外观/抽液量：___ mL｜有核细胞及分类：___\n蛋白/LDH/ADA（Light标准）：___｜脱落细胞/培养：___",
+          "quickFindings": [
+            {
+              "text": "漏出液（Light标准阴性）",
+              "status": "normal"
+            },
+            {
+              "text": "渗出液（Light标准阳性）",
+              "status": "abnormal"
+            },
+            {
+              "text": "ADA显著升高，警惕结核性胸膜炎",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "volMl",
+              "label": "抽液量",
+              "unit": "mL"
+            }
+          ]
+        },
+        {
+          "id": "ascites_exam",
+          "name": "腹腔穿刺与腹水检查",
+          "abbr": "腹穿/腹水",
+          "py": "fch",
+          "aliases": [
+            "腹穿",
+            "腹腔穿刺",
+            "腹水",
+            "SAAG"
+          ],
+          "template": "外观/抽液量：___ mL｜PMN计数：___\nSAAG（血清-腹水白蛋白梯度）：___ g/L｜培养/脱落细胞：___",
+          "quickFindings": [
+            {
+              "text": "SAAG≥11 g/L（门脉高压性腹水）",
+              "status": "abnormal"
+            },
+            {
+              "text": "PMN≥250/mm³，诊断自发性细菌性腹膜炎(SBP)",
+              "status": "crit"
+            },
+            {
+              "text": "腹水未见恶性细胞及SBP证据",
+              "status": "normal"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "saag",
+              "label": "SAAG",
+              "unit": "g/L"
+            }
+          ]
+        },
+        {
+          "id": "thyroid_fna",
+          "name": "甲状腺细针穿刺细胞学",
+          "abbr": "甲状腺FNA",
+          "py": "fna",
+          "aliases": [
+            "甲状腺穿刺",
+            "FNA",
+            "细针穿刺"
+          ],
+          "template": "穿刺结节位置及满意度：___\nBethesda 分级（I–VI）与基因检测：___",
+          "quickFindings": [
+            {
+              "text": "Bethesda II级（良性）",
+              "status": "normal"
+            },
+            {
+              "text": "Bethesda III/IV级（意义不明确/滤泡性）",
+              "status": "abnormal"
+            },
+            {
+              "text": "Bethesda V/VI级（可疑/确诊恶性）",
+              "status": "crit"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "renal_biopsy",
+          "name": "肾穿刺活检病理",
+          "abbr": "肾穿",
+          "py": "sc",
+          "aliases": [
+            "肾穿刺",
+            "肾活检",
+            "肾脏病理"
+          ],
+          "template": "光镜（肾小球数/硬化/新月体）：___\n免疫荧光与电镜：___\n病理分型：___",
+          "quickFindings": [
+            {
+              "text": "IgA肾病",
+              "status": "abnormal"
+            },
+            {
+              "text": "膜性肾病",
+              "status": "abnormal"
+            },
+            {
+              "text": "狼疮性肾炎",
+              "status": "abnormal"
+            },
+            {
+              "text": "糖尿病肾病改变",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "bm_biopsy",
+          "name": "骨髓穿刺与活检",
+          "abbr": "骨穿",
+          "py": "gc",
+          "aliases": [
+            "骨穿",
+            "骨髓穿刺",
+            "骨髓涂片",
+            "骨髓活检",
+            "骨髓细胞学"
+          ],
+          "template": "骨髓增生程度与粒红比：___\n原始/异常细胞比例：___ %｜铁染色与免疫分型：___",
+          "quickFindings": [
+            {
+              "text": "骨髓增生活跃，未见明确异常原始细胞",
+              "status": "normal"
+            },
+            {
+              "text": "原始/异常细胞比例升高",
+              "status": "crit"
+            },
+            {
+              "text": "巨核细胞/红系病态造血",
+              "status": "abnormal"
+            }
+          ],
+          "metrics": []
+        },
+        {
+          "id": "tissue_pathology",
+          "name": "组织活检与免疫组化病理",
+          "abbr": "组织病理",
+          "py": "bl",
+          "aliases": [
+            "病理",
+            "活检",
+            "免疫组化",
+            "IHC",
+            "淋巴结活检"
+          ],
+          "template": "取材部位与大体描述：___\n镜下诊断及免疫组化/分子指标：___",
+          "quickFindings": [
+            {
+              "text": "良性/炎性改变，未见恶性依据",
+              "status": "normal"
+            },
+            {
+              "text": "确诊恶性肿瘤（见免疫组化分型）",
+              "status": "crit"
+            }
+          ],
+          "metrics": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "script-acute-heart-failure",
+  "rawId": "acute-heart-failure",
+  "title": "急性左心衰",
+  "kindLabel": "夜班抢救剧本 · 心肺危象",
+  "isScript": true,
+  "isSymptom": false,
+  "timerMinutes": 30,
+  "timerLoop": false,
+  "timerLabel": "急性肺水肿 30 min 评估喘憋、SpO₂ 与尿量反应",
+  "sources": [
+    "cma-hf",
+    "esc-guidelines",
+    "ucsf-hospitalist"
+  ],
+  "verifiedEditions": {
+    "cma-hf": "2024 版",
+    "esc-guidelines": "2024–2025",
+    "ucsf-hospitalist": "2024 Online/Print"
+  },
+  "relatedCalcs": [
+    "pump",
+    "egfr"
+  ],
+  "relatedDrugs": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "anchor": "sec-0",
+      "raw": "🚨 「医生，XX 床突然喘憋端坐呼吸、咳粉红泡沫痰、氧饱和 85%！」",
+      "anchorLabel": "「医生，XX 床突然喘憋端坐呼吸、咳粉红泡沫痰、氧饱和 85%！」",
+      "html": "🚨 「医生，XX 床突然喘憋端坐呼吸、咳粉红泡沫痰、氧饱和 <code>85%</code>！」"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第 1 分钟体位与氧合（比药更快！）</strong>：立刻<strong>高半卧位/双下肢下垂床边</strong>减少回心血量 → <strong>面罩吸氧 / 立刻上无创正压通气 (NIV)</strong>（正压呼气末压 PEEP 既挤走肺泡水肿又降前负荷！）→ <strong>建双路 + 拉 ECG + 测血压！</strong>",
+        "<strong>看血压分型定药（切忌低血压推硝甘！）</strong>：",
+        "<code>SBP ≥110 mmHg</code>（最常见高阻力肺水肿）：<strong>强扩血管 (硝酸甘油/硝普钠微泵) + 静脉呋塞米 + NIV</strong>；",
+        "<code>SBP 90–109 mmHg</code>：慎小剂量扩血管 + <strong>呋塞米</strong> + 评干湿/灌注；",
+        "<code>SBP &lt;90 mmHg</code>（心源性休克！）：<strong>严禁推硝酸甘油和单独猛推呋塞米！</strong>先 <strong>去甲肾稳 MAP + 多巴酚丁胺强心</strong>，无尿伴肺水肿急请 CRRT！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "✅ 抢救室操作 Checklist",
+      "anchorLabel": "抢救室操作 Checklist",
+      "html": "✅ 抢救室操作 Checklist"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "端坐位下垂双腿 + NIV 无创正压通气：核查有无气胸与意识清醒度后尽早上 BiPAP/CPAP，目标 SpO₂ 94–98%（COPD 合并者 88–92%）。",
+          "html": "<strong>端坐位下垂双腿 + NIV 无创正压通气</strong>：核查有无气胸与意识清醒度后尽早上 BiPAP/CPAP，目标 SpO₂ 94–98%（COPD 合并者 88–92%）。"
+        },
+        {
+          "raw": "12 导联 ECG + 急查血：重点查有无 急性心肌梗死 (STEMI，须立即排查右室心梗防硝甘塌陷!)、快室率房颤；抽 hs-cTn + BNP/NT-proBNP + 血气 + 电解质肾功。",
+          "html": "<strong>12 导联 ECG + 急查血</strong>：重点查有无 <strong>急性心肌梗死 (STEMI，须立即排查右室心梗防硝甘塌陷!)、快室率房颤</strong>；抽 <strong>hs-cTn + BNP/NT-proBNP + 血气 + 电解质肾功</strong>。"
+        },
+        {
+          "raw": "静脉扩血管迅速降低肺静脉压 (SBP ≥100–110)：",
+          "html": "<strong>静脉扩血管迅速降低肺静脉压 (SBP ≥100–110)</strong>："
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "硝酸甘油 <code>25 mg + 5%GS 至 50 mL</code> 从 <code>10–20 μg/min (1.2–2.4 mL/h)</code> 起快速滴定；高血压伴顽固肺水肿可选 <strong>硝普钠 (避光 5%GS)</strong> 或 <strong>乌拉地尔</strong>；重组人脑利钠肽 (新活素) 亦为指南可选。"
+      ]
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "静脉袢利尿剂利尿脱水：",
+          "html": "<strong>静脉袢利尿剂利尿脱水</strong>："
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "未使用过利尿剂：<strong>呋塞米 <code>20–40 mg</code> iv</strong>（长期口服者用相当于 <strong>1–2.5 倍平时口服日量</strong> 静推！）；",
+        "设 30–60 分钟复评：若 2h 尿量 <code>&lt;100–150 mL/h</code>，立刻加倍剂量或转 <code>10–20 mg/h</code> 微泵并考虑联用托伐普坦/氢氯噻嗪；尿毒症无尿期直接<strong>床旁急诊血透/CRRT 超滤</strong>！"
+      ]
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "寻找诱因斩草除根：急性冠脉缺血、快房颤 (>130–150 次/分用胺碘酮或西地兰降率)、输液过快、高血压飙升或擅停药/感染。",
+          "html": "<strong>寻找诱因斩草除根</strong>：急性冠脉缺血、快房颤 (&gt;130–150 次/分用胺碘酮或西地兰降率)、输液过快、高血压飙升或擅停药/感染。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "急性肺水肿避坑铁律",
+      "bodyHtml": "- <strong>禁用吗啡常规狂推！</strong> 最新指南不再常规推荐急性心衰推吗啡（增加呼吸抑制、高碳酸及插管死亡率）。<br>- <strong>SBP &lt;90 或下壁合并右室心梗（或 24h 内吃过伟哥）严禁给硝酸甘油！</strong><br>- <strong>无尿尿毒症肺水肿推十支呋塞米也排不出 1 滴尿</strong>——前 5 分钟立刻同步电话叫肾科准备急诊超滤！"
+    }
+  ]
+}

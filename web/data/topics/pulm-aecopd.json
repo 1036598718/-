@@ -1,0 +1,114 @@
+{
+  "id": "pulm-aecopd",
+  "title": "慢阻肺急性加重",
+  "kindLabel": "呼吸 · 慢阻肺与哮喘",
+  "deptTitle": "呼吸",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "gina-gold",
+    "cma-resp",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "gina-gold": "2025",
+    "cma-resp": "2024 修订版",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [
+    "curb65",
+    "qsofa"
+  ],
+  "relatedDrugs": [
+    "budesonide_formoterol",
+    "tiotropium",
+    "hydrocortisone_steroids",
+    "levofloxacin"
+  ],
+  "relatedScripts": [
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>绝对核心氧疗红线</strong>：<strong>严格控制性低流量吸氧，维持目标 <code>SpO₂ 88%–92%</code>！</strong>（鼻导管 1–2 L/min 或 24%–28% 文丘里面罩），<strong>严禁一上来直接上 6–10 L/min 高流量纯氧或氧驱动狂雾化</strong>导致 CO₂ 麻醉昏迷！",
+        "<strong>立刻查 1 次动脉血气 (ABG)</strong>：若 <code>pH &lt;7.35</code> 伴 <code>PaCO₂ &gt;45–50 mmHg</code> 且神志仍尚可配合排痰 → <strong>一线尽早上无创正压通气 (NIV / BiPAP)</strong>（显著降低有创插管与死亡率！）。",
+        "<strong>核心四联药物</strong>：① <strong>短效支气管舒张剂雾化</strong>（特布他林/沙丁胺醇 + 异丙托溴铵）；② <strong>短程全身糖皮质激素</strong>（<strong>泼尼松 <code>30–40 mg po qd</code> 或甲泼尼龙 <code>40 mg iv qd</code> × 仅 <code>5 天</code></strong>即可，不必长程减量！）；③ <strong>恰当抗菌药</strong>（仅在痰量剧增/脓痰/需通气时上 5–7 天）；④ 评估排 <strong>PE 肺栓塞与急性心衰</strong>（~20% 貌似 AECOPD 实为肺栓塞！）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 诊断与无创通气评估",
+      "anchorLabel": "诊断与无创通气评估",
+      "html": "📖 诊断与无创通气评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>排鉴别不盲从</strong>：肺心病患者突然大喘憋不一定都是感染加重——常规拉 <strong>12导联 ECG + BNP/NT-proBNP + D-二聚体</strong>（必要 CTPA）及胸片（排气胸！）。",
+        "<strong>雾化规范</strong>：COPD 合并明显 CO₂ 潴留做雾化时，务必改<strong>压缩空气泵雾化</strong>（或严限时间吸低氧），同步用布地奈德混悬液 <code>2 mg q8h</code> 可替代部分全身静脉激素减少血糖飙高。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "💊 治疗方案（稳定期与出院防复发）",
+      "anchorLabel": "治疗方案",
+      "html": "💊 治疗方案（稳定期与出院防复发）"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>稳定期吸入降复发</strong>：按照嗜酸粒细胞及加重次数选择 <code>LAMA</code>（噻托溴铵）、<code>LABA+LAMA</code> 双支扩；若外周血嗜酸粒细胞 <code>EOS ≥300/μL</code>（或 ≥100 伴反复急性加重 / 合并哮喘特征）升级 <strong><code>ICS+LABA+LAMA</code> 三联吸入</strong>。",
+        "<strong>合并糖尿病调糖注意</strong>：全身用 5 天甲泼尼龙期间盯牢 <strong>午后至晚间餐后血糖飙高</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "呼吸夜班三大避坑",
+      "bodyHtml": "- <strong>见到慢阻肺喘憋 SpO₂ 85% 上手给 8L/min 面罩纯氧</strong> → 1 小时内抑制呼吸驱动导致 PaCO₂ 飙升昏迷肺性脑病！<br>- <strong>肺动脉高压 / 肺大泡突发单侧呼吸音极弱低氧</strong> → 先急诊床旁胸片/肺超声排除自发性气胸，严禁在未闭式引流前对气胸患者上 NIV 正压通气（立刻变张力性气胸窒息！）！<br>- <strong>极度烦躁拒绝 NIV 时随手静推 10 mg 地西泮</strong> → 直接抑垮呼吸肌须紧急插管！"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-4",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动心内科（肺心病与急性心衰鉴诊、肺动脉栓塞）及内分泌科（全身激素 5 天短期防高血糖）。"
+      ]
+    }
+  ]
+}

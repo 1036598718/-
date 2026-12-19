@@ -1,0 +1,111 @@
+{
+  "id": "script-hypoglycemia",
+  "rawId": "hypoglycemia",
+  "title": "严重低血糖",
+  "kindLabel": "夜班抢救剧本 · 内分泌危象",
+  "isScript": true,
+  "isSymptom": false,
+  "timerMinutes": 15,
+  "timerLoop": false,
+  "timerLabel": "低血糖救治 15 分钟复测指尖血糖",
+  "sources": [
+    "ada-soc",
+    "cma-dm",
+    "cha-critical"
+  ],
+  "verifiedEditions": {
+    "ada-soc": "2026",
+    "cma-dm": "2024 年版",
+    "cha-critical": "2024 版"
+  },
+  "relatedCalcs": [
+    "tdd"
+  ],
+  "relatedDrugs": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "anchor": "sec-0",
+      "raw": "🚨 「医生，XX 床突发冷汗、胡言乱语或叫不醒，指尖血糖 2.1！」",
+      "anchorLabel": "「医生，XX 床突发冷汗、胡言乱语或叫不醒，指尖血糖 2.1！」",
+      "html": "🚨 「医生，XX 床突发冷汗、胡言乱语或叫不醒，指尖血糖 <code>2.1</code>！」"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>清醒可吞咽 (&lt;3.9 mmol/L)</strong>：立刻口服 <code>15–20 g</code> 速效葡萄糖（约 3–4 块葡萄糖片/半杯纯果汁/含糖水，<strong>勿先吃巧克力油脂或代糖阿卡波糖患者用饼干——用纯葡萄糖！</strong>），<strong>设 15 分钟计时复测</strong>！",
+        "<strong>昏迷 / 抽搐 / 不能安全吞咽 (绝对禁忌口服防误吸窒息!)</strong>：立刻静推 <strong>50% 葡萄糖 <code>40–50 mL</code></strong> (或 10% GS <code>150–200 mL</code>)，<strong>设 15 分钟倒计时复测</strong>；仍未清醒或无血管通路即肌注胰高血糖素 <code>1 mg</code>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "✅ 抢救室操作 Checklist",
+      "anchorLabel": "抢救室操作 Checklist",
+      "html": "✅ 抢救室操作 Checklist"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "第 1 分钟保护气道与即刻给糖：偏侧卧位防误吸；神志不清严禁往嘴里灌糖水！立刻静推 50% GS 40 mL（高糖渗透压高慎防外渗，推后冲 NS）。",
+          "html": "<strong>第 1 分钟保护气道与即刻给糖</strong>：偏侧卧位防误吸；神志不清<strong>严禁往嘴里灌糖水！</strong>立刻静推 50% GS 40 mL（高糖渗透压高慎防外渗，推后冲 NS）。"
+        },
+        {
+          "raw": "同步留 1 管关键血样（针对非糖尿病不明自发低血糖！）：若怀疑胰岛素瘤/内源性低血糖，推高糖前抽 1 管血同步测 静脉血糖 + 胰岛素 + C 肽（Whipple 三联征确立！）。",
+          "html": "<strong>同步留 1 管关键血样（针对非糖尿病不明自发低血糖！）</strong>：若怀疑胰岛素瘤/内源性低血糖，推高糖前抽 1 管血同步测 <strong><code>静脉血糖 + 胰岛素 + C 肽</code></strong>（Whipple 三联征确立！）。"
+        },
+        {
+          "raw": "启动 15 分钟复测倒计时：目标回升 ≥3.9–5.6 mmol/L；若仍 <3.9 重复给糖并挂 10% GS 静滴 持续维持血糖于 6–10 mmol/L。",
+          "html": "<strong>启动 15 分钟复测倒计时</strong>：目标回升 ≥3.9–5.6 mmol/L；若仍 <code>&lt;3.9</code> 重复给糖并挂 <code>10% GS 静滴</code> 持续维持血糖于 6–10 mmol/L。"
+        },
+        {
+          "raw": "追查凶手防二次低血糖 (极重要！)：",
+          "html": "<strong>追查凶手防二次低血糖 (极重要！)</strong>："
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "若是服用了<strong>格列美脲/格列齐特等长效磺脲类（半衰期 &gt;24h，合并肾衰更久！）</strong>或注射过量<strong>甘精/德谷长效胰岛素</strong>：患者推高糖醒来后 <strong>2–6 小时必定再跌回昏迷</strong>，必须持续 <code>10% GS</code> 静滴护航 ≥24–48 小时并每 1–2h 查指尖血糖！",
+        "服用<strong>阿卡波糖 (拜唐苹)</strong> 患者进食蔗糖/馒头无效，必须喂<strong>纯葡萄糖片/纯葡萄糖粉</strong>或静脉推糖！"
+      ]
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "排查反常假象：突发偏瘫伴低血糖常在推糖后 5–10 分钟完全恢复正常，别先错当急性脑梗去溶栓！",
+          "html": "<strong>排查反常假象</strong>：突发偏瘫伴低血糖常在推糖后 5–10 分钟完全恢复正常，别先错当急性脑梗去溶栓！"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "抢救致命细节",
+      "bodyHtml": "- <strong>长期酗酒/极度营养不良患者</strong>推高糖前须先给 <strong>维生素 B1 (硫胺素) 100 mg iv/im</strong>，防诱发致命韦尼克脑病 (Wernicke)！<br>- <strong>糖推醒后切忌立刻让长效磺脲低血糖老人回床睡大觉不挂静滴维持</strong>——夜间无声再次昏迷死亡率极高！"
+    }
+  ]
+}

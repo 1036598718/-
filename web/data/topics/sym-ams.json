@@ -1,0 +1,56 @@
+{
+  "id": "sym-ams",
+  "title": "意识障碍 · 晕厥 · 抽搐分流",
+  "kindLabel": "急诊主诉分流 SOP",
+  "isScript": false,
+  "isSymptom": true,
+  "sources": [
+    "cma-stroke",
+    "cha-critical",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "cma-stroke": "2023 版",
+    "cha-critical": "2024 版",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 『1-2-3』秒查起手式（永不漏掉可逆病因）",
+      "anchorLabel": "『1-2-3』秒查起手式",
+      "html": "⚡ 『1-2-3』秒查起手式（永不漏掉可逆病因）"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>第 10 秒：测指尖血糖！</strong>（低血糖是最快可治、也最易伪装成脑卒中偏瘫的急症）；",
+        "<strong>第 1 分钟：ABCDE + 瞳孔/颈强/肢体肌力 + 12导联 ECG</strong>（针尖瞳孔+呼吸慢 → 纳洛酮；心源性晕厥抓室速/长 QT/三度 AVB）；",
+        "<strong>第 10 分钟内完成头颅平扫 CT + 四联抽血</strong>：<strong>头颅 CT</strong> 立刻区分脑出血 vs 缺血；同步抽 <strong><code>血气(PaCO₂/pH/COHb) + 电解质(Na⁺/Ca²⁺) + 肝肾功 + 血氨 NH₃</code></strong>（排肺性脑病、低钠/高钙昏迷、肝性脑病、尿毒症脑病）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>切忌未排低血糖/外伤先盲目推地西泮</strong>；",
+        "<strong>疑似低钠昏迷</strong>：24h 血钠升幅绝不可超过 <code>8 mmol/L</code>；",
+        "<strong>不明自杀中毒</strong>：禁止盲目推氟马西尼（混服三环类或癫痫史立刻诱发持续大发作）。"
+      ]
+    }
+  ]
+}

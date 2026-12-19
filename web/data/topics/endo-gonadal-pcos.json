@@ -1,0 +1,391 @@
+{
+  "id": "endo-gonadal-pcos",
+  "title": "性腺疾病与多囊卵巢综合征",
+  "kindLabel": "内分泌 · 性腺与MEN",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "williams-endo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "metformin",
+    "spironolactone_finerenone"
+  ],
+  "relatedScripts": [
+    "hypoglycemia"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>PCOS 鹿特丹诊断标准（必须排他！）</strong>：具备以下 <strong><code>≥2/3</code> 项</strong> 并 <strong>已排除甲减、高 PRL、库欣、非经典型先天性肾上腺增生症 (17-OHP) 与雄激素肿瘤</strong>：① 稀发排卵或无排卵（周期 <code>&gt;35 天</code> 或 <code>&lt;8 次/年</code>）；② 高雄激素临床或生化证据；③ 卵巢多囊样改变 (PCOM，或成人可用 <strong>血清 AMH</strong> 替代)。",
+        "<strong>迅速进展严重男性化红警</strong>：数月内突发声音低沉、阴蒂肥大或总睾酮 <code>&gt;5–7 nmol/L</code> 时，立刻查盆腔超声/MRI 与肾上腺 CT 排查 <strong>卵巢或肾上腺雄激素肿瘤</strong>，绝不可拖当 PCOS。",
+        "<strong>男性性腺减退分诊</strong>：须在 <strong><code>08:00–10:00</code> 空腹复测 <code>2 次</code> 清晨总睾酮</strong> 并配查 LH/FSH，辨别原发高促性腺 (LH/FSH↑) vs 中枢低促性腺 (LH/FSH↓或正常)。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "患者需求 / 分型",
+        "床旁标准处理与一线用药",
+        "关键监测与护航要点"
+      ],
+      "rows": [
+        [
+          "<strong>PCOS · 调周期防内膜癌与降雄</strong>",
+          "减重 <code>5%–10%</code> + 低剂量 <strong>复方口服避孕药 (COC)</strong>；不耐受 COC 则定期 <strong>孕激素撤退</strong>（每 <code>1–3 月</code> 一次）",
+          "顽固多毛联用 <strong>螺内酯 <code>50–100 mg/d</code></strong> 时必须严格落实避孕"
+        ],
+        [
+          "<strong>PCOS · 代谢抵抗 / IGT</strong>",
+          "<strong>二甲双胍 <code>1.5–2.0 g/d</code></strong>（尤其 <code>BMI ≥25</code> 或合并糖耐量受损）；伴肥胖评估 GLP-1RA",
+          "必做 <strong>75g OGTT + 血脂 + 脂肪肝</strong>，勿单查空腹血糖漏诊"
+        ],
+        [
+          "<strong>PCOS · 有生育要求诱排卵</strong>",
+          "<strong>来曲唑 (Letrozole)</strong> 为一线首选促排卵药",
+          "较克罗米芬活产率更高且多胎风险低"
+        ],
+        [
+          "<strong>男性性腺减退</strong>",
+          "无生育要求予 <strong>十一酸睾酮</strong> 肌注/口服；<strong>有生育需求禁外源睾酮，改用 hCG + FSH 生精</strong>",
+          "睾酮替代前及每 <code>3–6 月</code> 查 <strong>HCT (<code>&gt;54%</code> 减停) + PSA</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2023–2024 国际循证 PCOS 指南重要变革</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "成人诊断中若优质阴超受限，<strong>血清 AMH 正式获准替代超声 PCOM</strong> 作为三条标准之一，但明确禁止在 <strong>初潮后 <code>&lt;8 年</code> 的青春期少女</strong> 使用 AMH 或超声 PCOM 诊断 PCOS（生理性多卵泡极常见）；",
+        "<strong>来曲唑</strong> 明确取代克罗米芬成为 PCOS 不孕一线促排卵首选；",
+        "强调将 PCOS 视作跨学科 <strong>心血管-代谢-生殖-精神</strong> 综合慢病，常规筛查焦虑抑郁、睡眠呼吸暂停与 MASLD。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "性腺与 PCOS 临床四大死线",
+      "bodyHtml": "- 长期闭经 PCOS 患者只顾吃二甲双胍却不落实定期孕激素撤退保护子宫内膜，长期单一雌激素刺激极易演化为 <strong>子宫内膜不典型增生甚至内膜癌</strong>。<br>- 给有生育意愿的育龄女性处方螺内酯治多毛却未强调同步有效避孕，意外妊娠可致 <strong>男性胎儿生殖器女性化畸形</strong>。<br>- 对仍有近期生育诉求的低促性腺功能减退男性直接外源注射/口服睾酮，外源雄激素强负反馈使自身精子彻底归零。<br>- 把数月内总睾酮急剧飙升、声音变粗的男性化女性当普通 PCOS 长期开避孕药拖延，延误致命肾上腺或卵巢恶性肿瘤！"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>多囊卵巢综合征 (PCOS)</strong>：下丘脑 GnRH 脉冲频率加快使垂体 LH/FSH 分泌比值失调（常 <code>≥2–3</code>），持续刺激卵巢卵泡膜细胞合成过量雄激素而卵泡发育停滞在小窦卵泡阶段；叠加核心驱动力 <strong>高胰岛素血症与胰岛素抵抗</strong>——高胰岛素直接协同 LH 增雄并抑制肝脏合成 <strong>性激素结合球蛋白 (SHBG)</strong>，成倍放大游离活性睾酮。",
+        "<strong>男性性腺功能减退</strong>：原发性睾丸病变（如最常见的染色体核型 <strong><code>47,XXY</code> 克氏综合征</strong>、隐睾、腮腺炎后睾丸炎、放化疗损伤）因睾丸间质/生精小管破坏致睾酮低而 <strong>LH/FSH 显著代偿飙升</strong>；继发/低促性腺型源于下丘脑-垂体缺陷（<strong>Kallmann 综合征</strong> 常伴先天性嗅觉减退、垂体大腺瘤、高 PRL、严重肥胖及长期阿片类或非法合成类固醇滥用）。",
+        "<strong>女性原发性卵巢功能不全 (POI)</strong>：<code>40 岁</code> 前闭经 ≥4–6 月且两次 FSH <code>&gt;25–40 IU/L</code>，须查核型（Turner 嵌合）、<em>FMR1</em> 前突变及 21-羟化酶/甲状腺抗体排查 APS 自身免疫病。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>PCOS 临床全谱</strong>：青春期后渐显月经稀发/闭经、黑棘皮征（颈背腋窝褶皱色素绒毛增厚提示重度胰岛素抵抗）、多毛（改良 Ferriman-Gallwey 评分评价上唇、下颌、乳晕、下腹中线等雄激素敏感区）、顽固成人囊肿性痤疮、雄激素性脱发与排卵障碍不孕，极易伴发腹型肥胖、IGT/T2DM 及脂肪肝。",
+        "<strong>男性性腺减退特征体征</strong>：青春期前起病呈类无睾体格（上部量显著短于下部量、指距大于身高、声音尖细、无胡须喉结）；<strong>克氏综合征 (<code>47,XXY</code>) 典型触诊见体积微小 (<code>&lt;4 mL</code>) 且质地硬的睾丸</strong>、身材偏高、男性乳腺发育；Kallmann 综合征伴嗅觉测试丧失。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>PCOS 排他性必查矩阵</strong>（卵泡早中期第 <code>2–5 天</code> 晨血）：FSH、LH、E₂、总睾酮、PRL、TSH/FT4、<strong>17-羟孕酮 (17-OHP)</strong>（晨 <code>&lt;6 nmol/L</code> 基本排除 21-羟化酶缺陷 NCCAH；<code>6–30 nmol/L</code> 灰区加做 <strong>ACTH 兴奋试验</strong>，刺激后 <code>&gt;30 nmol/L</code> 确诊 NCCAH！）、DHEAS，以及必做的 <strong>75g OGTT + 胰岛素 + 血脂 + 肝酶/超声</strong>。",
+        "<strong>男性评估</strong>：两次 <code>08:00–10:00</code> 总睾酮 + LH/FSH + PRL（显著肥胖低 SHBG 时需用公式计算游离睾酮）；低促型查 <strong>鞍区 MRI + 血清铁蛋白/转铁蛋白饱和度（排除血色病铁沉积垂体）</strong>，原发型查 <strong>外周血染色体核型</strong> 与 <strong>精液分析</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"闭经/稀发排卵 + 多毛痤疮\"] --> B[\"首先排除 5 大伪装<br>hCG妊娠 / 甲减 / 高PRL / 库欣 / 17-OHP↑ NCCAH\"]\n  B -- \"均已排除 且 无急剧男性化\" --> C[\"结合 PCOM 或成人 AMH 确诊 PCOS\"]\n  C --> D[\"全面代谢分层<br>75g OGTT + 血脂 + 肝功 + 子宫内膜评估\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别功能性下丘脑性闭经 (FHA) vs PCOS</strong>：过度节食、大幅减重、马拉松剧烈运动或精神高压女性常呈继发闭经且超声有时亦似多卵泡样，但 FHA 患者表现为 <strong>LH/FSH 偏低、E₂ 极低、子宫内膜极薄、无高雄激素</strong>，治疗重在恢复能量正平衡而非当 PCOS 用药！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>PCOS 终身慢病管理</strong>：即使婚育完成后仍需长期防糖尿病、血脂异常、高血压、OSAHS 及子宫内膜癌，定期复查血糖血压；伴明显阻塞性睡眠呼吸暂停与重度肥胖者多学科协同减重代谢调控。",
+        "<strong>男性性腺替代长期安全</strong>：替代达标后维持血清总睾酮在正常中段，每年监测红细胞压积 HCT（防继发红细胞增多症血栓风险）、PSA 及直肠指检，若已有严重前列腺癌、未治红细胞增多症 (<code>HCT &gt;54%</code>) 或严重未控睡眠呼吸暂停禁用外源睾酮。",
+        "<strong>跨科联动</strong>：<strong>妇科生殖医学科</strong>（促排卵方案及长期闭经内膜活检）、<strong>泌尿男科与临床遗传科</strong>（生精治疗与染色体遗传阻断）。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>PCOS 鹿特丹诊断标准（必须排他！）</strong>：具备以下 <strong><code>≥2/3</code> 项</strong> 并 <strong>已排除甲减、高 PRL、库欣、非经典型先天性肾上腺增生症 (17-OHP) 与雄激素肿瘤</strong>：① 稀发排卵或无排卵（周期 <code>&gt;35 天</code> 或 <code>&lt;8 次/年</code>）；② 高雄激素临床或生化证据；③ 卵巢多囊样改变 (PCOM，或成人可用 <strong>血清 AMH</strong> 替代)。",
+        "<strong>迅速进展严重男性化红警</strong>：数月内突发声音低沉、阴蒂肥大或总睾酮 <code>&gt;5–7 nmol/L</code> 时，立刻查盆腔超声/MRI 与肾上腺 CT 排查 <strong>卵巢或肾上腺雄激素肿瘤</strong>，绝不可拖当 PCOS。",
+        "<strong>男性性腺减退分诊</strong>：须在 <strong><code>08:00–10:00</code> 空腹复测 <code>2 次</code> 清晨总睾酮</strong> 并配查 LH/FSH，辨别原发高促性腺 (LH/FSH↑) vs 中枢低促性腺 (LH/FSH↓或正常)。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "患者需求 / 分型",
+        "床旁标准处理与一线用药",
+        "关键监测与护航要点"
+      ],
+      "rows": [
+        [
+          "<strong>PCOS · 调周期防内膜癌与降雄</strong>",
+          "减重 <code>5%–10%</code> + 低剂量 <strong>复方口服避孕药 (COC)</strong>；不耐受 COC 则定期 <strong>孕激素撤退</strong>（每 <code>1–3 月</code> 一次）",
+          "顽固多毛联用 <strong>螺内酯 <code>50–100 mg/d</code></strong> 时必须严格落实避孕"
+        ],
+        [
+          "<strong>PCOS · 代谢抵抗 / IGT</strong>",
+          "<strong>二甲双胍 <code>1.5–2.0 g/d</code></strong>（尤其 <code>BMI ≥25</code> 或合并糖耐量受损）；伴肥胖评估 GLP-1RA",
+          "必做 <strong>75g OGTT + 血脂 + 脂肪肝</strong>，勿单查空腹血糖漏诊"
+        ],
+        [
+          "<strong>PCOS · 有生育要求诱排卵</strong>",
+          "<strong>来曲唑 (Letrozole)</strong> 为一线首选促排卵药",
+          "较克罗米芬活产率更高且多胎风险低"
+        ],
+        [
+          "<strong>男性性腺减退</strong>",
+          "无生育要求予 <strong>十一酸睾酮</strong> 肌注/口服；<strong>有生育需求禁外源睾酮，改用 hCG + FSH 生精</strong>",
+          "睾酮替代前及每 <code>3–6 月</code> 查 <strong>HCT (<code>&gt;54%</code> 减停) + PSA</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2023–2024 国际循证 PCOS 指南重要变革</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "成人诊断中若优质阴超受限，<strong>血清 AMH 正式获准替代超声 PCOM</strong> 作为三条标准之一，但明确禁止在 <strong>初潮后 <code>&lt;8 年</code> 的青春期少女</strong> 使用 AMH 或超声 PCOM 诊断 PCOS（生理性多卵泡极常见）；",
+        "<strong>来曲唑</strong> 明确取代克罗米芬成为 PCOS 不孕一线促排卵首选；",
+        "强调将 PCOS 视作跨学科 <strong>心血管-代谢-生殖-精神</strong> 综合慢病，常规筛查焦虑抑郁、睡眠呼吸暂停与 MASLD。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "性腺与 PCOS 临床四大死线",
+      "bodyHtml": "- 长期闭经 PCOS 患者只顾吃二甲双胍却不落实定期孕激素撤退保护子宫内膜，长期单一雌激素刺激极易演化为 <strong>子宫内膜不典型增生甚至内膜癌</strong>。<br>- 给有生育意愿的育龄女性处方螺内酯治多毛却未强调同步有效避孕，意外妊娠可致 <strong>男性胎儿生殖器女性化畸形</strong>。<br>- 对仍有近期生育诉求的低促性腺功能减退男性直接外源注射/口服睾酮，外源雄激素强负反馈使自身精子彻底归零。<br>- 把数月内总睾酮急剧飙升、声音变粗的男性化女性当普通 PCOS 长期开避孕药拖延，延误致命肾上腺或卵巢恶性肿瘤！"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>多囊卵巢综合征 (PCOS)</strong>：下丘脑 GnRH 脉冲频率加快使垂体 LH/FSH 分泌比值失调（常 <code>≥2–3</code>），持续刺激卵巢卵泡膜细胞合成过量雄激素而卵泡发育停滞在小窦卵泡阶段；叠加核心驱动力 <strong>高胰岛素血症与胰岛素抵抗</strong>——高胰岛素直接协同 LH 增雄并抑制肝脏合成 <strong>性激素结合球蛋白 (SHBG)</strong>，成倍放大游离活性睾酮。",
+        "<strong>男性性腺功能减退</strong>：原发性睾丸病变（如最常见的染色体核型 <strong><code>47,XXY</code> 克氏综合征</strong>、隐睾、腮腺炎后睾丸炎、放化疗损伤）因睾丸间质/生精小管破坏致睾酮低而 <strong>LH/FSH 显著代偿飙升</strong>；继发/低促性腺型源于下丘脑-垂体缺陷（<strong>Kallmann 综合征</strong> 常伴先天性嗅觉减退、垂体大腺瘤、高 PRL、严重肥胖及长期阿片类或非法合成类固醇滥用）。",
+        "<strong>女性原发性卵巢功能不全 (POI)</strong>：<code>40 岁</code> 前闭经 ≥4–6 月且两次 FSH <code>&gt;25–40 IU/L</code>，须查核型（Turner 嵌合）、<em>FMR1</em> 前突变及 21-羟化酶/甲状腺抗体排查 APS 自身免疫病。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>PCOS 临床全谱</strong>：青春期后渐显月经稀发/闭经、黑棘皮征（颈背腋窝褶皱色素绒毛增厚提示重度胰岛素抵抗）、多毛（改良 Ferriman-Gallwey 评分评价上唇、下颌、乳晕、下腹中线等雄激素敏感区）、顽固成人囊肿性痤疮、雄激素性脱发与排卵障碍不孕，极易伴发腹型肥胖、IGT/T2DM 及脂肪肝。",
+        "<strong>男性性腺减退特征体征</strong>：青春期前起病呈类无睾体格（上部量显著短于下部量、指距大于身高、声音尖细、无胡须喉结）；<strong>克氏综合征 (<code>47,XXY</code>) 典型触诊见体积微小 (<code>&lt;4 mL</code>) 且质地硬的睾丸</strong>、身材偏高、男性乳腺发育；Kallmann 综合征伴嗅觉测试丧失。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>PCOS 排他性必查矩阵</strong>（卵泡早中期第 <code>2–5 天</code> 晨血）：FSH、LH、E₂、总睾酮、PRL、TSH/FT4、<strong>17-羟孕酮 (17-OHP)</strong>（晨 <code>&lt;6 nmol/L</code> 基本排除 21-羟化酶缺陷 NCCAH；<code>6–30 nmol/L</code> 灰区加做 <strong>ACTH 兴奋试验</strong>，刺激后 <code>&gt;30 nmol/L</code> 确诊 NCCAH！）、DHEAS，以及必做的 <strong>75g OGTT + 胰岛素 + 血脂 + 肝酶/超声</strong>。",
+        "<strong>男性评估</strong>：两次 <code>08:00–10:00</code> 总睾酮 + LH/FSH + PRL（显著肥胖低 SHBG 时需用公式计算游离睾酮）；低促型查 <strong>鞍区 MRI + 血清铁蛋白/转铁蛋白饱和度（排除血色病铁沉积垂体）</strong>，原发型查 <strong>外周血染色体核型</strong> 与 <strong>精液分析</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"闭经/稀发排卵 + 多毛痤疮\"] --> B[\"首先排除 5 大伪装<br>hCG妊娠 / 甲减 / 高PRL / 库欣 / 17-OHP↑ NCCAH\"]\n  B -- \"均已排除 且 无急剧男性化\" --> C[\"结合 PCOM 或成人 AMH 确诊 PCOS\"]\n  C --> D[\"全面代谢分层<br>75g OGTT + 血脂 + 肝功 + 子宫内膜评估\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别功能性下丘脑性闭经 (FHA) vs PCOS</strong>：过度节食、大幅减重、马拉松剧烈运动或精神高压女性常呈继发闭经且超声有时亦似多卵泡样，但 FHA 患者表现为 <strong>LH/FSH 偏低、E₂ 极低、子宫内膜极薄、无高雄激素</strong>，治疗重在恢复能量正平衡而非当 PCOS 用药！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>PCOS 终身慢病管理</strong>：即使婚育完成后仍需长期防糖尿病、血脂异常、高血压、OSAHS 及子宫内膜癌，定期复查血糖血压；伴明显阻塞性睡眠呼吸暂停与重度肥胖者多学科协同减重代谢调控。",
+        "<strong>男性性腺替代长期安全</strong>：替代达标后维持血清总睾酮在正常中段，每年监测红细胞压积 HCT（防继发红细胞增多症血栓风险）、PSA 及直肠指检，若已有严重前列腺癌、未治红细胞增多症 (<code>HCT &gt;54%</code>) 或严重未控睡眠呼吸暂停禁用外源睾酮。",
+        "<strong>跨科联动</strong>：<strong>妇科生殖医学科</strong>（促排卵方案及长期闭经内膜活检）、<strong>泌尿男科与临床遗传科</strong>（生精治疗与染色体遗传阻断）。"
+      ]
+    }
+  ]
+}

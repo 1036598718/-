@@ -1,0 +1,1227 @@
+{
+  "provenancePolicy": "采用永久系列 ID 管理所有国内外经典权威教材、最新指南及专家共识；每次指南改版只需更新 currentEdition 与 changelog，配合 validate_content.mjs --check-freshness 自动审计全库滞后与到期巡检条目。App 内支持绑定本地 PDFKit 文献原文实现页码直跳。",
+  "tiers": [
+    {
+      "id": "L1",
+      "name": "L1 权威教材、指南与专家共识",
+      "description": "国内外经典权威医学教材（人卫/实用/协和、Harrison's/Cecil/Williams/Braunwald/Brenner 等）与国内外最新临床指南及专家共识"
+    },
+    {
+      "id": "L2",
+      "name": "L2 法定药品说明书与药典",
+      "description": "NMPA 批准中文说明书、《中国药典·临床用药须知》、经典药理学教材及 Sanford/Lexicomp 用药与肾损调量规范"
+    },
+    {
+      "id": "L3",
+      "name": "L3 检验参考区间与危急值国标",
+      "description": "国家卫健委 WS/T 临床检验参考区间行业标准、国内外经典实验诊断学教材及医院协会危急值管理规范"
+    },
+    {
+      "id": "L4",
+      "name": "L4 院内工作流与本机覆写",
+      "description": "医生于医院内网实名录入的病例数据，以及本机覆写的本院药规、检验参考值、常用电话与本地 PDF 原文库"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmph-im",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "domestic",
+      "shortName": "人卫版《内科学》（第 10 版）",
+      "fullTitle": "人民卫生出版社《内科学（第 10 版）》",
+      "currentEdition": "第 10 版 (2024)",
+      "year": 2024,
+      "publishedAt": "2024-08-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2029-08-01",
+      "defaultFilename": "pmph-im-10e.pdf",
+      "scope": "中国临床医学核心经典教材，覆盖大内科各系统疾病诊断与规范治疗",
+      "keyHighlights": [
+        "系统覆盖循环、呼吸、消化、肾内、内分泌、血液与风湿代谢核心病种",
+        "切合国内三甲医院教学查房与执医体系"
+      ],
+      "changelog": "第 10 版更新心衰新四联、CKD 护肾治疗与代谢疾病新药章节",
+      "archivedEditions": [
+        "第 9 版 (2018)"
+      ]
+    },
+    {
+      "id": "shiyong-im",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "domestic",
+      "shortName": "《实用内科学》（第 16 版）",
+      "fullTitle": "复旦大学附属中山医院主编《实用内科学（第 16 版）》",
+      "currentEdition": "第 16 版 (2022)",
+      "year": 2022,
+      "publishedAt": "2022-05-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2027-05-01",
+      "defaultFilename": "shiyong-im-16e.pdf",
+      "scope": "国内内科权威参考巨著，覆盖罕见病与复杂多系统鉴别",
+      "keyHighlights": [
+        "详尽覆盖少见内分泌危象、免疫风湿系统损害与罕见电解质病",
+        "查房深度鉴别重要案头参考"
+      ],
+      "changelog": "第 16 版扩充免疫治疗不良反应与靶向代谢药物篇",
+      "archivedEditions": [
+        "第 15 版 (2017)"
+      ]
+    },
+    {
+      "id": "xiehe-im",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "domestic",
+      "shortName": "《协和内科学》",
+      "fullTitle": "北京协和医院《协和内科学》及协和内科住院医师诊疗常规",
+      "currentEdition": "2023 版",
+      "year": 2023,
+      "publishedAt": "2023-06-01",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2027-06-01",
+      "defaultFilename": "xiehe-im-2023.pdf",
+      "scope": "临床思维、疑难内分泌/风湿/重症鉴诊与病房处置流程",
+      "keyHighlights": [
+        "强调住院医床旁鉴别诊断顺序与功能试验标准流程",
+        "包含疑难危重会诊与围术期处置实操经验"
+      ],
+      "changelog": "整合协和住院医最新病房质控与激素功能试验规范",
+      "archivedEditions": []
+    },
+    {
+      "id": "pmph-pharm",
+      "tier": "L2",
+      "category": "textbook",
+      "region": "domestic",
+      "shortName": "人卫版《药理学》（第 10 版）",
+      "fullTitle": "人民卫生出版社《药理学（第 10 版）》",
+      "currentEdition": "第 10 版 (2024)",
+      "year": 2024,
+      "publishedAt": "2024-08-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2029-08-01",
+      "defaultFilename": "pmph-pharm-10e.pdf",
+      "scope": "药库 12 大药理章节经典分类框架、作用机制与不良反应",
+      "keyHighlights": [
+        "本 App 药库 12 章主干严格遵循人卫药理学系统分类",
+        "阐明受体靶点、PK/PD 规律与重要不良反应机制"
+      ],
+      "changelog": "第 10 版新增 SGLT2i、GLP-1RA、ARNI、新型口服抗凝药及靶向药物机制",
+      "archivedEditions": [
+        "第 9 版 (2018)"
+      ]
+    },
+    {
+      "id": "pmph-lab-diag",
+      "tier": "L3",
+      "category": "textbook",
+      "region": "domestic",
+      "shortName": "人卫版《实验诊断学 / 诊断学》（第 10 版）",
+      "fullTitle": "人民卫生出版社《诊断学（第 10 版）》及《临床实验诊断学》",
+      "currentEdition": "第 10 版 (2024)",
+      "year": 2024,
+      "publishedAt": "2024-08-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2029-08-01",
+      "defaultFilename": "pmph-lab-diag-10e.pdf",
+      "scope": "临床检验项目诊断价值、常见干扰因素与心电/影像基础判读",
+      "keyHighlights": [
+        "规范血尿便三大常规、肝肾功能、血气及内分泌激素临床意义解释",
+        "明确溶血/标本延误等分析前误差干扰"
+      ],
+      "changelog": "第 10 版完善 hs-cTn、PCT、UACR 与自身抗体谱判读章节",
+      "archivedEditions": [
+        "第 9 版 (2018)"
+      ]
+    },
+    {
+      "id": "harrisons",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "Harrison's Principles of Internal Medicine (21e/22e)",
+      "fullTitle": "Harrison's Principles of Internal Medicine, 21st/22nd Edition (McGraw-Hill)",
+      "currentEdition": "21e/22e (2025)",
+      "year": 2025,
+      "publishedAt": "2025-01-15",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2029-01-15",
+      "defaultFilename": "harrisons-im.pdf",
+      "scope": "国际内科学黄金标准教材，覆盖病理生理、鉴别诊断与循证治疗决策",
+      "keyHighlights": [
+        "大内科病理生理与分步鉴别诊断权威基石",
+        "详述高钙/低钠/DKA/休克等危急症底层机制"
+      ],
+      "changelog": "新版系统补充免疫检查点抑制剂毒性、精准降糖降脂及重症支持章节",
+      "archivedEditions": [
+        "20e (2018)"
+      ]
+    },
+    {
+      "id": "cecil",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "Goldman-Cecil Medicine (27e)",
+      "fullTitle": "Goldman-Cecil Medicine, 27th Edition (Elsevier)",
+      "currentEdition": "27e (2024)",
+      "year": 2024,
+      "publishedAt": "2024-03-01",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2028-03-01",
+      "defaultFilename": "goldman-cecil-27e.pdf",
+      "scope": "国际经典临床内科学权威教材，侧重床旁临床推理与规范处方",
+      "keyHighlights": [
+        "突出真实病房床旁临床路径与分步骤用药决策",
+        "风湿、血液与多脏器共病阐述清晰"
+      ],
+      "changelog": "27e 全面更新风湿靶向治疗、慢性肾病及老年衰弱共病管理",
+      "archivedEditions": [
+        "26e (2020)"
+      ]
+    },
+    {
+      "id": "williams-endo",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "Williams Textbook of Endocrinology (15e)",
+      "fullTitle": "Williams Textbook of Endocrinology, 15th Edition (Elsevier)",
+      "currentEdition": "15e (2024)",
+      "year": 2024,
+      "publishedAt": "2024-10-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2029-10-01",
+      "defaultFilename": "williams-endo-15e.pdf",
+      "scope": "国际内分泌学最高权威教材，覆盖腺体轴功能试验与罕见危象",
+      "keyHighlights": [
+        "垂体-肾上腺-甲状腺-性腺激素轴抑制与兴奋试验黄金依据",
+        "阐明激素昼夜节律采血规范与洗脱逻辑"
+      ],
+      "changelog": "15e 更新 DTC 分层抑制、新型减肥代谢药物及高血糖危象标准",
+      "archivedEditions": [
+        "14e (2020)"
+      ]
+    },
+    {
+      "id": "braunwald",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "Braunwald's Heart Disease (12e)",
+      "fullTitle": "Braunwald's Heart Disease: A Textbook of Cardiovascular Medicine, 12th Edition",
+      "currentEdition": "12e (2022)",
+      "year": 2022,
+      "publishedAt": "2022-04-01",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2026-12-31",
+      "defaultFilename": "braunwald-12e.pdf",
+      "scope": "国际心血管病学权威经典教材",
+      "keyHighlights": [
+        "冠脉血运重建、急性心衰血流动力学与抗心律失常电生理基础",
+        "详尽阐述机械瓣/房颤抗凝与心源性休克分级"
+      ],
+      "changelog": "12e 深化 SGLT2i 心衰地位与高敏肌钙蛋白快速分诊",
+      "archivedEditions": [
+        "11e (2018)"
+      ]
+    },
+    {
+      "id": "brenner-kidney",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "Brenner & Rector's The Kidney (11e)",
+      "fullTitle": "Brenner and Rector's The Kidney, 11th Edition (Elsevier)",
+      "currentEdition": "11e (2020)",
+      "year": 2020,
+      "publishedAt": "2020-02-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2027-06-01",
+      "defaultFilename": "brenner-kidney-11e.pdf",
+      "scope": "国际肾脏病学经典权威教材，覆盖水电解质酸碱与肾脏病理生理",
+      "keyHighlights": [
+        "阴离子间隙、肾小管酸中毒及水钠钾钙磷精细调节生理基础",
+        "涵盖 AKI 分层与糖尿病肾病病理演变"
+      ],
+      "changelog": "11e 涵盖 SGLT2i 与非奈利酮肾小球血流动力学机制",
+      "archivedEditions": [
+        "10e (2016)"
+      ]
+    },
+    {
+      "id": "sleisenger-gi",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "Sleisenger & Fordtran's GI & Liver Disease (11e)",
+      "fullTitle": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 11th Edition",
+      "currentEdition": "11e (2021)",
+      "year": 2021,
+      "publishedAt": "2021-01-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2027-06-01",
+      "defaultFilename": "sleisenger-gi-11e.pdf",
+      "scope": "国际消化与肝病学经典权威教材",
+      "keyHighlights": [
+        "上消化道出血、重症急性胰腺炎、肝硬化腹水及肝性脑病经典框架",
+        "阐述 Child-Pugh 与门脉高压药物作用靶点"
+      ],
+      "changelog": "11e 更新 MASLD 肝病与消化内镜止血路径",
+      "archivedEditions": []
+    },
+    {
+      "id": "goodman-gilman",
+      "tier": "L2",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "Goodman & Gilman's (14e)",
+      "fullTitle": "Goodman & Gilman's: The Pharmacological Basis of Therapeutics, 14th Edition",
+      "currentEdition": "14e (2023)",
+      "year": 2023,
+      "publishedAt": "2023-01-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2028-01-01",
+      "defaultFilename": "goodman-gilman-14e.pdf",
+      "scope": "国际经典药理学权威巨著，覆盖药动/药效学与药物相互作用机制",
+      "keyHighlights": [
+        "血管活性药受体选择性及微泵剂量效应关系依据",
+        "CYP450 代谢通路与 P-gp 相互作用权威机制"
+      ],
+      "changelog": "14e 全面补充小分子靶向药及新型降糖抗栓制剂药代学",
+      "archivedEditions": [
+        "13e (2018)"
+      ]
+    },
+    {
+      "id": "henry-lab",
+      "tier": "L3",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "Henry's Clinical Diagnosis & Laboratory Methods (24e)",
+      "fullTitle": "Henry's Clinical Diagnosis and Management by Laboratory Methods, 24th Edition",
+      "currentEdition": "24e (2022)",
+      "year": 2022,
+      "publishedAt": "2022-03-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2027-03-01",
+      "defaultFilename": "henry-lab-24e.pdf",
+      "scope": "国际检验医学权威教材，覆盖临床检验解释与分析前/分析中干扰",
+      "keyHighlights": [
+        "覆盖血细胞形态学、凝血谱、血清电泳及内分泌免疫分析干扰因素",
+        "阐明假性高钾/假性低钠/生物素干扰甲功原理"
+      ],
+      "changelog": "24e 更新高敏肌钙蛋白与质谱激素测定方法学",
+      "archivedEditions": [
+        "23e (2017)"
+      ]
+    },
+    {
+      "id": "pocket-medicine",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "MGH Pocket Medicine (8e)",
+      "fullTitle": "Massachusetts General Hospital Pocket Medicine, 8th Edition",
+      "currentEdition": "8e (2023)",
+      "year": 2023,
+      "publishedAt": "2023-02-01",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2027-02-01",
+      "defaultFilename": "pocket-medicine-8e.pdf",
+      "scope": "哈佛麻省总医院住院医高密度床旁口袋参考书",
+      "keyHighlights": [
+        "极简高密度鉴诊树与一线查房医嘱模板典范",
+        "跨系统急症速查结构标杆"
+      ],
+      "changelog": "8e 同步最新 ESC/AHA 与 IDSA 核心治疗路径",
+      "archivedEditions": [
+        "7e (2020)"
+      ]
+    },
+    {
+      "id": "ucsf-hospitalist",
+      "tier": "L1",
+      "category": "textbook",
+      "region": "international",
+      "shortName": "UCSF Hospitalist Handbook",
+      "fullTitle": "UCSF Hospitalist & On Call Inpatient Management Handbook",
+      "currentEdition": "2024 Online/Print",
+      "year": 2024,
+      "publishedAt": "2024-06-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-06-01",
+      "defaultFilename": "ucsf-hospitalist-2024.pdf",
+      "scope": "住院部夜班 On Call 处置流程、围术期管理与通用入院规范",
+      "keyHighlights": [
+        "以『护士来电主诉 → 床旁评估 → 保命开单』为标准夜班剧本模型",
+        "围手术期抗凝桥接与胰岛素切换实用规范"
+      ],
+      "changelog": "2024 版强化 SGLT2i 围术期停药防 eDKA 与 AKI 病房流程",
+      "archivedEditions": []
+    },
+    {
+      "id": "cma-dm",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中国糖尿病防治指南 (2024)",
+      "fullTitle": "中华医学会糖尿病学分会《中国糖尿病防治指南（2024年版）》",
+      "currentEdition": "2024 年版",
+      "year": 2024,
+      "publishedAt": "2025-01-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2028-01-01",
+      "defaultFilename": "cma-dm-2024.pdf",
+      "scope": "中国人群糖代谢切点、分型路径、围住院调糖与并发症筛查",
+      "keyHighlights": [
+        "明确中国 IFG 切点 6.1–6.9 mmol/L，HbA1c 一般成人目标 <7.0%",
+        "推荐合并 ASCVD/HF/CKD 患者不依赖基线 HbA1c 加用 SGLT2i/GLP-1RA"
+      ],
+      "changelog": "2024 版更新胰岛素起始与 CGM TIR >70% 评估规范",
+      "archivedEditions": [
+        "2020 年版"
+      ]
+    },
+    {
+      "id": "cma-htn",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中国高血压防治指南 (2024)",
+      "fullTitle": "中国高血压防治指南修订委员会《中国高血压防治指南（2024年修订版）》",
+      "currentEdition": "2024 年修订版",
+      "year": 2024,
+      "publishedAt": "2024-08-01",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2028-08-01",
+      "defaultFilename": "cma-htn-2024.pdf",
+      "scope": "高血压诊断分级、降压目标与高血压急症处置",
+      "keyHighlights": [
+        "一般成人耐受下建议降至 <130/80 mmHg；高龄衰弱适当放宽",
+        "明确继发高血压（原醛/嗜铬/肾血管）筛查人群"
+      ],
+      "changelog": "2024 版将心血管高危及糖尿病血压目标强化至 <130/80 mmHg",
+      "archivedEditions": [
+        "2018 年修订版"
+      ]
+    },
+    {
+      "id": "cma-hf",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中国心力衰竭诊断和治疗指南 (2024)",
+      "fullTitle": "中华医学会心血管病学分会《中国心力衰竭诊断和治疗指南 2024》",
+      "currentEdition": "2024 版",
+      "year": 2024,
+      "publishedAt": "2024-04-01",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2028-04-01",
+      "defaultFilename": "cma-hf-2024.pdf",
+      "scope": "急性心衰急救、HFrEF 新四联与利尿剂抵抗处理",
+      "keyHighlights": [
+        "HFrEF 确立 ARNI/ACEI + β阻滞剂 + MRA + SGLT2i 新四联基石",
+        "HFpEF 明确 SGLT2i 获益与 BNP/NT-proBNP 分层界值"
+      ],
+      "changelog": "2024 版大幅提升 SGLT2i 与非奈利酮/维立西呱在心衰全射血分数谱中的地位",
+      "archivedEditions": [
+        "2018 版"
+      ]
+    },
+    {
+      "id": "cma-af",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "心房颤动诊断和治疗中国指南 (2023)",
+      "fullTitle": "中华医学会心电生理和起搏分会《心房颤动诊断和治疗中国指南（2023）》",
+      "currentEdition": "2023 版",
+      "year": 2023,
+      "publishedAt": "2023-07-01",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2027-07-01",
+      "defaultFilename": "cma-af-2023.pdf",
+      "scope": "房颤卒中/出血评分、室率节律控制与抗凝桥接",
+      "keyHighlights": [
+        "CHA2DS2-VASc 评估血栓，非瓣膜性优先 DOAC 优于华法林",
+        "中重度二尖瓣狭窄/机械瓣严格单用华法林"
+      ],
+      "changelog": "2023 版强化早节律控制（消融）与急性快室率管理",
+      "archivedEditions": []
+    },
+    {
+      "id": "cma-ckd",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中国慢性肾脏病与 AKI 诊疗指南 (2023)",
+      "fullTitle": "中华医学会肾脏病学分会《慢性肾脏病早期评价与管理指南》及 AKI 诊疗指南",
+      "currentEdition": "2023 版",
+      "year": 2023,
+      "publishedAt": "2023-10-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-10-01",
+      "defaultFilename": "cma-ckd-2023.pdf",
+      "scope": "CKD 分期、肾性贫血、CKD-MBD 与按 eGFR 调整用药",
+      "keyHighlights": [
+        "规范 UACR + eGFR 联合分期、CKD 贫血目标 Hb 100–115 g/L（禁>130）",
+        "明确造影剂肾病水化及 SADMANS 病假停药"
+      ],
+      "changelog": "2023 版纳入非奈利酮与新型 HIF-PHI 罗沙司他临床规范",
+      "archivedEditions": []
+    },
+    {
+      "id": "cma-resp",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中华医学会呼吸系统最新指南 (2024)",
+      "fullTitle": "中华医学会呼吸病学分会慢性阻塞性肺疾病、支气管哮喘与 CAP 诊治指南",
+      "currentEdition": "2024 修订版",
+      "year": 2024,
+      "publishedAt": "2024-09-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-09-01",
+      "defaultFilename": "cma-resp-2024.pdf",
+      "scope": "CAP/HAP 抗菌阶梯、AECOPD 氧疗与无创通气指征",
+      "keyHighlights": [
+        "AECOPD 严格控制性氧疗 SpO2 88%–92%，pH <7.35 伴高碳酸尽早 NIV",
+        "CAP 按 CURB-65 评估门诊 vs 住院 vs ICU"
+      ],
+      "changelog": "更新耐药病原体经验抗菌组合与 ICS/LABA/LAMA 三联适应证",
+      "archivedEditions": [
+        "2021 修订版"
+      ]
+    },
+    {
+      "id": "cma-stroke",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中国急性缺血性/出血性卒中诊治指南 (2023)",
+      "fullTitle": "中华医学会神经病学分会脑血管病学组急性缺血性卒中与脑出血诊治指南（2023）",
+      "currentEdition": "2023 版",
+      "year": 2023,
+      "publishedAt": "2024-01-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-01-01",
+      "defaultFilename": "cma-stroke-2023.pdf",
+      "scope": "静脉溶栓时间窗、血管内治疗与卒中急性期控压",
+      "keyHighlights": [
+        "阿替普酶/替奈普酶 4.5h 溶栓窗，溶栓前 BP 须 <185/110 mmHg",
+        "急性期排除低血糖模拟卒中，卒中后房颤抗凝遵循 1-3-6-12 天"
+      ],
+      "changelog": "2023 版新增替奈普酶与大核心梗死取栓证据",
+      "archivedEditions": [
+        "2018 版"
+      ]
+    },
+    {
+      "id": "cma-gi",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中华医学会消化与肝病最新指南 (2024)",
+      "fullTitle": "中华医学会消化病学/肝病学分会消化道出血、肝硬化腹水及急性胰腺炎诊治指南",
+      "currentEdition": "2023–2024 版",
+      "year": 2024,
+      "publishedAt": "2024-03-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-03-01",
+      "defaultFilename": "cma-gi-2024.pdf",
+      "scope": "消化道出血复苏、肝硬化并发症与重症胰腺炎液体复苏",
+      "keyHighlights": [
+        "消化道出血先容量复苏后急诊内镜；肝硬化静曲张首选特利加压素/生长抑素+PPI+抗菌防 SBP",
+        "重症胰腺炎适度目标导向乳酸林格复苏，警惕高甘油三酯致胰腺炎 (TG ≥5.6)"
+      ],
+      "changelog": "更新 HRS-AKI 早期诊断与特利加压素规范用法",
+      "archivedEditions": []
+    },
+    {
+      "id": "cma-rheum",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中华医学会风湿免疫最新指南 (2024)",
+      "fullTitle": "中华医学会风湿病学分会 SLE、RA、ANCA 血管炎与高尿酸血症痛风诊疗指南",
+      "currentEdition": "2024 版",
+      "year": 2024,
+      "publishedAt": "2024-05-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-05-01",
+      "defaultFilename": "cma-rheum-2024.pdf",
+      "scope": "自身抗体筛查、痛风达标尿酸 (<360/<300) 与免疫抑制管理",
+      "keyHighlights": [
+        "一般痛风 UA <360 μmol/L，有痛风石或频繁发作者 <300 μmol/L",
+        "用激素/免疫抑制剂前必筛乙肝与潜伏结核防再激活"
+      ],
+      "changelog": "更新痛风达标滴定与 SLE 生物制剂阶梯",
+      "archivedEditions": []
+    },
+    {
+      "id": "csco-heme-onco",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中华血液 / CSCO 肿瘤支持最新指南 (2025)",
+      "fullTitle": "中华医学会血液学分会粒缺伴发热指南 & CSCO 癌痛/止吐/免疫毒性指南",
+      "currentEdition": "2025 版",
+      "year": 2025,
+      "publishedAt": "2025-04-01",
+      "reviewCycleMonths": 24,
+      "nextCheckDate": "2027-04-01",
+      "defaultFilename": "csco-heme-onco-2025.pdf",
+      "scope": "粒缺伴发热经验用药、肿瘤急症与实体瘤支持治疗",
+      "keyHighlights": [
+        "ANC <0.5 伴发热 60 分钟内上抗假单胞菌 β-内酰胺",
+        "规范肿瘤溶解综合征水化+拉布立酶/别嘌醇及三阶梯爆发痛滴定"
+      ],
+      "changelog": "2025 版持续细化双抗/ADC 药物发热及 irAE 处置",
+      "archivedEditions": [
+        "2024 版"
+      ]
+    },
+    {
+      "id": "cma-thyroid",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "domestic",
+      "shortName": "中国甲亢与甲状腺毒症诊治指南 (2022)",
+      "fullTitle": "中华医学会内分泌学分会《中国甲状腺功能亢进症和其他原因所致甲状腺毒症诊治指南（2022）》",
+      "currentEdition": "2022 版",
+      "year": 2022,
+      "publishedAt": "2022-08-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2027-08-01",
+      "defaultFilename": "cma-thyroid-2022.pdf",
+      "scope": "真性甲亢 vs 破坏性甲状腺炎鉴别、ATD 分层起量与不良反应、妊娠切换及 Graves 眼病分层处理",
+      "keyHighlights": [
+        "严格区分 Graves/结节合成亢进与破坏性甲状腺炎（严禁后者用 ATD）",
+        "明确参照 EUGOGO 的 Graves 眼病轻度补硒、中重度静脉甲泼尼龙 4.5g ± 吗替麦考酚酯、DON 急诊冲击+减压路线"
+      ],
+      "changelog": "2022 版整合亚甲炎、妊娠甲亢、ATD 肝损/粒缺与 Graves 眼病最新循证路径",
+      "archivedEditions": [
+        "2007 版"
+      ]
+    },
+    {
+      "id": "ada-soc",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "ADA Standards of Care (2026)",
+      "fullTitle": "American Diabetes Association Standards of Care in Diabetes (2026)",
+      "currentEdition": "2026",
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "reviewCycleMonths": 12,
+      "nextCheckDate": "2027-01-01",
+      "defaultFilename": "ada-soc-2026.pdf",
+      "scope": "国际权威糖尿病个体化控糖、住院目标 7.8–10.0 及心肾共管选药",
+      "keyHighlights": [
+        "非重症住院控糖靶区 7.8–10.0 mmol/L；危重避免 <3.9 致恶性心律失常",
+        "ASCVD/HF/CKD/MASLD 心肾代谢分层首选 GLP-1RA / SGLT2i"
+      ],
+      "changelog": "2026 版强化自动化胰岛素给药、CKM 联合与 MASLD 替尔泊肽/司美格鲁肽推荐",
+      "archivedEditions": [
+        "2025",
+        "2024"
+      ]
+    },
+    {
+      "id": "esc-guidelines",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "ESC 心血管最新指南 (2024–2025)",
+      "fullTitle": "European Society of Cardiology Clinical Practice Guidelines (ACS, AF, HF, PE, HTN, Lipids)",
+      "currentEdition": "2024–2025",
+      "year": 2025,
+      "publishedAt": "2025-08-30",
+      "reviewCycleMonths": 24,
+      "nextCheckDate": "2027-08-30",
+      "defaultFilename": "esc-guidelines-2025.pdf",
+      "scope": "ACS 双抗与降脂 (<1.4)、房颤抗凝评分、肺栓塞分层与高血压控制",
+      "keyHighlights": [
+        "ASCVD 极高危 LDL-C <1.4 mmol/L 且降幅 ≥50%",
+        "2024 高血压引入『血压升高 (Elevated BP)』分层，推荐耐受 SBP 120–129 mmHg"
+      ],
+      "changelog": "2024–2025 ESC 推出 CHA2DS2-VA（去性别因素）与新心肌病/血压指南",
+      "archivedEditions": [
+        "2023"
+      ]
+    },
+    {
+      "id": "acc-aha",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "ACC / AHA 心血管与 ACLS 指南 (2025)",
+      "fullTitle": "ACC/AHA Guidelines for Chest Pain, Heart Failure, AF & CPR/ECC ACLS Updates",
+      "currentEdition": "2025 Update",
+      "year": 2025,
+      "publishedAt": "2025-03-01",
+      "reviewCycleMonths": 24,
+      "nextCheckDate": "2027-03-01",
+      "defaultFilename": "acc-aha-2025.pdf",
+      "scope": "心肺复苏 ACLS、胸痛分流、血脂风险分层与心衰四联治疗",
+      "keyHighlights": [
+        "ACLS 高质量按压每 2 min 换人，肾上腺素 1 mg q3–5min，可除颤节律 2–3 次后用胺碘酮",
+        "hs-cTn 0h/1h 或 0h/2h 快速排除与确诊路径"
+      ],
+      "changelog": "2025 年持续强化双联降脂启动时机与 ACLS 低温后体温管理",
+      "archivedEditions": [
+        "2023"
+      ]
+    },
+    {
+      "id": "kdigo-ckd",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "KDIGO CKD / AKI / 贫血指南 (2024–2025)",
+      "fullTitle": "KDIGO Clinical Practice Guidelines for CKD Evaluation & Management (2024)",
+      "currentEdition": "2024–2025",
+      "year": 2024,
+      "publishedAt": "2024-04-01",
+      "reviewCycleMonths": 24,
+      "nextCheckDate": "2027-04-01",
+      "defaultFilename": "kdigo-ckd-2024.pdf",
+      "scope": "CKD G/A 分期、DKD 四大支柱、ESA 血红蛋白目标与矿物质骨病",
+      "keyHighlights": [
+        "蛋白尿型 CKD 确立 RASi + SGLT2i + 非奈利酮（T2DM）+ GLP-1RA 共管",
+        "ESA 治疗目标 Hb 100–115 g/L，铁蛋白 ≥100 / TSAT ≥20% 先行"
+      ],
+      "changelog": "2024 CKD 指南将 SGLT2i 扩展至 eGFR ≥20 的广谱 CKD（含非糖尿病肾病）",
+      "archivedEditions": [
+        "2012",
+        "2022 Diabetes in CKD"
+      ]
+    },
+    {
+      "id": "ssc-sepsis",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "Surviving Sepsis Campaign (SSC)",
+      "fullTitle": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock",
+      "currentEdition": "2021 (Latest Full Edition)",
+      "year": 2021,
+      "publishedAt": "2021-10-02",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2026-12-31",
+      "defaultFilename": "ssc-sepsis-2021.pdf",
+      "scope": "脓毒症 1h 集束化、乳酸复苏、去甲肾首选与难治休克应激激素",
+      "keyHighlights": [
+        "去甲肾上腺素为脓毒性休克绝对首选升压药，目标 MAP ≥65 mmHg",
+        "乳酸 >4.0 为极高危，1h 内采血培养+广谱抗感染+平衡盐复苏"
+      ],
+      "changelog": "2021 版建议不单独用 qSOFA 排除脓毒症，低灌注优选平衡晶体液",
+      "archivedEditions": [
+        "2016"
+      ]
+    },
+    {
+      "id": "gina-gold",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "GINA / GOLD 呼吸国际指南 (2025)",
+      "fullTitle": "Global Initiative for Asthma (GINA 2025) & Global Initiative for COPD (GOLD 2025)",
+      "currentEdition": "2025",
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "reviewCycleMonths": 12,
+      "nextCheckDate": "2027-01-01",
+      "defaultFilename": "gina-gold-2025.pdf",
+      "scope": "哮喘阶梯吸入方案、AECOPD 处置与 SpO2 88%–92% 控制性氧疗",
+      "keyHighlights": [
+        "GINA 哮喘全路径推荐 ICS-福莫特罗作抗炎缓解药，禁用单用 SABA 长期维持",
+        "GOLD 2025 更新嗜酸粒细胞 ≥300 指导 ICS 与生物制剂加用"
+      ],
+      "changelog": "2025 版强调 COPD 心肺共患病与肺动脉高压筛查",
+      "archivedEditions": [
+        "2024"
+      ]
+    },
+    {
+      "id": "ata-endo",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "ATA / Endocrine Society 国际指南",
+      "fullTitle": "American Thyroid Association & Endocrine Society Clinical Practice Guidelines",
+      "currentEdition": "2023–2025",
+      "year": 2024,
+      "publishedAt": "2024-06-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-06-01",
+      "defaultFilename": "ata-endo-guidelines.pdf",
+      "scope": "甲亢/甲减/DTC 术后 TSH 分层抑制、原醛 ARR 与垂体肾上腺疾病",
+      "keyHighlights": [
+        "DTC 术后按高/中/低复发风险制定 TSH <0.1 / 0.1–0.5 / 0.5–2.0 目标",
+        "妊娠早期 TSH 控制上限建议 <2.5 mIU/L"
+      ],
+      "changelog": "整合最新分化型甲状腺癌复发风险动态再分层原则",
+      "archivedEditions": [
+        "2015 ATA"
+      ]
+    },
+    {
+      "id": "aasld-easl",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "AASLD / EASL 肝病权威指南 (2024)",
+      "fullTitle": "AASLD & EASL Clinical Practice Guidelines (Decompensated Cirrhosis, HE, HRS-AKI)",
+      "currentEdition": "2024",
+      "year": 2024,
+      "publishedAt": "2024-07-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-07-01",
+      "defaultFilename": "aasld-easl-2024.pdf",
+      "scope": "门脉高压出血、自发性腹膜炎、肝肾综合征与肝性脑病",
+      "keyHighlights": [
+        "明确 HRS-AKI 停利尿剂+白蛋白 1g/kg(最多100g/d)挑战+特利加压素路径",
+        "SBP 腹水 PMN ≥250/mm³ 即刻经验头孢三代+白蛋白"
+      ],
+      "changelog": "2024 版统一 HRS-AKI 新诊断标准并纳入特利加压素 FDA 获批经验",
+      "archivedEditions": []
+    },
+    {
+      "id": "aha-asa-stroke",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "AHA / ASA 卒中权威指南 (2024)",
+      "fullTitle": "AHA/ASA Guidelines for Early Management of Acute Ischemic Stroke & ICH",
+      "currentEdition": "2024 Update",
+      "year": 2024,
+      "publishedAt": "2024-05-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-05-01",
+      "defaultFilename": "aha-asa-stroke-2024.pdf",
+      "scope": "溶栓/取栓指征、血压上限红线及脑水肿管理",
+      "keyHighlights": [
+        "脑出血急性期积极平滑将 SBP 控至 140 mmHg 左右改善血肿扩大",
+        "缺血性卒中溶栓前必降 BP <185/110"
+      ],
+      "changelog": "纳入超时间窗灌注筛选与脑出血护理集束化规范",
+      "archivedEditions": []
+    },
+    {
+      "id": "eular-acr",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "EULAR / ACR 风湿免疫指南 (2024)",
+      "fullTitle": "EULAR & ACR Recommendations for SLE, RA, ANCA Vasculitis & Gout",
+      "currentEdition": "2024",
+      "year": 2024,
+      "publishedAt": "2024-02-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-02-01",
+      "defaultFilename": "eular-acr-2024.pdf",
+      "scope": "SLE 达标治疗、血管炎诱导缓解与痛风降尿酸靶标",
+      "keyHighlights": [
+        "SLE 长期糖皮质激素维持尽量降至 ≤5 mg/d 泼尼松等效量并早停",
+        "ANCA 血管炎诱导可用利妥昔单抗/环磷酰胺+减量激素方案"
+      ],
+      "changelog": "2024 SLE 指南全面下调激素天花板剂量",
+      "archivedEditions": []
+    },
+    {
+      "id": "idsa-abx",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "IDSA 抗感染权威指南 (2024)",
+      "fullTitle": "Infectious Diseases Society of America Guidelines (AMR, CAP, HAP/VAP, UTI, FN)",
+      "currentEdition": "2024 AMR / IDSA",
+      "year": 2024,
+      "publishedAt": "2024-07-01",
+      "reviewCycleMonths": 24,
+      "nextCheckDate": "2027-07-01",
+      "defaultFilename": "idsa-amr-2024.pdf",
+      "scope": "耐药菌抗菌策略、复杂尿感、侵袭性真菌及粒缺伴发热",
+      "keyHighlights": [
+        "ESBL/CRE/CRAB 耐药革兰阴性菌精准选药路线",
+        "无症状菌尿除妊娠与泌尿有创操作前外严禁常规抗感染"
+      ],
+      "changelog": "2024 AMR 指南细化头孢他啶阿维巴坦、美罗培南等适用场景",
+      "archivedEditions": [
+        "2023"
+      ]
+    },
+    {
+      "id": "nccn-esmo",
+      "tier": "L1",
+      "category": "guideline",
+      "region": "international",
+      "shortName": "NCCN / ESMO 肿瘤与支持治疗指南 (2025)",
+      "fullTitle": "NCCN & ESMO Guidelines for Cancer Pain, Antiemesis, Growth Factors & irAE",
+      "currentEdition": "2025 v1/v2",
+      "year": 2025,
+      "publishedAt": "2025-02-01",
+      "reviewCycleMonths": 12,
+      "nextCheckDate": "2027-02-01",
+      "defaultFilename": "nccn-supportive-2025.pdf",
+      "scope": "肿瘤急症、爆发痛滴定、止吐及 ICI irAE 分级处置",
+      "keyHighlights": [
+        "高钙危象、恶性脊髓压迫及上腔静脉综合征急诊激素与处置窗",
+        "G3–4 irAE 停药并行 1–2 mg/kg 甲泼尼龙等效激素"
+      ],
+      "changelog": "2025 版优化双免联合毒性激素减停梯度",
+      "archivedEditions": [
+        "2024"
+      ]
+    },
+    {
+      "id": "cn-consensus-hgc-bg",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "domestic",
+      "shortName": "中国高血糖危象与住院血糖管理专家共识 (2024)",
+      "fullTitle": "中华医学会内分泌学/糖尿病学分会中国住院患者血糖管理及高血糖危象诊治专家共识",
+      "currentEdition": "2024 共识",
+      "year": 2024,
+      "publishedAt": "2024-06-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-06-01",
+      "defaultFilename": "cn-consensus-hgc-bg.pdf",
+      "scope": "院内分层控糖目标、围手术期与激素期调糖及 DKA/HHS 处置",
+      "keyHighlights": [
+        "非危重住院血糖 7.8–10.0 mmol/L；DKA 补液与静脉小剂量胰岛素降糖速度 3–4 mmol/L/h",
+        "泼尼松等晨用激素突出推高午餐后至晚餐前血糖"
+      ],
+      "changelog": "细化围手术期与肠内/肠外营养胰岛素配比",
+      "archivedEditions": []
+    },
+    {
+      "id": "cn-consensus-lytes",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "domestic",
+      "shortName": "中国高钾血症与电解质紊乱专家共识 (2024)",
+      "fullTitle": "中华医学会肾脏病学/心血管病学分会高钾血症与低钠血症多学科中国专家共识",
+      "currentEdition": "2024 共识",
+      "year": 2024,
+      "publishedAt": "2024-05-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-05-01",
+      "defaultFilename": "cn-consensus-lytes.pdf",
+      "scope": "K⁺ ≥6.0 急救四步法、慢性血钾长期守卫 4.0–5.0 与低钠防 ODS 限速",
+      "keyHighlights": [
+        "高钾先推 10% 葡酸钙稳心肌，再胰岛素+糖/沙丁胺醇移钾+排钾（利尿/SZC/透析）",
+        "重度低钠 24h 补钠严防超 8 mmol/L 致脑桥渗透性脱髓鞘"
+      ],
+      "changelog": "纳入环硅酸锆钠 (SZC) 急慢性降钾标准用法",
+      "archivedEditions": []
+    },
+    {
+      "id": "cn-consensus-crs-aki",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "domestic",
+      "shortName": "中国心肾综合征及对比剂肾病专家共识 (2024)",
+      "fullTitle": "中国心肾综合征临床管理多学科专家共识 & 对比剂肾损伤防治中国专家共识",
+      "currentEdition": "2024 共识",
+      "year": 2024,
+      "publishedAt": "2024-08-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-08-01",
+      "defaultFilename": "cn-consensus-crs-aki.pdf",
+      "scope": "心衰利尿期间肌酐轻升鉴别、造影前水化与 SADMANS 停药规范",
+      "keyHighlights": [
+        "eGFR <30（或 <45 伴 DM/HF）行碘造影前后予 0.9% NS 1 mL/kg/h 水化",
+        "心衰充分脱水后 SCr 升 ≤30% 若无低灌注不宜轻易停利尿剂"
+      ],
+      "changelog": "强化心内-肾内协同查房指标判读",
+      "archivedEditions": []
+    },
+    {
+      "id": "cn-consensus-irae",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "domestic",
+      "shortName": "中国 ICI 免疫相关内分泌毒性专家共识 (2024)",
+      "fullTitle": "中华医学会内分泌学分会 / CSCO 免疫检查点抑制剂相关内分泌毒性诊治中国专家共识",
+      "currentEdition": "2024 共识",
+      "year": 2024,
+      "publishedAt": "2024-09-01",
+      "reviewCycleMonths": 24,
+      "nextCheckDate": "2027-09-01",
+      "defaultFilename": "cn-consensus-irae.pdf",
+      "scope": "ICI 相关性甲状腺炎、垂体炎 ACTH 缺乏与暴发性 T1DM 识别处置",
+      "keyHighlights": [
+        "ICI 后突发低钠休克查 08:00 皮质醇+ACTH 排垂体炎孤立性 ACTH 缺乏",
+        "ICI 暴发 T1DM 常以突发重度 DKA 起病而 HbA1c 接近正常"
+      ],
+      "changelog": "细化激素替代期间可继续免疫治疗的分级边界",
+      "archivedEditions": []
+    },
+    {
+      "id": "cn-consensus-er-shock",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "domestic",
+      "shortName": "中华医学会急诊休克与胸痛专家共识 (2024)",
+      "fullTitle": "中华医学会急诊医学分会急诊脓毒症、过敏性休克与急性胸痛快速分流中国专家共识",
+      "currentEdition": "2024 共识",
+      "year": 2024,
+      "publishedAt": "2024-07-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-07-01",
+      "defaultFilename": "cn-consensus-er-shock.pdf",
+      "scope": "抢救室首诊分流、血管活性药泵注与过敏/休克首剂方案",
+      "keyHighlights": [
+        "过敏性休克第一时间大腿外侧肌注 1:1000 肾上腺素 0.3–0.5 mg（禁忌用激素替代）",
+        "急性胸痛 10 min 内完成 12 导联 ECG 并排查 ACS/AD/PE/张力气胸/心包压塞"
+      ],
+      "changelog": "规范急性胸痛中心绿色通道与床旁超声分流",
+      "archivedEditions": []
+    },
+    {
+      "id": "intl-consensus-hgc",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "international",
+      "shortName": "ADA/EASD/JBDS 高血糖危象国际共识 (2024)",
+      "fullTitle": "Hyperglycemic Crises in Adults With Diabetes: Consensus Report (ADA/EASD/JBDS/AACE/DTS 2024)",
+      "currentEdition": "2024 International Consensus",
+      "year": 2024,
+      "publishedAt": "2024-06-22",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-06-22",
+      "defaultFilename": "intl-consensus-hgc-2024.pdf",
+      "scope": "DKA/HHS 最新诊断切点（含 eDKA、β-OHB ≥3.0、HHS 有效渗透压 >300）及补液/补钾/胰岛素规范",
+      "keyHighlights": [
+        "DKA 切点为血糖 ≥11.1（或既往糖尿病史/eDKA）+ β-OHB ≥3.0 + pH <7.3/HCO3⁻ <18（移出 AG 作为原发诊断条件）；轻中度非复杂 DKA 可选皮下速效胰岛素",
+        "HHS 切点为血糖 ≥33.3 + 有效渗透压 >300 mOsm/kg（或总渗透压 >320）+ 酮体/酸中毒不显著；K⁺ <3.5 严禁先启胰岛素"
+      ],
+      "changelog": "2024 共识首次将 SGLT2i 诱发 eDKA 纳入正式诊断流并明确 HHS 0.05 U/kg/h 减半起步",
+      "archivedEditions": [
+        "2009 ADA Hyperglycemic Crises"
+      ]
+    },
+    {
+      "id": "intl-consensus-sepsis",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "international",
+      "shortName": "Sepsis-3 国际脓毒症与休克共识",
+      "fullTitle": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+      "currentEdition": "Sepsis-3",
+      "year": 2023,
+      "publishedAt": "2023-01-01",
+      "reviewCycleMonths": 48,
+      "nextCheckDate": "2027-01-01",
+      "defaultFilename": "sepsis-3-consensus.pdf",
+      "scope": "SOFA / qSOFA 评分与脓毒性休克血流动力学界定",
+      "keyHighlights": [
+        "脓毒症定义为感染伴威胁生命的器官功能障碍 (ΔSOFA ≥2)",
+        "脓毒性休克需血管活性药维持 MAP ≥65 且乳酸 >2 mmol/L"
+      ],
+      "changelog": "确立 SOFA 与床旁快速预警评分体系",
+      "archivedEditions": []
+    },
+    {
+      "id": "intl-consensus-adqi-crs",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "international",
+      "shortName": "ADQI / KDIGO 心肾急性损伤国际共识 (2024)",
+      "fullTitle": "Acute Disease Quality Initiative (ADQI) Consensus Statements on Cardiorenal Syndrome & AKI Recovery",
+      "currentEdition": "2024 Consensus",
+      "year": 2024,
+      "publishedAt": "2024-04-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-04-01",
+      "defaultFilename": "adqi-crs-2024.pdf",
+      "scope": "血液动力学肌酐波动判定、利尿反应评价与肾功能恢复随访",
+      "keyHighlights": [
+        "以『假性恶化 (Permissive Hypercreatininemia)』避免心衰治疗半途停利尿剂",
+        "出院后第 90 天复查 SCr/UACR 评估 AKD 转归"
+      ],
+      "changelog": "补充肾脏应激生物标志物与 SGLT2i 初期 eGFR dip 解释",
+      "archivedEditions": []
+    },
+    {
+      "id": "intl-consensus-ese-eta",
+      "tier": "L1",
+      "category": "consensus",
+      "region": "international",
+      "shortName": "ESE / ETA 内分泌危象与意外瘤国际共识 (2024)",
+      "fullTitle": "European Society of Endocrinology / European Thyroid Association Consensus Statements",
+      "currentEdition": "2023–2024",
+      "year": 2024,
+      "publishedAt": "2024-01-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-01-01",
+      "defaultFilename": "ese-eta-consensus.pdf",
+      "scope": "肾上腺意外瘤分层、甲状腺眼病与垂体危象急诊处理",
+      "keyHighlights": [
+        "平扫 CT ≤10 HU 高度提示良性肾上腺腺瘤；必查 1mg DST 排温和自主皮质醇分泌 (MACS)",
+        "垂体卒中视力骤降伴神经压迫需神经外科减压与即刻氢化可的松"
+      ],
+      "changelog": "更新肾上腺意外瘤 MACS 处理与随访免复扫条件",
+      "archivedEditions": [
+        "2016 ESE Adrenal Incidentaloma"
+      ]
+    },
+    {
+      "id": "nmpa-label",
+      "tier": "L2",
+      "category": "formulary",
+      "region": "domestic",
+      "shortName": "NMPA 法定中文药品说明书",
+      "fullTitle": "国家药品监督管理局（NMPA）核准临床药品说明书",
+      "currentEdition": "2025 现行汇编",
+      "year": 2025,
+      "publishedAt": "2025-06-01",
+      "reviewCycleMonths": 24,
+      "nextCheckDate": "2027-06-01",
+      "defaultFilename": "nmpa-labels.pdf",
+      "scope": "法定适应证、极量上限、肝肾禁忌与特殊人群警戒",
+      "keyHighlights": [
+        "国内临床处方与医保合规法律底线依据",
+        "核对妊娠禁用、最大日剂量与静滴滴速"
+      ],
+      "changelog": "随国谈及创新药适应证获批动态滚动更新",
+      "archivedEditions": []
+    },
+    {
+      "id": "chp-clinical",
+      "tier": "L2",
+      "category": "formulary",
+      "region": "domestic",
+      "shortName": "《中国药典·临床用药须知》",
+      "fullTitle": "国家药典委员会《中华人民共和国药典临床用药须知》",
+      "currentEdition": "2020/2025 版",
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "reviewCycleMonths": 60,
+      "nextCheckDate": "2030-01-01",
+      "defaultFilename": "chp-clinical-formulary.pdf",
+      "scope": "静滴配液溶媒选择、给药滴速与配伍稳定性",
+      "keyHighlights": [
+        "明确胺碘酮首选 5% 糖水（禁 NS 防析出）、硝普钠严格避光现配等实操规范",
+        "提供各科常用药极量及补液相容性依据"
+      ],
+      "changelog": "2025 周期持续增补新型制剂临床配液规范",
+      "archivedEditions": [
+        "2020 版"
+      ]
+    },
+    {
+      "id": "sanford-abx",
+      "tier": "L2",
+      "category": "formulary",
+      "region": "international",
+      "shortName": "Sanford 热病抗微生物指南 (55e)",
+      "fullTitle": "The Sanford Guide to Antimicrobial Therapy (55th Edition)",
+      "currentEdition": "55e (2025)",
+      "year": 2025,
+      "publishedAt": "2025-03-01",
+      "reviewCycleMonths": 12,
+      "nextCheckDate": "2027-03-01",
+      "defaultFilename": "sanford-55e.pdf",
+      "scope": "国内外通用抗微生物经验方案及按 eGFR/CrCl 精准调量",
+      "keyHighlights": [
+        "按 CrCl ≥50 / 30-49 / 10-29 / <10 及透析提供清晰分档剂量",
+        "覆盖抗细菌、抗真菌与抗病毒药热病级交叉检索"
+      ],
+      "changelog": "55e 更新新型酶抑制剂、抗假单胞菌头孢及抗真菌调量参数",
+      "archivedEditions": [
+        "54e (2024)"
+      ]
+    },
+    {
+      "id": "lexicomp-uptodate",
+      "tier": "L2",
+      "category": "formulary",
+      "region": "international",
+      "shortName": "UpToDate / Lexicomp 药物信息库",
+      "fullTitle": "UpToDate & Lexicomp Drug Information / Interaction Reference",
+      "currentEdition": "2025–2026",
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "reviewCycleMonths": 12,
+      "nextCheckDate": "2027-01-01",
+      "defaultFilename": "lexicomp-ddi.pdf",
+      "scope": "高危药物相互作用 (DDI) 分级与器官功能不全剂量修正",
+      "keyHighlights": [
+        "本 App 32 组医嘱本自动 DDI 预警核心分级参考 (Avoid/Modify)",
+        "核对 QTc 延长叠加重磅配伍禁忌与肝硬化 Child-Pugh 调量"
+      ],
+      "changelog": "2026 版强化 DOAC/GLP-1RA 围术期与免疫药物 DDI",
+      "archivedEditions": []
+    },
+    {
+      "id": "wst-lab-std",
+      "tier": "L3",
+      "category": "standard",
+      "region": "domestic",
+      "shortName": "国家卫健委 WS/T 检验参考区间标准",
+      "fullTitle": "WS/T 402-2024（血细胞）/ WS/T 404（生化）/ WS/T 405（糖化等）卫生行业标准",
+      "currentEdition": "WS/T 402/404/405 现行版",
+      "year": 2024,
+      "publishedAt": "2024-01-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-01-01",
+      "defaultFilename": "wst-lab-reference.pdf",
+      "scope": "中国成年男女静脉血常规及临床生化通用参考区间",
+      "keyHighlights": [
+        "全院检验库 15 大类男女分层参考区间法定基线（如 Hb/SCr/UA/Fe 等）",
+        "支持于本机一键校正为本院 LIS 实际试剂盒范围"
+      ],
+      "changelog": "WS/T 402/404 系列逐步全国互认统一",
+      "archivedEditions": []
+    },
+    {
+      "id": "cha-critical",
+      "tier": "L3",
+      "category": "standard",
+      "region": "domestic",
+      "shortName": "中国医院协会危急值管理规范 (2024)",
+      "fullTitle": "中国医院协会患者安全目标——临床检验危急值报告与处置闭环规范",
+      "currentEdition": "2024 版",
+      "year": 2024,
+      "publishedAt": "2024-01-01",
+      "reviewCycleMonths": 36,
+      "nextCheckDate": "2027-01-01",
+      "defaultFilename": "cha-critical-values.pdf",
+      "scope": "血钾、血糖、血气酸碱、乳酸、血小板及凝血危急值警戒",
+      "keyHighlights": [
+        "定义 K⁺ ≥6.0/<2.8、Glu <2.2/>22.2、ANC <0.5、PLT <20、pH <7.2 等抢救闭环红线",
+        "驱动 App 危急值一键关联急救剧本、临时医嘱与锁屏复查提醒"
+      ],
+      "changelog": "强化危急值接报后复查时间节点追踪",
+      "archivedEditions": []
+    },
+    {
+      "id": "hospital-local",
+      "tier": "L4",
+      "category": "local",
+      "region": "local",
+      "shortName": "本院规范 / 医生个人批注",
+      "fullTitle": "本院 LIS 参考范围、药房微泵配液规格、科室电话与个人临床批注覆写",
+      "currentEdition": "本机实时",
+      "year": 2026,
+      "publishedAt": "2026-12-17",
+      "reviewCycleMonths": 12,
+      "nextCheckDate": "2027-12-17",
+      "defaultFilename": "hospital-local-manual.pdf",
+      "scope": "本地 IndexedDB 隔离保存，版本热更新绝不覆盖",
+      "keyHighlights": [
+        "允许将任意化验参考区间、微泵药液规格、常用分机改写为本院真实配置",
+        "导出/导入备份时完整迁移"
+      ],
+      "changelog": "随医生轮转科室与个人工作沉淀持续更新",
+      "archivedEditions": []
+    }
+  ]
+}

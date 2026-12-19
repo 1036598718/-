@@ -1,0 +1,109 @@
+{
+  "id": "script-shock-sepsis",
+  "rawId": "shock-sepsis",
+  "title": "休克与脓毒症",
+  "kindLabel": "夜班抢救剧本 · 极危抢救",
+  "isScript": true,
+  "isSymptom": false,
+  "timerMinutes": 60,
+  "timerLoop": false,
+  "timerLabel": "脓毒症 1h 抗菌与 2h 乳酸清除复测",
+  "sources": [
+    "ssc-sepsis",
+    "intl-consensus-sepsis",
+    "cn-consensus-er-shock"
+  ],
+  "verifiedEditions": {
+    "ssc-sepsis": "2021 (Latest Full Edition)",
+    "intl-consensus-sepsis": "Sepsis-3",
+    "cn-consensus-er-shock": "2024 共识"
+  },
+  "relatedCalcs": [
+    "qsofa",
+    "pump",
+    "egfr"
+  ],
+  "relatedDrugs": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "anchor": "sec-0",
+      "raw": "🚨 「医生，XX 床血压掉到 78/46 mmHg、四肢湿冷花斑 / 寒战高热！」",
+      "anchorLabel": "「医生，XX 床血压掉到 78/46 mmHg、四肢湿冷花斑 / 寒战高热！」",
+      "html": "🚨 「医生，XX 床血压掉到 <code>78/46 mmHg</code>、四肢湿冷花斑 / 寒战高热！」"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>30 秒鉴别四大休克</strong>（别全当感染灌水致死！）："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>低血容量</strong>（呕血/黑便/脱水/穿刺内出血）：颈静脉扁平 + 皮肤湿冷 → <strong>快速补液+备血止血</strong>；",
+        "<strong>心源性</strong>（ACS/肺水肿/暴发心肌炎）：颈静脉怒张 + 湿啰音 + 心电 ST 改变 → <strong>忌大量猛灌水！</strong> 去甲肾保 MAP + 多巴酚丁胺强心；",
+        "<strong>梗阻性</strong>（大面积 PE / 心包压塞 / 张力气胸）：颈静脉剧怒张+呼吸音消失或突发低氧 → <strong>CTPA/床旁心超/穿刺减压！</strong>；",
+        "<strong>分布性</strong>（脓毒症暖/冷休克 · 过敏性休克 · 肾上腺危象）：外周阻力骤降 → 脓毒症首选 <strong>平衡晶体+去甲肾</strong>；过敏首选 <strong>大腿外侧 IM 肾上腺素 0.3–0.5 mg</strong>；顽固升压难起疑诊 <strong>肾上腺危象立刻氢化可的松 100 mg iv</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "✅ 脓毒性休克 1 小时集束化 Checklist",
+      "anchorLabel": "脓毒性休克 1 小时集束化 Checklist",
+      "html": "✅ 脓毒性休克 1 小时集束化 Checklist"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "0–15 min 测动脉血乳酸 + 留双套血培养：乳酸 >2.0 提示低灌注，≥4.0 极高危！抗菌药给药前留 2 套（需氧+厌氧）血培养及疑似病灶培养，但不得因此延误抗菌超过 45 min！",
+          "html": "<strong>0–15 min 测动脉血乳酸 + 留双套血培养</strong>：乳酸 <code>&gt;2.0</code> 提示低灌注，<code>≥4.0</code> 极高危！抗菌药给药前留 2 套（需氧+厌氧）血培养及疑似病灶培养，<strong>但不得因此延误抗菌超过 45 min！</strong>"
+        },
+        {
+          "raw": "1 小时内上经验广谱强效抗感染：依据原发灶（肺/腹腔/泌尿/导管）第一时间静脉全量负荷首剂（首剂不减量！第 24h 后再按 eGFR 调）。",
+          "html": "<strong>1 小时内上经验广谱强效抗感染</strong>：依据原发灶（肺/腹腔/泌尿/导管）第一时间静脉全量负荷首剂（首剂不减量！第 24h 后再按 eGFR 调）。"
+        },
+        {
+          "raw": "平衡晶体液扩容评估反应性：存在低血压或 Lac ≥4.0，先予 复方电解质/乳酸林格 30 mL/kg（每 500 mL 快速输完看下腔静脉塌陷度、脉压/血压上升与肺底湿啰音防灌肺！）。",
+          "html": "<strong>平衡晶体液扩容评估反应性</strong>：存在低血压或 <code>Lac ≥4.0</code>，先予 <strong>复方电解质/乳酸林格 <code>30 mL/kg</code></strong>（每 500 mL 快速输完看下腔静脉塌陷度、脉压/血压上升与肺底湿啰音防灌肺！）。"
+        },
+        {
+          "raw": "不等待补液全完即启升压：若液体复苏中低血压持续，首选去甲肾上腺素 (12 mg + 5%GS 至 50 mL) 维持 MAP ≥65 mmHg（暂用粗大外周过渡同时尽快深静脉置管）。",
+          "html": "<strong>不等待补液全完即启升压</strong>：若液体复苏中低血压持续，<strong>首选去甲肾上腺素 (<code>12 mg + 5%GS 至 50 mL</code>)</strong> 维持 <code>MAP ≥65 mmHg</code>（暂用粗大外周过渡同时尽快深静脉置管）。"
+        },
+        {
+          "raw": "难治休克加垂体后叶素 & 氢化可的松：去甲肾 ≥0.25–0.5 μg/kg/min 仍难稳压，加用垂体后叶素 (0.03 U/min) 及 氢化可的松 200 mg/d (50 mg q6h 或持续泵入)；设 2h 计时复测血乳酸清除率！",
+          "html": "<strong>难治休克加垂体后叶素 &amp; 氢化可的松</strong>：去甲肾 ≥0.25–0.5 μg/kg/min 仍难稳压，加用垂体后叶素 (<code>0.03 U/min</code>) 及 <strong>氢化可的松 <code>200 mg/d</code></strong> (<code>50 mg q6h</code> 或持续泵入)；设 2h 计时复测血乳酸清除率！"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "休克抢救三大避坑",
+      "bodyHtml": "- <strong>肾穿/中心静脉/胃镜后血压骤降</strong> → 第一秒先查 Hb + 床旁超声排活动性内出血，别直接当成感染灌盐水！<br>- <strong>过敏性休克（喉头水肿/喘鸣/风团/低血压）</strong> → 第一药绝对是 <strong>1:1000 肾上腺素 0.3–0.5 mg 大腿外侧肌注</strong>，绝不可只推地塞米松+葡萄糖酸钙！<br>- <strong>已用升压药高热寒战</strong> → 控制感染源头（拔可疑中心导管、引流脓肿/胆道梗阻）比换更贵的抗生素更关键！"
+    }
+  ]
+}

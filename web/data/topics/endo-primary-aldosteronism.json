@@ -1,0 +1,420 @@
+{
+  "id": "endo-primary-aldosteronism",
+  "title": "原发性醛固酮增多症",
+  "kindLabel": "内分泌 · 肾上腺疾病",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "cma-htn",
+    "williams-endo",
+    "intl-consensus-ese-eta",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "cma-htn": "2024 年修订版",
+    "williams-endo": "15e (2024)",
+    "intl-consensus-ese-eta": "2023–2024",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "spironolactone_finerenone",
+    "kcl_szc",
+    "amlodipine"
+  ],
+  "relatedScripts": [
+    "hypertensive-emergency"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>别等低钾才查 ARR！（<code>50%–60%</code> 原醛患者血钾完全正常）</strong>：凡遇 <strong>难治性高血压（≥3 药未达标）、高血压伴自发或利尿剂诱发低钾、<code>BP ≥150/100</code>、早发高血压 (<code>&lt;40 岁</code>)、伴肾上腺意外瘤或睡眠呼吸暂停 (OSAHS)</strong> 均应查血浆 <strong>醛固酮/肾素比值 (ARR)</strong>。",
+        "<strong>采血前两条死规则</strong>：① <strong>先补钾至 <code>≥3.5 mmol/L</code></strong>（低钾抑制醛固酮导致假阴性）；② <strong>洗脱干扰降压药</strong>（停 MRA <code>4–6 周</code>，停 ACEI/ARB/β 阻滞剂/利尿剂 <code>2 周</code>），晨起保持非卧位 <code>2 小时</code> 后静坐 <code>5–15 min</code> 抽血。",
+        "<strong>分侧原则</strong>：除 <code>&lt;35 岁</code> 典型自发低钾 + 单侧清晰腺瘤外，拟行手术前均应行 <strong>双侧肾上腺静脉采血 (AVS)</strong> 辨别单侧 vs 双侧，严禁仅凭 CT 见瘤便切除！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "诊疗任务",
+        "床旁标准化方案",
+        "重要边界与替代"
+      ],
+      "rows": [
+        [
+          "<strong>ARR 洗脱期桥接控压</strong>",
+          "换用 <strong>维拉帕米缓释片 (<code>120–240 mg/d</code>)</strong> ± <strong>特拉唑嗪 / 多沙唑嗪</strong>",
+          "α 阻滞剂首剂睡前小量服防体位性低血压"
+        ],
+        [
+          "<strong>确诊试验二选一</strong>",
+          "卧位 <code>0.9% NS 2000 mL</code> 4h 后 PAC <code>&gt;100 pg/mL</code> 确诊；或 <strong>卡托普利试验 <code>25–50 mg</code></strong>",
+          "<strong>心衰 / 严重高血压 (<code>&gt;180/110</code>) / 重度低钾严禁灌盐水</strong>，改做卡托普利试验"
+        ],
+        [
+          "<strong>双侧增生 / 非手术内科方案</strong>",
+          "<strong>螺内酯 <code>12.5–20 mg po qd/bid</code></strong> 起滴定至 <code>40–100 mg/d</code>",
+          "男性乳腺发育痛换 <strong>依普利酮</strong> 或联用 <strong>阿米洛利</strong>；监测血钾与肌酐"
+        ],
+        [
+          "<strong>单侧腺瘤术后当即处方</strong>",
+          "腹腔镜切除患侧腺瘤后 <strong>当日立即停螺内酯及常规补钾片</strong>",
+          "术后连查 <code>3–5 天</code> 血钾防健侧球状带暂受抑致高钾血症"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2024 中国高血压防治指南扩大筛查阵线</strong>：鉴于原醛同血压下心衰、房颤、卒中与蛋白尿风险远超原发高血压，新版指南更加积极倡导将 ARR 纳入新诊断中重度或难治性高血压常规筛查；并在“肾素深度受抑但急需控压难以全停药”时，提供基于未停长效 CCB 下的简化解读指导。",
+        "<strong>新一代醛固酮靶向选择</strong>：除传统 MRA 外，高选择性非甾体 MRA 及口服 <strong>醛固酮合成酶抑制剂 (Baxdrostat 等)</strong> 在难治性原醛高血压研究中展现显著突破。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "原醛诊疗五大临床禁忌",
+      "bodyHtml": "- 血钾 <code>2.7 mmol/L</code> 没补钾就先抽 ARR，重度低钾可直接压低醛固酮水平导致典型病例漏诊。<br>- 吃着螺内酯（致假阴性）或 β 受体阻滞剂（重度压低肾素致假阳性）直接下肯定/否定诊断。<br>- 给心衰或重度未控高血压患者硬灌 <code>2 L</code> 生理盐水做输注确诊试验，直接诱发急性左心衰肺水肿。<br>- <code>45 岁</code> 高血压患者未做 AVS 仅凭 CT 见左侧 <code>1 cm</code> 结节就切除左侧肾上腺，极易切错无功能偶发瘤。<br>- 单侧腺瘤术后继续惯性服用术前的螺内酯与氯化钾，数日内即暴发重度高钾血症。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "原发性醛固酮增多症是由于肾上腺皮质球状带自主过量分泌醛固酮，导致体内钠水潴留、血容量扩张、肾素-血管紧张素系统受抑（低肾素）以及远端肾小管排钾排氢增加的临床综合征，是继发性高血压中最常见且可部分治愈的重要病因（难治高血压中占 <code>15%–20%</code>）。"
+    },
+    {
+      "type": "paragraph",
+      "html": "主要病因分型为："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>特发性醛固酮增多症（IHA，双侧球状带增生，约 <code>60%–65%</code>）</strong>：最常见亚型，不适合手术，以终生盐皮质受体拮抗为主；",
+        "<strong>醛固酮产生腺瘤（APA / Conn 腺瘤，单侧多见，约 <code>30%–35%</code>）</strong>：我国及亚洲患者体细胞 <em>KCNJ5</em> 突变率极高（常肿瘤较典型且手术血压获益显著）；",
+        "<strong>罕见分型</strong>：单侧肾上腺皮质增生、分泌醛固酮肾上腺皮质癌（常体积大伴多激素分泌）以及 <strong>家族性醛固酮增多症</strong>（如 FH-I 型糖皮质激素可治性 <em>CYP11B1/CYP11B2</em> 嵌合基因，年轻患者早发卒中家族史须警惕）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "paragraph",
+      "html": "过量醛固酮不仅经由血容量与高钠引致 <strong>中重度难治性高血压</strong>，更通过非血压依赖性盐皮质受体激活直接触发 <strong>心肌间质纤维化、心房颤动、左室肥厚及肾小球高滤过蛋白尿</strong>。经典低血钾呈周期性肌无力、夜尿增多（低钾肾小管浓缩功能减退）、肢体麻木甚至手足搐搦（伴随代谢性碱中毒压低血浆游离钙！），ECG 出现明显 U 波及 QT-U 融合。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "检测类别",
+        "常见干扰与规范条件",
+        "确诊标准参考（需校准各院方法学）"
+      ],
+      "rows": [
+        [
+          "<strong>筛查指标 (ARR)</strong>",
+          "先纠低钾至 <code>≥3.5</code>；MRA 停 <code>4–6w</code>；ACEI/ARB/βB/利尿剂停 <code>2w</code>；立位 <code>2h</code> 坐 <code>10m</code>",
+          "肾素活性/浓度极低受抑的同时伴醛固酮/肾素比值跨越切点（同步关注 <strong>PAC 绝对值</strong>）"
+        ],
+        [
+          "<strong>卧/坐位盐水负荷试验</strong>",
+          "<code>4h</code> 静滴 <code>0.9% NS 2000 mL</code>（禁用于心衰/严重高压/重度低钾）",
+          "输后卧位 PAC <code>&gt;100 pg/mL</code> (<code>&gt;10 ng/dL</code>) 支持原醛；<code>&lt;50</code> 基本排除"
+        ],
+        [
+          "<strong>卡托普利抑制试验</strong>",
+          "口服卡托普利 <code>25–50 mg</code>，服前及 <code>2h</code> 后采血",
+          "PAC 降幅 <strong><code>&lt;30%</code></strong> 或绝对值仍 <strong><code>&gt;110 pg/mL</code></strong> 伴肾素受抑支持诊断"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"ARR 筛查阳性 (低肾素+高醛固酮)\"] --> B[\"确诊试验<br>盐水负荷 / 卡托普利试验\"]\n  B -- \"确诊原醛\" --> C[\"肾上腺增强薄层 CT 排除皮质癌\"]\n  C --> D{\"意愿手术且 ≥35岁或双侧/阴性?\"}\n  D -- \"是\" --> E[\"双侧肾上腺静脉采血 AVS 分侧\"]\n  E -- \"单侧优势\" --> F[\"腹腔镜患侧肾上腺切除\"]\n  E -- \"双侧对称分泌 / 拒绝手术\" --> G[\"MRA 内科终身阻断护靶\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：① <strong>继发性醛固酮增多症</strong>（肾动脉狭窄、肾素瘤、利尿剂/心衰，核心区别在于 <strong>血肾素显著升高</strong> 而非受抑！）；② <strong>表观盐皮质激素过多与甘草过量</strong>（甘草酸阻断肾小管 11β-HSD2 使皮质醇激活 MR，呈高血压低钾但 <strong>醛固酮与肾素双双极低</strong>！）；③ <strong>Liddle 综合征</strong>（ENaC 通道功能增益突变，双双极低且螺内酯无效，阿米洛利特异有效）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>治疗靶标不仅仅是血压</strong>：对未切除患者使用螺内酯或依普利酮滴定时，除了血压达标与无需补钾外，<strong>血清肾素浓度恢复解除抑制（不再极低）</strong> 提示盐皮质受体阻断真正到位，能最大化逆转心脏及肾脏纤维化损伤。",
+        "<strong>跨科联动</strong>：<strong>心血管内科</strong>（筛查早发房颤、顽固左室肥厚与三联难治性高血压患者）；<strong>泌尿外科与介入放射科</strong>（规范 AVS 插管质控与术后血压、高钾短期随访管理）。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>别等低钾才查 ARR！（<code>50%–60%</code> 原醛患者血钾完全正常）</strong>：凡遇 <strong>难治性高血压（≥3 药未达标）、高血压伴自发或利尿剂诱发低钾、<code>BP ≥150/100</code>、早发高血压 (<code>&lt;40 岁</code>)、伴肾上腺意外瘤或睡眠呼吸暂停 (OSAHS)</strong> 均应查血浆 <strong>醛固酮/肾素比值 (ARR)</strong>。",
+        "<strong>采血前两条死规则</strong>：① <strong>先补钾至 <code>≥3.5 mmol/L</code></strong>（低钾抑制醛固酮导致假阴性）；② <strong>洗脱干扰降压药</strong>（停 MRA <code>4–6 周</code>，停 ACEI/ARB/β 阻滞剂/利尿剂 <code>2 周</code>），晨起保持非卧位 <code>2 小时</code> 后静坐 <code>5–15 min</code> 抽血。",
+        "<strong>分侧原则</strong>：除 <code>&lt;35 岁</code> 典型自发低钾 + 单侧清晰腺瘤外，拟行手术前均应行 <strong>双侧肾上腺静脉采血 (AVS)</strong> 辨别单侧 vs 双侧，严禁仅凭 CT 见瘤便切除！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "诊疗任务",
+        "床旁标准化方案",
+        "重要边界与替代"
+      ],
+      "rows": [
+        [
+          "<strong>ARR 洗脱期桥接控压</strong>",
+          "换用 <strong>维拉帕米缓释片 (<code>120–240 mg/d</code>)</strong> ± <strong>特拉唑嗪 / 多沙唑嗪</strong>",
+          "α 阻滞剂首剂睡前小量服防体位性低血压"
+        ],
+        [
+          "<strong>确诊试验二选一</strong>",
+          "卧位 <code>0.9% NS 2000 mL</code> 4h 后 PAC <code>&gt;100 pg/mL</code> 确诊；或 <strong>卡托普利试验 <code>25–50 mg</code></strong>",
+          "<strong>心衰 / 严重高血压 (<code>&gt;180/110</code>) / 重度低钾严禁灌盐水</strong>，改做卡托普利试验"
+        ],
+        [
+          "<strong>双侧增生 / 非手术内科方案</strong>",
+          "<strong>螺内酯 <code>12.5–20 mg po qd/bid</code></strong> 起滴定至 <code>40–100 mg/d</code>",
+          "男性乳腺发育痛换 <strong>依普利酮</strong> 或联用 <strong>阿米洛利</strong>；监测血钾与肌酐"
+        ],
+        [
+          "<strong>单侧腺瘤术后当即处方</strong>",
+          "腹腔镜切除患侧腺瘤后 <strong>当日立即停螺内酯及常规补钾片</strong>",
+          "术后连查 <code>3–5 天</code> 血钾防健侧球状带暂受抑致高钾血症"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2024 中国高血压防治指南扩大筛查阵线</strong>：鉴于原醛同血压下心衰、房颤、卒中与蛋白尿风险远超原发高血压，新版指南更加积极倡导将 ARR 纳入新诊断中重度或难治性高血压常规筛查；并在“肾素深度受抑但急需控压难以全停药”时，提供基于未停长效 CCB 下的简化解读指导。",
+        "<strong>新一代醛固酮靶向选择</strong>：除传统 MRA 外，高选择性非甾体 MRA 及口服 <strong>醛固酮合成酶抑制剂 (Baxdrostat 等)</strong> 在难治性原醛高血压研究中展现显著突破。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "原醛诊疗五大临床禁忌",
+      "bodyHtml": "- 血钾 <code>2.7 mmol/L</code> 没补钾就先抽 ARR，重度低钾可直接压低醛固酮水平导致典型病例漏诊。<br>- 吃着螺内酯（致假阴性）或 β 受体阻滞剂（重度压低肾素致假阳性）直接下肯定/否定诊断。<br>- 给心衰或重度未控高血压患者硬灌 <code>2 L</code> 生理盐水做输注确诊试验，直接诱发急性左心衰肺水肿。<br>- <code>45 岁</code> 高血压患者未做 AVS 仅凭 CT 见左侧 <code>1 cm</code> 结节就切除左侧肾上腺，极易切错无功能偶发瘤。<br>- 单侧腺瘤术后继续惯性服用术前的螺内酯与氯化钾，数日内即暴发重度高钾血症。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "原发性醛固酮增多症是由于肾上腺皮质球状带自主过量分泌醛固酮，导致体内钠水潴留、血容量扩张、肾素-血管紧张素系统受抑（低肾素）以及远端肾小管排钾排氢增加的临床综合征，是继发性高血压中最常见且可部分治愈的重要病因（难治高血压中占 <code>15%–20%</code>）。"
+    },
+    {
+      "type": "paragraph",
+      "html": "主要病因分型为："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>特发性醛固酮增多症（IHA，双侧球状带增生，约 <code>60%–65%</code>）</strong>：最常见亚型，不适合手术，以终生盐皮质受体拮抗为主；",
+        "<strong>醛固酮产生腺瘤（APA / Conn 腺瘤，单侧多见，约 <code>30%–35%</code>）</strong>：我国及亚洲患者体细胞 <em>KCNJ5</em> 突变率极高（常肿瘤较典型且手术血压获益显著）；",
+        "<strong>罕见分型</strong>：单侧肾上腺皮质增生、分泌醛固酮肾上腺皮质癌（常体积大伴多激素分泌）以及 <strong>家族性醛固酮增多症</strong>（如 FH-I 型糖皮质激素可治性 <em>CYP11B1/CYP11B2</em> 嵌合基因，年轻患者早发卒中家族史须警惕）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "paragraph",
+      "html": "过量醛固酮不仅经由血容量与高钠引致 <strong>中重度难治性高血压</strong>，更通过非血压依赖性盐皮质受体激活直接触发 <strong>心肌间质纤维化、心房颤动、左室肥厚及肾小球高滤过蛋白尿</strong>。经典低血钾呈周期性肌无力、夜尿增多（低钾肾小管浓缩功能减退）、肢体麻木甚至手足搐搦（伴随代谢性碱中毒压低血浆游离钙！），ECG 出现明显 U 波及 QT-U 融合。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "检测类别",
+        "常见干扰与规范条件",
+        "确诊标准参考（需校准各院方法学）"
+      ],
+      "rows": [
+        [
+          "<strong>筛查指标 (ARR)</strong>",
+          "先纠低钾至 <code>≥3.5</code>；MRA 停 <code>4–6w</code>；ACEI/ARB/βB/利尿剂停 <code>2w</code>；立位 <code>2h</code> 坐 <code>10m</code>",
+          "肾素活性/浓度极低受抑的同时伴醛固酮/肾素比值跨越切点（同步关注 <strong>PAC 绝对值</strong>）"
+        ],
+        [
+          "<strong>卧/坐位盐水负荷试验</strong>",
+          "<code>4h</code> 静滴 <code>0.9% NS 2000 mL</code>（禁用于心衰/严重高压/重度低钾）",
+          "输后卧位 PAC <code>&gt;100 pg/mL</code> (<code>&gt;10 ng/dL</code>) 支持原醛；<code>&lt;50</code> 基本排除"
+        ],
+        [
+          "<strong>卡托普利抑制试验</strong>",
+          "口服卡托普利 <code>25–50 mg</code>，服前及 <code>2h</code> 后采血",
+          "PAC 降幅 <strong><code>&lt;30%</code></strong> 或绝对值仍 <strong><code>&gt;110 pg/mL</code></strong> 伴肾素受抑支持诊断"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"ARR 筛查阳性 (低肾素+高醛固酮)\"] --> B[\"确诊试验<br>盐水负荷 / 卡托普利试验\"]\n  B -- \"确诊原醛\" --> C[\"肾上腺增强薄层 CT 排除皮质癌\"]\n  C --> D{\"意愿手术且 ≥35岁或双侧/阴性?\"}\n  D -- \"是\" --> E[\"双侧肾上腺静脉采血 AVS 分侧\"]\n  E -- \"单侧优势\" --> F[\"腹腔镜患侧肾上腺切除\"]\n  E -- \"双侧对称分泌 / 拒绝手术\" --> G[\"MRA 内科终身阻断护靶\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：① <strong>继发性醛固酮增多症</strong>（肾动脉狭窄、肾素瘤、利尿剂/心衰，核心区别在于 <strong>血肾素显著升高</strong> 而非受抑！）；② <strong>表观盐皮质激素过多与甘草过量</strong>（甘草酸阻断肾小管 11β-HSD2 使皮质醇激活 MR，呈高血压低钾但 <strong>醛固酮与肾素双双极低</strong>！）；③ <strong>Liddle 综合征</strong>（ENaC 通道功能增益突变，双双极低且螺内酯无效，阿米洛利特异有效）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>治疗靶标不仅仅是血压</strong>：对未切除患者使用螺内酯或依普利酮滴定时，除了血压达标与无需补钾外，<strong>血清肾素浓度恢复解除抑制（不再极低）</strong> 提示盐皮质受体阻断真正到位，能最大化逆转心脏及肾脏纤维化损伤。",
+        "<strong>跨科联动</strong>：<strong>心血管内科</strong>（筛查早发房颤、顽固左室肥厚与三联难治性高血压患者）；<strong>泌尿外科与介入放射科</strong>（规范 AVS 插管质控与术后血压、高钾短期随访管理）。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "id": "endo-pheochromocytoma",
+  "title": "嗜铬细胞瘤与副神经节瘤",
+  "kindLabel": "内分泌 · 肾上腺疾病",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "cma-htn",
+    "williams-endo",
+    "intl-consensus-ese-eta",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "cma-htn": "2024 年修订版",
+    "williams-endo": "15e (2024)",
+    "intl-consensus-ese-eta": "2023–2024",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "pump"
+  ],
+  "relatedDrugs": [
+    "nicardipine",
+    "metoprolol_succinate"
+  ],
+  "relatedScripts": [
+    "hypertensive-emergency"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>一线初筛金标准</strong>：平卧休息 <code>20–30 min</code> 后采血测 <strong>血浆游离甲氧基肾上腺素 (MN) + 甲氧基去甲肾上腺素 (NMN)</strong>，或留取 <strong>24h 尿分馏 MN/NMN</strong>；超过参考上限 <strong><code>2–3 倍</code></strong> 高度确诊（弃用低敏陈旧的 VMA）。",
+        "<strong>高危伪装即刻疑诊</strong>：麻醉诱导、胃肠镜或使用 <strong>胃复安（甲氧氯普胺）、糖皮质激素、β 阻滞剂</strong> 后突现极度高血压危机、Takotsubo 应激性心肌病或肺水肿；以及平扫 CT <strong><code>&gt;10 HU</code></strong> 的任何肾上腺意外瘤。",
+        "<strong>未排嗜铬禁穿刺</strong>：尚未获得 MN/NMN 阴性排除报告前，<strong>严禁对 <code>&gt;10 HU</code> 肾上腺肿块行穿刺活检</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "治疗阶段",
+        "绝对操作顺序与标准用药",
+        "达标指标与核心注意事项"
+      ],
+      "rows": [
+        [
+          "<strong>术前准备 ①：α 阻滞剂先行 (<code>7–14 天</code>)</strong>",
+          "<strong>酚苄明 <code>10 mg bid</code> 起逐步加量</strong>；或选择性 α₁ 阻滞剂 <strong>多沙唑嗪 / 特拉唑嗪</strong>",
+          "切勿未充分 α 阻滞就给 β 阻滞剂！"
+        ],
+        [
+          "<strong>术前准备 ②：高钠扩容 (<code>第 2–3 天起</code>)</strong>",
+          "高钠饮食 + 充分口服/静脉生理盐水扩容",
+          "逆转长期缩血管导致的隐匿性低血容量与术后休克"
+        ],
+        [
+          "<strong>术前准备 ③：按需加 β 阻滞</strong>",
+          "仅在 α 阻滞达标后若窦速仍 <code>&gt;80–100 次/分</code>，加小量 <strong>美托洛尔 <code>12.5–25 mg bid</code></strong>",
+          "术前 BP <code>&lt;130/80</code>、轻度鼻塞直立压降、HCT 下降提示扩容达标"
+        ],
+        [
+          "<strong>急性高血压危象抢救</strong>",
+          "静脉微泵 <strong>酚妥拉明</strong>、<strong>尼卡地平</strong> 或 <strong>乌拉地尔</strong> 平稳滴定控压",
+          "断瘤血管夹闭瞬间反发 <strong>重度低血压 + 低血糖</strong>，术后 Q1–2h 查血糖！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>WHO 分类彻底取消“绝对良性嗜铬细胞瘤”说法</strong>：所有 PPGL 均被认定具备潜在转移潜能，无论切除得多彻底均须 <strong>术后终身每年复查血/尿 MN/NMN</strong>。",
+        "<strong>全员胚系基因检测强烈推荐（国际共识）</strong>：约 <code>30%–40%</code> PPGL 携带胚系遗传突变（<em>RET, VHL, SDHx, NF1</em> 等），<strong>所有确诊患者无论年龄与家族史均强烈推荐行基因检测</strong>——一旦检出 <strong><em>SDHB</em> 突变</strong> 恶性转移风险显著升高，须加密全身影像终生监测并做家系早筛！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "嗜铬细胞瘤五大死亡死线",
+      "bodyHtml": "- <strong>未用 α 阻滞剂前直接给予 β 受体阻滞剂</strong>（包括拉贝洛尔、艾司洛尔、普萘洛尔、美托洛尔），β₂ 扩血管作用被锁死导致 α 受体强烈收缩完全失控，可瞬间暴发 <strong>灾难性高血压危象、主动脉夹层与急性肺水肿</strong>！<br>- 未排查 MN/NMN 便对肾上腺高密度肿瘤 (<code>&gt;10 HU</code>) 实施细针穿刺活检，可当场触发儿茶酚胺风暴致死。<br>- 未完成 <code>7–14 天</code> α 阻滞与充分扩容就匆忙推上手术台，术中触瘤飙压、断瘤后全血管瘫痪无药可救。<br>- 给未切 PPGL 患者使用 <strong>甲氧氯普胺（胃复安）、三环类抗抑郁药或大剂量地塞米松</strong>，极易诱发血压风暴。<br>- 肿瘤切除术后忘记每小时复查血糖：儿茶酚胺骤撤后胰岛素释放爆发性解禁，极易发生致命隐匿 <strong>术后反跳低血糖</strong>！"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "嗜铬细胞瘤 (PCC, 占 <code>80%–85%</code>) 起源于肾上腺髓质，副神经节瘤 (PGL, 占 <code>15%–20%</code>) 起源于肾上腺外沿胸腹主动脉旁交感神经链（如腹主动脉分叉 Zuckerkandl 器、膀胱壁）或头颈部副交感神经节（多无功能），合称 <strong>PPGL</strong>。"
+    },
+    {
+      "type": "paragraph",
+      "html": "肿瘤细胞自主过量合成释放 <strong>去甲肾上腺素 (NE)、肾上腺素 (E) 及少量多巴胺</strong>。其胚系基因遗传比例居人类内分泌肿瘤之首，按转录通路主要分为：<strong>Cluster 1 假缺氧通路</strong>（<em>VHL, SDHx</em>，主要分泌去甲肾上腺素且多发/腹外转移率高）与 <strong>Cluster 2 激酶信号通路</strong>（<em>RET [MEN2], NF1, TMEM127, MAX</em>，常兼泌肾上腺素）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>阵发性/持续性“三联征”</strong>：突发剧烈搏动性头痛、心悸大汗、面色苍白四肢湿冷；约半数呈持续性高血压基础上阵发飙升，同时因儿茶酚胺长期剧烈缩血管使血管床容量严重收缩，患者极常合并显著 <strong>体位性低血压</strong>。",
+        "<strong>排尿诱发症状警示</strong>：膀胱副神经节瘤典型在每次排尿、憋尿或膀胱充盈时突发头痛心悸血压暴升乃至晕厥。",
+        "<strong>非高血压危重表现</strong>：极少数以分泌肾上腺素或单纯多巴胺为主者反而表现为剧烈血压波动休克；过量儿茶酚胺可直接致心肌局灶坏死与 <strong>儿茶酚胺心肌病 (Takotsubo)</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>生化学首选血浆或 24h 尿甲氧基代谢物 (MN/NMN)</strong>：因瘤体持续在细胞内通过 COMT 酶将儿茶酚胺转化为稳定的 MN/NMN 释放入血，灵敏度大幅超越受情绪运动影响的血尿儿茶酚胺原形及 VMA。轻度边界升高 (<code>1–2×ULN</code>) 须先排除未平卧采血、重症应激、OSAHS 或干扰药（文拉法辛、三环类、左旋多巴、酚苄明、MAOIs）。",
+        "<strong>定位影像与核医学显像</strong>：首选用胸腹盆增强 CT 或 MRI（PPGL 在 MRI T2WI 典型呈极亮 <strong>“灯泡征 Light-bulb sign”</strong>）；大肿瘤 (<code>&gt;5 cm</code>)、肾上腺外 PGL 或 <em>SDHB</em> 突变者首选 <strong>⁶⁸Ga-DOTATATE PET/CT</strong>（或 ¹²³I-MIBG / ¹⁸F-FDOPA PET）全面定位隐匿多发或转移灶。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"阵发三联征 / 手术麻醉血压暴升 / CT >10 HU 意外瘤\"] --> B[\"平卧采血测游离 MN/NMN 或 24h 尿 MN/NMN\"]\n  B -- \"≥2–3×ULN 确立生化阳性\" --> C[\"腹盆增强 CT / MRI T2 灯泡征<br>大病灶或PGL行 68Ga-DOTATATE PET\"]\n  C --> D[\"严格 7–14 天术前准备<br>α阻滞先行 → 高钠补液 → 按需β阻滞\"]\n  D --> E[\"手术切除 + 全员胚系基因检测 + 终身年随访\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别诊断重点</strong>：需与 <strong>惊恐发作/焦虑症、甲状腺危象、类癌综合征（潮红伴腹泻而少剧烈高血压）、绝经综合征及可卡因/拟交感兴奋剂中毒</strong> 鉴诊。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>高难度转移性或不可切除 PPGL</strong>：多学科协同下可选用 <strong>¹³¹I-MIBG / PRRT 放射性核素靶向治疗</strong>、CVD 方案化疗或抗血管生成 TKI（舒尼替尼等）。",
+        "<strong>长期随访与跨科联动</strong>：无论初次病理是否见包膜血管侵犯，均须术后每半年–1 年终生复查 MN/NMN；<strong>泌尿外科与麻醉科</strong> 共同核对 Roizen 术前准备达标；<strong>心血管与遗传咨询</strong> 评估心肌功能恢复及直系亲属基因阻断筛查。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>一线初筛金标准</strong>：平卧休息 <code>20–30 min</code> 后采血测 <strong>血浆游离甲氧基肾上腺素 (MN) + 甲氧基去甲肾上腺素 (NMN)</strong>，或留取 <strong>24h 尿分馏 MN/NMN</strong>；超过参考上限 <strong><code>2–3 倍</code></strong> 高度确诊（弃用低敏陈旧的 VMA）。",
+        "<strong>高危伪装即刻疑诊</strong>：麻醉诱导、胃肠镜或使用 <strong>胃复安（甲氧氯普胺）、糖皮质激素、β 阻滞剂</strong> 后突现极度高血压危机、Takotsubo 应激性心肌病或肺水肿；以及平扫 CT <strong><code>&gt;10 HU</code></strong> 的任何肾上腺意外瘤。",
+        "<strong>未排嗜铬禁穿刺</strong>：尚未获得 MN/NMN 阴性排除报告前，<strong>严禁对 <code>&gt;10 HU</code> 肾上腺肿块行穿刺活检</strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "治疗阶段",
+        "绝对操作顺序与标准用药",
+        "达标指标与核心注意事项"
+      ],
+      "rows": [
+        [
+          "<strong>术前准备 ①：α 阻滞剂先行 (<code>7–14 天</code>)</strong>",
+          "<strong>酚苄明 <code>10 mg bid</code> 起逐步加量</strong>；或选择性 α₁ 阻滞剂 <strong>多沙唑嗪 / 特拉唑嗪</strong>",
+          "切勿未充分 α 阻滞就给 β 阻滞剂！"
+        ],
+        [
+          "<strong>术前准备 ②：高钠扩容 (<code>第 2–3 天起</code>)</strong>",
+          "高钠饮食 + 充分口服/静脉生理盐水扩容",
+          "逆转长期缩血管导致的隐匿性低血容量与术后休克"
+        ],
+        [
+          "<strong>术前准备 ③：按需加 β 阻滞</strong>",
+          "仅在 α 阻滞达标后若窦速仍 <code>&gt;80–100 次/分</code>，加小量 <strong>美托洛尔 <code>12.5–25 mg bid</code></strong>",
+          "术前 BP <code>&lt;130/80</code>、轻度鼻塞直立压降、HCT 下降提示扩容达标"
+        ],
+        [
+          "<strong>急性高血压危象抢救</strong>",
+          "静脉微泵 <strong>酚妥拉明</strong>、<strong>尼卡地平</strong> 或 <strong>乌拉地尔</strong> 平稳滴定控压",
+          "断瘤血管夹闭瞬间反发 <strong>重度低血压 + 低血糖</strong>，术后 Q1–2h 查血糖！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>WHO 分类彻底取消“绝对良性嗜铬细胞瘤”说法</strong>：所有 PPGL 均被认定具备潜在转移潜能，无论切除得多彻底均须 <strong>术后终身每年复查血/尿 MN/NMN</strong>。",
+        "<strong>全员胚系基因检测强烈推荐（国际共识）</strong>：约 <code>30%–40%</code> PPGL 携带胚系遗传突变（<em>RET, VHL, SDHx, NF1</em> 等），<strong>所有确诊患者无论年龄与家族史均强烈推荐行基因检测</strong>——一旦检出 <strong><em>SDHB</em> 突变</strong> 恶性转移风险显著升高，须加密全身影像终生监测并做家系早筛！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "嗜铬细胞瘤五大死亡死线",
+      "bodyHtml": "- <strong>未用 α 阻滞剂前直接给予 β 受体阻滞剂</strong>（包括拉贝洛尔、艾司洛尔、普萘洛尔、美托洛尔），β₂ 扩血管作用被锁死导致 α 受体强烈收缩完全失控，可瞬间暴发 <strong>灾难性高血压危象、主动脉夹层与急性肺水肿</strong>！<br>- 未排查 MN/NMN 便对肾上腺高密度肿瘤 (<code>&gt;10 HU</code>) 实施细针穿刺活检，可当场触发儿茶酚胺风暴致死。<br>- 未完成 <code>7–14 天</code> α 阻滞与充分扩容就匆忙推上手术台，术中触瘤飙压、断瘤后全血管瘫痪无药可救。<br>- 给未切 PPGL 患者使用 <strong>甲氧氯普胺（胃复安）、三环类抗抑郁药或大剂量地塞米松</strong>，极易诱发血压风暴。<br>- 肿瘤切除术后忘记每小时复查血糖：儿茶酚胺骤撤后胰岛素释放爆发性解禁，极易发生致命隐匿 <strong>术后反跳低血糖</strong>！"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "嗜铬细胞瘤 (PCC, 占 <code>80%–85%</code>) 起源于肾上腺髓质，副神经节瘤 (PGL, 占 <code>15%–20%</code>) 起源于肾上腺外沿胸腹主动脉旁交感神经链（如腹主动脉分叉 Zuckerkandl 器、膀胱壁）或头颈部副交感神经节（多无功能），合称 <strong>PPGL</strong>。"
+    },
+    {
+      "type": "paragraph",
+      "html": "肿瘤细胞自主过量合成释放 <strong>去甲肾上腺素 (NE)、肾上腺素 (E) 及少量多巴胺</strong>。其胚系基因遗传比例居人类内分泌肿瘤之首，按转录通路主要分为：<strong>Cluster 1 假缺氧通路</strong>（<em>VHL, SDHx</em>，主要分泌去甲肾上腺素且多发/腹外转移率高）与 <strong>Cluster 2 激酶信号通路</strong>（<em>RET [MEN2], NF1, TMEM127, MAX</em>，常兼泌肾上腺素）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>阵发性/持续性“三联征”</strong>：突发剧烈搏动性头痛、心悸大汗、面色苍白四肢湿冷；约半数呈持续性高血压基础上阵发飙升，同时因儿茶酚胺长期剧烈缩血管使血管床容量严重收缩，患者极常合并显著 <strong>体位性低血压</strong>。",
+        "<strong>排尿诱发症状警示</strong>：膀胱副神经节瘤典型在每次排尿、憋尿或膀胱充盈时突发头痛心悸血压暴升乃至晕厥。",
+        "<strong>非高血压危重表现</strong>：极少数以分泌肾上腺素或单纯多巴胺为主者反而表现为剧烈血压波动休克；过量儿茶酚胺可直接致心肌局灶坏死与 <strong>儿茶酚胺心肌病 (Takotsubo)</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>生化学首选血浆或 24h 尿甲氧基代谢物 (MN/NMN)</strong>：因瘤体持续在细胞内通过 COMT 酶将儿茶酚胺转化为稳定的 MN/NMN 释放入血，灵敏度大幅超越受情绪运动影响的血尿儿茶酚胺原形及 VMA。轻度边界升高 (<code>1–2×ULN</code>) 须先排除未平卧采血、重症应激、OSAHS 或干扰药（文拉法辛、三环类、左旋多巴、酚苄明、MAOIs）。",
+        "<strong>定位影像与核医学显像</strong>：首选用胸腹盆增强 CT 或 MRI（PPGL 在 MRI T2WI 典型呈极亮 <strong>“灯泡征 Light-bulb sign”</strong>）；大肿瘤 (<code>&gt;5 cm</code>)、肾上腺外 PGL 或 <em>SDHB</em> 突变者首选 <strong>⁶⁸Ga-DOTATATE PET/CT</strong>（或 ¹²³I-MIBG / ¹⁸F-FDOPA PET）全面定位隐匿多发或转移灶。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"阵发三联征 / 手术麻醉血压暴升 / CT >10 HU 意外瘤\"] --> B[\"平卧采血测游离 MN/NMN 或 24h 尿 MN/NMN\"]\n  B -- \"≥2–3×ULN 确立生化阳性\" --> C[\"腹盆增强 CT / MRI T2 灯泡征<br>大病灶或PGL行 68Ga-DOTATATE PET\"]\n  C --> D[\"严格 7–14 天术前准备<br>α阻滞先行 → 高钠补液 → 按需β阻滞\"]\n  D --> E[\"手术切除 + 全员胚系基因检测 + 终身年随访\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别诊断重点</strong>：需与 <strong>惊恐发作/焦虑症、甲状腺危象、类癌综合征（潮红伴腹泻而少剧烈高血压）、绝经综合征及可卡因/拟交感兴奋剂中毒</strong> 鉴诊。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>高难度转移性或不可切除 PPGL</strong>：多学科协同下可选用 <strong>¹³¹I-MIBG / PRRT 放射性核素靶向治疗</strong>、CVD 方案化疗或抗血管生成 TKI（舒尼替尼等）。",
+        "<strong>长期随访与跨科联动</strong>：无论初次病理是否见包膜血管侵犯，均须术后每半年–1 年终生复查 MN/NMN；<strong>泌尿外科与麻醉科</strong> 共同核对 Roizen 术前准备达标；<strong>心血管与遗传咨询</strong> 评估心肌功能恢复及直系亲属基因阻断筛查。"
+      ]
+    }
+  ]
+}

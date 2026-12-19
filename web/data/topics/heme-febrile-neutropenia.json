@@ -1,0 +1,100 @@
+{
+  "id": "heme-febrile-neutropenia",
+  "title": "粒细胞缺乏伴发热",
+  "kindLabel": "血液 · 血液肿瘤急症",
+  "deptTitle": "血液",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "csco-heme-onco",
+    "idsa-abx",
+    "sanford-abx"
+  ],
+  "verifiedEditions": {
+    "csco-heme-onco": "2025 版",
+    "idsa-abx": "2024 AMR / IDSA",
+    "sanford-abx": "55e (2025)"
+  },
+  "relatedCalcs": [
+    "qsofa",
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "pip_tazo",
+    "meropenem",
+    "gcsf_filgrastim",
+    "vancomycin"
+  ],
+  "relatedScripts": [
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>诊断确立红线</strong>：",
+        "<strong>粒缺</strong>：外周血 <strong><code>ANC &lt; 0.5 ×10⁹/L</code></strong>（或 <code>&lt;1.0</code> 且预计 48h 内将跌破 <code>0.5</code>）；",
+        "<strong>发热</strong>：单次口腔体温 <strong><code>≥38.3℃</code></strong> 或 <strong><code>≥38.0℃</code> 持续超过 1 小时</strong>。",
+        "<strong>第 0 分钟警觉非血液病凶手</strong>：在综合医院不仅来自肿瘤化疗——<strong>内分泌科服用甲巯咪唑 (MMI) / PTU、风湿免抑制、抗精神病药氯氮平</strong>同样高发致命粒缺！<strong>立刻停药！</strong>",
+        "<strong>黄金 60 分钟铁律</strong>：留双套血培养 + 全身查体（口腔肛周皮肤导管，⚠️ <strong>严禁直肠指检/肛门测温防破溃致死性菌血症！</strong>）→ <strong>60 分钟内上单药全量抗假单胞菌 β-内酰胺</strong>（如 <strong>哌拉西林他唑巴坦 <code>4.5 g q6h</code></strong>、<strong>头孢他啶 <code>2.0 g q8h</code></strong> 或 <strong>美罗培南 <code>1.0 g q8h</code></strong>）！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 危险度分层与联用指征",
+      "anchorLabel": "危险度分层与联用指征",
+      "html": "📖 危险度分层与联用指征"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>啥时候第一时间联合万古霉素（MRSA）？</strong>：并非全上！仅当存在以下指征时立即加用：① <strong>血流动力学不稳/休克</strong>；② <strong>疑似静脉导管相关性感染</strong>；③ <strong>明确皮肤软组织蜂窝织炎 / 严重口腔黏膜炎</strong>；④ <strong>胸部影像明确重度肺炎</strong>；⑤ 既往 MRSA 定植。",
+        "<strong>啥时候加用抗真菌？</strong>：持续广谱抗细菌 <strong>4–7 天</strong> 仍然高热不退，急查 <strong>胸部高分辨 CT + G 试验 + GM 试验</strong> 并经验加用棘白菌素（卡泊/米卡芬净）或伏立康唑（怀疑曲霉晕征时）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "粒缺发热五大死线",
+      "bodyHtml": "- <strong>粒缺伴高热期间进行直肠指检、灌肠或插肛表</strong> → 撕破黏膜直通大肠杆菌败血症休克！<br>- <strong>甲亢病人服甲巯咪唑后发烧咽痛只当普通感冒吃头孢氨苄不查血常规</strong> → 等查血时已重度粒缺脓毒休克！<br>- <strong>等普通血培养 2–3 天回报再决定开抗生素</strong> → 致命延误！<br>- <strong>使用美罗培南覆盖阴性菌前漏核实患者正在服丙戊酸钠</strong> → 诱发癫痫大发作！"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动内分泌科（ATD 诱发粒缺停药及 rhG-CSF + 后续换碘131/手术根治甲亢）、感染科与肿瘤内科。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "临床轮转口袋助手",
+  "edition": "医院内网通用临床工作台",
+  "schemaVersion": "2.0",
+  "contentPackVersion": "2026.12.1",
+  "updatedAt": "2026-12-17",
+  "architecture": "universal-specialty-agnostic",
+  "supportedSpecialties": 11,
+  "pharmacologyChapters": 12,
+  "labCategories": 15,
+  "examCategories": 8,
+  "notes": "全院平权通用底座：支持按『我的专业 / 当前轮转』动态排序与跨科协同联动；所有临床内容须标注循证来源 ID。"
+}

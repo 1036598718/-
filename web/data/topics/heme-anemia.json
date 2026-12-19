@@ -1,0 +1,73 @@
+{
+  "id": "heme-anemia",
+  "title": "贫血",
+  "kindLabel": "血液 · 红细胞与贫血",
+  "deptTitle": "血液",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "csco-heme-onco",
+    "pmph-im",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "csco-heme-onco": "2025 版",
+    "pmph-im": "第 10 版 (2024)",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "ferric_sucrose"
+  ],
+  "relatedScripts": [
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>三步形态学分诊</strong>：看 <strong>MCV</strong> + <strong>网织红细胞 Ret</strong>。",
+        "<strong>小细胞低色素 (MCV &lt;80)</strong>：查铁蛋白 + 转铁蛋白饱和度，男性及绝经女性缺铁必查胃肠镜排查消化道肿瘤/慢性出血。",
+        "<strong>大细胞 (MCV &gt;100)</strong>：先测叶酸、维生素 B12 与甲状腺功能，警惕合并全血细胞减少的巨幼贫或 MDS。",
+        "<strong>Ret 显著升高</strong>：同步查胆红素、LDH、血浆游离血红蛋白与 <strong>Coombs 试验</strong> 排查溶血。",
+        "<strong>限制性输血门槛</strong>：绝大多数无症状心血管稳定住院患者 <strong>Hb &lt;70 g/L</strong> 才输红细胞；ACS 或严重症状性贫血阈值放宽至 <strong>&lt;80 g/L</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>隐匿失血排查</strong>：缺铁补铁前先查大便潜血，口服琥珀酸亚铁隔日一次吸收率更优且胃肠副反应更少，搭配维生素 C 促吸收，避免与浓茶、钙片同服。",
+        "<strong>合并慢性炎症</strong>：炎症致铁蛋白假性升高时，转铁蛋白饱和度 TSAT &lt;20% 仍提示功能性缺铁。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "贫血诊疗三大禁区",
+      "bodyHtml": "1. <strong>不明大细胞贫血</strong> 在未排除维生素 B12 缺乏前单用叶酸会加重不可逆神经系统损害。<br>2. <strong>自身免疫性溶血性贫血 (AIHA)</strong> 除非生命危急，严禁轻易反复大量输血，易加重溶血危象。<br>3. Hb 慢降极重度贫血 &lt;50 g/L 单次快速大量输血易诱发急性左心衰肺水肿，需小量分次慢滴并酌情利尿。"
+    }
+  ]
+}

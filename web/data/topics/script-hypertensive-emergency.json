@@ -1,0 +1,134 @@
+{
+  "id": "script-hypertensive-emergency",
+  "rawId": "hypertensive-emergency",
+  "title": "高血压急症",
+  "kindLabel": "夜班抢救剧本 · 心肺危象",
+  "isScript": true,
+  "isSymptom": false,
+  "timerMinutes": 30,
+  "timerLoop": false,
+  "timerLabel": "高血压急症每 15–30 min 复测双上肢 BP 与神志",
+  "sources": [
+    "cma-htn",
+    "esc-guidelines",
+    "cma-stroke"
+  ],
+  "verifiedEditions": {
+    "cma-htn": "2024 年修订版",
+    "esc-guidelines": "2024–2025",
+    "cma-stroke": "2023 版"
+  },
+  "relatedCalcs": [
+    "pump"
+  ],
+  "relatedDrugs": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "anchor": "sec-0",
+      "raw": "🚨 「医生，XX 床血压飙到 218/124 mmHg！」（先分急症 vs 亚急症）",
+      "anchorLabel": "「医生，XX 床血压飙到 218/124 mmHg！」",
+      "html": "🚨 「医生，XX 床血压飙到 <code>218/124 mmHg</code>！」（先分急症 vs 亚急症）"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第一步 30 秒分清生死</strong>：不是数字 <code>≥180/120</code> 就全都狂降压！关键看<strong>有无急性靶器官进行性损害</strong>：",
+        "<strong>高血压亚急症</strong>（无胸痛、无气促、无偏瘫嗜睡视野糊、无少尿肌酐飙升）：<strong>禁止舌下含服短效硝苯地平（极易暴跌致脑梗心梗!）</strong>，静卧吸氧评估疼痛尿潴留后，逐步调整<strong>口服</strong>长效降压药 24–48h 平稳降至 <code>&lt;160/100</code>。",
+        "<strong>高血压急症</strong>（合并以下任一：主动脉夹层 / ACS / 急性肺水肿 / 高血压脑病 / 急性脑出血 / 溶栓前缺血卒中 / AKI / 子痫）：<strong>立刻入监护 + 上静脉可控短效微泵！</strong>"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "✅ 不同急症精准靶目标（降速切不可错！）",
+      "anchorLabel": "不同急症精准靶目标",
+      "html": "✅ 不同急症精准靶目标（降速切不可错！）"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "伴随靶器官损害",
+        "降压速度与目标血压",
+        "首选静脉微泵药物"
+      ],
+      "rows": [
+        [
+          "<strong>主动脉夹层 (AD)</strong>",
+          "<strong>极速（5–10 min 内）降 HR 至 ≤60，再压 SBP 至 100–120</strong>",
+          "<strong>先艾司洛尔 (先降率!) + 再硝普钠 / 尼卡地平</strong>"
+        ],
+        [
+          "<strong>急性左心衰肺水肿 / ACS</strong>",
+          "1 小时内降 MAP ≤25%（SBP 降到 &lt;140 改善负荷）",
+          "<strong>硝酸甘油 / 乌拉地尔 / 硝普钠</strong>"
+        ],
+        [
+          "<strong>急性脑出血 (ICH)</strong>",
+          "发病 6h 内收缩压 &gt;150：平稳 1h 内压至 <strong>~140 mmHg</strong> (勿低 &lt;130)",
+          "<strong>乌拉地尔 / 尼卡地平 / 拉贝洛尔</strong>"
+        ],
+        [
+          "<strong>急性缺血性卒中 (AIS)</strong>",
+          "拟溶栓：<strong>必压 &lt;185/110</strong>；不溶栓：<strong>24h 容许 &lt;220/120（禁降过猛致半暗带梗死!）</strong>",
+          "<strong>尼卡地平 / 乌拉地尔</strong>"
+        ],
+        [
+          "<strong>其他（高血压脑病/肾危象/嗜铬）</strong>",
+          "第 1h 降 MAP <strong>不超过 20–25%</strong> → 2–6h 稳定至 160/100",
+          "<strong>乌拉地尔 / 尼卡地平（嗜铬优先酚妥拉明/尼卡）</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "✅ 床旁操作 Checklist",
+      "anchorLabel": "床旁操作 Checklist",
+      "html": "✅ 床旁操作 Checklist"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "双上肢血压 + 查 4 项急危问诊：看双臂压差 >20 mmHg（夹层!）、拉 12 导联 ECG、查胸痛气促、查瞳孔肢体肌力（脑卒中立刻急诊头颅 CT 区分出血 vs 缺血！）。",
+          "html": "<strong>双上肢血压 + 查 4 项急危问诊</strong>：看双臂压差 <code>&gt;20 mmHg</code>（夹层!）、拉 12 导联 ECG、查胸痛气促、查瞳孔肢体肌力（脑卒中立刻急诊头颅 CT 区分出血 vs 缺血！）。"
+        },
+        {
+          "raw": "排除假性/一过性诱因：夜班最常见原因——膀胱尿潴留憋尿、剧痛、呼吸困难缺氧、惊恐焦虑——解决诱因血压往往自己降 30 mmHg！",
+          "html": "<strong>排除假性/一过性诱因</strong>：夜班最常见原因——<strong>膀胱尿潴留憋尿、剧痛、呼吸困难缺氧、惊恐焦虑</strong>——解决诱因血压往往自己降 30 mmHg！"
+        },
+        {
+          "raw": "开启静脉可控微泵 + 每 15 分钟复测：切勿一次降幅 >25% 诱发脑肾分水岭缺血！",
+          "html": "<strong>开启静脉可控微泵 + 每 15 分钟复测</strong>：切勿一次降幅 &gt;25% 诱发脑肾分水岭缺血！"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-4",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "高血压夜班三大坑",
+      "bodyHtml": "- <strong>绝对禁止把普通硝苯地平平片嚼碎/舌下含服压血压</strong>——不可控低血压致死性心脑灌注不足！<br>- <strong>未做头颅 CT 看到偏瘫加 BP 210/110 就猛降压</strong>——若是缺血性脑梗，降太猛半暗带直接坏死！<br>- <strong>夹层没先用 β 阻滞剂降心率就先上硝普钠</strong>——反射性心动过速剪切力加大致主动脉破裂！"
+    }
+  ]
+}

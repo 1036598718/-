@@ -1,0 +1,2985 @@
+{
+  "id": "endo-hyperthyroidism",
+  "title": "甲状腺功能亢进症",
+  "kindLabel": "内分泌 · 甲状腺疾病",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "cma-thyroid",
+    "ata-endo",
+    "williams-endo",
+    "pmph-im",
+    "intl-consensus-ese-eta"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "cma-thyroid": "2022 版",
+    "ata-endo": "2023–2025",
+    "williams-endo": "15e (2024)",
+    "pmph-im": "第 10 版 (2024)",
+    "intl-consensus-ese-eta": "2023–2024"
+  },
+  "relatedCalcs": [
+    "pump"
+  ],
+  "relatedDrugs": [
+    "methimazole_atd",
+    "propylthiouracil",
+    "propranolol",
+    "metoprolol_succinate",
+    "lugol_iodine",
+    "methylprednisolone_iv",
+    "hydrocortisone_steroids",
+    "cholestyramine"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与危重分诊",
+      "anchorLabel": "诊断切点与危重分诊",
+      "html": "诊断切点与危重分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>先辨“合成亢进” vs “滤泡破坏”，严禁见 TSH 低就开 ATD</strong>：<code>TSH ↓</code> + <code>FT3/FT4 ↑</code> 后必查 <strong>TRAb</strong> 与 <strong>甲状腺超声血流（或 ¹³¹I 摄碘率）</strong>。仅真性甲亢（Graves 病 TRAb 阳性、高功能腺瘤/TMNG）可用抗甲状腺药 (ATD)；<strong>破坏性甲状腺炎</strong>（亚甲炎剧痛 ESR↑、产后炎、TRAb 阴性 ICI 甲状腺炎）只漏出不合成激素，<strong>绝对禁用 MMI/PTU</strong>！",
+        "<strong>启动 ATD 前基线必查 3 项硬阈值</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>血常规</strong>：<strong><code>ANC &lt;1.0 ×10⁹/L</code> 绝对禁启 ATD</strong>（先行升白并查因，改 ¹³¹I 或备术）。",
+        "<strong>肝功能</strong>：<strong><code>ALT/AST &gt;3–5×ULN</code> 或胆红素明显升高禁启 ATD</strong>（先行护肝+普萘洛尔/考来烯胺评估）。",
+        "<strong>心电图 + 血钾</strong>：排除甲亢快室率房颤与低钾周期性麻痹 (TPP)。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-1",
+      "raw": "甲状腺危象 Burch-Wartofsky (BWPS) 床旁点选计分",
+      "anchorLabel": "甲状腺危象 Burch-Wartofsky (BWPS) 床旁点选计分",
+      "html": "甲状腺危象 Burch-Wartofsky (BWPS) 床旁点选计分"
+    },
+    {
+      "type": "scorecard",
+      "data": {
+        "id": "bwps-storm",
+        "shortTitle": "BWPS 危象评分",
+        "title": "甲状腺危象 Burch-Wartofsky (BWPS) 实时评分",
+        "source": "ATA / 中国甲亢诊治指南 2022 · Williams 15e",
+        "unit": "分",
+        "maxTotal": 140,
+        "items": [
+          {
+            "label": "体温 (℃)",
+            "options": [
+              {
+                "label": "<37.2",
+                "points": 0
+              },
+              {
+                "label": "37.2–37.7",
+                "points": 5,
+                "tone": "warn"
+              },
+              {
+                "label": "37.8–38.2",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "38.3–38.8",
+                "points": 15,
+                "tone": "warn"
+              },
+              {
+                "label": "38.9–39.4",
+                "points": 20,
+                "tone": "danger"
+              },
+              {
+                "label": "39.5–39.9",
+                "points": 25,
+                "tone": "danger"
+              },
+              {
+                "label": "≥40.0",
+                "points": 30,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "中枢神经系统表现",
+            "options": [
+              {
+                "label": "无异常",
+                "points": 0
+              },
+              {
+                "label": "轻度激越 / 烦躁",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "谵妄 / 精神异常 / 极度嗜睡",
+                "points": 20,
+                "tone": "danger"
+              },
+              {
+                "label": "癫痫发作 / 昏迷",
+                "points": 30,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "胃肠与肝功能异常",
+            "options": [
+              {
+                "label": "无症状",
+                "points": 0
+              },
+              {
+                "label": "腹泻 / 恶心呕吐 / 腹痛",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "不明原因黄疸",
+                "points": 20,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "心动过速 (次/分)",
+            "options": [
+              {
+                "label": "<99",
+                "points": 0
+              },
+              {
+                "label": "99–109",
+                "points": 5,
+                "tone": "warn"
+              },
+              {
+                "label": "110–119",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "120–129",
+                "points": 15,
+                "tone": "danger"
+              },
+              {
+                "label": "130–139",
+                "points": 20,
+                "tone": "danger"
+              },
+              {
+                "label": "≥140",
+                "points": 25,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "充血性心力衰竭",
+            "options": [
+              {
+                "label": "无体征",
+                "points": 0
+              },
+              {
+                "label": "轻度足踝水肿",
+                "points": 5,
+                "tone": "warn"
+              },
+              {
+                "label": "双肺底湿啰音",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "急性肺水肿",
+                "points": 15,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "心房颤动",
+            "options": [
+              {
+                "label": "窦性心律",
+                "points": 0
+              },
+              {
+                "label": "存在心房颤动",
+                "points": 10,
+                "tone": "warn"
+              }
+            ]
+          },
+          {
+            "label": "明确诱因史（感染/手术/停药/分娩/创伤）",
+            "options": [
+              {
+                "label": "无明确诱因",
+                "points": 0
+              },
+              {
+                "label": "存在明确诱因",
+                "points": 10,
+                "tone": "warn"
+              }
+            ]
+          }
+        ],
+        "tiers": [
+          {
+            "min": 0,
+            "max": 24,
+            "tone": "teal",
+            "badge": "<25 分 · 非危象",
+            "title": "甲状腺危象可能性低，按常规中重度甲亢诊治",
+            "summary": "排查 TRAb、血常规与肝功基线后启动抗甲状腺药及 β 阻滞剂；若高热或心衰体征迅速加重仍须动态复评。",
+            "actions": [
+              {
+                "label": "甲巯咪唑药卡",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              },
+              {
+                "label": "普萘洛尔控心率",
+                "kind": "drug",
+                "id": "propranolol"
+              }
+            ]
+          },
+          {
+            "min": 25,
+            "max": 44,
+            "tone": "amber",
+            "badge": "25–44 分 · 危象前期",
+            "title": "危象前期高警觉：即刻监护并备好抗甲状腺风暴方案",
+            "summary": "立即床旁心电监护、查血常规/肝功/血气与感染灶；给予 PTU 或 MMI 起始加 β 阻滞剂，备好氢化可的松与 Lugol 液，1–2 小时内复核评分。",
+            "actions": [
+              {
+                "label": "丙硫氧嘧啶",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "氢化可的松",
+                "kind": "drug",
+                "id": "hydrocortisone_steroids"
+              }
+            ]
+          },
+          {
+            "min": 45,
+            "max": 140,
+            "tone": "danger",
+            "badge": "≥45 分 · 确诊甲状腺危象",
+            "title": "切勿等待化验结果，立即严格按 5 步铁律抢救",
+            "summary": "① PTU 500–1000 mg 负荷后 250 mg q4h → ② 严等 ≥1 小时后给 5% Lugol 10 滴 q6–8h → ③ 普萘洛尔/艾司洛尔 → ④ 氢化可的松 100 mg iv q8h → ⑤ 物理+对乙酰氨基酚降温（严禁用阿司匹林）+ 抗感染。",
+            "actions": [
+              {
+                "label": "危象急救剧本",
+                "kind": "script",
+                "id": "adrenal-thyroid-crisis"
+              },
+              {
+                "label": "PTU 首选负荷",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              },
+              {
+                "label": "碘剂 ≥1h 后给",
+                "kind": "drug",
+                "id": "lugol_iodine"
+              },
+              {
+                "label": "微泵速度换算",
+                "kind": "calc",
+                "id": "pump"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-2",
+      "raw": "Graves 眼病活动度评分 (CAS 7 项 · EUGOGO)",
+      "anchorLabel": "Graves 眼病活动度评分",
+      "html": "Graves 眼病活动度评分 (CAS 7 项 · EUGOGO)"
+    },
+    {
+      "type": "scorecard",
+      "data": {
+        "id": "cas-go",
+        "shortTitle": "Graves 眼病 CAS",
+        "title": "Graves 眼病临床活动度 (CAS 7 项) 与视力危机筛查",
+        "source": "EUGOGO 临床实践指南 · 中国甲亢指南 2022",
+        "unit": "分",
+        "maxTotal": 7,
+        "items": [
+          {
+            "type": "check",
+            "label": "1. 自发性球后疼痛（静息状态眼眶深部痛或压迫感）",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "2. 眼球运动疼痛（向上或向侧方注视时痛）",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "3. 眼睑红斑",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "4. 眼睑水肿",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "5. 结膜弥漫性充血",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "6. 球结膜水肿（Chemosis）",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "7. 泪阜（内眦肉阜）红肿",
+            "points": 1
+          }
+        ],
+        "redFlags": [
+          {
+            "label": "危险红旗：伴视力骤降 / 色觉减退 / 相对传入性瞳孔障碍 (RAPD) 或暴露性角膜溃疡",
+            "tone": "danger",
+            "badge": "威胁视力 · 眼科急症 (DON)",
+            "title": "甲状腺相关视神经病变 (DON)：急诊大剂量激素 + 眶减压",
+            "summary": "无论 CAS 分数多少，立即联系眼科急诊会诊并予静脉甲泼尼龙 500–1000 mg qd 连用 3 天（或隔日 1 次共 3 次），72 小时内视神经无好转即行急诊眼眶减压术！绝对禁行 ¹³¹I 治疗。",
+            "actions": [
+              {
+                "label": "甲泼尼龙冲击",
+                "kind": "drug",
+                "id": "methylprednisolone_iv"
+              },
+              {
+                "label": "急开 500mg 脉冲医嘱",
+                "kind": "order",
+                "orderType": "stat",
+                "text": "甲泼尼龙 500 mg + 0.9% NS 250 mL ivgtt qd ×3 天（急诊护视神经，同步请眼科会诊评估眶减压）"
+              }
+            ]
+          }
+        ],
+        "tiers": [
+          {
+            "min": 0,
+            "max": 2,
+            "tone": "teal",
+            "badge": "CAS 0–2 分 · 非活动期",
+            "title": "炎症非活动期：局部护眼、戒烟与稳定甲功为主",
+            "summary": "绝对戒烟并远离二手烟；白天无防腐剂人工泪液、夜间眼膏覆盖，高枕睡姿。轻度活动期外患者若遗留固定复视或突眼且病情稳定 ≥6 个月，转眼科评估康复整复手术。",
+            "actions": [
+              {
+                "label": "ATD 稳定甲功",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              }
+            ]
+          },
+          {
+            "min": 3,
+            "max": 7,
+            "tone": "amber",
+            "badge": "CAS ≥3 分 · 活动期 GO",
+            "title": "免疫炎症活跃：严格禁 ¹³¹I，依严重度启用硒剂或静脉甲泼尼龙",
+            "summary": "轻度予局部护眼 + 口服硒酵母 100 μg bid × 6 月；中重度活动期首选静脉甲泼尼龙 12 周标准脉冲（500 mg qw × 6 周 → 250 mg qw × 6 周，累积 4.5 g，严控 <8 g）± 吗替麦考酚酯 500 mg bid。",
+            "actions": [
+              {
+                "label": "甲泼尼龙 12w 方案",
+                "kind": "drug",
+                "id": "methylprednisolone_iv"
+              },
+              {
+                "label": "开具 500mg qw 脉冲",
+                "kind": "order",
+                "orderType": "long",
+                "text": "甲泼尼龙 500 mg + 0.9% NS 250 mL ivgtt qw × 6 周（后减 250 mg qw × 6 周，备 PPI 护胃并严查乙肝/血糖）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "指南互动决策流程",
+      "anchorLabel": "指南互动决策流程",
+      "html": "指南互动决策流程"
+    },
+    {
+      "type": "pathway",
+      "data": {
+        "id": "hyperthyroid-triage-tx",
+        "shortTitle": "毒症分流与一线选药",
+        "title": "甲状腺毒症分流与 Graves 病一线选药流程",
+        "source": "ATA / ETA 2023–2025 指南 · 实用内科学第 16 版",
+        "start": "h1",
+        "nodes": {
+          "h1": {
+            "kind": "question",
+            "title": "是否符合高危危象或重度交感危机?",
+            "detail": "评估体温、心率、神志、黄疸与诱因：BWPS ≥45 确立危象（25–44 分危象前期）。",
+            "options": [
+              {
+                "label": "是 · BWPS ≥45 或高热 >39℃/HR >140/谵妄黄疸",
+                "sub": "立刻进入 5 步绝对顺序抢救，切勿先喝碘剂!",
+                "tone": "danger",
+                "next": "res_storm"
+              },
+              {
+                "label": "否 · 无急性危象，进入病因鉴别分流",
+                "sub": "严禁一见 TSH 低就开 MMI/PTU!",
+                "tone": "teal",
+                "next": "h2"
+              }
+            ]
+          },
+          "res_storm": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "甲状腺危象 5 步绝对顺序",
+            "title": "① 先 PTU 阻合成 → ② 等 ≥1h 后碘剂 → ③ β阻滞剂 → ④ 氢可 → ⑤ 物理/对乙酰氨基酚降温",
+            "summary": "先打激素或先喝碘溶液会令大量外源碘直接充当甲状腺合成原料使危象火上浇油！降温严禁用阿司匹林防置换游离 T4。",
+            "bullets": [
+              "PTU 500–1000 mg 负荷 po/胃管，后 250 mg q4h（阻断 TPO 并额外阻断外周 T4→T3）。",
+              "满 ≥1 小时后给 5% 复方碘溶液 (Lugol) 10 滴 q6–8h 封闭释放。",
+              "普萘洛尔 60–80 mg q4–6h（ICU 可泵艾司洛尔）+ 氢化可的松 100 mg iv q8h + 抗感染治诱因。"
+            ],
+            "actions": [
+              {
+                "label": "甲状腺危象急救剧本",
+                "kind": "script",
+                "id": "adrenal-thyroid-crisis",
+                "tone": "danger"
+              },
+              {
+                "label": "丙硫氧嘧啶 PTU",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              },
+              {
+                "label": "复方碘溶液 Lugol",
+                "kind": "drug",
+                "id": "lugol_iodine"
+              },
+              {
+                "label": "微泵 mL/h 速算",
+                "kind": "calc",
+                "id": "pump"
+              }
+            ]
+          },
+          "h2": {
+            "kind": "question",
+            "title": "TRAb / 甲状腺彩超火海征 / 摄碘率结果指向哪一类?",
+            "detail": "必须先区分真性甲状腺激素合成亢进 vs 滤泡破坏漏出。",
+            "options": [
+              {
+                "label": "TRAb 阴性 + 摄碘极低 / 彩超血流稀疏 / 颈痛 ESR↑",
+                "sub": "亚甲炎、产后炎、无痛炎或 ICI 免疫性甲状腺炎",
+                "tone": "warn",
+                "next": "res_destr"
+              },
+              {
+                "label": "TRAb 阳性或热结节高摄碘（真性甲亢确立）",
+                "sub": "Graves 病、TMNG 或自主功能腺瘤",
+                "tone": "blue",
+                "next": "h3"
+              }
+            ]
+          },
+          "res_destr": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "破坏性甲状腺炎 · 禁 ATD",
+            "title": "绝对禁用 MMI / PTU！仅予症状控制并随访转甲减窗口",
+            "summary": "破坏性炎症仅漏出库存激素而无新合成亢进，开 ATD 毫无意义且白增粒缺与药肝风险。",
+            "bullets": [
+              "心悸震颤对症用普萘洛尔 10–20 mg tid（哮喘换地尔硫卓 30–60 mg tid）。",
+              "亚甲炎剧痛：轻症 NSAID（布洛芬/塞来昔布），中重度高热剧痛予泼尼松 20–40 mg/d 缓慢减停 4–6w。",
+              "每 4–6 周复查甲功，及时捕捉 ICI/产后炎随后出现的甲减期补左甲状腺素。"
+            ],
+            "actions": [
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "左甲状腺素 (后期防甲减)",
+                "kind": "drug",
+                "id": "levothyroxine"
+              }
+            ]
+          },
+          "h3": {
+            "kind": "question",
+            "title": "拟启动 ATD 治疗前，核对妊娠期、基线 ANC/肝功与哮喘史",
+            "detail": "开 ATD 前必查血常规 (ANC ≥1.0) 与肝功 (ALT/AST ≤3×ULN)。",
+            "options": [
+              {
+                "label": "备孕或妊娠早期（孕 ≤12–14 周）",
+                "sub": "避免 MMI 早孕致畸窗口",
+                "tone": "warn",
+                "next": "res_preg1"
+              },
+              {
+                "label": "非孕/孕中晚期（≥14w）/哺乳，且 ANC 与肝功安全",
+                "sub": "进入常规一线方案与 FT4 分层起量",
+                "tone": "teal",
+                "next": "res_mmi"
+              },
+              {
+                "label": "基线 ANC <1.0、肝酶 >3×、或既往 ATD 严重禁忌",
+                "sub": "需改用二线快速降激素桥接根治",
+                "tone": "danger",
+                "next": "res_alt"
+              }
+            ]
+          },
+          "res_preg1": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "孕早期规范切换路线",
+            "title": "孕前 3 月首选 PTU 50–100 mg tid → 满孕 12–14 周即刻换回 MMI!",
+            "summary": "以最低有效量使母体 FT4 贴近非孕参考值上限或略高即可（防压低导致胎儿甲减）；严密每 2–4w 查肝功。",
+            "bullets": [
+              "换药参考比值：PTU 100 mg ≈ MMI 5–10 mg。",
+              "妊娠一过性甲亢 (hCG 相关 GTT，TRAb 阴性且仅早孕轻微升高) 多无需 ATD。",
+              "高滴度 TRAb 孕妇于孕中晚期复测 TRAb 防胎儿/新生儿一过性甲亢。"
+            ],
+            "actions": [
+              {
+                "label": "丙硫氧嘧啶 PTU",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              },
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              }
+            ]
+          },
+          "res_mmi": {
+            "kind": "result",
+            "tone": "teal",
+            "kicker": "Graves 病标准一线处方",
+            "title": "首选甲巯咪唑 (MMI) 按 FT4 倍数分层起量 + β 阻滞剂控心率",
+            "summary": "FT4 1–1.5× → 5–10 mg qd；1.5–2× → 10–20 mg/d；2–3× → 20–30 mg/d。伴支气管哮喘禁用普萘洛尔改地尔硫卓!",
+            "bullets": [
+              "头 4–6w 只看 FT3/FT4 调量（TSH 滞后受抑数月，切勿误加量），入正常每 4–6w 减 30%–50%。",
+              "交待三停红线：突发高热咽痛、黄疸或全皮疹立刻停药当日急查血常规+肝功。",
+              "合并低钾周期性麻痹 (TPP) 温和补钾 + 普萘洛尔 20–40 mg po st；活动性 GO (CAS ≥3) 评估静脉甲泼尼龙 12w 脉冲。"
+            ],
+            "actions": [
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "GO 静脉甲泼尼龙",
+                "kind": "drug",
+                "id": "methylprednisolone_iv"
+              }
+            ]
+          },
+          "res_alt": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "ATD 禁忌快速桥接备术/核素",
+            "title": "禁用 MMI/PTU！改用 普萘洛尔 + 考来烯胺 4g tid + 准备 ¹³¹I 或手术",
+            "summary": "借助考来烯胺切断肠肝循环快速压低 T4/T3 20%–40%，稳定后行 ¹³¹I 放射碘（注意近期拟 ¹³¹I 者勿喝复方碘！）或短程碘剂术前准备全切。",
+            "bullets": [
+              "考来烯胺务必与普萘洛尔、其他必须口服药错开至少 2–4 小时避免全部失效。",
+              "若选择手术切除，术前 7–14 天加服 5% Lugol 5–7 滴 tid 缩小血供。",
+              "若并发活动性中重度 GO 禁止单行 ¹³¹I，优先手术或先予甲泼尼龙稳住眼病。"
+            ],
+            "actions": [
+              {
+                "label": "考来烯胺",
+                "kind": "drug",
+                "id": "cholestyramine"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "复方碘溶液 (仅备术用)",
+                "kind": "drug",
+                "id": "lugol_iodine"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "pathway",
+      "data": {
+        "id": "atd-adverse-handling",
+        "shortTitle": "ATD 不良反应处置",
+        "title": "ATD 治疗期不良反应分级处置流程",
+        "source": "ATA / ETA 临床安全管理共识 · 药学监护规范",
+        "start": "ae1",
+        "nodes": {
+          "ae1": {
+            "kind": "question",
+            "title": "患者服 MMI / PTU 期间出现了哪类异常预警?",
+            "detail": "凡服药期间突发高热、咽痛或肉眼黄疸，第一步永远是先停本次药、当日抽血出结果后再分级处置。",
+            "options": [
+              {
+                "label": "血常规白细胞 / 中性粒细胞下降（或突发高热咽痛）",
+                "sub": "必须严格区分『粒缺』vs『轻度一过性偏低』",
+                "tone": "danger",
+                "next": "ae_wbc"
+              },
+              {
+                "label": "转氨酶升高或胆红素升高（恶心、厌油、黄疸）",
+                "sub": "PTU 警惕暴发肝坏死；MMI 多为胆汁淤积",
+                "tone": "warn",
+                "next": "ae_liver"
+              },
+              {
+                "label": "皮肤红疹瘙痒 / 关节痛 / 紫癜血尿咯血",
+                "sub": "排查单纯药物过敏 vs ANCA 小血管炎",
+                "tone": "blue",
+                "next": "ae_rash"
+              }
+            ]
+          },
+          "ae_wbc": {
+            "kind": "question",
+            "title": "核对中性粒细胞绝对值 (ANC) 与是否伴发热感染",
+            "options": [
+              {
+                "label": "ANC <0.5×10⁹/L（或 <1.0 伴高热咽痛/口腔溃疡）",
+                "sub": "确诊 / 高度疑诊 ATD 相关粒细胞缺乏症",
+                "tone": "danger",
+                "next": "res_agran"
+              },
+              {
+                "label": "WBC 2.5–3.5 且 ANC ≥1.0–1.5，无任何发热咽痛",
+                "sub": "轻中度白细胞减少（Graves 本病也可轻度偏低）",
+                "tone": "warn",
+                "next": "res_mild_wbc"
+              }
+            ]
+          },
+          "res_agran": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "生死急救 · 严禁互换 ATD",
+            "title": "立刻永久停用所有 ATD！隔离 + 抽血培 + 抗假单胞菌广谱抗菌 + G-CSF",
+            "summary": "MMI 与 PTU 之间存在极高比例交叉粒缺！既往任一 ATD 致粒缺者，终身绝对禁止换用另一种 ATD!",
+            "bullets": [
+              "G-CSF 300 μg ih qd 升白，并立即上抗假单胞菌 β-内酰胺（勿等血培结果）。",
+              "等待血象恢复期间控制甲亢：普萘洛尔 + 考来烯胺 4g tid，脱离危象后改 ¹³¹I 或手术根治。"
+            ],
+            "actions": [
+              {
+                "label": "考来烯胺",
+                "kind": "drug",
+                "id": "cholestyramine"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "粒缺伴发热急救 (血液联动)",
+                "kind": "order",
+                "text": "立即永久停用 ATD；保护性隔离；急查血培养；重组人粒细胞集落刺激因子 300μg ih qd"
+              }
+            ]
+          },
+          "res_mild_wbc": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "密切随访保白观察",
+            "title": "ATD 酌情减半 + 加口服升白药（利可君/鲨肝醇），每 3–7 天复查血常规",
+            "summary": "如持续稳定维持在 ANC ≥1.0 且无下降趋势可保留小剂量；若继续阶梯下滑逼近 1.0 则停药改 ¹³¹I。",
+            "bullets": [
+              "交待患者一旦期间突现发热咽痛不等复诊当天急诊停药抽血。",
+              "同时核查未治疗前基线血常规，排除甲状腺毒症本身所致的假性下降。"
+            ],
+            "actions": [
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              }
+            ]
+          },
+          "ae_liver": {
+            "kind": "question",
+            "title": "评估转氨酶升高倍数与胆红素水平",
+            "options": [
+              {
+                "label": "ALT/AST >3–5×ULN 或直接/总胆红素明显升高（现黄疸）",
+                "sub": "急性药物性肝损警报",
+                "tone": "danger",
+                "next": "res_stop_liver"
+              },
+              {
+                "label": "ALT/AST 轻度升高 1–3×ULN，胆红素完全正常",
+                "sub": "排查甲亢本身肝损 vs 轻度药物反应",
+                "tone": "warn",
+                "next": "res_mild_liver"
+              }
+            ]
+          },
+          "res_stop_liver": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "立即停药防暴发肝衰",
+            "title": "立即停用当前 ATD（尤其 PTU 绝不可侥幸续服！）+ 保肝退黄",
+            "summary": "PTU 可导致特发性急性暴发性肝细胞坏死；MMI 所致多为可逆性胆汁淤积但均须即停，后续改 ¹³¹I 或手术。",
+            "bullets": [
+              "停 ATD 期间如甲亢较重需安全过渡：普萘洛尔/美托洛尔 + 碳酸锂/短期碘剂（若拟手术）+ 考来烯胺。"
+            ],
+            "actions": [
+              {
+                "label": "考来烯胺",
+                "kind": "drug",
+                "id": "cholestyramine"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              }
+            ]
+          },
+          "res_mild_liver": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "保肝护航动态盯指标",
+            "title": "减量观察 + 联用保肝药（双环醇/水飞蓟素），每 1–2 周复查肝功",
+            "summary": "未控制甲亢本身即可引起轻度转氨酶升高；随着甲功改善常同步回落，但如上升逼近 3×ULN 立即停药。",
+            "bullets": [
+              "同时排查乙肝/丙肝、脂肪肝或他汀/中药叠加肝毒性。"
+            ],
+            "actions": [
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              }
+            ]
+          },
+          "ae_rash": {
+            "kind": "result",
+            "tone": "blue",
+            "kicker": "皮疹 vs ANCA 血管炎鉴诊",
+            "title": "局部轻疹不停药加抗组胺；紫癜/血尿/关节痛/咯血立即停 PTU 查 ANCA!",
+            "summary": "约 3%–5% 发生轻微荨麻疹瘙痒，加西替利嗪 10 mg qn 多可消退（不耐受也可改另一 ATD）；但长服 PTU 现多系统损伤高度警惕 MPO-ANCA 小血管炎。",
+            "bullets": [
+              "出现大疱剥脱、口腔黏膜破溃或伴高热（SJS/TEN 前兆）任何情况下必须立即永久停药。",
+              "ANCA 血管炎立即永久停 PTU 查 MPO/PR3-ANCA + 尿沉渣 + 胸 CT，按受累程度联用激素。"
+            ],
+            "actions": [
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              },
+              {
+                "label": "丙硫氧嘧啶 PTU",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-4",
+      "raw": "抗甲状腺与辅助药物全谱实战矩阵",
+      "anchorLabel": "抗甲状腺与辅助药物全谱实战矩阵",
+      "html": "抗甲状腺与辅助药物全谱实战矩阵"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "药物",
+        "代表规格与定位",
+        "分场景起始 · 递增 · 极量",
+        "药代与服药时机",
+        "肝肾与妊娠分层",
+        "禁忌与核心不良反应处置"
+      ],
+      "rows": [
+        [
+          "<strong>甲巯咪唑 (MMI)</strong>",
+          "<code>10 mg</code> / <code>5 mg</code> 片；<strong>非孕普通甲亢一线首选</strong>",
+          "FT4 <code>1–1.5×</code>：<code>5–10 mg qd</code>；<code>1.5–2×</code>：<code>10–20 mg/d</code>；<code>2–3×</code>：<code>20–30 mg/d</code>（极量 <code>≤30–40 mg/d</code>）",
+          "滤泡浓集长达 <code>24h</code>，多数 <strong><code>qd</code> 顿服</strong>（<code>&gt;20mg</code> 可分 <code>bid</code>）",
+          "eGFR <code>&lt;30</code> 慎微减；<strong>孕早期禁</strong>，孕 <code>12–14w</code> 换回 MMI，哺乳 <code>≤20 mg</code> 安全",
+          "<strong>基线 ANC <code>&lt;1.0</code> 或肝酶 <code>&gt;3–5×</code> 禁启</strong>；粒缺 (<code>ANC &lt;0.5</code>) 永久停用且 <strong>严禁换 PTU</strong>；胆汁淤积黄疸停药"
+        ],
+        [
+          "<strong>丙硫氧嘧啶 (PTU)</strong>",
+          "<code>50 mg</code> 片；<strong>限孕早/危象/MMI轻敏</strong>",
+          "孕早：<code>50–100 mg po tid</code>；危象：<strong><code>500–1000 mg</code> 负荷后 <code>250 mg q4h</code></strong>",
+          "半衰期仅 <code>1–2h</code> 必须 <code>tid/q4h</code>；额外阻断外周 <strong><code>T4→T3</code></strong>",
+          "eGFR 慎查尿常规；<strong>孕前 3 月唯一首选</strong>，孕 <code>12–14w</code> 必换回 MMI",
+          "黑框警告 <strong>暴发性肝坏死</strong>（转氨酶 <code>&gt;3×</code> 立刻停）；<strong>MPO-ANCA 血管炎</strong>（血尿紫癜即停）；与 MMI 交叉粒缺"
+        ],
+        [
+          "<strong>普萘洛尔</strong>",
+          "<code>10 mg</code> 片；<strong>控症状兼 TPP/危象一线</strong>",
+          "甲亢：<code>10–40 mg q6–8h</code>；TPP 麻痹：<code>20–40 mg st</code>；危象：<code>60–80 mg q4–6h</code>",
+          "口服 <code>30–60m</code> 起效，<code>q6–8h</code>；<code>≥160 mg/d</code> 轻抑 <strong><code>T4→T3</code></strong>",
+          "经肝首过清除（肝硬化减半至 <code>10mg tid</code> 起）；肾衰免调",
+          "<strong>支气管哮喘、COPD 痉挛、急性左心衰、窦缓/高度 AVB 绝对禁用</strong>；掩盖糖尿病低血糖心悸"
+        ],
+        [
+          "<strong>美托洛尔 / 艾司洛尔</strong>",
+          "琥珀酸/酒石酸美托洛尔；艾司洛尔 <code>100 mg</code> 针",
+          "酒石酸 <code>25–50 mg bid–tid</code> / 琥珀酸 <code>47.5–95 mg qd</code>；ICU 危象艾司洛尔 <code>50–100 μg/kg/min</code> 泵",
+          "选 <strong><code>β₁</code> 选择性</strong>，平缓控静态心率 <code>70–90 bpm</code>",
+          "轻中度肾功免调；哮喘轻微稳定者亦须极谨（重症换地尔硫卓）",
+          "甲功恢复后须 <strong>逐周递减撤停</strong> 防反跳心悸；禁用静脉维拉帕米叠加"
+        ],
+        [
+          "<strong>地尔硫卓</strong>",
+          "<code>30 mg</code> 片；<strong>哮喘禁用 β 阻滞剂时替代</strong>",
+          "<code>30–60 mg po tid</code> 控室率（极量 <code>240–360 mg/d</code>）",
+          "口服起效快，纯控心率不掩哮喘支气管收缩",
+          "重度肝损减量；急性失代偿心衰禁用",
+          "不阻断外周 <code>T4→T3</code> 亦不降交感震颤，但为 <strong>哮喘伴严重甲亢心动过速安全一线替代</strong>"
+        ],
+        [
+          "<strong>复方碘溶液 (Lugol)</strong>",
+          "<code>5% Lugol</code> (<code>~6–8mg</code> 碘/滴)；<code>SSKI</code> (<code>50mg</code>/滴)",
+          "术前 <code>7–14</code> 天：<strong><code>5–7</code> 滴 <code>po tid</code></strong>（递增至 <code>10</code> 滴）；危象：<strong><code>8–10</code> 滴 <code>q6–8h</code></strong>",
+          "Wolff-Chaikoff 效应数小时阻断激素释放并缩减腺体血供；冷水稀释餐后服",
+          "长期超 <code>2w</code> 发生逃逸反跳；孕期仅短期救命",
+          "<strong>危象绝对必须晚于 PTU/MMI ≥1 小时给药！</strong> 近期拟行 ¹³¹I 禁服；单用超 14 天甲亢反跳恶化"
+        ],
+        [
+          "<strong>糖皮质激素</strong>",
+          "氢化可的松 <code>100mg</code> 针；甲泼尼龙 <code>500mg</code> 粉针",
+          "危象：<strong>氢可 <code>100 mg iv q8h</code></strong>；活动 GO：<strong>甲泼尼龙 <code>500 mg qw×6w → 250 mg qw×6w</code></strong>",
+          "氢可兼阻断外周 <code>T4→T3</code> 并覆盖隐匿相对肾上腺不足；GO 脉冲慢滴 <code>&gt;90 min</code>",
+          "肾功免调；活动肝炎/乙肝未抗病毒禁 GO 大剂量脉冲",
+          "GO 脉冲严控单一疗程总累积 <strong><code>&lt;8.0 g</code></strong>（防致死性药肝）；前必查乙肝/T-SPOT/血糖并配 PPI 护胃"
+        ],
+        [
+          "<strong>考来烯胺</strong>",
+          "<code>4 g/袋</code> 散剂；<strong>ATD 禁忌急降激素二线</strong>",
+          "<code>4 g po tid–qid</code>（<code>150 mL</code> 温水搅匀餐前饮服）",
+          "肠腔截断甲状腺素 <strong>肠肝循环</strong>，可额外降血 <code>T4/T3 20%–40%</code>",
+          "肾功注高氯酸；不被吸收孕期相对可用；完全胆道梗阻无效",
+          "<strong>强力吸附几乎所有口服药！必须与 L-T4、华法林、β 阻滞剂、PTU 等错开 ≥2–4 小时服用</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-5",
+      "raw": "病房实战处方与不良反应分级处置",
+      "anchorLabel": "病房实战处方与不良反应分级处置",
+      "html": "病房实战处方与不良反应分级处置"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-6",
+      "raw": "1. 初治分层、减量与停药全流程节奏",
+      "anchorLabel": "1. 初治分层、减量与停药全流程节奏",
+      "html": "1. 初治分层、减量与停药全流程节奏"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>按基线 FT4 倍数精确选 MMI 起始量</strong>：<code>FT4 1–1.5×ULN</code> → <strong><code>5–10 mg/d</code></strong>；<code>1.5–2×ULN</code> → <strong><code>10–20 mg/d</code></strong>；<code>2–3×ULN</code> → <strong><code>20–30 mg/d</code></strong>（重度 <code>&gt;3×</code> 可 <code>30–40 mg/d</code> 分次）。<strong>绝不可一刀切全员开 30 mg！</strong>",
+        "<strong>调量期只盯 <code>FT3 / FT4</code>，勿看 TSH 盲加量</strong>：用药头 <strong><code>4–6 周</code></strong> 复查 <code>FT3、FT4 + 血常规 + 肝功</code>（TSH 滞后受抑常持续数月，此时若误把 TSH 低当未控而加 MMI 必致药源甲减+眼病恶化）。",
+        "<strong>减量期与停药标准</strong>：<code>FT3/FT4</code> 达正常范围即每 <strong><code>4–6 周</code> 减量 <code>30%–50%</code></strong> 至最小有效维持量 <strong><code>2.5–10 mg/d</code></strong>；传统疗程 <strong><code>12–18 个月</code></strong> 且复查 <strong><code>TRAb</code> 转阴</strong>、甲状腺明显缩小方可尝试停药；<strong><code>TRAb</code> 仍高或高复发风险者支持继续 <code>2.5–5 mg/d</code> 长程维持多年</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-7",
+      "raw": "2. ATD 常见与严重不良反应分级处置表（病房高频实操）",
+      "anchorLabel": "2. ATD 常见与严重不良反应分级处置表",
+      "html": "2. ATD 常见与严重不良反应分级处置表（病房高频实操）"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "不良反应",
+        "临床阈值与识别表现",
+        "病房具体处置与停换药规则",
+        "绝对禁忌红线"
+      ],
+      "rows": [
+        [
+          "<strong>轻度皮肤瘙痒/皮疹</strong>",
+          "局部风团瘙痒，无黏膜破溃/水疱/发热",
+          "<strong>无需立即停药</strong>，加用西替利嗪 <code>10 mg qn</code> 或氯雷他定对症多可消退；持续不耐受改换 PTU 或转 ¹³¹I",
+          "出现剥脱皮疹、口腔溃疡、关节肿痛发热立刻停药"
+        ],
+        [
+          "<strong>轻中度白细胞减少</strong>",
+          "<code>WBC 2.5–3.5×10⁹/L</code> 且 <strong><code>ANC ≥1.0–1.5</code></strong>，无发热",
+          "注意未经治疗的 Graves 病本身即可有轻度白细胞偏低！<strong>减半 ATD + 联用利可君/鲨肝醇</strong>，每周 1–2 次复查血常规",
+          "严禁不查 ANC 直接停光致危象，也忌漏掉下降趋势"
+        ],
+        [
+          "<strong>粒细胞缺乏 (致命!)</strong>",
+          "<strong><code>ANC &lt;0.5×10⁹/L</code></strong>（多伴高热 <code>&gt;38.5℃</code> + 急性咽痛）",
+          "<strong>立刻永久停用 ATD</strong> → 单间保护性隔离 → 急抽血培养+即刻静滴广谱抗假单胞菌 β-内酰胺 + <strong>G-CSF <code>300 μg ih qd</code></strong>",
+          "<strong>严禁换用另一种 ATD（MMI 与 PTU 存在严重交叉粒缺！）</strong>，改考来烯胺/β阻滞剂桥接后行 ¹³¹I/手术"
+        ],
+        [
+          "<strong>轻度肝酶升高</strong>",
+          "<code>ALT/AST 1–3×ULN</code>，无黄疸与恶心乏力",
+          "甲亢本身高代谢亦致轻度肝酶高（鉴别原发肝病与胆汁淤积）；减量密切监测 + 加用双环醇/水飞蓟素每 <code>1–2w</code> 复查",
+          "若呈进行性上升逼近 <code>3×ULN</code> 立即停药"
+        ],
+        [
+          "<strong>中重度药肝/黄疸</strong>",
+          "<strong><code>ALT/AST &gt;3–5×ULN</code> 或胆红素明显升高</strong>",
+          "<strong>立刻停用 ATD</strong>（尤其 PTU 暴发肝细胞坏死风险极高！）+ 积极保肝退黄；需强力控甲亢时转行 <strong>考来烯胺 + 普萘洛尔</strong> 准备 ¹³¹I/手术",
+          "绝不抱侥幸继续服 PTU（可迅速恶化至急性肝衰竭）"
+        ],
+        [
+          "<strong>ANCA 相关血管炎</strong>",
+          "长服 PTU (<code>&gt;6–18 月</code>) 后现紫癜皮疹、血尿蛋白尿、关节痛、咯血",
+          "急查 <strong>MPO-ANCA / PR3-ANCA + 尿常规 + 胸 CT</strong>；<strong>立刻永久停 PTU</strong>，按肾/肺受累程度联合糖皮质激素免疫抑制",
+          "勿误当普通皮疹或风湿关节炎继续吃 PTU"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-8",
+      "raw": "3. 五大特殊临床场景精准处方",
+      "anchorLabel": "3. 五大特殊临床场景精准处方",
+      "html": "3. 五大特殊临床场景精准处方"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>妊娠分期换药与哺乳边界</strong>：孕前尽量先控稳再孕（或备孕直接换 PTU）；<strong>孕早期（≤12–14 周）用最低有效量 PTU (<code>50–100 mg tid</code>)</strong> 使母体 <code>FT4</code> 贴近正常上限或略高于非孕上限即可（禁压至偏低致胎儿甲减）；<strong>满孕 <code>12–14 周</code> 即刻换回 MMI</strong>（按 <code>PTU 100 mg ≈ MMI 5–10 mg</code> 换算）规避后期肝衰竭；<strong>哺乳期 MMI <code>≤20 mg/d</code>（分次哺乳后即服）安全</strong>，无需断奶。",
+        "<strong>甲亢低钾周期性麻痹 (TPP)</strong>：突发双下肢软瘫伴低钾 (<code>&lt;2.5 mmol/L</code>)，给药核心为 <strong>温和低速补钾（防数小时后胞外移回触发灾难性反跳高钾！）+ 立刻口服普萘洛尔 <code>20–40 mg</code></strong> 直接阻断 β₂ 驱动的 <code>Na⁺/K⁺-ATP</code> 酶内流，常于 <code>1–2h</code> 内快速复肌力。",
+        "<strong>术前准备双路径</strong>：① 常规：MMI 控至甲功正常 → 术前 <strong><code>7–14 天</code> 加服 <code>5% Lugol 5–7 滴 tid</code></strong> 缩血供；② ATD 粒缺/药肝禁忌急需快切：<strong>普萘洛尔 + 考来烯胺 <code>4g tid</code> + 氢可/倍他米松 + 术前 <code>7–10 天</code> 碘剂</strong> 迅速降激素备术。",
+        "<strong>¹³¹I 治疗前停药窗与 GO 护眼</strong>：行 ¹³¹I 放射治疗前 <strong><code>3–7 天</code> 停用 MMI/PTU</strong> 恢复摄碘（术后 <code>3–7 天</code> 可短恢复保护防一过性放射性甲状腺炎危象）；<strong>轻度活动性 GO 行 ¹³¹I 须同时予口服泼尼松 (<code>0.3–0.5 mg/kg/d</code> 起逐月减停) 护眼</strong>，中重度活动 GO 禁直接 ¹³¹I。",
+        "<strong>甲状腺危象 5 步绝对给药顺序</strong>：<strong>① 先抑制合成 (<code>PTU 500–1000 mg</code> 负荷，继以 <code>250 mg q4h</code>)</strong> → <strong>② 严等 <code>≥1 小时</code> 后给碘阻断释放 (<code>5% Lugol 10 滴 q6–8h</code>)</strong> → <strong>③ β 阻滞剂控心率 (<code>普萘洛尔 60–80 mg q4–6h</code> 或 ICU 艾司洛尔静泵)</strong> → <strong>④ <code>氢化可的松 100 mg iv q8h</code>（阻转化+防相对肾上腺不足）</strong> → <strong>⑤ 物理+对乙酰氨基酚降温（严禁用阿司匹林防置换游离 T4!）+ 治诱因（感染/心衰）</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-9",
+      "raw": "4. 高频病房难题：甲亢房颤抗凝转复、亚临床甲亢与眼病分层方案",
+      "anchorLabel": "4. 高频病房难题：甲亢房颤抗凝转复、亚临床甲亢与眼病分层方案",
+      "html": "4. 高频病房难题：甲亢房颤抗凝转复、亚临床甲亢与眼病分层方案"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床场景",
+        "触发条件与评估核心",
+        "指南推荐精准处方"
+      ],
+      "rows": [
+        [
+          "<strong>甲亢合并心房颤动</strong>",
+          "甲亢高凝态使房颤血栓风险上升；首先计算 <code>CHA₂DS₂-VASc</code> 与 <code>HAS-BLED</code> 评分",
+          "<strong>控室率首选 β 阻滞剂</strong>（合并 HFrEF 慎用负性肌力药，改低量地高辛/艾司洛尔滴定）；<strong>抗凝指征同非甲亢房颤</strong>（华法林对甲亢患者敏感且随甲功变化剧烈，若用 DOAC 更稳妥）；<strong>甲功恢复正常并维持稳定 3–4 个月前暂缓电复律</strong>（未控甲亢强行复律极易复发）"
+        ],
+        [
+          "<strong>亚临床甲亢</strong>",
+          "<code>TSH</code> 低于下限而 <code>FT3/FT4</code> 在正常范围（排除 NTI、大剂量激素与多巴胺）",
+          "<strong><code>TSH &lt;0.1 mIU/L</code> 且 <code>≥65</code> 岁、合并心脏病/房颤、骨质疏松、绝经后或有症状</strong> → 强烈推荐治疗（MMI 或 ¹³¹I）；<code>TSH 0.1–0.39 mIU/L</code> 无合并症中青年 → 每 <code>6–12</code> 月随访甲功及超声排查自主功能结节"
+        ],
+        [
+          "<strong>轻度活动性 Graves 眼病</strong>",
+          "轻微睑裂开大/畏光流泪，<code>CAS</code> 多 <code>1–2</code> 分，不显著影响日常生活",
+          "<strong>绝对戒烟</strong> + 日间无防腐剂人工泪液/夜间眼膏 + 高枕；伴活动早期加服 <strong>硒酵母片 <code>100 μg bid × 6 个月</code></strong>（不可予全身大剂量激素）"
+        ],
+        [
+          "<strong>中重度活动性 GO</strong>",
+          "明显软组织红肿、复视、突眼 <code>≥3 mm</code> 且 <strong><code>CAS ≥3/7</code></strong>",
+          "一线 <strong>静脉甲泼尼龙 12 周脉冲（<code>500 mg qw × 6w → 250 mg qw × 6w</code>，总 <code>4.5 g</code>，严控终生 <code>&lt;8 g</code>）</strong> ± <strong>吗替麦考酚酯 <code>500 mg bid × 24w</code></strong>；对显著突眼与复视优先考虑 <strong>IGF-1R 单抗（替妥尤单抗）</strong>"
+        ],
+        [
+          "<strong>威胁视力 DON / 角膜溃</strong>",
+          "视力骤降、色觉丧失、视盘水肿、<code>RAPD(+)</code> 或严重兔眼角膜穿孔风险",
+          "<strong>急诊静脉甲泼尼龙 <code>500–1000 mg qd × 3 天</code></strong>，72h 无逆转即刻行 <strong>急诊眼眶减压术</strong>；暴露角膜立即湿房护眼+泪点栓塞/睑缘缝合"
+        ],
+        [
+          "<strong>¹³¹I 治疗后避孕与甲减监测</strong>",
+          "核素治疗育龄期患者及 <code>4–12</code> 周转归窗",
+          "育龄男女行 ¹³¹I 后至少 <strong>严格避孕 <code>6 个月</code></strong>；术后第 <code>4–8 周</code> 起密集复查甲功，一旦 <code>FT4</code> 落入下限或 TSH 转升尽早启动 L-T4，避免拖入重度甲减反诱发 GO 恶化！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-10",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>支持长程低剂量 MMI 维持（ATA / ETA 最新共识）</strong>：过去一律要求吃满 <code>18</code> 个月就强制停药导致 <code>40%–50%</code> 患者复发；现明确推荐耐受良好且 <code>TRAb</code> 尚未转阴或高复发风险者，继续 <strong><code>MMI 2.5–5 mg/d</code> 长期维持数年</strong>，安全性极高且缓解率显著优于反复停药复治。",
+        "<strong>Graves 眼病 (GO) 靶向治疗跃迁</strong>：全面戒烟仍为首位干预；中重度活动期 (<code>CAS ≥3</code>) 一线予 <strong>静脉甲泼尼龙 12 周脉冲 (<code>总累积 &lt;8 g</code>)</strong>，可联用吗替麦考酚酯增效防复发；<strong>IGF-1R 单抗（替妥尤单抗 Teprotumumab）</strong> 作为划时代靶向药，在显著回缩突眼度及改善复视方面取代大量二线眼眶手术。",
+        "<strong>警惕 ICI 免疫治疗相关性甲状腺毒症</strong>：肿瘤患者使用 PD-1/PD-L1 单抗后 <code>4–8 周</code> 突现 TSH 降低伴 FT4 升高，绝大多数属于 <strong>一过性破坏性甲状腺炎</strong>（随后常于 <code>4–12 周</code> 快速演变为永久甲减需 L-T4 替代），只需短期普萘洛尔对症，<strong>切勿错开 MMI/PTU</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-11",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "抗甲状腺药与甲亢六大临床死线",
+      "bodyHtml": "- 甲亢危象抢救顺序错为“先给碘溶液再给 PTU”：外源碘未封闭合成前直接大量涌入甲状腺变成新激素原料，令危象火上浇油！<br>- 服 MMI 或 PTU 期间突发高热、咽痛未当日停药急查血常规：一旦确诊粒缺 (<code>ANC &lt;0.5</code>) <strong>严禁换用另一种 ATD</strong>（严重交叉致死）。<br>- 服 PTU 期间转氨酶升超 <strong><code>3×ULN</code></strong> 或现黄疸仍盲目减量继续吃：PTU 暴发性肝坏死进展极快且可致死或需肝移植。<br>- 将亚甲炎、无痛炎或 TRAb 阴性 ICI 破坏性甲状腺炎误诊为 Graves 病开用 MMI/PTU，既无效又白白承受粒缺/药肝风险，且加速滑入重度甲减。<br>- 甲亢危象降温时使用 <strong>阿司匹林等水杨酸类</strong>：水杨酸与甲状腺素结合球蛋白 (TBG) 竞争结合位点，瞬间释放大量游离甲状腺激素加剧风暴！<br>- 活动性中重度 Graves 眼病未先控制或未予糖皮质激素保护即行 ¹³¹I 放射治疗，可诱发眼病急性暴发甚至压迫视神经失明。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状腺毒症指血循环中游离甲状腺激素 (<code>FT4/FT3</code>) 过多作用于全身靶器官 <strong>核受体 TRα（心脏、骨骼肌、脂肪主导）与 TRβ（垂体负反馈、肝脏降胆固醇主导）</strong> 引起的兴奋性与高代谢综合征。按《实用内科学（第 16 版）》发病机制严格分为两大病因类别及四步合成转化生理："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>甲状腺腺体激素合成与分泌亢进（真性甲亢，RAIU 升高）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>Graves 病（毒性弥漫性甲状腺肿，占 <code>80%–85%</code>）</strong>：器官特异性自身免疫病，TRAb 可细分为 <strong>刺激性抗体 (TSAb，占主导模拟 TSH 激活 Gs-cAMP 通路)</strong>、阻断性抗体 (TBAb) 及中性抗体（动态漂移可导致少数 Graves 与自免甲减相互转化）。同时眶后前脂肪细胞与成纤维细胞高表达 <strong>TSHR 与 IGF-1R 形成功能复合物</strong>，在细胞因子驱使下过度分泌亲水性糖胺聚糖（透明质酸），引发眼外肌肥大与球后脂肪增生，即 Graves 眼病 (GO)。",
+        "<strong>毒性多结节性甲状腺肿 (TMNG) 与自主功能性甲状腺腺瘤 (Plummer 病)</strong>：多见于长期缺碘地区中老年人，因滤泡上皮 <strong>TSHR 或 Gsα 基因体细胞获得性突变</strong> 脱离垂体 TSH 调控自主过度泌素。",
+        "<strong>hCG 相关性与垂体性甲亢</strong>：妊娠早期 hCG 峰值与 TSH 亚基结构相似（妊娠一过性甲状腺毒症 GTT）及葡萄胎；极罕见为 <strong>垂体 TSH 瘤</strong>（自主分泌过多 TSH 致 FT4/FT3 升高而 TSH 不受抑）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>甲状腺滤泡破坏性漏出或外源性激素过多（非合成亢进，RAIU 极低）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "见于 <strong>亚急性甲状腺炎</strong>（多继发于病毒感染后肉芽肿性破坏滤泡释放储存激素）、<strong>无痛性/产后甲状腺炎</strong>（自身免疫淋巴细胞破坏）、<strong>胺碘酮诱发 2 型甲状腺炎 (AIT 2 型)</strong> 与 <strong>ICI 免疫检查点抑制剂破坏性炎</strong>，以及隐蔽 <strong>外源过量服左甲状腺素（药源性甲状腺毒症，TG 极低！）</strong>。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>甲状腺激素合成、释放与外周脱碘激活 4 大分子步骤</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>① 摄碘（钠-碘同向转运体 NIS）</strong>：滤泡基底膜高表达 <code>NIS</code> 逆浓度梯度主动摄取循环碘离子；<strong>高氯酸钾与过量碘负荷（Wolff-Chaikoff 效应）</strong> 可竞争或短暂抑制该步骤。",
+        "<strong>② 氧化、有机化与偶联（甲状腺过氧化物酶 TPO）</strong>：顶端膜 <code>TPO</code> 在 H₂O₂ 协助下将碘离子氧化后接至甲状腺球蛋白 (Tg) 酪氨酸残基形成 MIT/DIT，再偶联生成 <code>T4 (2×DIT)</code> 与 <code>T3 (MIT+DIT)</code> 储于胶质——<strong>甲巯咪唑 (MMI) 与 PTU 均阻断 TPO 催化环节</strong>，因此对胶质内已储存的现成激素无效，必须服药 <strong><code>2–4 周</code> 待库存耗尽</strong> 才完全起效。",
+        "<strong>③ 蛋白水解与释放入血</strong>：经溶酶体水解 Tg 释放 T4/T3；<strong>大剂量碘剂（Lugol 液）在 ≥1h 先封闭合成后</strong> 能强力抑制 Tg 水解与腺体血流，用于危象与术前急救。",
+        "<strong>④ 外周 5'-脱碘酶转化（<code>D1 / D2 → T3</code>；<code>D3 → rT3</code>）</strong>：腺体直接分泌中 <code>80%–90%</code> 为前体激素 T4，循环中发挥强大生物活性的 T3 约 <strong><code>80%</code></strong> 依靠外周肝/肾 <code>D1</code> 与脑/垂体/骨骼肌 <code>D2</code> 脱碘生成；<strong>PTU、大剂量糖皮质激素（氢化可的松/甲泼尼龙）与大剂量普萘洛尔</strong> 均抑制 <code>D1</code> 阻断 <code>T4 → T3</code>，构成了甲亢危象抢救联用的核心药理基础；而胎盘及重症非甲状腺疾病 (NTI) 高表达 <code>D3</code> 将 T4 灭活为无活性的反 T3 (<code>rT3</code>)。"
+      ]
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart TD\n  A[\"下丘脑 TRH → 腺垂体 TSH (受 FT4/FT3 负反馈)\"] --> B[\"滤泡 TSHR：Graves 病 TSAb 伪装持续激活\"]\n  B --> C[\"① NIS 摄碘：高氯酸钾/过量碘短暂抑制\"]\n  C --> D[\"② TPO 氧化偶联合成 T4/T3：MMI/PTU 阻断 (耗库存 2–4w)\"]\n  D --> E[\"③ Tg 水解排泌入血：≥1h 后给 Lugol 碘封闭\"]\n  E --> F[\"④ 外周 D1/D2 脱碘 T4→T3：PTU + 激素 + 普萘洛尔阻断\"]"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-1",
+      "raw": "甲状腺激素合成、释放与外周转化四步靶点汇总表",
+      "anchorLabel": "甲状腺激素合成、释放与外周转化四步靶点汇总表",
+      "html": "甲状腺激素合成、释放与外周转化四步靶点汇总表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "生理环节",
+        "核心分子 / 酶",
+        "对应阻断药物",
+        "起效窗与危象次序要点"
+      ],
+      "rows": [
+        [
+          "<strong>① 碘主动摄取与富集</strong>",
+          "基底膜 <strong>钠-碘同向转运体 (NIS)</strong>",
+          "高氯酸钾（偶用 AIT-1 型）、大剂量碘",
+          "未先封合成即盲目补碘会让腺体合成更多新激素，加剧风暴"
+        ],
+        [
+          "<strong>② 氧化有机化与偶联</strong>",
+          "顶端膜 <strong>甲状腺过氧化物酶 (TPO)</strong>",
+          "<strong>甲巯咪唑 MMI、丙硫氧嘧啶 PTU</strong>",
+          "对胶质内已合成库存无效，<strong>常规需 <code>2–4 周</code> 耗竭库存</strong>；危象 <strong>第 ① 步先予 PTU</strong>"
+        ],
+        [
+          "<strong>③ 胶质蛋白水解释放</strong>",
+          "溶酶体酶分解 <strong>甲状腺球蛋白 (Tg)</strong>",
+          "<strong>5% 复方碘溶液 (Lugol)</strong> / 碘化钾",
+          "<strong>必须晚于 PTU <code>≥1 小时</code> 再给</strong>！迅速封闭腺体激素释放并缩血管备术"
+        ],
+        [
+          "<strong>④ 外周 5'-脱碘与靶效应</strong>",
+          "<strong>D1/D2</strong>（<code>T4→T3</code>）；<strong>D3</strong> 灭活为 <code>rT3</code>；<strong>TRα/β + GO IGF-1R</strong>",
+          "<strong>PTU + 氢化可的松 + 普萘洛尔</strong>；GO 靶向 IGF-1R 单抗",
+          "危象同步阻断外周 <code>80%</code> 活性 T3 来源；β 阻滞剂快速截断 TRα 介导的交感风暴"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "临床表现、体征与特殊类型",
+      "anchorLabel": "临床表现、体征与特殊类型",
+      "html": "临床表现、体征与特殊类型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高代谢与多系统损伤症候群</strong>：怕热多汗、皮肤温暖潮湿、心悸静息窦速（<strong>睡眠时心率仍不下降</strong>是与神经官能症鉴诊要点）、食欲亢进但体重骤减；因 T3 通过 <strong>TRβ 加速肝脏 LDL-R 清除胆固醇</strong> 常呈明显 <strong>低 LDL-C</strong>；同时 T3 加速骨转换伴 <strong>高骨钙吸收与高尿钙</strong> 致继发性骨质疏松；近端肌病致蹲起与上楼困难。",
+        "<strong>Graves 病三大特征性体征</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>弥漫性对称性甲状腺肿</strong>：质软或韧、无压痛，上下极可触及震颤并闻及连续性 <strong>血管杂音</strong>（极具特征性）。",
+        "<strong>良性眼征 vs 浸润性 Graves 眼病 (GO)</strong>："
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "经典眼征名称",
+        "床旁查体特征与操作手法",
+        "临床意义与机制鉴别"
+      ],
+      "rows": [
+        [
+          "<strong>Stellwag 征</strong>",
+          "瞬目明显减少，呈凝视呆滞貌",
+          "交感神经兴奋+提上睑肌张力增高（良性征，控好甲功多可逆）"
+        ],
+        [
+          "<strong>Dalrymple 征</strong>",
+          "上睑挛缩，眼裂显著增宽，角膜上缘露白",
+          "上下睑退缩常致夜间闭目不全（需注意夜间涂眼膏护角膜）"
+        ],
+        [
+          "<strong>von Graefe 征</strong>",
+          "眼球向下看时，上眼睑不能同步随之下垂而露白",
+          "最经典动眼检查阳性征之一，提示提上睑肌痉挛"
+        ],
+        [
+          "<strong>Joffroy 征</strong>",
+          "眼球向上看时，前额皮肤不随之上皱形成额纹",
+          "与正常人抬头上视额肌代偿收缩明显不同"
+        ],
+        [
+          "<strong>Möbius 征</strong>",
+          "双眼向近处鼻尖聚视（集合运动）时内直肌无力向外偏斜",
+          "眼外肌轻度协调减退（若同时伴明显复视/受限需警惕 GO 肌炎纤维化）"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>胫前黏液性水肿与甲状腺肢端病</strong>：见于约 <code>5%</code> 患者，好发胫前下 1/3 暗红/肤色橘皮样无压陷斑块结节（高滴度 TSAb 与成纤维细胞激活产物）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>容易漏诊的特殊临床类型</strong>：",
+        "<strong>淡漠型甲亢</strong>：多见于高龄老年人，无突眼无明显高代谢亢奋，反表现为 <strong>明显消瘦乏力、神情淡漠抑郁、厌食腹泻、突现不明原因房颤或心衰</strong>，极易误诊为消化道恶性肿瘤或冠心病！",
+        "<strong>甲亢性心脏病</strong>：长期高排血量与快速房颤诱发心脏扩大、心力衰竭甚至重度三尖瓣反流（规范治好甲亢后部分患者心脏重构与房颤可逆转）。",
+        "<strong>T3 型与亚临床甲亢</strong>：T3 型表现为 <code>TSH ↓ + FT3 ↑</code> 但 <code>FT4 正常</code>；亚临床甲亢仅 <strong><code>TSH ↓</code> 而 FT3/FT4 均正常</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "实验室、核医学与影像检查实操",
+      "anchorLabel": "实验室、核医学与影像检查实操",
+      "html": "实验室、核医学与影像检查实操"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>甲状腺功能测定与分析干扰排雷</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高敏 TSH</strong> 是筛查最敏感指针（对数级放大：FT4 翻 1 倍，TSH 可降百倍）；诊断依赖同步测 <strong>FT4、FT3</strong>（排除雌激素/妊娠所致甲状腺素结合球蛋白 TBG 升高引发的假性 TT4 升高）。"
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "干扰或假象类型",
+        "化验单欺骗性假象特征",
+        "机制与床旁快速排雷方法"
+      ],
+      "rows": [
+        [
+          "<strong>大剂量生物素 (B7)</strong>",
+          "<code>TSH 极低 + FT4/FT3 极高 + TRAb 假阳</code>（完美假甲亢）",
+          "美发指甲保健品含大剂量生物素干扰链霉亲和素免疫法 → <strong>停服生物素 <code>≥48–72h</code> 后重抽</strong>"
+        ],
+        [
+          "<strong>肝素体内干扰</strong>",
+          "普通病房肝素/低分子肝素抽血现 <code>FT4</code> 莫名偏高而无甲亢貌",
+          "肝素激活脂蛋白脂酶生成游离脂肪酸 (FFA) 体外置换蛋白结合 T4 → <strong>改平衡透析法或查 TSH</strong>"
+        ],
+        [
+          "<strong>异嗜性抗体 / FDH</strong>",
+          "<code>TSH</code> 不降或轻升 + <code>FT4</code> 显著升高（易误判 TSH 瘤）",
+          "先加聚乙二醇 (PEG) 沉淀或换免疫测定平台，联合 <strong>SHBG + TRH/垂体 MRI + 家族史</strong> 鉴甲状腺激素抵抗/FDH"
+        ],
+        [
+          "<strong>非甲状腺疾病 (NTI)</strong>",
+          "ICU 重症患者出现 <code>FT3↓↓</code>、<code>rT3↑↑</code>、恢复期 <code>TSH</code> 一过性反跳波动",
+          "急性应激抑制 <code>D1</code> 兼 <code>D3</code> 激活所致保护性下调，<strong>无指征不轻易查甲功或误给 L-T4 / ATD</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>TRAb 与甲状腺自身抗体</strong>：<strong>TRAb</strong> 诊断 Graves 病灵敏度与特异度均 <strong><code>&gt;95%</code></strong>，且停药时 TRAb 越低复发率越低（妊娠期母体高滴度 TRAb 可过胎盘致胎儿/新生儿一过性甲亢，妊娠中晚期须复测）。",
+        "<strong>影像与核医学检查实操</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高频彩超</strong>：Graves 病呈现典型弥漫回声不均伴极丰富血流信号——<strong>“甲状腺火海征 (Inferno)”</strong>；同时筛查合并结节。",
+        "<strong>¹³¹I 摄碘率 (RAIU) 与 ⁹⁹ᵐTc 核素显像</strong>：须停含碘饮食/造影剂/碘液 <code>2–4 周</code>、停 ATD <code>3–7 天</code>；真性甲亢 <strong>摄碘率显著升高且峰值前移</strong>（高功能腺瘤示“热结节 + 周围组织受抑”）；破坏性甲状腺炎 <strong>摄碘率极度低平 (<code>&lt;2%–5%</code>)</strong> 呈现典型“<strong>激素升高与摄碘率分离</strong>”现象。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "诊断思路与系统鉴别诊断",
+      "anchorLabel": "诊断思路与系统鉴别诊断",
+      "html": "诊断思路与系统鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart TD\n  A[\"TSH 降低 + FT3/FT4 升高<br>(先排除生物素等免疫检测干扰)\"] --> B[\"查 TRAb + 甲状腺彩超血流<br>(必要时 131I 摄碘率/核素显像)\"]\n  B -- \"TRAb(+) 或弥漫火海征/高摄碘\" --> C[\"Graves病: 评估ANC/肝功/妊娠/眼病<br>MMI首选 (孕早期选PTU) + β阻滞剂\"]\n  B -- \"TRAb(-) 且单/多发热结节\" --> D[\"TMNG / 自主功能腺瘤<br>131I 放射碘或手术根治为主\"]\n  B -- \"TRAb(-) 且低摄碘/血流稀疏\" --> E[\"破坏性甲状腺炎 / 外源药源性<br>亚甲炎(痛+ESR↑)/ICI炎: 禁用ATD!\"]\n  A -- \"罕见 TSH 正常或升高 + FT4/FT3 升高\" --> F[\"排检测干扰与药物后查垂体 MRI<br>鉴别垂体 TSH 瘤 vs 激素抵抗\"]"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-5",
+      "raw": "常见甲状腺毒症系统鉴别表",
+      "anchorLabel": "常见甲状腺毒症系统鉴别表",
+      "html": "常见甲状腺毒症系统鉴别表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "病型 / 维度",
+        "Graves 病",
+        "毒性结节/自主腺瘤",
+        "亚急性甲状腺炎",
+        "无痛性/ICI 甲状腺炎",
+        "胺碘酮 AIT 1 vs 2 型",
+        "垂体 TSH 瘤"
+      ],
+      "rows": [
+        [
+          "<strong>甲状腺疼痛触痛</strong>",
+          "无",
+          "无",
+          "<strong>剧烈颈痛放射耳颌，拒按</strong>",
+          "无",
+          "无（2 型偶微胀）",
+          "无"
+        ],
+        [
+          "<strong>TRAb 抗体</strong>",
+          "<strong>阳性 (<code>&gt;95%</code>)</strong>",
+          "阴性",
+          "阴性",
+          "阴性（TPOAb 常阳）",
+          "1 型可阳 / 2 型阴",
+          "阴性"
+        ],
+        [
+          "<strong>血沉 ESR / CRP</strong>",
+          "正常",
+          "正常",
+          "<strong>显著升高 (<code>&gt;50 mm/h</code>)</strong>",
+          "正常或轻升",
+          "正常",
+          "正常"
+        ],
+        [
+          "<strong>彩超血流与 ¹³¹I 摄碘</strong>",
+          "<strong>火海征，摄碘显著↑</strong>",
+          "热结节聚焦摄碘",
+          "<strong>低回声冷区，摄碘极低 (<code>&lt;5%</code>)</strong>",
+          "血流稀少，摄碘极低",
+          "1 型血流↑ / 2 型血流极少",
+          "弥漫增生，高摄碘"
+        ],
+        [
+          "<strong>临床核心治法</strong>",
+          "ATD / ¹³¹I / 手术",
+          "<strong>¹³¹I 或手术为主</strong>（ATD 难停药）",
+          "<strong>禁用 ATD</strong>！NSAID 或泼尼松短期",
+          "<strong>禁用 ATD</strong>！普萘洛尔等随访甲减",
+          "1 型 ATD+高氯酸；<strong>2 型泼尼松</strong>",
+          "经蝶手术切除（术前生长抑素类似物降激素）"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-6",
+      "raw": "治疗原则、预后与跨科联动",
+      "anchorLabel": "治疗原则、预后与跨科联动",
+      "html": "治疗原则、预后与跨科联动"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-7",
+      "raw": "Graves 病三大经典根治/控制方案对比",
+      "anchorLabel": "Graves 病三大经典根治/控制方案对比",
+      "html": "Graves 病三大经典根治/控制方案对比"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "维度",
+        "抗甲状腺药物 (ATD)",
+        "¹³¹I 放射性核素治疗",
+        "甲状腺次全/全切除术"
+      ],
+      "rows": [
+        [
+          "<strong>首选适用人群</strong>",
+          "非孕中轻度、小甲状腺、低 TRAb、儿童青少年、妊娠期",
+          "成人复发、ATD 过敏/粒缺/药肝禁忌、自主功能结节/TMNG、甲亢心",
+          "<strong>显著压迫气管、巨大甲状腺肿 (<code>&gt;80 g</code>)、疑并恶变、中重度活动 GO 禁忌核素、孕中期 ATD 失控</strong>"
+        ],
+        [
+          "<strong>优势与复发率</strong>",
+          "保留甲状腺功能无需终生吃优甲乐；但停药后总体 <strong>复发率 <code>40%–50%</code></strong>",
+          "一次/二次治愈率 <code>&gt;85%–90%</code>；简便经济",
+          "解除压迫最快最彻底，治愈率 <code>&gt;95%</code>"
+        ],
+        [
+          "<strong>主要禁忌与并发症</strong>",
+          "粒缺、暴发药肝 (PTU)、ANCA 血管炎；需频繁复查监测",
+          "<strong>妊娠哺乳绝对禁用</strong>；<strong>中重度活动 GO 禁用</strong>；远期多数发展为 <strong>甲减需终生 L-T4</strong>",
+          "须严格术前准备达甲功平稳+碘剂防危象；喉返神经/甲状旁腺损伤与术后甲减风险"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>随访与跨科联动</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>心内科</strong>：对不明原因新发心房颤动必查甲功（约 <code>10%–15%</code> 隐匿甲亢首现房颤）；注意甲亢未纠正前直接抗凝转复易复发且华法林剂量随甲功骤变。",
+        "<strong>眼科与核医学科</strong>：建立 <strong>内分泌-眼科联合 Graves 眼病门诊</strong>，同步分级 CAS 活动度与 NOSPECS 严重度；严格把控 ¹³¹I 治疗前活动眼病的激素保护及放射防护育龄宣教。",
+        "<strong>产科</strong>：协同孕期每 <code>4 周</code> 监测 FT4/TSH 与 TRAb，严防新生儿一过性甲亢或甲减。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与危重分诊",
+      "anchorLabel": "诊断切点与危重分诊",
+      "html": "诊断切点与危重分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>先辨“合成亢进” vs “滤泡破坏”，严禁见 TSH 低就开 ATD</strong>：<code>TSH ↓</code> + <code>FT3/FT4 ↑</code> 后必查 <strong>TRAb</strong> 与 <strong>甲状腺超声血流（或 ¹³¹I 摄碘率）</strong>。仅真性甲亢（Graves 病 TRAb 阳性、高功能腺瘤/TMNG）可用抗甲状腺药 (ATD)；<strong>破坏性甲状腺炎</strong>（亚甲炎剧痛 ESR↑、产后炎、TRAb 阴性 ICI 甲状腺炎）只漏出不合成激素，<strong>绝对禁用 MMI/PTU</strong>！",
+        "<strong>启动 ATD 前基线必查 3 项硬阈值</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>血常规</strong>：<strong><code>ANC &lt;1.0 ×10⁹/L</code> 绝对禁启 ATD</strong>（先行升白并查因，改 ¹³¹I 或备术）。",
+        "<strong>肝功能</strong>：<strong><code>ALT/AST &gt;3–5×ULN</code> 或胆红素明显升高禁启 ATD</strong>（先行护肝+普萘洛尔/考来烯胺评估）。",
+        "<strong>心电图 + 血钾</strong>：排除甲亢快室率房颤与低钾周期性麻痹 (TPP)。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-1",
+      "raw": "甲状腺危象 Burch-Wartofsky (BWPS) 床旁点选计分",
+      "anchorLabel": "甲状腺危象 Burch-Wartofsky (BWPS) 床旁点选计分",
+      "html": "甲状腺危象 Burch-Wartofsky (BWPS) 床旁点选计分"
+    },
+    {
+      "type": "scorecard",
+      "data": {
+        "id": "bwps-storm",
+        "shortTitle": "BWPS 危象评分",
+        "title": "甲状腺危象 Burch-Wartofsky (BWPS) 实时评分",
+        "source": "ATA / 中国甲亢诊治指南 2022 · Williams 15e",
+        "unit": "分",
+        "maxTotal": 140,
+        "items": [
+          {
+            "label": "体温 (℃)",
+            "options": [
+              {
+                "label": "<37.2",
+                "points": 0
+              },
+              {
+                "label": "37.2–37.7",
+                "points": 5,
+                "tone": "warn"
+              },
+              {
+                "label": "37.8–38.2",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "38.3–38.8",
+                "points": 15,
+                "tone": "warn"
+              },
+              {
+                "label": "38.9–39.4",
+                "points": 20,
+                "tone": "danger"
+              },
+              {
+                "label": "39.5–39.9",
+                "points": 25,
+                "tone": "danger"
+              },
+              {
+                "label": "≥40.0",
+                "points": 30,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "中枢神经系统表现",
+            "options": [
+              {
+                "label": "无异常",
+                "points": 0
+              },
+              {
+                "label": "轻度激越 / 烦躁",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "谵妄 / 精神异常 / 极度嗜睡",
+                "points": 20,
+                "tone": "danger"
+              },
+              {
+                "label": "癫痫发作 / 昏迷",
+                "points": 30,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "胃肠与肝功能异常",
+            "options": [
+              {
+                "label": "无症状",
+                "points": 0
+              },
+              {
+                "label": "腹泻 / 恶心呕吐 / 腹痛",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "不明原因黄疸",
+                "points": 20,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "心动过速 (次/分)",
+            "options": [
+              {
+                "label": "<99",
+                "points": 0
+              },
+              {
+                "label": "99–109",
+                "points": 5,
+                "tone": "warn"
+              },
+              {
+                "label": "110–119",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "120–129",
+                "points": 15,
+                "tone": "danger"
+              },
+              {
+                "label": "130–139",
+                "points": 20,
+                "tone": "danger"
+              },
+              {
+                "label": "≥140",
+                "points": 25,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "充血性心力衰竭",
+            "options": [
+              {
+                "label": "无体征",
+                "points": 0
+              },
+              {
+                "label": "轻度足踝水肿",
+                "points": 5,
+                "tone": "warn"
+              },
+              {
+                "label": "双肺底湿啰音",
+                "points": 10,
+                "tone": "warn"
+              },
+              {
+                "label": "急性肺水肿",
+                "points": 15,
+                "tone": "danger"
+              }
+            ]
+          },
+          {
+            "label": "心房颤动",
+            "options": [
+              {
+                "label": "窦性心律",
+                "points": 0
+              },
+              {
+                "label": "存在心房颤动",
+                "points": 10,
+                "tone": "warn"
+              }
+            ]
+          },
+          {
+            "label": "明确诱因史（感染/手术/停药/分娩/创伤）",
+            "options": [
+              {
+                "label": "无明确诱因",
+                "points": 0
+              },
+              {
+                "label": "存在明确诱因",
+                "points": 10,
+                "tone": "warn"
+              }
+            ]
+          }
+        ],
+        "tiers": [
+          {
+            "min": 0,
+            "max": 24,
+            "tone": "teal",
+            "badge": "<25 分 · 非危象",
+            "title": "甲状腺危象可能性低，按常规中重度甲亢诊治",
+            "summary": "排查 TRAb、血常规与肝功基线后启动抗甲状腺药及 β 阻滞剂；若高热或心衰体征迅速加重仍须动态复评。",
+            "actions": [
+              {
+                "label": "甲巯咪唑药卡",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              },
+              {
+                "label": "普萘洛尔控心率",
+                "kind": "drug",
+                "id": "propranolol"
+              }
+            ]
+          },
+          {
+            "min": 25,
+            "max": 44,
+            "tone": "amber",
+            "badge": "25–44 分 · 危象前期",
+            "title": "危象前期高警觉：即刻监护并备好抗甲状腺风暴方案",
+            "summary": "立即床旁心电监护、查血常规/肝功/血气与感染灶；给予 PTU 或 MMI 起始加 β 阻滞剂，备好氢化可的松与 Lugol 液，1–2 小时内复核评分。",
+            "actions": [
+              {
+                "label": "丙硫氧嘧啶",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "氢化可的松",
+                "kind": "drug",
+                "id": "hydrocortisone_steroids"
+              }
+            ]
+          },
+          {
+            "min": 45,
+            "max": 140,
+            "tone": "danger",
+            "badge": "≥45 分 · 确诊甲状腺危象",
+            "title": "切勿等待化验结果，立即严格按 5 步铁律抢救",
+            "summary": "① PTU 500–1000 mg 负荷后 250 mg q4h → ② 严等 ≥1 小时后给 5% Lugol 10 滴 q6–8h → ③ 普萘洛尔/艾司洛尔 → ④ 氢化可的松 100 mg iv q8h → ⑤ 物理+对乙酰氨基酚降温（严禁用阿司匹林）+ 抗感染。",
+            "actions": [
+              {
+                "label": "危象急救剧本",
+                "kind": "script",
+                "id": "adrenal-thyroid-crisis"
+              },
+              {
+                "label": "PTU 首选负荷",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              },
+              {
+                "label": "碘剂 ≥1h 后给",
+                "kind": "drug",
+                "id": "lugol_iodine"
+              },
+              {
+                "label": "微泵速度换算",
+                "kind": "calc",
+                "id": "pump"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-2",
+      "raw": "Graves 眼病活动度评分 (CAS 7 项 · EUGOGO)",
+      "anchorLabel": "Graves 眼病活动度评分",
+      "html": "Graves 眼病活动度评分 (CAS 7 项 · EUGOGO)"
+    },
+    {
+      "type": "scorecard",
+      "data": {
+        "id": "cas-go",
+        "shortTitle": "Graves 眼病 CAS",
+        "title": "Graves 眼病临床活动度 (CAS 7 项) 与视力危机筛查",
+        "source": "EUGOGO 临床实践指南 · 中国甲亢指南 2022",
+        "unit": "分",
+        "maxTotal": 7,
+        "items": [
+          {
+            "type": "check",
+            "label": "1. 自发性球后疼痛（静息状态眼眶深部痛或压迫感）",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "2. 眼球运动疼痛（向上或向侧方注视时痛）",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "3. 眼睑红斑",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "4. 眼睑水肿",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "5. 结膜弥漫性充血",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "6. 球结膜水肿（Chemosis）",
+            "points": 1
+          },
+          {
+            "type": "check",
+            "label": "7. 泪阜（内眦肉阜）红肿",
+            "points": 1
+          }
+        ],
+        "redFlags": [
+          {
+            "label": "危险红旗：伴视力骤降 / 色觉减退 / 相对传入性瞳孔障碍 (RAPD) 或暴露性角膜溃疡",
+            "tone": "danger",
+            "badge": "威胁视力 · 眼科急症 (DON)",
+            "title": "甲状腺相关视神经病变 (DON)：急诊大剂量激素 + 眶减压",
+            "summary": "无论 CAS 分数多少，立即联系眼科急诊会诊并予静脉甲泼尼龙 500–1000 mg qd 连用 3 天（或隔日 1 次共 3 次），72 小时内视神经无好转即行急诊眼眶减压术！绝对禁行 ¹³¹I 治疗。",
+            "actions": [
+              {
+                "label": "甲泼尼龙冲击",
+                "kind": "drug",
+                "id": "methylprednisolone_iv"
+              },
+              {
+                "label": "急开 500mg 脉冲医嘱",
+                "kind": "order",
+                "orderType": "stat",
+                "text": "甲泼尼龙 500 mg + 0.9% NS 250 mL ivgtt qd ×3 天（急诊护视神经，同步请眼科会诊评估眶减压）"
+              }
+            ]
+          }
+        ],
+        "tiers": [
+          {
+            "min": 0,
+            "max": 2,
+            "tone": "teal",
+            "badge": "CAS 0–2 分 · 非活动期",
+            "title": "炎症非活动期：局部护眼、戒烟与稳定甲功为主",
+            "summary": "绝对戒烟并远离二手烟；白天无防腐剂人工泪液、夜间眼膏覆盖，高枕睡姿。轻度活动期外患者若遗留固定复视或突眼且病情稳定 ≥6 个月，转眼科评估康复整复手术。",
+            "actions": [
+              {
+                "label": "ATD 稳定甲功",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              }
+            ]
+          },
+          {
+            "min": 3,
+            "max": 7,
+            "tone": "amber",
+            "badge": "CAS ≥3 分 · 活动期 GO",
+            "title": "免疫炎症活跃：严格禁 ¹³¹I，依严重度启用硒剂或静脉甲泼尼龙",
+            "summary": "轻度予局部护眼 + 口服硒酵母 100 μg bid × 6 月；中重度活动期首选静脉甲泼尼龙 12 周标准脉冲（500 mg qw × 6 周 → 250 mg qw × 6 周，累积 4.5 g，严控 <8 g）± 吗替麦考酚酯 500 mg bid。",
+            "actions": [
+              {
+                "label": "甲泼尼龙 12w 方案",
+                "kind": "drug",
+                "id": "methylprednisolone_iv"
+              },
+              {
+                "label": "开具 500mg qw 脉冲",
+                "kind": "order",
+                "orderType": "long",
+                "text": "甲泼尼龙 500 mg + 0.9% NS 250 mL ivgtt qw × 6 周（后减 250 mg qw × 6 周，备 PPI 护胃并严查乙肝/血糖）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "指南互动决策流程",
+      "anchorLabel": "指南互动决策流程",
+      "html": "指南互动决策流程"
+    },
+    {
+      "type": "pathway",
+      "data": {
+        "id": "hyperthyroid-triage-tx",
+        "shortTitle": "毒症分流与一线选药",
+        "title": "甲状腺毒症分流与 Graves 病一线选药流程",
+        "source": "ATA / ETA 2023–2025 指南 · 实用内科学第 16 版",
+        "start": "h1",
+        "nodes": {
+          "h1": {
+            "kind": "question",
+            "title": "是否符合高危危象或重度交感危机?",
+            "detail": "评估体温、心率、神志、黄疸与诱因：BWPS ≥45 确立危象（25–44 分危象前期）。",
+            "options": [
+              {
+                "label": "是 · BWPS ≥45 或高热 >39℃/HR >140/谵妄黄疸",
+                "sub": "立刻进入 5 步绝对顺序抢救，切勿先喝碘剂!",
+                "tone": "danger",
+                "next": "res_storm"
+              },
+              {
+                "label": "否 · 无急性危象，进入病因鉴别分流",
+                "sub": "严禁一见 TSH 低就开 MMI/PTU!",
+                "tone": "teal",
+                "next": "h2"
+              }
+            ]
+          },
+          "res_storm": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "甲状腺危象 5 步绝对顺序",
+            "title": "① 先 PTU 阻合成 → ② 等 ≥1h 后碘剂 → ③ β阻滞剂 → ④ 氢可 → ⑤ 物理/对乙酰氨基酚降温",
+            "summary": "先打激素或先喝碘溶液会令大量外源碘直接充当甲状腺合成原料使危象火上浇油！降温严禁用阿司匹林防置换游离 T4。",
+            "bullets": [
+              "PTU 500–1000 mg 负荷 po/胃管，后 250 mg q4h（阻断 TPO 并额外阻断外周 T4→T3）。",
+              "满 ≥1 小时后给 5% 复方碘溶液 (Lugol) 10 滴 q6–8h 封闭释放。",
+              "普萘洛尔 60–80 mg q4–6h（ICU 可泵艾司洛尔）+ 氢化可的松 100 mg iv q8h + 抗感染治诱因。"
+            ],
+            "actions": [
+              {
+                "label": "甲状腺危象急救剧本",
+                "kind": "script",
+                "id": "adrenal-thyroid-crisis",
+                "tone": "danger"
+              },
+              {
+                "label": "丙硫氧嘧啶 PTU",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              },
+              {
+                "label": "复方碘溶液 Lugol",
+                "kind": "drug",
+                "id": "lugol_iodine"
+              },
+              {
+                "label": "微泵 mL/h 速算",
+                "kind": "calc",
+                "id": "pump"
+              }
+            ]
+          },
+          "h2": {
+            "kind": "question",
+            "title": "TRAb / 甲状腺彩超火海征 / 摄碘率结果指向哪一类?",
+            "detail": "必须先区分真性甲状腺激素合成亢进 vs 滤泡破坏漏出。",
+            "options": [
+              {
+                "label": "TRAb 阴性 + 摄碘极低 / 彩超血流稀疏 / 颈痛 ESR↑",
+                "sub": "亚甲炎、产后炎、无痛炎或 ICI 免疫性甲状腺炎",
+                "tone": "warn",
+                "next": "res_destr"
+              },
+              {
+                "label": "TRAb 阳性或热结节高摄碘（真性甲亢确立）",
+                "sub": "Graves 病、TMNG 或自主功能腺瘤",
+                "tone": "blue",
+                "next": "h3"
+              }
+            ]
+          },
+          "res_destr": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "破坏性甲状腺炎 · 禁 ATD",
+            "title": "绝对禁用 MMI / PTU！仅予症状控制并随访转甲减窗口",
+            "summary": "破坏性炎症仅漏出库存激素而无新合成亢进，开 ATD 毫无意义且白增粒缺与药肝风险。",
+            "bullets": [
+              "心悸震颤对症用普萘洛尔 10–20 mg tid（哮喘换地尔硫卓 30–60 mg tid）。",
+              "亚甲炎剧痛：轻症 NSAID（布洛芬/塞来昔布），中重度高热剧痛予泼尼松 20–40 mg/d 缓慢减停 4–6w。",
+              "每 4–6 周复查甲功，及时捕捉 ICI/产后炎随后出现的甲减期补左甲状腺素。"
+            ],
+            "actions": [
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "左甲状腺素 (后期防甲减)",
+                "kind": "drug",
+                "id": "levothyroxine"
+              }
+            ]
+          },
+          "h3": {
+            "kind": "question",
+            "title": "拟启动 ATD 治疗前，核对妊娠期、基线 ANC/肝功与哮喘史",
+            "detail": "开 ATD 前必查血常规 (ANC ≥1.0) 与肝功 (ALT/AST ≤3×ULN)。",
+            "options": [
+              {
+                "label": "备孕或妊娠早期（孕 ≤12–14 周）",
+                "sub": "避免 MMI 早孕致畸窗口",
+                "tone": "warn",
+                "next": "res_preg1"
+              },
+              {
+                "label": "非孕/孕中晚期（≥14w）/哺乳，且 ANC 与肝功安全",
+                "sub": "进入常规一线方案与 FT4 分层起量",
+                "tone": "teal",
+                "next": "res_mmi"
+              },
+              {
+                "label": "基线 ANC <1.0、肝酶 >3×、或既往 ATD 严重禁忌",
+                "sub": "需改用二线快速降激素桥接根治",
+                "tone": "danger",
+                "next": "res_alt"
+              }
+            ]
+          },
+          "res_preg1": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "孕早期规范切换路线",
+            "title": "孕前 3 月首选 PTU 50–100 mg tid → 满孕 12–14 周即刻换回 MMI!",
+            "summary": "以最低有效量使母体 FT4 贴近非孕参考值上限或略高即可（防压低导致胎儿甲减）；严密每 2–4w 查肝功。",
+            "bullets": [
+              "换药参考比值：PTU 100 mg ≈ MMI 5–10 mg。",
+              "妊娠一过性甲亢 (hCG 相关 GTT，TRAb 阴性且仅早孕轻微升高) 多无需 ATD。",
+              "高滴度 TRAb 孕妇于孕中晚期复测 TRAb 防胎儿/新生儿一过性甲亢。"
+            ],
+            "actions": [
+              {
+                "label": "丙硫氧嘧啶 PTU",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              },
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              }
+            ]
+          },
+          "res_mmi": {
+            "kind": "result",
+            "tone": "teal",
+            "kicker": "Graves 病标准一线处方",
+            "title": "首选甲巯咪唑 (MMI) 按 FT4 倍数分层起量 + β 阻滞剂控心率",
+            "summary": "FT4 1–1.5× → 5–10 mg qd；1.5–2× → 10–20 mg/d；2–3× → 20–30 mg/d。伴支气管哮喘禁用普萘洛尔改地尔硫卓!",
+            "bullets": [
+              "头 4–6w 只看 FT3/FT4 调量（TSH 滞后受抑数月，切勿误加量），入正常每 4–6w 减 30%–50%。",
+              "交待三停红线：突发高热咽痛、黄疸或全皮疹立刻停药当日急查血常规+肝功。",
+              "合并低钾周期性麻痹 (TPP) 温和补钾 + 普萘洛尔 20–40 mg po st；活动性 GO (CAS ≥3) 评估静脉甲泼尼龙 12w 脉冲。"
+            ],
+            "actions": [
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "GO 静脉甲泼尼龙",
+                "kind": "drug",
+                "id": "methylprednisolone_iv"
+              }
+            ]
+          },
+          "res_alt": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "ATD 禁忌快速桥接备术/核素",
+            "title": "禁用 MMI/PTU！改用 普萘洛尔 + 考来烯胺 4g tid + 准备 ¹³¹I 或手术",
+            "summary": "借助考来烯胺切断肠肝循环快速压低 T4/T3 20%–40%，稳定后行 ¹³¹I 放射碘（注意近期拟 ¹³¹I 者勿喝复方碘！）或短程碘剂术前准备全切。",
+            "bullets": [
+              "考来烯胺务必与普萘洛尔、其他必须口服药错开至少 2–4 小时避免全部失效。",
+              "若选择手术切除，术前 7–14 天加服 5% Lugol 5–7 滴 tid 缩小血供。",
+              "若并发活动性中重度 GO 禁止单行 ¹³¹I，优先手术或先予甲泼尼龙稳住眼病。"
+            ],
+            "actions": [
+              {
+                "label": "考来烯胺",
+                "kind": "drug",
+                "id": "cholestyramine"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "复方碘溶液 (仅备术用)",
+                "kind": "drug",
+                "id": "lugol_iodine"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "pathway",
+      "data": {
+        "id": "atd-adverse-handling",
+        "shortTitle": "ATD 不良反应处置",
+        "title": "ATD 治疗期不良反应分级处置流程",
+        "source": "ATA / ETA 临床安全管理共识 · 药学监护规范",
+        "start": "ae1",
+        "nodes": {
+          "ae1": {
+            "kind": "question",
+            "title": "患者服 MMI / PTU 期间出现了哪类异常预警?",
+            "detail": "凡服药期间突发高热、咽痛或肉眼黄疸，第一步永远是先停本次药、当日抽血出结果后再分级处置。",
+            "options": [
+              {
+                "label": "血常规白细胞 / 中性粒细胞下降（或突发高热咽痛）",
+                "sub": "必须严格区分『粒缺』vs『轻度一过性偏低』",
+                "tone": "danger",
+                "next": "ae_wbc"
+              },
+              {
+                "label": "转氨酶升高或胆红素升高（恶心、厌油、黄疸）",
+                "sub": "PTU 警惕暴发肝坏死；MMI 多为胆汁淤积",
+                "tone": "warn",
+                "next": "ae_liver"
+              },
+              {
+                "label": "皮肤红疹瘙痒 / 关节痛 / 紫癜血尿咯血",
+                "sub": "排查单纯药物过敏 vs ANCA 小血管炎",
+                "tone": "blue",
+                "next": "ae_rash"
+              }
+            ]
+          },
+          "ae_wbc": {
+            "kind": "question",
+            "title": "核对中性粒细胞绝对值 (ANC) 与是否伴发热感染",
+            "options": [
+              {
+                "label": "ANC <0.5×10⁹/L（或 <1.0 伴高热咽痛/口腔溃疡）",
+                "sub": "确诊 / 高度疑诊 ATD 相关粒细胞缺乏症",
+                "tone": "danger",
+                "next": "res_agran"
+              },
+              {
+                "label": "WBC 2.5–3.5 且 ANC ≥1.0–1.5，无任何发热咽痛",
+                "sub": "轻中度白细胞减少（Graves 本病也可轻度偏低）",
+                "tone": "warn",
+                "next": "res_mild_wbc"
+              }
+            ]
+          },
+          "res_agran": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "生死急救 · 严禁互换 ATD",
+            "title": "立刻永久停用所有 ATD！隔离 + 抽血培 + 抗假单胞菌广谱抗菌 + G-CSF",
+            "summary": "MMI 与 PTU 之间存在极高比例交叉粒缺！既往任一 ATD 致粒缺者，终身绝对禁止换用另一种 ATD!",
+            "bullets": [
+              "G-CSF 300 μg ih qd 升白，并立即上抗假单胞菌 β-内酰胺（勿等血培结果）。",
+              "等待血象恢复期间控制甲亢：普萘洛尔 + 考来烯胺 4g tid，脱离危象后改 ¹³¹I 或手术根治。"
+            ],
+            "actions": [
+              {
+                "label": "考来烯胺",
+                "kind": "drug",
+                "id": "cholestyramine"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              },
+              {
+                "label": "粒缺伴发热急救 (血液联动)",
+                "kind": "order",
+                "text": "立即永久停用 ATD；保护性隔离；急查血培养；重组人粒细胞集落刺激因子 300μg ih qd"
+              }
+            ]
+          },
+          "res_mild_wbc": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "密切随访保白观察",
+            "title": "ATD 酌情减半 + 加口服升白药（利可君/鲨肝醇），每 3–7 天复查血常规",
+            "summary": "如持续稳定维持在 ANC ≥1.0 且无下降趋势可保留小剂量；若继续阶梯下滑逼近 1.0 则停药改 ¹³¹I。",
+            "bullets": [
+              "交待患者一旦期间突现发热咽痛不等复诊当天急诊停药抽血。",
+              "同时核查未治疗前基线血常规，排除甲状腺毒症本身所致的假性下降。"
+            ],
+            "actions": [
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              }
+            ]
+          },
+          "ae_liver": {
+            "kind": "question",
+            "title": "评估转氨酶升高倍数与胆红素水平",
+            "options": [
+              {
+                "label": "ALT/AST >3–5×ULN 或直接/总胆红素明显升高（现黄疸）",
+                "sub": "急性药物性肝损警报",
+                "tone": "danger",
+                "next": "res_stop_liver"
+              },
+              {
+                "label": "ALT/AST 轻度升高 1–3×ULN，胆红素完全正常",
+                "sub": "排查甲亢本身肝损 vs 轻度药物反应",
+                "tone": "warn",
+                "next": "res_mild_liver"
+              }
+            ]
+          },
+          "res_stop_liver": {
+            "kind": "result",
+            "tone": "danger",
+            "kicker": "立即停药防暴发肝衰",
+            "title": "立即停用当前 ATD（尤其 PTU 绝不可侥幸续服！）+ 保肝退黄",
+            "summary": "PTU 可导致特发性急性暴发性肝细胞坏死；MMI 所致多为可逆性胆汁淤积但均须即停，后续改 ¹³¹I 或手术。",
+            "bullets": [
+              "停 ATD 期间如甲亢较重需安全过渡：普萘洛尔/美托洛尔 + 碳酸锂/短期碘剂（若拟手术）+ 考来烯胺。"
+            ],
+            "actions": [
+              {
+                "label": "考来烯胺",
+                "kind": "drug",
+                "id": "cholestyramine"
+              },
+              {
+                "label": "普萘洛尔",
+                "kind": "drug",
+                "id": "propranolol"
+              }
+            ]
+          },
+          "res_mild_liver": {
+            "kind": "result",
+            "tone": "warn",
+            "kicker": "保肝护航动态盯指标",
+            "title": "减量观察 + 联用保肝药（双环醇/水飞蓟素），每 1–2 周复查肝功",
+            "summary": "未控制甲亢本身即可引起轻度转氨酶升高；随着甲功改善常同步回落，但如上升逼近 3×ULN 立即停药。",
+            "bullets": [
+              "同时排查乙肝/丙肝、脂肪肝或他汀/中药叠加肝毒性。"
+            ],
+            "actions": [
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              }
+            ]
+          },
+          "ae_rash": {
+            "kind": "result",
+            "tone": "blue",
+            "kicker": "皮疹 vs ANCA 血管炎鉴诊",
+            "title": "局部轻疹不停药加抗组胺；紫癜/血尿/关节痛/咯血立即停 PTU 查 ANCA!",
+            "summary": "约 3%–5% 发生轻微荨麻疹瘙痒，加西替利嗪 10 mg qn 多可消退（不耐受也可改另一 ATD）；但长服 PTU 现多系统损伤高度警惕 MPO-ANCA 小血管炎。",
+            "bullets": [
+              "出现大疱剥脱、口腔黏膜破溃或伴高热（SJS/TEN 前兆）任何情况下必须立即永久停药。",
+              "ANCA 血管炎立即永久停 PTU 查 MPO/PR3-ANCA + 尿沉渣 + 胸 CT，按受累程度联用激素。"
+            ],
+            "actions": [
+              {
+                "label": "甲巯咪唑 MMI",
+                "kind": "drug",
+                "id": "methimazole_atd"
+              },
+              {
+                "label": "丙硫氧嘧啶 PTU",
+                "kind": "drug",
+                "id": "propylthiouracil"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-4",
+      "raw": "抗甲状腺与辅助药物全谱实战矩阵",
+      "anchorLabel": "抗甲状腺与辅助药物全谱实战矩阵",
+      "html": "抗甲状腺与辅助药物全谱实战矩阵"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "药物",
+        "代表规格与定位",
+        "分场景起始 · 递增 · 极量",
+        "药代与服药时机",
+        "肝肾与妊娠分层",
+        "禁忌与核心不良反应处置"
+      ],
+      "rows": [
+        [
+          "<strong>甲巯咪唑 (MMI)</strong>",
+          "<code>10 mg</code> / <code>5 mg</code> 片；<strong>非孕普通甲亢一线首选</strong>",
+          "FT4 <code>1–1.5×</code>：<code>5–10 mg qd</code>；<code>1.5–2×</code>：<code>10–20 mg/d</code>；<code>2–3×</code>：<code>20–30 mg/d</code>（极量 <code>≤30–40 mg/d</code>）",
+          "滤泡浓集长达 <code>24h</code>，多数 <strong><code>qd</code> 顿服</strong>（<code>&gt;20mg</code> 可分 <code>bid</code>）",
+          "eGFR <code>&lt;30</code> 慎微减；<strong>孕早期禁</strong>，孕 <code>12–14w</code> 换回 MMI，哺乳 <code>≤20 mg</code> 安全",
+          "<strong>基线 ANC <code>&lt;1.0</code> 或肝酶 <code>&gt;3–5×</code> 禁启</strong>；粒缺 (<code>ANC &lt;0.5</code>) 永久停用且 <strong>严禁换 PTU</strong>；胆汁淤积黄疸停药"
+        ],
+        [
+          "<strong>丙硫氧嘧啶 (PTU)</strong>",
+          "<code>50 mg</code> 片；<strong>限孕早/危象/MMI轻敏</strong>",
+          "孕早：<code>50–100 mg po tid</code>；危象：<strong><code>500–1000 mg</code> 负荷后 <code>250 mg q4h</code></strong>",
+          "半衰期仅 <code>1–2h</code> 必须 <code>tid/q4h</code>；额外阻断外周 <strong><code>T4→T3</code></strong>",
+          "eGFR 慎查尿常规；<strong>孕前 3 月唯一首选</strong>，孕 <code>12–14w</code> 必换回 MMI",
+          "黑框警告 <strong>暴发性肝坏死</strong>（转氨酶 <code>&gt;3×</code> 立刻停）；<strong>MPO-ANCA 血管炎</strong>（血尿紫癜即停）；与 MMI 交叉粒缺"
+        ],
+        [
+          "<strong>普萘洛尔</strong>",
+          "<code>10 mg</code> 片；<strong>控症状兼 TPP/危象一线</strong>",
+          "甲亢：<code>10–40 mg q6–8h</code>；TPP 麻痹：<code>20–40 mg st</code>；危象：<code>60–80 mg q4–6h</code>",
+          "口服 <code>30–60m</code> 起效，<code>q6–8h</code>；<code>≥160 mg/d</code> 轻抑 <strong><code>T4→T3</code></strong>",
+          "经肝首过清除（肝硬化减半至 <code>10mg tid</code> 起）；肾衰免调",
+          "<strong>支气管哮喘、COPD 痉挛、急性左心衰、窦缓/高度 AVB 绝对禁用</strong>；掩盖糖尿病低血糖心悸"
+        ],
+        [
+          "<strong>美托洛尔 / 艾司洛尔</strong>",
+          "琥珀酸/酒石酸美托洛尔；艾司洛尔 <code>100 mg</code> 针",
+          "酒石酸 <code>25–50 mg bid–tid</code> / 琥珀酸 <code>47.5–95 mg qd</code>；ICU 危象艾司洛尔 <code>50–100 μg/kg/min</code> 泵",
+          "选 <strong><code>β₁</code> 选择性</strong>，平缓控静态心率 <code>70–90 bpm</code>",
+          "轻中度肾功免调；哮喘轻微稳定者亦须极谨（重症换地尔硫卓）",
+          "甲功恢复后须 <strong>逐周递减撤停</strong> 防反跳心悸；禁用静脉维拉帕米叠加"
+        ],
+        [
+          "<strong>地尔硫卓</strong>",
+          "<code>30 mg</code> 片；<strong>哮喘禁用 β 阻滞剂时替代</strong>",
+          "<code>30–60 mg po tid</code> 控室率（极量 <code>240–360 mg/d</code>）",
+          "口服起效快，纯控心率不掩哮喘支气管收缩",
+          "重度肝损减量；急性失代偿心衰禁用",
+          "不阻断外周 <code>T4→T3</code> 亦不降交感震颤，但为 <strong>哮喘伴严重甲亢心动过速安全一线替代</strong>"
+        ],
+        [
+          "<strong>复方碘溶液 (Lugol)</strong>",
+          "<code>5% Lugol</code> (<code>~6–8mg</code> 碘/滴)；<code>SSKI</code> (<code>50mg</code>/滴)",
+          "术前 <code>7–14</code> 天：<strong><code>5–7</code> 滴 <code>po tid</code></strong>（递增至 <code>10</code> 滴）；危象：<strong><code>8–10</code> 滴 <code>q6–8h</code></strong>",
+          "Wolff-Chaikoff 效应数小时阻断激素释放并缩减腺体血供；冷水稀释餐后服",
+          "长期超 <code>2w</code> 发生逃逸反跳；孕期仅短期救命",
+          "<strong>危象绝对必须晚于 PTU/MMI ≥1 小时给药！</strong> 近期拟行 ¹³¹I 禁服；单用超 14 天甲亢反跳恶化"
+        ],
+        [
+          "<strong>糖皮质激素</strong>",
+          "氢化可的松 <code>100mg</code> 针；甲泼尼龙 <code>500mg</code> 粉针",
+          "危象：<strong>氢可 <code>100 mg iv q8h</code></strong>；活动 GO：<strong>甲泼尼龙 <code>500 mg qw×6w → 250 mg qw×6w</code></strong>",
+          "氢可兼阻断外周 <code>T4→T3</code> 并覆盖隐匿相对肾上腺不足；GO 脉冲慢滴 <code>&gt;90 min</code>",
+          "肾功免调；活动肝炎/乙肝未抗病毒禁 GO 大剂量脉冲",
+          "GO 脉冲严控单一疗程总累积 <strong><code>&lt;8.0 g</code></strong>（防致死性药肝）；前必查乙肝/T-SPOT/血糖并配 PPI 护胃"
+        ],
+        [
+          "<strong>考来烯胺</strong>",
+          "<code>4 g/袋</code> 散剂；<strong>ATD 禁忌急降激素二线</strong>",
+          "<code>4 g po tid–qid</code>（<code>150 mL</code> 温水搅匀餐前饮服）",
+          "肠腔截断甲状腺素 <strong>肠肝循环</strong>，可额外降血 <code>T4/T3 20%–40%</code>",
+          "肾功注高氯酸；不被吸收孕期相对可用；完全胆道梗阻无效",
+          "<strong>强力吸附几乎所有口服药！必须与 L-T4、华法林、β 阻滞剂、PTU 等错开 ≥2–4 小时服用</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-5",
+      "raw": "病房实战处方与不良反应分级处置",
+      "anchorLabel": "病房实战处方与不良反应分级处置",
+      "html": "病房实战处方与不良反应分级处置"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-6",
+      "raw": "1. 初治分层、减量与停药全流程节奏",
+      "anchorLabel": "1. 初治分层、减量与停药全流程节奏",
+      "html": "1. 初治分层、减量与停药全流程节奏"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>按基线 FT4 倍数精确选 MMI 起始量</strong>：<code>FT4 1–1.5×ULN</code> → <strong><code>5–10 mg/d</code></strong>；<code>1.5–2×ULN</code> → <strong><code>10–20 mg/d</code></strong>；<code>2–3×ULN</code> → <strong><code>20–30 mg/d</code></strong>（重度 <code>&gt;3×</code> 可 <code>30–40 mg/d</code> 分次）。<strong>绝不可一刀切全员开 30 mg！</strong>",
+        "<strong>调量期只盯 <code>FT3 / FT4</code>，勿看 TSH 盲加量</strong>：用药头 <strong><code>4–6 周</code></strong> 复查 <code>FT3、FT4 + 血常规 + 肝功</code>（TSH 滞后受抑常持续数月，此时若误把 TSH 低当未控而加 MMI 必致药源甲减+眼病恶化）。",
+        "<strong>减量期与停药标准</strong>：<code>FT3/FT4</code> 达正常范围即每 <strong><code>4–6 周</code> 减量 <code>30%–50%</code></strong> 至最小有效维持量 <strong><code>2.5–10 mg/d</code></strong>；传统疗程 <strong><code>12–18 个月</code></strong> 且复查 <strong><code>TRAb</code> 转阴</strong>、甲状腺明显缩小方可尝试停药；<strong><code>TRAb</code> 仍高或高复发风险者支持继续 <code>2.5–5 mg/d</code> 长程维持多年</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-7",
+      "raw": "2. ATD 常见与严重不良反应分级处置表（病房高频实操）",
+      "anchorLabel": "2. ATD 常见与严重不良反应分级处置表",
+      "html": "2. ATD 常见与严重不良反应分级处置表（病房高频实操）"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "不良反应",
+        "临床阈值与识别表现",
+        "病房具体处置与停换药规则",
+        "绝对禁忌红线"
+      ],
+      "rows": [
+        [
+          "<strong>轻度皮肤瘙痒/皮疹</strong>",
+          "局部风团瘙痒，无黏膜破溃/水疱/发热",
+          "<strong>无需立即停药</strong>，加用西替利嗪 <code>10 mg qn</code> 或氯雷他定对症多可消退；持续不耐受改换 PTU 或转 ¹³¹I",
+          "出现剥脱皮疹、口腔溃疡、关节肿痛发热立刻停药"
+        ],
+        [
+          "<strong>轻中度白细胞减少</strong>",
+          "<code>WBC 2.5–3.5×10⁹/L</code> 且 <strong><code>ANC ≥1.0–1.5</code></strong>，无发热",
+          "注意未经治疗的 Graves 病本身即可有轻度白细胞偏低！<strong>减半 ATD + 联用利可君/鲨肝醇</strong>，每周 1–2 次复查血常规",
+          "严禁不查 ANC 直接停光致危象，也忌漏掉下降趋势"
+        ],
+        [
+          "<strong>粒细胞缺乏 (致命!)</strong>",
+          "<strong><code>ANC &lt;0.5×10⁹/L</code></strong>（多伴高热 <code>&gt;38.5℃</code> + 急性咽痛）",
+          "<strong>立刻永久停用 ATD</strong> → 单间保护性隔离 → 急抽血培养+即刻静滴广谱抗假单胞菌 β-内酰胺 + <strong>G-CSF <code>300 μg ih qd</code></strong>",
+          "<strong>严禁换用另一种 ATD（MMI 与 PTU 存在严重交叉粒缺！）</strong>，改考来烯胺/β阻滞剂桥接后行 ¹³¹I/手术"
+        ],
+        [
+          "<strong>轻度肝酶升高</strong>",
+          "<code>ALT/AST 1–3×ULN</code>，无黄疸与恶心乏力",
+          "甲亢本身高代谢亦致轻度肝酶高（鉴别原发肝病与胆汁淤积）；减量密切监测 + 加用双环醇/水飞蓟素每 <code>1–2w</code> 复查",
+          "若呈进行性上升逼近 <code>3×ULN</code> 立即停药"
+        ],
+        [
+          "<strong>中重度药肝/黄疸</strong>",
+          "<strong><code>ALT/AST &gt;3–5×ULN</code> 或胆红素明显升高</strong>",
+          "<strong>立刻停用 ATD</strong>（尤其 PTU 暴发肝细胞坏死风险极高！）+ 积极保肝退黄；需强力控甲亢时转行 <strong>考来烯胺 + 普萘洛尔</strong> 准备 ¹³¹I/手术",
+          "绝不抱侥幸继续服 PTU（可迅速恶化至急性肝衰竭）"
+        ],
+        [
+          "<strong>ANCA 相关血管炎</strong>",
+          "长服 PTU (<code>&gt;6–18 月</code>) 后现紫癜皮疹、血尿蛋白尿、关节痛、咯血",
+          "急查 <strong>MPO-ANCA / PR3-ANCA + 尿常规 + 胸 CT</strong>；<strong>立刻永久停 PTU</strong>，按肾/肺受累程度联合糖皮质激素免疫抑制",
+          "勿误当普通皮疹或风湿关节炎继续吃 PTU"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-8",
+      "raw": "3. 五大特殊临床场景精准处方",
+      "anchorLabel": "3. 五大特殊临床场景精准处方",
+      "html": "3. 五大特殊临床场景精准处方"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>妊娠分期换药与哺乳边界</strong>：孕前尽量先控稳再孕（或备孕直接换 PTU）；<strong>孕早期（≤12–14 周）用最低有效量 PTU (<code>50–100 mg tid</code>)</strong> 使母体 <code>FT4</code> 贴近正常上限或略高于非孕上限即可（禁压至偏低致胎儿甲减）；<strong>满孕 <code>12–14 周</code> 即刻换回 MMI</strong>（按 <code>PTU 100 mg ≈ MMI 5–10 mg</code> 换算）规避后期肝衰竭；<strong>哺乳期 MMI <code>≤20 mg/d</code>（分次哺乳后即服）安全</strong>，无需断奶。",
+        "<strong>甲亢低钾周期性麻痹 (TPP)</strong>：突发双下肢软瘫伴低钾 (<code>&lt;2.5 mmol/L</code>)，给药核心为 <strong>温和低速补钾（防数小时后胞外移回触发灾难性反跳高钾！）+ 立刻口服普萘洛尔 <code>20–40 mg</code></strong> 直接阻断 β₂ 驱动的 <code>Na⁺/K⁺-ATP</code> 酶内流，常于 <code>1–2h</code> 内快速复肌力。",
+        "<strong>术前准备双路径</strong>：① 常规：MMI 控至甲功正常 → 术前 <strong><code>7–14 天</code> 加服 <code>5% Lugol 5–7 滴 tid</code></strong> 缩血供；② ATD 粒缺/药肝禁忌急需快切：<strong>普萘洛尔 + 考来烯胺 <code>4g tid</code> + 氢可/倍他米松 + 术前 <code>7–10 天</code> 碘剂</strong> 迅速降激素备术。",
+        "<strong>¹³¹I 治疗前停药窗与 GO 护眼</strong>：行 ¹³¹I 放射治疗前 <strong><code>3–7 天</code> 停用 MMI/PTU</strong> 恢复摄碘（术后 <code>3–7 天</code> 可短恢复保护防一过性放射性甲状腺炎危象）；<strong>轻度活动性 GO 行 ¹³¹I 须同时予口服泼尼松 (<code>0.3–0.5 mg/kg/d</code> 起逐月减停) 护眼</strong>，中重度活动 GO 禁直接 ¹³¹I。",
+        "<strong>甲状腺危象 5 步绝对给药顺序</strong>：<strong>① 先抑制合成 (<code>PTU 500–1000 mg</code> 负荷，继以 <code>250 mg q4h</code>)</strong> → <strong>② 严等 <code>≥1 小时</code> 后给碘阻断释放 (<code>5% Lugol 10 滴 q6–8h</code>)</strong> → <strong>③ β 阻滞剂控心率 (<code>普萘洛尔 60–80 mg q4–6h</code> 或 ICU 艾司洛尔静泵)</strong> → <strong>④ <code>氢化可的松 100 mg iv q8h</code>（阻转化+防相对肾上腺不足）</strong> → <strong>⑤ 物理+对乙酰氨基酚降温（严禁用阿司匹林防置换游离 T4!）+ 治诱因（感染/心衰）</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "q-9",
+      "raw": "4. 高频病房难题：甲亢房颤抗凝转复、亚临床甲亢与眼病分层方案",
+      "anchorLabel": "4. 高频病房难题：甲亢房颤抗凝转复、亚临床甲亢与眼病分层方案",
+      "html": "4. 高频病房难题：甲亢房颤抗凝转复、亚临床甲亢与眼病分层方案"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床场景",
+        "触发条件与评估核心",
+        "指南推荐精准处方"
+      ],
+      "rows": [
+        [
+          "<strong>甲亢合并心房颤动</strong>",
+          "甲亢高凝态使房颤血栓风险上升；首先计算 <code>CHA₂DS₂-VASc</code> 与 <code>HAS-BLED</code> 评分",
+          "<strong>控室率首选 β 阻滞剂</strong>（合并 HFrEF 慎用负性肌力药，改低量地高辛/艾司洛尔滴定）；<strong>抗凝指征同非甲亢房颤</strong>（华法林对甲亢患者敏感且随甲功变化剧烈，若用 DOAC 更稳妥）；<strong>甲功恢复正常并维持稳定 3–4 个月前暂缓电复律</strong>（未控甲亢强行复律极易复发）"
+        ],
+        [
+          "<strong>亚临床甲亢</strong>",
+          "<code>TSH</code> 低于下限而 <code>FT3/FT4</code> 在正常范围（排除 NTI、大剂量激素与多巴胺）",
+          "<strong><code>TSH &lt;0.1 mIU/L</code> 且 <code>≥65</code> 岁、合并心脏病/房颤、骨质疏松、绝经后或有症状</strong> → 强烈推荐治疗（MMI 或 ¹³¹I）；<code>TSH 0.1–0.39 mIU/L</code> 无合并症中青年 → 每 <code>6–12</code> 月随访甲功及超声排查自主功能结节"
+        ],
+        [
+          "<strong>轻度活动性 Graves 眼病</strong>",
+          "轻微睑裂开大/畏光流泪，<code>CAS</code> 多 <code>1–2</code> 分，不显著影响日常生活",
+          "<strong>绝对戒烟</strong> + 日间无防腐剂人工泪液/夜间眼膏 + 高枕；伴活动早期加服 <strong>硒酵母片 <code>100 μg bid × 6 个月</code></strong>（不可予全身大剂量激素）"
+        ],
+        [
+          "<strong>中重度活动性 GO</strong>",
+          "明显软组织红肿、复视、突眼 <code>≥3 mm</code> 且 <strong><code>CAS ≥3/7</code></strong>",
+          "一线 <strong>静脉甲泼尼龙 12 周脉冲（<code>500 mg qw × 6w → 250 mg qw × 6w</code>，总 <code>4.5 g</code>，严控终生 <code>&lt;8 g</code>）</strong> ± <strong>吗替麦考酚酯 <code>500 mg bid × 24w</code></strong>；对显著突眼与复视优先考虑 <strong>IGF-1R 单抗（替妥尤单抗）</strong>"
+        ],
+        [
+          "<strong>威胁视力 DON / 角膜溃</strong>",
+          "视力骤降、色觉丧失、视盘水肿、<code>RAPD(+)</code> 或严重兔眼角膜穿孔风险",
+          "<strong>急诊静脉甲泼尼龙 <code>500–1000 mg qd × 3 天</code></strong>，72h 无逆转即刻行 <strong>急诊眼眶减压术</strong>；暴露角膜立即湿房护眼+泪点栓塞/睑缘缝合"
+        ],
+        [
+          "<strong>¹³¹I 治疗后避孕与甲减监测</strong>",
+          "核素治疗育龄期患者及 <code>4–12</code> 周转归窗",
+          "育龄男女行 ¹³¹I 后至少 <strong>严格避孕 <code>6 个月</code></strong>；术后第 <code>4–8 周</code> 起密集复查甲功，一旦 <code>FT4</code> 落入下限或 TSH 转升尽早启动 L-T4，避免拖入重度甲减反诱发 GO 恶化！"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-10",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>支持长程低剂量 MMI 维持（ATA / ETA 最新共识）</strong>：过去一律要求吃满 <code>18</code> 个月就强制停药导致 <code>40%–50%</code> 患者复发；现明确推荐耐受良好且 <code>TRAb</code> 尚未转阴或高复发风险者，继续 <strong><code>MMI 2.5–5 mg/d</code> 长期维持数年</strong>，安全性极高且缓解率显著优于反复停药复治。",
+        "<strong>Graves 眼病 (GO) 靶向治疗跃迁</strong>：全面戒烟仍为首位干预；中重度活动期 (<code>CAS ≥3</code>) 一线予 <strong>静脉甲泼尼龙 12 周脉冲 (<code>总累积 &lt;8 g</code>)</strong>，可联用吗替麦考酚酯增效防复发；<strong>IGF-1R 单抗（替妥尤单抗 Teprotumumab）</strong> 作为划时代靶向药，在显著回缩突眼度及改善复视方面取代大量二线眼眶手术。",
+        "<strong>警惕 ICI 免疫治疗相关性甲状腺毒症</strong>：肿瘤患者使用 PD-1/PD-L1 单抗后 <code>4–8 周</code> 突现 TSH 降低伴 FT4 升高，绝大多数属于 <strong>一过性破坏性甲状腺炎</strong>（随后常于 <code>4–12 周</code> 快速演变为永久甲减需 L-T4 替代），只需短期普萘洛尔对症，<strong>切勿错开 MMI/PTU</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-11",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "抗甲状腺药与甲亢六大临床死线",
+      "bodyHtml": "- 甲亢危象抢救顺序错为“先给碘溶液再给 PTU”：外源碘未封闭合成前直接大量涌入甲状腺变成新激素原料，令危象火上浇油！<br>- 服 MMI 或 PTU 期间突发高热、咽痛未当日停药急查血常规：一旦确诊粒缺 (<code>ANC &lt;0.5</code>) <strong>严禁换用另一种 ATD</strong>（严重交叉致死）。<br>- 服 PTU 期间转氨酶升超 <strong><code>3×ULN</code></strong> 或现黄疸仍盲目减量继续吃：PTU 暴发性肝坏死进展极快且可致死或需肝移植。<br>- 将亚甲炎、无痛炎或 TRAb 阴性 ICI 破坏性甲状腺炎误诊为 Graves 病开用 MMI/PTU，既无效又白白承受粒缺/药肝风险，且加速滑入重度甲减。<br>- 甲亢危象降温时使用 <strong>阿司匹林等水杨酸类</strong>：水杨酸与甲状腺素结合球蛋白 (TBG) 竞争结合位点，瞬间释放大量游离甲状腺激素加剧风暴！<br>- 活动性中重度 Graves 眼病未先控制或未予糖皮质激素保护即行 ¹³¹I 放射治疗，可诱发眼病急性暴发甚至压迫视神经失明。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状腺毒症指血循环中游离甲状腺激素 (<code>FT4/FT3</code>) 过多作用于全身靶器官 <strong>核受体 TRα（心脏、骨骼肌、脂肪主导）与 TRβ（垂体负反馈、肝脏降胆固醇主导）</strong> 引起的兴奋性与高代谢综合征。按《实用内科学（第 16 版）》发病机制严格分为两大病因类别及四步合成转化生理："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>甲状腺腺体激素合成与分泌亢进（真性甲亢，RAIU 升高）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>Graves 病（毒性弥漫性甲状腺肿，占 <code>80%–85%</code>）</strong>：器官特异性自身免疫病，TRAb 可细分为 <strong>刺激性抗体 (TSAb，占主导模拟 TSH 激活 Gs-cAMP 通路)</strong>、阻断性抗体 (TBAb) 及中性抗体（动态漂移可导致少数 Graves 与自免甲减相互转化）。同时眶后前脂肪细胞与成纤维细胞高表达 <strong>TSHR 与 IGF-1R 形成功能复合物</strong>，在细胞因子驱使下过度分泌亲水性糖胺聚糖（透明质酸），引发眼外肌肥大与球后脂肪增生，即 Graves 眼病 (GO)。",
+        "<strong>毒性多结节性甲状腺肿 (TMNG) 与自主功能性甲状腺腺瘤 (Plummer 病)</strong>：多见于长期缺碘地区中老年人，因滤泡上皮 <strong>TSHR 或 Gsα 基因体细胞获得性突变</strong> 脱离垂体 TSH 调控自主过度泌素。",
+        "<strong>hCG 相关性与垂体性甲亢</strong>：妊娠早期 hCG 峰值与 TSH 亚基结构相似（妊娠一过性甲状腺毒症 GTT）及葡萄胎；极罕见为 <strong>垂体 TSH 瘤</strong>（自主分泌过多 TSH 致 FT4/FT3 升高而 TSH 不受抑）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>甲状腺滤泡破坏性漏出或外源性激素过多（非合成亢进，RAIU 极低）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "见于 <strong>亚急性甲状腺炎</strong>（多继发于病毒感染后肉芽肿性破坏滤泡释放储存激素）、<strong>无痛性/产后甲状腺炎</strong>（自身免疫淋巴细胞破坏）、<strong>胺碘酮诱发 2 型甲状腺炎 (AIT 2 型)</strong> 与 <strong>ICI 免疫检查点抑制剂破坏性炎</strong>，以及隐蔽 <strong>外源过量服左甲状腺素（药源性甲状腺毒症，TG 极低！）</strong>。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>甲状腺激素合成、释放与外周脱碘激活 4 大分子步骤</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>① 摄碘（钠-碘同向转运体 NIS）</strong>：滤泡基底膜高表达 <code>NIS</code> 逆浓度梯度主动摄取循环碘离子；<strong>高氯酸钾与过量碘负荷（Wolff-Chaikoff 效应）</strong> 可竞争或短暂抑制该步骤。",
+        "<strong>② 氧化、有机化与偶联（甲状腺过氧化物酶 TPO）</strong>：顶端膜 <code>TPO</code> 在 H₂O₂ 协助下将碘离子氧化后接至甲状腺球蛋白 (Tg) 酪氨酸残基形成 MIT/DIT，再偶联生成 <code>T4 (2×DIT)</code> 与 <code>T3 (MIT+DIT)</code> 储于胶质——<strong>甲巯咪唑 (MMI) 与 PTU 均阻断 TPO 催化环节</strong>，因此对胶质内已储存的现成激素无效，必须服药 <strong><code>2–4 周</code> 待库存耗尽</strong> 才完全起效。",
+        "<strong>③ 蛋白水解与释放入血</strong>：经溶酶体水解 Tg 释放 T4/T3；<strong>大剂量碘剂（Lugol 液）在 ≥1h 先封闭合成后</strong> 能强力抑制 Tg 水解与腺体血流，用于危象与术前急救。",
+        "<strong>④ 外周 5'-脱碘酶转化（<code>D1 / D2 → T3</code>；<code>D3 → rT3</code>）</strong>：腺体直接分泌中 <code>80%–90%</code> 为前体激素 T4，循环中发挥强大生物活性的 T3 约 <strong><code>80%</code></strong> 依靠外周肝/肾 <code>D1</code> 与脑/垂体/骨骼肌 <code>D2</code> 脱碘生成；<strong>PTU、大剂量糖皮质激素（氢化可的松/甲泼尼龙）与大剂量普萘洛尔</strong> 均抑制 <code>D1</code> 阻断 <code>T4 → T3</code>，构成了甲亢危象抢救联用的核心药理基础；而胎盘及重症非甲状腺疾病 (NTI) 高表达 <code>D3</code> 将 T4 灭活为无活性的反 T3 (<code>rT3</code>)。"
+      ]
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart TD\n  A[\"下丘脑 TRH → 腺垂体 TSH (受 FT4/FT3 负反馈)\"] --> B[\"滤泡 TSHR：Graves 病 TSAb 伪装持续激活\"]\n  B --> C[\"① NIS 摄碘：高氯酸钾/过量碘短暂抑制\"]\n  C --> D[\"② TPO 氧化偶联合成 T4/T3：MMI/PTU 阻断 (耗库存 2–4w)\"]\n  D --> E[\"③ Tg 水解排泌入血：≥1h 后给 Lugol 碘封闭\"]\n  E --> F[\"④ 外周 D1/D2 脱碘 T4→T3：PTU + 激素 + 普萘洛尔阻断\"]"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-1",
+      "raw": "甲状腺激素合成、释放与外周转化四步靶点汇总表",
+      "anchorLabel": "甲状腺激素合成、释放与外周转化四步靶点汇总表",
+      "html": "甲状腺激素合成、释放与外周转化四步靶点汇总表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "生理环节",
+        "核心分子 / 酶",
+        "对应阻断药物",
+        "起效窗与危象次序要点"
+      ],
+      "rows": [
+        [
+          "<strong>① 碘主动摄取与富集</strong>",
+          "基底膜 <strong>钠-碘同向转运体 (NIS)</strong>",
+          "高氯酸钾（偶用 AIT-1 型）、大剂量碘",
+          "未先封合成即盲目补碘会让腺体合成更多新激素，加剧风暴"
+        ],
+        [
+          "<strong>② 氧化有机化与偶联</strong>",
+          "顶端膜 <strong>甲状腺过氧化物酶 (TPO)</strong>",
+          "<strong>甲巯咪唑 MMI、丙硫氧嘧啶 PTU</strong>",
+          "对胶质内已合成库存无效，<strong>常规需 <code>2–4 周</code> 耗竭库存</strong>；危象 <strong>第 ① 步先予 PTU</strong>"
+        ],
+        [
+          "<strong>③ 胶质蛋白水解释放</strong>",
+          "溶酶体酶分解 <strong>甲状腺球蛋白 (Tg)</strong>",
+          "<strong>5% 复方碘溶液 (Lugol)</strong> / 碘化钾",
+          "<strong>必须晚于 PTU <code>≥1 小时</code> 再给</strong>！迅速封闭腺体激素释放并缩血管备术"
+        ],
+        [
+          "<strong>④ 外周 5'-脱碘与靶效应</strong>",
+          "<strong>D1/D2</strong>（<code>T4→T3</code>）；<strong>D3</strong> 灭活为 <code>rT3</code>；<strong>TRα/β + GO IGF-1R</strong>",
+          "<strong>PTU + 氢化可的松 + 普萘洛尔</strong>；GO 靶向 IGF-1R 单抗",
+          "危象同步阻断外周 <code>80%</code> 活性 T3 来源；β 阻滞剂快速截断 TRα 介导的交感风暴"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "临床表现、体征与特殊类型",
+      "anchorLabel": "临床表现、体征与特殊类型",
+      "html": "临床表现、体征与特殊类型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高代谢与多系统损伤症候群</strong>：怕热多汗、皮肤温暖潮湿、心悸静息窦速（<strong>睡眠时心率仍不下降</strong>是与神经官能症鉴诊要点）、食欲亢进但体重骤减；因 T3 通过 <strong>TRβ 加速肝脏 LDL-R 清除胆固醇</strong> 常呈明显 <strong>低 LDL-C</strong>；同时 T3 加速骨转换伴 <strong>高骨钙吸收与高尿钙</strong> 致继发性骨质疏松；近端肌病致蹲起与上楼困难。",
+        "<strong>Graves 病三大特征性体征</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>弥漫性对称性甲状腺肿</strong>：质软或韧、无压痛，上下极可触及震颤并闻及连续性 <strong>血管杂音</strong>（极具特征性）。",
+        "<strong>良性眼征 vs 浸润性 Graves 眼病 (GO)</strong>："
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "经典眼征名称",
+        "床旁查体特征与操作手法",
+        "临床意义与机制鉴别"
+      ],
+      "rows": [
+        [
+          "<strong>Stellwag 征</strong>",
+          "瞬目明显减少，呈凝视呆滞貌",
+          "交感神经兴奋+提上睑肌张力增高（良性征，控好甲功多可逆）"
+        ],
+        [
+          "<strong>Dalrymple 征</strong>",
+          "上睑挛缩，眼裂显著增宽，角膜上缘露白",
+          "上下睑退缩常致夜间闭目不全（需注意夜间涂眼膏护角膜）"
+        ],
+        [
+          "<strong>von Graefe 征</strong>",
+          "眼球向下看时，上眼睑不能同步随之下垂而露白",
+          "最经典动眼检查阳性征之一，提示提上睑肌痉挛"
+        ],
+        [
+          "<strong>Joffroy 征</strong>",
+          "眼球向上看时，前额皮肤不随之上皱形成额纹",
+          "与正常人抬头上视额肌代偿收缩明显不同"
+        ],
+        [
+          "<strong>Möbius 征</strong>",
+          "双眼向近处鼻尖聚视（集合运动）时内直肌无力向外偏斜",
+          "眼外肌轻度协调减退（若同时伴明显复视/受限需警惕 GO 肌炎纤维化）"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>胫前黏液性水肿与甲状腺肢端病</strong>：见于约 <code>5%</code> 患者，好发胫前下 1/3 暗红/肤色橘皮样无压陷斑块结节（高滴度 TSAb 与成纤维细胞激活产物）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>容易漏诊的特殊临床类型</strong>：",
+        "<strong>淡漠型甲亢</strong>：多见于高龄老年人，无突眼无明显高代谢亢奋，反表现为 <strong>明显消瘦乏力、神情淡漠抑郁、厌食腹泻、突现不明原因房颤或心衰</strong>，极易误诊为消化道恶性肿瘤或冠心病！",
+        "<strong>甲亢性心脏病</strong>：长期高排血量与快速房颤诱发心脏扩大、心力衰竭甚至重度三尖瓣反流（规范治好甲亢后部分患者心脏重构与房颤可逆转）。",
+        "<strong>T3 型与亚临床甲亢</strong>：T3 型表现为 <code>TSH ↓ + FT3 ↑</code> 但 <code>FT4 正常</code>；亚临床甲亢仅 <strong><code>TSH ↓</code> 而 FT3/FT4 均正常</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "实验室、核医学与影像检查实操",
+      "anchorLabel": "实验室、核医学与影像检查实操",
+      "html": "实验室、核医学与影像检查实操"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>甲状腺功能测定与分析干扰排雷</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高敏 TSH</strong> 是筛查最敏感指针（对数级放大：FT4 翻 1 倍，TSH 可降百倍）；诊断依赖同步测 <strong>FT4、FT3</strong>（排除雌激素/妊娠所致甲状腺素结合球蛋白 TBG 升高引发的假性 TT4 升高）。"
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "干扰或假象类型",
+        "化验单欺骗性假象特征",
+        "机制与床旁快速排雷方法"
+      ],
+      "rows": [
+        [
+          "<strong>大剂量生物素 (B7)</strong>",
+          "<code>TSH 极低 + FT4/FT3 极高 + TRAb 假阳</code>（完美假甲亢）",
+          "美发指甲保健品含大剂量生物素干扰链霉亲和素免疫法 → <strong>停服生物素 <code>≥48–72h</code> 后重抽</strong>"
+        ],
+        [
+          "<strong>肝素体内干扰</strong>",
+          "普通病房肝素/低分子肝素抽血现 <code>FT4</code> 莫名偏高而无甲亢貌",
+          "肝素激活脂蛋白脂酶生成游离脂肪酸 (FFA) 体外置换蛋白结合 T4 → <strong>改平衡透析法或查 TSH</strong>"
+        ],
+        [
+          "<strong>异嗜性抗体 / FDH</strong>",
+          "<code>TSH</code> 不降或轻升 + <code>FT4</code> 显著升高（易误判 TSH 瘤）",
+          "先加聚乙二醇 (PEG) 沉淀或换免疫测定平台，联合 <strong>SHBG + TRH/垂体 MRI + 家族史</strong> 鉴甲状腺激素抵抗/FDH"
+        ],
+        [
+          "<strong>非甲状腺疾病 (NTI)</strong>",
+          "ICU 重症患者出现 <code>FT3↓↓</code>、<code>rT3↑↑</code>、恢复期 <code>TSH</code> 一过性反跳波动",
+          "急性应激抑制 <code>D1</code> 兼 <code>D3</code> 激活所致保护性下调，<strong>无指征不轻易查甲功或误给 L-T4 / ATD</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>TRAb 与甲状腺自身抗体</strong>：<strong>TRAb</strong> 诊断 Graves 病灵敏度与特异度均 <strong><code>&gt;95%</code></strong>，且停药时 TRAb 越低复发率越低（妊娠期母体高滴度 TRAb 可过胎盘致胎儿/新生儿一过性甲亢，妊娠中晚期须复测）。",
+        "<strong>影像与核医学检查实操</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高频彩超</strong>：Graves 病呈现典型弥漫回声不均伴极丰富血流信号——<strong>“甲状腺火海征 (Inferno)”</strong>；同时筛查合并结节。",
+        "<strong>¹³¹I 摄碘率 (RAIU) 与 ⁹⁹ᵐTc 核素显像</strong>：须停含碘饮食/造影剂/碘液 <code>2–4 周</code>、停 ATD <code>3–7 天</code>；真性甲亢 <strong>摄碘率显著升高且峰值前移</strong>（高功能腺瘤示“热结节 + 周围组织受抑”）；破坏性甲状腺炎 <strong>摄碘率极度低平 (<code>&lt;2%–5%</code>)</strong> 呈现典型“<strong>激素升高与摄碘率分离</strong>”现象。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "诊断思路与系统鉴别诊断",
+      "anchorLabel": "诊断思路与系统鉴别诊断",
+      "html": "诊断思路与系统鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart TD\n  A[\"TSH 降低 + FT3/FT4 升高<br>(先排除生物素等免疫检测干扰)\"] --> B[\"查 TRAb + 甲状腺彩超血流<br>(必要时 131I 摄碘率/核素显像)\"]\n  B -- \"TRAb(+) 或弥漫火海征/高摄碘\" --> C[\"Graves病: 评估ANC/肝功/妊娠/眼病<br>MMI首选 (孕早期选PTU) + β阻滞剂\"]\n  B -- \"TRAb(-) 且单/多发热结节\" --> D[\"TMNG / 自主功能腺瘤<br>131I 放射碘或手术根治为主\"]\n  B -- \"TRAb(-) 且低摄碘/血流稀疏\" --> E[\"破坏性甲状腺炎 / 外源药源性<br>亚甲炎(痛+ESR↑)/ICI炎: 禁用ATD!\"]\n  A -- \"罕见 TSH 正常或升高 + FT4/FT3 升高\" --> F[\"排检测干扰与药物后查垂体 MRI<br>鉴别垂体 TSH 瘤 vs 激素抵抗\"]"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-5",
+      "raw": "常见甲状腺毒症系统鉴别表",
+      "anchorLabel": "常见甲状腺毒症系统鉴别表",
+      "html": "常见甲状腺毒症系统鉴别表"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "病型 / 维度",
+        "Graves 病",
+        "毒性结节/自主腺瘤",
+        "亚急性甲状腺炎",
+        "无痛性/ICI 甲状腺炎",
+        "胺碘酮 AIT 1 vs 2 型",
+        "垂体 TSH 瘤"
+      ],
+      "rows": [
+        [
+          "<strong>甲状腺疼痛触痛</strong>",
+          "无",
+          "无",
+          "<strong>剧烈颈痛放射耳颌，拒按</strong>",
+          "无",
+          "无（2 型偶微胀）",
+          "无"
+        ],
+        [
+          "<strong>TRAb 抗体</strong>",
+          "<strong>阳性 (<code>&gt;95%</code>)</strong>",
+          "阴性",
+          "阴性",
+          "阴性（TPOAb 常阳）",
+          "1 型可阳 / 2 型阴",
+          "阴性"
+        ],
+        [
+          "<strong>血沉 ESR / CRP</strong>",
+          "正常",
+          "正常",
+          "<strong>显著升高 (<code>&gt;50 mm/h</code>)</strong>",
+          "正常或轻升",
+          "正常",
+          "正常"
+        ],
+        [
+          "<strong>彩超血流与 ¹³¹I 摄碘</strong>",
+          "<strong>火海征，摄碘显著↑</strong>",
+          "热结节聚焦摄碘",
+          "<strong>低回声冷区，摄碘极低 (<code>&lt;5%</code>)</strong>",
+          "血流稀少，摄碘极低",
+          "1 型血流↑ / 2 型血流极少",
+          "弥漫增生，高摄碘"
+        ],
+        [
+          "<strong>临床核心治法</strong>",
+          "ATD / ¹³¹I / 手术",
+          "<strong>¹³¹I 或手术为主</strong>（ATD 难停药）",
+          "<strong>禁用 ATD</strong>！NSAID 或泼尼松短期",
+          "<strong>禁用 ATD</strong>！普萘洛尔等随访甲减",
+          "1 型 ATD+高氯酸；<strong>2 型泼尼松</strong>",
+          "经蝶手术切除（术前生长抑素类似物降激素）"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-6",
+      "raw": "治疗原则、预后与跨科联动",
+      "anchorLabel": "治疗原则、预后与跨科联动",
+      "html": "治疗原则、预后与跨科联动"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "anchor": "s-7",
+      "raw": "Graves 病三大经典根治/控制方案对比",
+      "anchorLabel": "Graves 病三大经典根治/控制方案对比",
+      "html": "Graves 病三大经典根治/控制方案对比"
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "维度",
+        "抗甲状腺药物 (ATD)",
+        "¹³¹I 放射性核素治疗",
+        "甲状腺次全/全切除术"
+      ],
+      "rows": [
+        [
+          "<strong>首选适用人群</strong>",
+          "非孕中轻度、小甲状腺、低 TRAb、儿童青少年、妊娠期",
+          "成人复发、ATD 过敏/粒缺/药肝禁忌、自主功能结节/TMNG、甲亢心",
+          "<strong>显著压迫气管、巨大甲状腺肿 (<code>&gt;80 g</code>)、疑并恶变、中重度活动 GO 禁忌核素、孕中期 ATD 失控</strong>"
+        ],
+        [
+          "<strong>优势与复发率</strong>",
+          "保留甲状腺功能无需终生吃优甲乐；但停药后总体 <strong>复发率 <code>40%–50%</code></strong>",
+          "一次/二次治愈率 <code>&gt;85%–90%</code>；简便经济",
+          "解除压迫最快最彻底，治愈率 <code>&gt;95%</code>"
+        ],
+        [
+          "<strong>主要禁忌与并发症</strong>",
+          "粒缺、暴发药肝 (PTU)、ANCA 血管炎；需频繁复查监测",
+          "<strong>妊娠哺乳绝对禁用</strong>；<strong>中重度活动 GO 禁用</strong>；远期多数发展为 <strong>甲减需终生 L-T4</strong>",
+          "须严格术前准备达甲功平稳+碘剂防危象；喉返神经/甲状旁腺损伤与术后甲减风险"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>随访与跨科联动</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>心内科</strong>：对不明原因新发心房颤动必查甲功（约 <code>10%–15%</code> 隐匿甲亢首现房颤）；注意甲亢未纠正前直接抗凝转复易复发且华法林剂量随甲功骤变。",
+        "<strong>眼科与核医学科</strong>：建立 <strong>内分泌-眼科联合 Graves 眼病门诊</strong>，同步分级 CAS 活动度与 NOSPECS 严重度；严格把控 ¹³¹I 治疗前活动眼病的激素保护及放射防护育龄宣教。",
+        "<strong>产科</strong>：协同孕期每 <code>4 周</code> 监测 FT4/TSH 与 TRAb，严防新生儿一过性甲亢或甲减。"
+      ]
+    }
+  ]
+}

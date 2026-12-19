@@ -1,0 +1,988 @@
+{
+  "version": "2.0",
+  "standard": "《实用内科学（第 16 版）》标准章节目录（融合最新国内外指南）",
+  "departments": {
+    "cardio": [
+      {
+        "chapter": "心力衰竭",
+        "diseases": [
+          {
+            "name": "慢性心力衰竭",
+            "icdCodes": [
+              "I50.900"
+            ],
+            "topicId": "cardio-hf",
+            "brief": "四联基石用药滴定与容量管理"
+          },
+          {
+            "name": "急性左心衰竭",
+            "icdCodes": [
+              "I50.100"
+            ],
+            "scriptId": "acute-heart-failure",
+            "brief": "利尿扩血管与呼吸支持抢救"
+          }
+        ]
+      },
+      {
+        "chapter": "心律失常",
+        "diseases": [
+          {
+            "name": "心房颤动",
+            "icdCodes": [
+              "I48.901"
+            ],
+            "topicId": "cardio-af",
+            "brief": "抗凝评估与快室率急诊控制"
+          },
+          {
+            "name": "室性心动过速与室颤",
+            "icdCodes": [
+              "I47.200",
+              "I46.900"
+            ],
+            "scriptId": "acls",
+            "brief": "除颤复律与胺碘酮负荷方案"
+          },
+          {
+            "name": "房室传导阻滞",
+            "icdCodes": [
+              "I44.200"
+            ],
+            "brief": "高度阻滞阿托品、异丙肾与起搏指征"
+          }
+        ]
+      },
+      {
+        "chapter": "原发性与继发性高血压",
+        "diseases": [
+          {
+            "name": "原发性高血压",
+            "icdCodes": [
+              "I10.x00",
+              "I10.x03",
+              "I10.x04",
+              "I10.x05"
+            ],
+            "topicId": "cardio-htn",
+            "brief": "靶标分层、五类一线联用与继发筛查"
+          },
+          {
+            "name": "高血压急症",
+            "icdCodes": [
+              "I10.x10",
+              "I10.x06"
+            ],
+            "scriptId": "hypertensive-emergency",
+            "brief": "微泵平稳降压与靶器官保护红线"
+          }
+        ]
+      },
+      {
+        "chapter": "冠状动脉性心脏病",
+        "diseases": [
+          {
+            "name": "慢性冠脉综合征与心绞痛",
+            "icdCodes": [
+              "I20.000",
+              "I25.103"
+            ],
+            "brief": "双抗、调脂强化靶标与负荷评估"
+          },
+          {
+            "name": "急性心肌梗死",
+            "icdCodes": [
+              "I21.900"
+            ],
+            "brief": "10分钟心电图、急诊再灌注与抗栓禁忌"
+          }
+        ]
+      },
+      {
+        "chapter": "大血管与瓣膜病",
+        "diseases": [
+          {
+            "name": "主动脉夹层",
+            "icdCodes": [
+              "I71.000"
+            ],
+            "brief": "先降心率后控压、禁抗栓与急诊 CTA"
+          },
+          {
+            "name": "心脏瓣膜病与机械瓣术后",
+            "icdCodes": [
+              "Z95.200"
+            ],
+            "brief": "机械瓣仅用华法林及 INR 目标控制"
+          }
+        ]
+      }
+    ],
+    "pulm": [
+      {
+        "chapter": "肺部感染性疾病",
+        "diseases": [
+          {
+            "name": "社区获得性肺炎",
+            "icdCodes": [
+              "J18.900",
+              "J15.902"
+            ],
+            "topicId": "infect-cap-sepsis",
+            "brief": "CURB-65 分层、经验抗菌与肾损调量"
+          }
+        ]
+      },
+      {
+        "chapter": "气道阻塞性疾病",
+        "diseases": [
+          {
+            "name": "慢性阻塞性肺疾病",
+            "icdCodes": [
+              "J44.100"
+            ],
+            "topicId": "pulm-aecopd",
+            "brief": "控制性氧疗 SpO₂ 88–92% 与无创通气"
+          },
+          {
+            "name": "支气管哮喘",
+            "icdCodes": [
+              "J45.903"
+            ],
+            "brief": "吸入激素基石与重度发作激素支扩抢救"
+          },
+          {
+            "name": "支气管扩张症",
+            "icdCodes": [
+              "J47.x00"
+            ],
+            "brief": "体位引流排痰与铜绿假单胞菌覆盖"
+          }
+        ]
+      },
+      {
+        "chapter": "肺循环与胸膜疾病",
+        "diseases": [
+          {
+            "name": "肺血栓栓塞症",
+            "icdCodes": [
+              "I26.900"
+            ],
+            "topicId": "pulm-pe",
+            "brief": "危险分层、溶栓门槛与抗凝疗程"
+          },
+          {
+            "name": "胸腔积液",
+            "icdCodes": [
+              "J90.x00"
+            ],
+            "brief": "Light 标准鉴别渗漏液与首次抽液上限"
+          },
+          {
+            "name": "气胸",
+            "icdCodes": [
+              "J93.000"
+            ],
+            "brief": "张力性气胸穿刺减压与闭式引流指征"
+          },
+          {
+            "name": "大咯血",
+            "icdCodes": [
+              "R04.200"
+            ],
+            "brief": "患侧卧位防窒息、垂体后叶素与介入栓塞"
+          }
+        ]
+      },
+      {
+        "chapter": "呼吸衰竭与呼吸支持",
+        "diseases": [
+          {
+            "name": "急性与 II 型呼吸衰竭",
+            "icdCodes": [
+              "J96.000",
+              "J96.102"
+            ],
+            "brief": "氧合指数分级、无创指征与插管时机"
+          }
+        ]
+      }
+    ],
+    "nephro": [
+      {
+        "chapter": "肾小球与小管间质疾病",
+        "diseases": [
+          {
+            "name": "肾病综合征",
+            "icdCodes": [
+              "N04.900"
+            ],
+            "brief": "低白蛋白、高凝抗凝评估与激素规范"
+          },
+          {
+            "name": "急进性肾小球肾炎",
+            "icdCodes": [
+              "N01.900"
+            ],
+            "brief": "ANCA/抗GBM 排查与激素冲击血浆置换"
+          },
+          {
+            "name": "尿路感染与肾盂肾炎",
+            "icdCodes": [
+              "N39.000"
+            ],
+            "topicId": "infect-uti",
+            "brief": "尿培养、梗阻排查与肾功能抗菌选药"
+          }
+        ]
+      },
+      {
+        "chapter": "急性与慢性肾衰竭",
+        "diseases": [
+          {
+            "name": "急性肾损伤",
+            "icdCodes": [
+              "N17.900"
+            ],
+            "topicId": "nephro-aki",
+            "brief": "肾前/肾性/肾后排查与高钾紧急处置"
+          },
+          {
+            "name": "慢性肾脏病",
+            "icdCodes": [
+              "N18.300",
+              "N18.400",
+              "N18.500"
+            ],
+            "topicId": "nephro-ckd",
+            "brief": "四支柱护肾方案与 eGFR 分档调药"
+          },
+          {
+            "name": "糖尿病肾脏病",
+            "icdCodes": [
+              "E11.201"
+            ],
+            "topicId": "nephro-ckd",
+            "brief": "RASi + SGLT2i + 非奈利酮序贯联合"
+          }
+        ]
+      },
+      {
+        "chapter": "水、电解质与酸碱失衡",
+        "diseases": [
+          {
+            "name": "高钾血症",
+            "icdCodes": [
+              "E87.500"
+            ],
+            "scriptId": "hyperkalemia",
+            "brief": "葡酸钙稳心肌、胰岛素移钾与排钾措施"
+          },
+          {
+            "name": "低钠血症",
+            "icdCodes": [
+              "E87.101"
+            ],
+            "topicId": "endo-hyponatremia",
+            "brief": "24h 补钠严控 ≤6–8 mmol/L 防脱髓鞘"
+          },
+          {
+            "name": "代谢性酸中毒",
+            "icdCodes": [
+              "E87.200"
+            ],
+            "brief": "阴离子间隙分型与补碱红线"
+          }
+        ]
+      }
+    ],
+    "gastro": [
+      {
+        "chapter": "消化道出血与溃疡",
+        "diseases": [
+          {
+            "name": "急性上消化道出血",
+            "icdCodes": [
+              "K92.201",
+              "K25.000"
+            ],
+            "topicId": "gastro-ugib",
+            "brief": "限制性输血、PPI 静泵与内镜时机"
+          },
+          {
+            "name": "食管胃底静脉曲张破裂出血",
+            "icdCodes": [
+              "I85.000"
+            ],
+            "topicId": "gastro-ugib",
+            "brief": "特利加压素/生长抑素与预防性抗菌药"
+          }
+        ]
+      },
+      {
+        "chapter": "肝脏与腹膜疾病",
+        "diseases": [
+          {
+            "name": "肝硬化失代偿与腹水",
+            "icdCodes": [
+              "K74.607"
+            ],
+            "brief": "SAAG 鉴别、利尿配比与 SBP 腹水培养"
+          },
+          {
+            "name": "肝性脑病",
+            "icdCodes": [
+              "K72.900"
+            ],
+            "brief": "清除诱因、乳果糖酸化通便与利福昔明"
+          }
+        ]
+      },
+      {
+        "chapter": "胆道与胰腺疾病",
+        "diseases": [
+          {
+            "name": "急性胰腺炎",
+            "icdCodes": [
+              "K85.900"
+            ],
+            "topicId": "gastro-pancreatitis",
+            "brief": "乳酸林格复苏、禁食镇痛与高脂血症控制"
+          },
+          {
+            "name": "急性梗阻性化脓性胆管炎",
+            "icdCodes": [
+              "K83.001"
+            ],
+            "brief": "Reynolds 五联征与急诊 ERCP 减压"
+          }
+        ]
+      },
+      {
+        "chapter": "肠道疾病",
+        "diseases": [
+          {
+            "name": "肠梗阻",
+            "icdCodes": [
+              "K56.600"
+            ],
+            "brief": "胃肠减压、纠水电解质与绞窄性急诊排查"
+          },
+          {
+            "name": "炎症性肠病",
+            "icdCodes": [
+              "K50.900",
+              "K51.900"
+            ],
+            "brief": "克罗恩病与溃疡性结肠炎活动期诱导"
+          }
+        ]
+      }
+    ],
+    "neuro": [
+      {
+        "chapter": "脑血管疾病",
+        "diseases": [
+          {
+            "name": "急性缺血性脑卒中",
+            "icdCodes": [
+              "I63.900"
+            ],
+            "topicId": "neuro-ais",
+            "brief": "绿道 4.5h 溶栓、取栓评估与血压上限"
+          },
+          {
+            "name": "短暂性脑缺血发作",
+            "icdCodes": [
+              "G45.900"
+            ],
+            "topicId": "neuro-ais",
+            "brief": "ABCD² 评分与高危短程双抗二级预防"
+          },
+          {
+            "name": "自发性脑出血",
+            "icdCodes": [
+              "I61.900"
+            ],
+            "topicId": "neuro-ich",
+            "brief": "1小时平稳降至 130–140 mmHg 与逆转抗凝"
+          },
+          {
+            "name": "蛛网膜下腔出血",
+            "icdCodes": [
+              "I60.900"
+            ],
+            "brief": "CTA 寻动脉瘤、尼莫地平防血管痉挛"
+          }
+        ]
+      },
+      {
+        "chapter": "癫痫与神经系统感染",
+        "diseases": [
+          {
+            "name": "癫痫持续状态",
+            "icdCodes": [
+              "G41.900"
+            ],
+            "brief": "地西泮/咪达唑仑一线终止与丙戊酸/左乙拉西坦"
+          },
+          {
+            "name": "中枢神经系统感染",
+            "icdCodes": [
+              "G03.900"
+            ],
+            "brief": "脑脊液细胞生化涂片与经验透血脑屏障抗感染"
+          }
+        ]
+      },
+      {
+        "chapter": "周围神经、接头与眩晕",
+        "diseases": [
+          {
+            "name": "吉兰-巴雷综合征",
+            "icdCodes": [
+              "G61.000"
+            ],
+            "brief": "呼吸肌麻痹肺活量监测与静丙/血浆置换"
+          },
+          {
+            "name": "重症肌无力危象",
+            "icdCodes": [
+              "G70.000"
+            ],
+            "brief": "肌无力危象鉴别、避免加重肌肉阻滞药物"
+          },
+          {
+            "name": "周围性与中枢性眩晕",
+            "icdCodes": [
+              "H81.100"
+            ],
+            "brief": "HINTS 查体鉴别后循环卒中与耳石症"
+          }
+        ]
+      }
+    ],
+    "endo": [
+      {
+        "chapter": "下丘脑-垂体疾病",
+        "diseases": [
+          {
+            "name": "腺垂体功能减退与尿崩症",
+            "icdCodes": [
+              "E23.000",
+              "E23.200"
+            ],
+            "topicId": "endo-hypopituitarism-di",
+            "brief": "先氢可后 L-T4 铁律、禁水试验与三相尿崩"
+          },
+          {
+            "name": "垂体瘤与高泌乳素血症",
+            "icdCodes": [
+              "D35.200",
+              "E22.100"
+            ],
+            "topicId": "endo-pituitary-adenoma",
+            "brief": "PRL 多巴胺激动剂首选、Hook 效应与垂体卒中"
+          }
+        ]
+      },
+      {
+        "chapter": "甲状腺疾病",
+        "diseases": [
+          {
+            "name": "甲状腺功能亢进症",
+            "icdCodes": [
+              "E05.000"
+            ],
+            "topicId": "endo-hyperthyroidism",
+            "brief": "ATD 方案、粒缺药肝监测与 Graves 眼病"
+          },
+          {
+            "name": "甲状腺功能减退症",
+            "icdCodes": [
+              "E03.900"
+            ],
+            "topicId": "endo-hypothyroidism",
+            "brief": "L-T4 空腹顿服、老年慢滴定与中枢性判读"
+          },
+          {
+            "name": "甲状腺炎",
+            "icdCodes": [
+              "E06.100"
+            ],
+            "topicId": "endo-thyroiditis",
+            "brief": "亚甲炎分离现象、短程激素与 ICI 甲状腺炎"
+          },
+          {
+            "name": "甲状腺结节与癌术后管理",
+            "icdCodes": [
+              "C73.x00"
+            ],
+            "topicId": "endo-thyroid-cancer",
+            "brief": "C-TIRADS 分级、TSH 双风险抑制与术后低钙"
+          },
+          {
+            "name": "甲亢危象与黏液性水肿昏迷",
+            "icdCodes": [
+              "E05.000",
+              "E03.900"
+            ],
+            "scriptId": "adrenal-thyroid-crisis",
+            "brief": "Burch-Wartofsky 评分与先激素后甲状腺素"
+          }
+        ]
+      },
+      {
+        "chapter": "甲状旁腺及钙磷代谢疾病",
+        "diseases": [
+          {
+            "name": "甲状旁腺疾病与钙磷代谢紊乱",
+            "icdCodes": [
+              "E83.501"
+            ],
+            "topicId": "endo-parathyroid-calcium",
+            "brief": "校正钙+PTH 鉴别、高钙水化降钙素与低钙查镁"
+          }
+        ]
+      },
+      {
+        "chapter": "肾上腺疾病",
+        "diseases": [
+          {
+            "name": "肾上腺皮质功能减退症",
+            "icdCodes": [
+              "E27.401"
+            ],
+            "topicId": "endo-adrenal-insufficiency",
+            "brief": "危象先氢可 100mg iv、生理替代与病假加倍"
+          },
+          {
+            "name": "库欣综合征",
+            "icdCodes": [
+              "E24.900"
+            ],
+            "topicId": "endo-cushing",
+            "brief": "排除外源激素、1mg 地米与 ACTH 定位路径"
+          },
+          {
+            "name": "原发性醛固酮增多症",
+            "icdCodes": [
+              "E26.000"
+            ],
+            "topicId": "endo-primary-aldosteronism",
+            "brief": "补钾停药洗脱 ARR、盐水/卡托普利与 AVS 分侧"
+          },
+          {
+            "name": "嗜铬细胞瘤与副神经节瘤",
+            "icdCodes": [
+              "D35.001"
+            ],
+            "topicId": "endo-pheochromocytoma",
+            "brief": "MN/NMN 初筛、先 α 后 β 阻滞 14 天禁穿刺"
+          }
+        ]
+      },
+      {
+        "chapter": "性腺与多发性内分泌腺肿瘤",
+        "diseases": [
+          {
+            "name": "性腺疾病与多囊卵巢综合征",
+            "icdCodes": [
+              "E28.200"
+            ],
+            "topicId": "endo-gonadal-pcos",
+            "brief": "高雄/排卵障碍评估、代谢减重与男性性腺减退"
+          },
+          {
+            "name": "多发性内分泌腺肿瘤与肾上腺意外瘤",
+            "icdCodes": [
+              "D44.800",
+              "D44.100"
+            ],
+            "topicId": "endo-men-incidentaloma",
+            "brief": "意外瘤功能+恶性双评估、MEN1/2 家族筛查"
+          }
+        ]
+      },
+      {
+        "chapter": "糖尿病与低血糖症",
+        "diseases": [
+          {
+            "name": "糖尿病",
+            "icdCodes": [
+              "E10.900",
+              "E11.900"
+            ],
+            "topicId": "endo-dm-dka",
+            "brief": "分型诊断、住院 7 点调糖与胰岛素 TDD"
+          },
+          {
+            "name": "妊娠期糖尿病",
+            "icdCodes": [
+              "O24.400"
+            ],
+            "topicId": "endo-gdm",
+            "brief": "24–28 周 OGTT 切点、孕期靶标与产后随访"
+          },
+          {
+            "name": "糖尿病酮症酸中毒与高渗状态",
+            "icdCodes": [
+              "E11.101",
+              "E11.001"
+            ],
+            "scriptId": "dka-hhs",
+            "brief": "先扩容补钾 ≥3.5 再启小剂量胰岛素泵"
+          },
+          {
+            "name": "低血糖症",
+            "icdCodes": [
+              "E16.200"
+            ],
+            "scriptId": "hypoglycemia",
+            "brief": "15-15 法则急救与长效磺脲留观排查"
+          }
+        ]
+      },
+      {
+        "chapter": "血脂、肥胖与尿酸代谢疾病",
+        "diseases": [
+          {
+            "name": "肥胖症与代谢综合征",
+            "icdCodes": [
+              "E66.900"
+            ],
+            "topicId": "endo-obesity-ms",
+            "brief": "继发肥胖排查、GLP-1/GIP 减重与减重手术指征"
+          },
+          {
+            "name": "高尿酸血症、痛风与血脂异常",
+            "icdCodes": [
+              "M10.000",
+              "E78.500"
+            ],
+            "topicId": "endo-gout-dyslipidemia",
+            "brief": "HLA-B*5801 筛查、LDL 靶标与高 TG 防胰腺炎"
+          }
+        ]
+      },
+      {
+        "chapter": "骨质疏松与水盐代谢疾病",
+        "diseases": [
+          {
+            "name": "骨质疏松症",
+            "icdCodes": [
+              "M81.900"
+            ],
+            "topicId": "endo-osteoporosis",
+            "brief": "DXA 诊断、双膦酸盐禁忌与地舒单抗停药序贯"
+          },
+          {
+            "name": "低钠血症与水盐代谢紊乱",
+            "icdCodes": [
+              "E87.100",
+              "E87.101"
+            ],
+            "topicId": "endo-hyponatremia",
+            "brief": "SIADH vs CSWS、纠钠上限 ≤6–8/24h 与 DDAVP 刹车"
+          }
+        ]
+      }
+    ],
+    "rheum": [
+      {
+        "chapter": "弥漫性结缔组织病",
+        "diseases": [
+          {
+            "name": "系统性红斑狼疮",
+            "icdCodes": [
+              "M32.900",
+              "M32.104"
+            ],
+            "topicId": "rheum-sle",
+            "brief": "羟氯喹基石、狼疮肾炎与抗磷脂三阳性"
+          },
+          {
+            "name": "干燥综合征",
+            "icdCodes": [
+              "M35.000"
+            ],
+            "brief": "远端肾小管酸中毒、低钾麻痹与间质肺"
+          },
+          {
+            "name": "特发性炎性肌病",
+            "icdCodes": [
+              "M33.200"
+            ],
+            "brief": "肌酶显著升高、吞咽困难与肿瘤筛查"
+          }
+        ]
+      },
+      {
+        "chapter": "关节炎与晶体病",
+        "diseases": [
+          {
+            "name": "类风湿关节炎",
+            "icdCodes": [
+              "M05.900"
+            ],
+            "brief": "甲氨蝶呤锚定药每周一次补叶酸及慢作用"
+          },
+          {
+            "name": "痛风",
+            "icdCodes": [
+              "M10.000",
+              "M10.900"
+            ],
+            "topicId": "rheum-gout",
+            "brief": "急性抗炎镇痛、非布司他/别嘌醇慢降达标"
+          }
+        ]
+      },
+      {
+        "chapter": "系统性血管炎",
+        "diseases": [
+          {
+            "name": "ANCA 相关性血管炎",
+            "icdCodes": [
+              "M31.300"
+            ],
+            "brief": "咯血伴急进性肾炎激素冲击联合免疫抑制"
+          }
+        ]
+      }
+    ],
+    "infect": [
+      {
+        "chapter": "细菌与脓毒症",
+        "diseases": [
+          {
+            "name": "脓毒症与发热待查",
+            "icdCodes": [
+              "A41.900",
+              "R50.901"
+            ],
+            "topicId": "emergency-septic-shock",
+            "brief": "1小时双套血培养、广谱抗感染与降阶梯"
+          },
+          {
+            "name": "社区获得性肺炎",
+            "icdCodes": [
+              "J18.900"
+            ],
+            "topicId": "infect-cap-sepsis",
+            "brief": "经验覆盖非典型菌与耐药危险因素评估"
+          },
+          {
+            "name": "复杂性尿路感染",
+            "icdCodes": [
+              "N39.000"
+            ],
+            "topicId": "infect-uti",
+            "brief": "中段尿培养、解除梗阻与碳青霉烯指征"
+          }
+        ]
+      },
+      {
+        "chapter": "病毒、结核与真菌感染",
+        "diseases": [
+          {
+            "name": "慢性病毒性肝炎与肝衰竭",
+            "icdCodes": [
+              "B18.107",
+              "K72.000"
+            ],
+            "brief": "恩替卡韦/替诺福韦抗病毒与免疫抑制激活预防"
+          },
+          {
+            "name": "肺结核",
+            "icdCodes": [
+              "A15.000"
+            ],
+            "brief": "HRZE 四联抗痨与肝酶视神经不良反应监测"
+          },
+          {
+            "name": "侵袭性真菌感染",
+            "icdCodes": [
+              "B37.700"
+            ],
+            "brief": "G/GM 试验、念珠菌棘白菌素与曲霉伏立康唑"
+          }
+        ]
+      }
+    ],
+    "heme": [
+      {
+        "chapter": "红细胞疾病",
+        "diseases": [
+          {
+            "name": "贫血与缺铁性贫血",
+            "icdCodes": [
+              "D50.900",
+              "D64.900"
+            ],
+            "topicId": "heme-anemia",
+            "brief": "MCV+网织红分诊、消化道排查与输血指征"
+          }
+        ]
+      },
+      {
+        "chapter": "白细胞与造血系统肿瘤",
+        "diseases": [
+          {
+            "name": "粒细胞缺乏伴发热",
+            "icdCodes": [
+              "D70.x03"
+            ],
+            "topicId": "heme-febrile-neutropenia",
+            "brief": "60分钟内抗假单胞菌广谱抗菌与升白支持"
+          },
+          {
+            "name": "急性白血病",
+            "icdCodes": [
+              "C92.000"
+            ],
+            "brief": "高白细胞血症水化预防溶解与出血防护"
+          },
+          {
+            "name": "多发性骨髓瘤",
+            "icdCodes": [
+              "C90.000"
+            ],
+            "brief": "CRAB 表现、高钙肾损处理与蛋白电泳"
+          }
+        ]
+      },
+      {
+        "chapter": "出血与凝血疾病",
+        "diseases": [
+          {
+            "name": "免疫性血小板减少症",
+            "icdCodes": [
+              "D69.301"
+            ],
+            "brief": "激素与静丙升板时机、警惕颅内出血红线"
+          },
+          {
+            "name": "弥散性血管内凝血",
+            "icdCodes": [
+              "D65.x00"
+            ],
+            "brief": "动态出凝血评分、治本与血浆纤维蛋白原替代"
+          }
+        ]
+      }
+    ],
+    "onco": [
+      {
+        "chapter": "肿瘤急症与支持治疗",
+        "diseases": [
+          {
+            "name": "肿瘤溶解与高钙危象",
+            "icdCodes": [
+              "E88.300",
+              "E83.501"
+            ],
+            "topicId": "onco-hypercalcemia-tls",
+            "brief": "水化别嘌醇/拉布立酶防肾衰与降钙治疗"
+          },
+          {
+            "name": "癌痛规范化管理",
+            "icdCodes": [
+              "G89.300"
+            ],
+            "topicId": "onco-cancer-pain",
+            "brief": "强阿片滴定、爆发痛解救与防便秘同步医嘱"
+          },
+          {
+            "name": "化疗后骨髓抑制",
+            "icdCodes": [
+              "D70.x01"
+            ],
+            "topicId": "heme-febrile-neutropenia",
+            "brief": "中性粒低谷监测、G-CSF 应用与止吐方案"
+          }
+        ]
+      },
+      {
+        "chapter": "常见肿瘤急症与免疫毒性",
+        "diseases": [
+          {
+            "name": "免疫检查点抑制剂毒性",
+            "icdCodes": [
+              "T45.100"
+            ],
+            "topicId": "onco-hypercalcemia-tls",
+            "brief": "心肌炎/肺炎/垂体炎/甲功异常停药与激素"
+          },
+          {
+            "name": "恶性脊髓与上腔静脉压迫",
+            "icdCodes": [
+              "G95.200",
+              "I87.101"
+            ],
+            "brief": "即刻大剂量地塞米松、全脊柱 MRI 与放疗会诊"
+          },
+          {
+            "name": "肺癌内科诊疗原则",
+            "icdCodes": [
+              "C34.900"
+            ],
+            "brief": "驱动基因靶向、PD-L1 免疫与间质肺排查"
+          }
+        ]
+      }
+    ],
+    "emergency": [
+      {
+        "chapter": "心脏骤停与休克复苏",
+        "diseases": [
+          {
+            "name": "心脏骤停",
+            "icdCodes": [
+              "I46.900"
+            ],
+            "scriptId": "acls",
+            "brief": "高质量 CPR 每 2min 换人、电除颤与 5H5T"
+          },
+          {
+            "name": "脓毒性休克",
+            "icdCodes": [
+              "R57.200"
+            ],
+            "topicId": "emergency-septic-shock",
+            "brief": "1h 集束化复苏、去甲肾上腺素维持 MAP ≥65"
+          },
+          {
+            "name": "过敏性休克",
+            "icdCodes": [
+              "T78.200"
+            ],
+            "scriptId": "shock-sepsis",
+            "brief": "第一时间大腿外侧肌注肾上腺素 0.3–0.5 mg"
+          }
+        ]
+      },
+      {
+        "chapter": "中毒与理化损伤",
+        "diseases": [
+          {
+            "name": "急性药物与毒物中毒",
+            "icdCodes": [
+              "T65.900",
+              "T58.x00"
+            ],
+            "topicId": "emergency-poisoning",
+            "brief": "生命支持、洗胃禁忌与特效解毒剂清单"
+          },
+          {
+            "name": "热射病",
+            "icdCodes": [
+              "T67.001"
+            ],
+            "brief": "黄金 30 分钟快速冰敷降温与预防横纹肌溶解"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "neuro-ais",
+  "title": "急性缺血性脑卒中",
+  "kindLabel": "神内 · 脑血管病",
+  "deptTitle": "神内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-stroke",
+    "aha-asa-stroke",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "cma-stroke": "2023 版",
+    "aha-asa-stroke": "2024 Update",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [
+    "gcs",
+    "cha2ds2",
+    "pump"
+  ],
+  "relatedDrugs": [
+    "alteplase",
+    "nicardipine",
+    "aspirin",
+    "atorvastatin"
+  ],
+  "relatedScripts": [],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第 1 分钟三动作</strong>：① 问清精确 <strong><code>Last Known Well (最后正常时间)</code></strong>；② <strong>30 秒测指尖血糖</strong>（先排除低血糖偏瘫假象!）；③ 立刻推做 <strong>急诊头颅平扫 CT</strong>（唯一核心任务：<strong>排除脑出血</strong>！）+ 同步抽血常规/PLT/凝血 INR/电解质肌钙蛋白。",
+        "<strong>静脉溶栓时间窗 (无出血且符合适应证)</strong>：<strong>发病 ≤4.5h</strong> 内予 <strong>阿替普酶 (<code>0.9 mg/kg</code>, max 90 mg)</strong> 或 <strong>替奈普酶</strong>；伴大血管闭塞 (NIHSS ≥6 或 CTA 证实 M1/ICA) 在 <code>6–24h</code> 灌注筛选下绿道急诊机械取栓！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 血压控制红线（最易开错的三条死线！）",
+      "anchorLabel": "血压控制红线",
+      "html": "📖 血压控制红线（最易开错的三条死线！）"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床情景",
+        "血压控制区间",
+        "常用药物"
+      ],
+      "rows": [
+        [
+          "<strong>拟行静脉溶栓前</strong>",
+          "必须先控制于 <strong><code>&lt;185/110 mmHg</code></strong> 方可推药；溶栓后 <code>24h</code> 内严格维持 <strong><code>&lt;180/105</code></strong>",
+          "乌拉地尔 / 尼卡地平 / 拉贝洛尔"
+        ],
+        [
+          "<strong>未行溶栓 / 未取栓急性期</strong>",
+          "除非 <code>≥220/120 mmHg</code> 或伴急性心衰/夹层/脑出血，<strong>急性头 24h 内严禁盲目积极降压！（24h 降幅 ≤15%）</strong>",
+          "容许性高血压保障缺血半暗带脑灌注！"
+        ],
+        [
+          "<strong>头颅 CT 证实急性脑出血 (ICH)</strong>",
+          "若 <code>SBP 150–220</code>，发病 6h 内平稳在 1h 左右降至 <strong><code>~140 mmHg</code></strong> (防降至 &lt;130)",
+          "尼卡地平 / 乌拉地尔微泵"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "💊 治疗与二级预防闭环",
+      "anchorLabel": "治疗与二级预防闭环",
+      "html": "💊 治疗与二级预防闭环"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>溶栓后 24 小时禁区</strong>：阿替普酶溶栓后 <strong><code>24 小时内严禁使用一切抗血小板药及抗凝药！</code></strong>（24h 复查头颅 CT 确认无出血转化后再上阿司匹林或双抗）。",
+        "<strong>非溶栓轻型脑梗 (<code>NIHSS ≤3</code> 或高危 TIA)</strong>：24h 内尽早启短程强化双抗（阿司匹林 100 mg + 氯吡格雷 75 mg，负荷 300 mg）× <strong>21 天</strong>后改单抗 + 强化他汀 (<code>LDL-C &lt;1.8/1.4</code>)。",
+        "<strong>房颤心源性脑梗重启抗凝 (<code>1-3-6-12 天</code>原则)</strong>：TIA <code>1天</code>、轻梗 <code>3天</code>、中梗 <code>6天</code>、大面积 <code>12天</code>（复查 CT 排出血后重启 DOAC）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "急性卒中四大避坑",
+      "bodyHtml": "- <strong>没测指尖血糖 + 没做头颅 CT 就盲目吃阿司匹林或狂推降压药</strong>！<br>- <strong>未溶栓普通大核心脑梗看到血压 195/100 立刻舌下含服降压片压到 130</strong> → 灌注压暴跌加重瘫痪扩大！<br>- <strong>溶栓中突现剧烈头痛呕吐神志变差血压飙升</strong> → 立刻停泵急查头颅 CT 排脑出血，同步备冷沉淀/氨甲环酸逆转！"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-4",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动心内科（阵发房颤筛查与抗凝）、急诊科绿色通道及内分泌科（血糖严格平稳避低血糖及高热加重脑损伤）。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "nephro-ckd",
+  "title": "慢性肾脏病",
+  "kindLabel": "肾内 · 慢性肾脏病",
+  "deptTitle": "肾内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "kdigo-ckd",
+    "cma-ckd",
+    "brenner-kidney"
+  ],
+  "verifiedEditions": {
+    "kdigo-ckd": "2024–2025",
+    "cma-ckd": "2023 版",
+    "brenner-kidney": "11e (2020)"
+  },
+  "relatedCalcs": [
+    "egfr",
+    "corrCa"
+  ],
+  "relatedDrugs": [
+    "empagliflozin_sglt2i",
+    "finerenone",
+    "sacubitril_valsartan"
+  ],
+  "relatedScripts": [
+    "hyperkalemia"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>诊断标准</strong>：eGFR &lt;60 或存在肾损伤标志（如 UACR ≥30 mg/g、血尿/结构异常）持续 <strong>≥3 个月</strong>。",
+        "<strong>延缓进展四支柱</strong>：<strong>足量耐受 RASi + SGLT2i（可启动至 eGFR 20）+ 糖尿病肾病加非奈利酮（血钾 ≤4.8 启动）+ 必要时 GLP-1RA</strong>，控制血压 &lt;130/80 mmHg 与 HbA1c 6.5%–7.5%。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>SGLT2i 初期下降误区</strong>：用药后 2–4 周 eGFR 一过性下降 <strong>&lt;30%</strong> 属肾小球高压缓解的保护性反应，只要肌酐未持续翻倍且无低血容量 <strong>不要轻易停药</strong>。",
+        "<strong>贫血与钙磷管理</strong>：Hb &lt;100 g/L 先补足铁剂至转铁蛋白饱和度 &gt;20%、铁蛋白 &gt;200 再用促红素或 HIF-PHI；控磷补钙稳 iPTH。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "CKD 用药四大雷区",
+      "bodyHtml": "1. <strong>eGFR &lt;30</strong> 严格禁用二甲双胍、唑来膦酸及达比加群。<br>2. 合并感染脱水腹泻时立刻执行 <strong>SADMANS 病假停药</strong>：暂停 SGLT2i、ACEI/ARB、利尿剂、二甲双胍与 NSAIDs。<br>3. 含钆造影与碘造影前评估肾功能与水化，防造影剂肾病。<br>4. CKD 4–5 期患者禁补含镁制酸剂、禁高钾代盐。"
+    }
+  ]
+}

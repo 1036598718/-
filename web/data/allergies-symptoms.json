@@ -1,0 +1,925 @@
+{
+  "version": "2.1",
+  "allergies": [
+    {
+      "id": "alg_penicillin",
+      "category": "药物",
+      "subcat": "抗菌药",
+      "name": "青霉素类（阿莫西林/哌拉西林等）",
+      "py": "qmsamxlplxl"
+    },
+    {
+      "id": "alg_cephalosporin",
+      "category": "药物",
+      "subcat": "抗菌药",
+      "name": "头孢菌素类（头孢曲松/头孢哌酮等）",
+      "py": "tbjstbqstbpt"
+    },
+    {
+      "id": "alg_carbapenem",
+      "category": "药物",
+      "subcat": "抗菌药",
+      "name": "碳青霉烯类（美罗培南/亚胺培南）",
+      "py": "tqmxmlmpn"
+    },
+    {
+      "id": "alg_sulfa",
+      "category": "药物",
+      "subcat": "抗菌药",
+      "name": "磺胺类（复方新诺明）",
+      "py": "haffxnm"
+    },
+    {
+      "id": "alg_quinolone",
+      "category": "药物",
+      "subcat": "抗菌药",
+      "name": "喹诺酮类（左氧氟沙星/莫西沙星）",
+      "py": "kntzyfsmxsx"
+    },
+    {
+      "id": "alg_macrolide",
+      "category": "药物",
+      "subcat": "抗菌药",
+      "name": "大环内酯类（阿奇霉素/红霉素）",
+      "py": "dhnzaqmshms"
+    },
+    {
+      "id": "alg_vancomycin",
+      "category": "药物",
+      "subcat": "抗菌药",
+      "name": "糖肽类（万古霉素/替考拉宁）",
+      "py": "wgmstkln"
+    },
+    {
+      "id": "alg_aminoglycoside",
+      "category": "药物",
+      "subcat": "抗菌药",
+      "name": "氨基糖苷类（阿米卡星/庆大霉素）",
+      "py": "ajtgamkxqdms"
+    },
+    {
+      "id": "alg_aspirin",
+      "category": "药物",
+      "subcat": "解热镇痛 NSAIDs",
+      "name": "阿司匹林",
+      "py": "aspl"
+    },
+    {
+      "id": "alg_nsaid",
+      "category": "药物",
+      "subcat": "解热镇痛 NSAIDs",
+      "name": "非甾体抗炎药（布洛芬/塞来昔布/双氯芬酸）",
+      "py": "nsaidblfslxb"
+    },
+    {
+      "id": "alg_contrast",
+      "category": "药物",
+      "subcat": "造影剂",
+      "name": "含碘造影剂（碘海醇/碘克沙醇）",
+      "py": "hdzyjdhs"
+    },
+    {
+      "id": "alg_gadolinium",
+      "category": "药物",
+      "subcat": "造影剂",
+      "name": "磁共振钆对比剂",
+      "py": "gdbj"
+    },
+    {
+      "id": "alg_lidocaine",
+      "category": "药物",
+      "subcat": "麻醉与围术期",
+      "name": "局部麻醉药（利多卡因/普鲁卡因）",
+      "py": "ldkyplky"
+    },
+    {
+      "id": "alg_opioid",
+      "category": "药物",
+      "subcat": "麻醉与围术期",
+      "name": "阿片类镇痛药（吗啡/哌替啶/曲马多）",
+      "py": "apmfptdqmd"
+    },
+    {
+      "id": "alg_nmb",
+      "category": "药物",
+      "subcat": "麻醉与围术期",
+      "name": "肌松药与全麻诱导药（罗库溴铵/丙泊酚）",
+      "py": "lkxabbf"
+    },
+    {
+      "id": "alg_allopurinol",
+      "category": "药物",
+      "subcat": "重型药疹高危",
+      "name": "别嘌醇",
+      "py": "bpc"
+    },
+    {
+      "id": "alg_febuxostat",
+      "category": "药物",
+      "subcat": "重型药疹高危",
+      "name": "非布司他",
+      "py": "fbst"
+    },
+    {
+      "id": "alg_carbamazepine",
+      "category": "药物",
+      "subcat": "重型药疹高危",
+      "name": "卡马西平 / 奥卡西平 / 拉莫三嗪",
+      "py": "kmxplmsq"
+    },
+    {
+      "id": "alg_phenytoin",
+      "category": "药物",
+      "subcat": "重型药疹高危",
+      "name": "苯妥英钠 / 苯巴比妥",
+      "py": "btynbbt"
+    },
+    {
+      "id": "alg_insulin",
+      "category": "药物",
+      "subcat": "代谢与心血管",
+      "name": "胰岛素及类似物制剂",
+      "py": "ydslsw"
+    },
+    {
+      "id": "alg_acei",
+      "category": "药物",
+      "subcat": "代谢与心血管",
+      "name": "普利类降压药（ACEI）",
+      "py": "aceipl"
+    },
+    {
+      "id": "alg_statin",
+      "category": "药物",
+      "subcat": "代谢与心血管",
+      "name": "他汀类调脂药",
+      "py": "tt"
+    },
+    {
+      "id": "alg_heparin",
+      "category": "药物",
+      "subcat": "生物制剂与抗凝",
+      "name": "普通肝素 / 低分子肝素",
+      "py": "gsdfzgs"
+    },
+    {
+      "id": "alg_biologic",
+      "category": "药物",
+      "subcat": "生物制剂与抗凝",
+      "name": "单抗类生物制剂 / 免疫检查点抑制剂",
+      "py": "dkswzj"
+    },
+    {
+      "id": "alg_blood",
+      "category": "药物",
+      "subcat": "生物制剂与抗凝",
+      "name": "血制品 / 静脉铁剂",
+      "py": "xzpjmjtj"
+    },
+    {
+      "id": "alg_seafood",
+      "category": "食物",
+      "subcat": "水产",
+      "name": "海鲜与甲壳类（虾/蟹/贝）",
+      "py": "hxjk"
+    },
+    {
+      "id": "alg_fish",
+      "category": "食物",
+      "subcat": "水产",
+      "name": "鱼类",
+      "py": "yl"
+    },
+    {
+      "id": "alg_milk",
+      "category": "食物",
+      "subcat": "乳蛋",
+      "name": "牛奶与乳制品",
+      "py": "nnrzp"
+    },
+    {
+      "id": "alg_egg",
+      "category": "食物",
+      "subcat": "乳蛋",
+      "name": "鸡蛋",
+      "py": "jd"
+    },
+    {
+      "id": "alg_peanut",
+      "category": "食物",
+      "subcat": "坚果与谷物",
+      "name": "花生与坚果（核桃/腰果）",
+      "py": "hsjg"
+    },
+    {
+      "id": "alg_soy",
+      "category": "食物",
+      "subcat": "坚果与谷物",
+      "name": "大豆与豆制品",
+      "py": "dd"
+    },
+    {
+      "id": "alg_wheat",
+      "category": "食物",
+      "subcat": "坚果与谷物",
+      "name": "小麦与麸质",
+      "py": "xmfz"
+    },
+    {
+      "id": "alg_mango",
+      "category": "食物",
+      "subcat": "水果",
+      "name": "芒果 / 菠萝 / 猕猴桃",
+      "py": "mgbl"
+    },
+    {
+      "id": "alg_latex",
+      "category": "医用耗材与消毒剂",
+      "subcat": "耗材",
+      "name": "医用乳胶（手套/导管）",
+      "py": "yyrj"
+    },
+    {
+      "id": "alg_tape",
+      "category": "医用耗材与消毒剂",
+      "subcat": "耗材",
+      "name": "医用胶布与敷贴",
+      "py": "yyjbft"
+    },
+    {
+      "id": "alg_alcohol",
+      "category": "医用耗材与消毒剂",
+      "subcat": "消毒剂",
+      "name": "乙醇（医用酒精）",
+      "py": "ycjj"
+    },
+    {
+      "id": "alg_povidone",
+      "category": "医用耗材与消毒剂",
+      "subcat": "消毒剂",
+      "name": "碘伏 / 碘酊",
+      "py": "dfdd"
+    },
+    {
+      "id": "alg_chlorhex",
+      "category": "医用耗材与消毒剂",
+      "subcat": "消毒剂",
+      "name": "氯己定（洗必泰）",
+      "py": "ljdxbt"
+    },
+    {
+      "id": "alg_pollen",
+      "category": "环境与吸入物",
+      "subcat": "吸入物",
+      "name": "花粉与豚草",
+      "py": "hftc"
+    },
+    {
+      "id": "alg_mite",
+      "category": "环境与吸入物",
+      "subcat": "吸入物",
+      "name": "尘螨",
+      "py": "cm"
+    },
+    {
+      "id": "alg_mold",
+      "category": "环境与吸入物",
+      "subcat": "吸入物",
+      "name": "霉菌孢子",
+      "py": "mj"
+    },
+    {
+      "id": "alg_pet",
+      "category": "环境与吸入物",
+      "subcat": "吸入物",
+      "name": "动物皮屑（猫/狗）",
+      "py": "dwpx"
+    }
+  ],
+  "allergyReactions": [
+    "皮疹与皮肤瘙痒",
+    "全身荨麻疹 / 风团",
+    "血管性水肿（唇/眼睑）",
+    "喉头水肿与呼吸困难",
+    "过敏性休克（低血压/晕厥）",
+    "重型药疹（SJS/TEN/剥脱性皮炎）",
+    "接触性皮炎 / 局部水疱",
+    "恶心呕吐与腹痛腹泻",
+    "肝肾或血液学不良反应",
+    "既往记录 · 具体表现不详"
+  ],
+  "allergySeverities": [
+    {
+      "id": "mild",
+      "label": "轻度",
+      "hint": "局部皮疹、瘙痒或轻度胃肠不适"
+    },
+    {
+      "id": "moderate",
+      "label": "中度",
+      "hint": "全身荨麻疹、血管性水肿或轻度喘息"
+    },
+    {
+      "id": "severe",
+      "label": "重度",
+      "hint": "休克、喉头水肿或重型药疹（绝对禁用）"
+    }
+  ],
+  "historyTemplates": [
+    {
+      "id": "tpl_general",
+      "name": "通用内科标准模板",
+      "text": "主诉：__（主要症状）__天（/小时）伴__。\n现病史：患者于__前无明显诱因出现__，呈__（持续/阵发）性，伴__，无__，外院/院前予__治疗后__（缓解/加重），今为求进一步诊治收入我科。"
+    },
+    {
+      "id": "tpl_dm_dka",
+      "name": "糖尿病 / DKA 高血糖",
+      "text": "主诉：发现血糖升高__年，口干多饮加重伴恶心呕吐__天。\n现病史：既往确诊糖尿病__年，平素使用__方案控糖。近__天因停药/感染诱发乏力、纳差、呼吸深快、腹痛，门诊查血糖__ mmol/L、血酮__、pH __，拟 DKA/高血糖收住院。"
+    },
+    {
+      "id": "tpl_hf",
+      "name": "心力衰竭 / 呼吸困难",
+      "text": "主诉：反复胸闷气促__年，加重伴夜间不能平卧、双下肢水肿__天。\n现病史：患者__前劳累或感染后出现活动耐量明显下降、夜间阵发性呼吸困难，伴尿量减少、体重增加，急诊查 NT-proBNP __ pg/mL，吸氧下 SpO2 __%，拟急性左心衰收住。"
+    },
+    {
+      "id": "tpl_acs",
+      "name": "胸痛 / 急性冠脉综合征",
+      "text": "主诉：发作性胸痛/胸骨后压榨痛__小时（/天）。\n现病史：__小时前静息或活动时突发胸骨后闷痛，伴大汗、左肩背放射，持续__分钟不缓解（含服硝酸甘油后__），急查心电图示__，高敏肌钙蛋白__，收入 CCU/心内科。"
+    },
+    {
+      "id": "tpl_cap",
+      "name": "肺部感染 / 发热",
+      "text": "主诉：发热、咳嗽咳痰__天。\n现病史：__天前受凉后出现畏寒发热（最高 T __℃），伴咳嗽、咳__（黄脓/白黏）痰，伴/不伴胸痛气促，查血常规 WBC __、CRP __、PCT __，胸部 CT 示__，收住院抗感染治疗。"
+    },
+    {
+      "id": "tpl_copd",
+      "name": "慢阻肺急性加重 (AECOPD)",
+      "text": "主诉：反复咳嗽咳痰喘息__年，再发加重__天。\n现病史：既往 COPD 病史__年，近__天喘憋明显加重、痰量增多呈脓性，伴呼吸费力。动脉血气示 pH __、PaO2 __ mmHg、PaCO2 __ mmHg，拟 AECOPD 收住院。"
+    },
+    {
+      "id": "tpl_ugib",
+      "name": "上消化道出血",
+      "text": "主诉：呕血、黑便__小时（/天）。\n现病史：__小时前突发呕咖啡样物/暗红色血__次（总量约__ mL）伴柏油样黑便，伴头晕心悸、黑矇出冷汗，查 Hb __ g/L，BP __/__ mmHg，禁食扩容抑酸后收入消化内科。"
+    },
+    {
+      "id": "tpl_stroke",
+      "name": "急性脑卒中 / 肢体偏瘫",
+      "text": "主诉：突发左侧/右侧肢体无力伴言语不清__小时。\n现病史：最后已知正常时间__，__时__分突发言语含糊、一侧肢体麻木无力，NIHSS 评分__分，急诊头颅 CT 排除出血，评估溶栓/取栓指征后收入卒中病房。"
+    },
+    {
+      "id": "tpl_renal",
+      "name": "肾功不全 / 电解质紊乱",
+      "text": "主诉：发现血肌酐升高/纳差乏力、尿量减少__天。\n现病史：近__天出现尿量减少（约__ mL/d）伴水肿/纳差，外院/急诊查 SCr __ μmol/L、血钾 __ mmol/L、血钠 __ mmol/L，为排查肾性诱因及纠正内环境紊乱入院。"
+    },
+    {
+      "id": "tpl_thyroid",
+      "name": "甲亢 / 甲状腺危象倾向",
+      "text": "主诉：怕热多汗、心悸消瘦__月，高热心动过速__天。\n现病史：既往甲亢病史（或未规律服 MMI/PTU），近__天停药/感染后出现心悸手抖加重、高热 T __℃、HR __ 次/分、烦躁大汗，查 FT3/FT4 明显升高、TSH 测不出，收住院控制甲亢危象风险。"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "sym_fever",
+      "system": "全身",
+      "name": "发热",
+      "py": "fr"
+    },
+    {
+      "id": "sym_dyspnea",
+      "system": "呼吸",
+      "name": "呼吸困难",
+      "py": "hxkn"
+    },
+    {
+      "id": "sym_orthopnea",
+      "system": "循环",
+      "name": "夜间端坐呼吸",
+      "py": "dzhx"
+    },
+    {
+      "id": "sym_leg_edema",
+      "system": "循环",
+      "name": "双下肢水肿",
+      "py": "sxzsz"
+    }
+  ],
+  "symptomDurations": [
+    "数小时",
+    "1–3天",
+    "1周内",
+    "1月内",
+    "数月至数年"
+  ],
+  "todoModules": [
+    {
+      "specialty": "general",
+      "label": "入院常规核查",
+      "items": [
+        "完成入院首次病程与主副诊断录入",
+        "核对过敏史与长期自备药清点",
+        "完善血尿便常规、肝肾功、电解质及凝血心电图"
+      ]
+    },
+    {
+      "specialty": "cardio",
+      "label": "心衰容量管理",
+      "items": [
+        "每日晨起空腹测体重并记 24h 出入量",
+        "复查电解质、肌酐与利钠肽水平",
+        "核对四联抗心衰基石药物滴定剂量"
+      ]
+    },
+    {
+      "specialty": "cardio",
+      "label": "胸痛与抗栓随访",
+      "items": [
+        "动态复查 12 导联心电图与肌钙蛋白曲线",
+        "核对双抗及抗凝出血风险与胃黏膜保护",
+        "告知制动与防跌倒注意事项"
+      ]
+    },
+    {
+      "specialty": "pulm",
+      "label": "呼吸氧疗与血气",
+      "items": [
+        "记录静息及氧疗下指脉氧与呼吸频率",
+        "复查动脉血气关注 pH 与二氧化碳分压",
+        "指导正确雾化与有效排痰翻身"
+      ]
+    },
+    {
+      "specialty": "nephro",
+      "label": "肾损用药与出入量",
+      "items": [
+        "停用非甾体抗炎药等肾毒性药物",
+        "按最新 eGFR 重新核对全部抗菌与降糖药剂量",
+        "严格记录 24h 尿量及尿蛋白定量"
+      ]
+    },
+    {
+      "specialty": "gastro",
+      "label": "消化道出血监测",
+      "items": [
+        "禁食禁水，开放双通路监测血压心率",
+        "复查血红蛋白及大便隐血转阴情况",
+        "评估消化内镜止血及幽门螺杆菌根除时机"
+      ]
+    },
+    {
+      "specialty": "neuro",
+      "label": "卒中绿道与安全",
+      "items": [
+        "饮水试验评估吞咽功能，防误吸窒息",
+        "按溶栓或非溶栓标准严控血压上限",
+        "动态观察神志、瞳孔及肌力变化"
+      ]
+    },
+    {
+      "specialty": "endo",
+      "label": "糖谱与功能试验",
+      "items": [
+        "落实三餐前、餐后 2h 及睡前指尖血糖监测",
+        "行 OGTT / 激素节律采血前核对禁食或冰浴管",
+        "出院前确认降糖与护心肾方案"
+      ]
+    },
+    {
+      "specialty": "infect",
+      "label": "感染病原与降阶梯",
+      "items": [
+        "抗菌药升级前留取血培养及感染部位标本",
+        "追踪热峰曲线及 PCT/CRP 下降趋势",
+        "满 48–72 小时评估抗感染降阶梯"
+      ]
+    },
+    {
+      "specialty": "rheum",
+      "label": "免疫基线与痛风",
+      "items": [
+        "用生物制剂前排查乙肝、结核及潜伏感染",
+        "激素治疗期间关注血糖、血压与骨保护",
+        "痛风发作期先抗炎镇痛，勿急于加减降尿酸药"
+      ]
+    },
+    {
+      "specialty": "heme",
+      "label": "粒缺与出血防护",
+      "items": [
+        "核对中性粒细胞绝对值，体温达 38.3℃ 立刻血培养",
+        "血小板低下严防跌倒、肌注与剧烈咳嗽",
+        "输血前双人核对血型与交叉配血结果"
+      ]
+    },
+    {
+      "specialty": "onco",
+      "label": "止吐癌痛与骨髓监测",
+      "items": [
+        "每班评估数字疼痛评分，备足即释阿片解救",
+        "关注化疗后白细胞低谷及免疫不良反应指标",
+        "核对钙剂、地舒单抗或双膦酸盐肾功能限制"
+      ]
+    },
+    {
+      "specialty": "emergency",
+      "label": "危重 1 小时核查",
+      "items": [
+        "连续心电血压指脉氧监护并记录时间轴",
+        "首剂抗菌药、升压或扩容处置后复测乳酸",
+        "复核全部危急值闭环处理并记入病程"
+      ]
+    }
+  ],
+  "orderVocab": {
+    "units": [
+      "mg",
+      "g",
+      "μg",
+      "mL",
+      "U",
+      "片",
+      "粒",
+      "支",
+      "袋",
+      "μg/kg/min",
+      "mL/h"
+    ],
+    "routes": [
+      {
+        "code": "po",
+        "label": "口服 po"
+      },
+      {
+        "code": "ivgtt",
+        "label": "静滴 ivgtt"
+      },
+      {
+        "code": "iv",
+        "label": "静推 iv"
+      },
+      {
+        "code": "iv pump",
+        "label": "微泵 iv pump"
+      },
+      {
+        "code": "ih",
+        "label": "皮下 ih"
+      },
+      {
+        "code": "im",
+        "label": "肌注 im"
+      },
+      {
+        "code": "inh",
+        "label": "雾化吸入 inh"
+      },
+      {
+        "code": "sl",
+        "label": "舌下 sl"
+      },
+      {
+        "code": "ext",
+        "label": "外用 ext"
+      }
+    ],
+    "frequencies": [
+      {
+        "code": "qd",
+        "label": "每日1次 qd"
+      },
+      {
+        "code": "qd8",
+        "label": "每日1次 08:00 (qd8)"
+      },
+      {
+        "code": "qd20",
+        "label": "每日1次 20:00 (qd20)"
+      },
+      {
+        "code": "qd(晨空腹)",
+        "label": "晨起空腹 qd (06:30)"
+      },
+      {
+        "code": "qn",
+        "label": "每晚睡前 qn (22:00)"
+      },
+      {
+        "code": "bid",
+        "label": "每日2次 bid"
+      },
+      {
+        "code": "bid(8-16)",
+        "label": "每日2次 08:00/16:00"
+      },
+      {
+        "code": "bid(8-20)",
+        "label": "每日2次 08:00/20:00"
+      },
+      {
+        "code": "bid(早晚餐前)",
+        "label": "早晚餐前 bid"
+      },
+      {
+        "code": "tid",
+        "label": "每日3次 tid"
+      },
+      {
+        "code": "tid(8-12-16)",
+        "label": "每日3次 08/12/16"
+      },
+      {
+        "code": "tid(餐前)",
+        "label": "三餐前 tid"
+      },
+      {
+        "code": "tid(餐中)",
+        "label": "三餐随餐 tid"
+      },
+      {
+        "code": "tid(餐后)",
+        "label": "三餐后 tid"
+      },
+      {
+        "code": "qid",
+        "label": "每日4次 qid"
+      },
+      {
+        "code": "q12h",
+        "label": "每12小时 q12h"
+      },
+      {
+        "code": "q8h",
+        "label": "每8小时 q8h"
+      },
+      {
+        "code": "q6h",
+        "label": "每6小时 q6h"
+      },
+      {
+        "code": "q4h",
+        "label": "每4小时 q4h"
+      },
+      {
+        "code": "q1h",
+        "label": "每1小时 q1h"
+      },
+      {
+        "code": "qw",
+        "label": "每周1次 qw"
+      },
+      {
+        "code": "st",
+        "label": "立即 st"
+      },
+      {
+        "code": "prn",
+        "label": "必要时 prn"
+      },
+      {
+        "code": "持续泵入",
+        "label": "持续泵入"
+      }
+    ],
+    "solvents": [
+      "",
+      "0.9% NS 100mL",
+      "0.9% NS 250mL",
+      "0.9% NS 500mL",
+      "5% GS 100mL",
+      "5% GS 250mL",
+      "5% GS 500mL",
+      "0.9% NS 至 50mL",
+      "5% GS 至 50mL"
+    ],
+    "commonDrugs": [
+      {
+        "name": "0.9% 氯化钠注射液",
+        "py": "ns",
+        "defaultDose": "500",
+        "defaultUnit": "mL",
+        "defaultRoute": "ivgtt",
+        "defaultFreq": "st"
+      },
+      {
+        "name": "5% 葡萄糖注射液",
+        "py": "5gs",
+        "defaultDose": "250",
+        "defaultUnit": "mL",
+        "defaultRoute": "ivgtt",
+        "defaultFreq": "qd"
+      },
+      {
+        "name": "50% 葡萄糖注射液",
+        "py": "50gs",
+        "defaultDose": "40",
+        "defaultUnit": "mL",
+        "defaultRoute": "iv",
+        "defaultFreq": "st"
+      },
+      {
+        "name": "10% 葡萄糖酸钙注射液",
+        "py": "ptsg",
+        "defaultDose": "10",
+        "defaultUnit": "mL",
+        "defaultRoute": "iv",
+        "defaultFreq": "st"
+      },
+      {
+        "name": "10% 氯化钾注射液",
+        "py": "kcl",
+        "defaultDose": "15",
+        "defaultUnit": "mL",
+        "defaultRoute": "ivgtt",
+        "defaultFreq": "qd"
+      },
+      {
+        "name": "5% 碳酸氢钠注射液",
+        "py": "tshn",
+        "defaultDose": "100",
+        "defaultUnit": "mL",
+        "defaultRoute": "ivgtt",
+        "defaultFreq": "st"
+      },
+      {
+        "name": "氯化钾缓释片",
+        "py": "kclhs",
+        "defaultDose": "500",
+        "defaultUnit": "mg",
+        "defaultRoute": "po",
+        "defaultFreq": "tid"
+      }
+    ],
+    "nonDrugOrders": {
+      "lab_exam": [
+        {
+          "id": "ne_abg",
+          "name": "急查动脉血气分析 + 电解质 + 乳酸",
+          "py": "xqdjz"
+        },
+        {
+          "id": "ne_ecg",
+          "name": "急查 12 导联心电图",
+          "py": "xdt"
+        },
+        {
+          "id": "ne_cbc_crp",
+          "name": "复查血常规 + CRP + PCT",
+          "py": "xcgcrp"
+        },
+        {
+          "id": "ne_k_scr",
+          "name": "复查血清钾 + 肾功能",
+          "py": "xkjs"
+        },
+        {
+          "id": "ne_bc",
+          "name": "双侧需氧厌氧血培养",
+          "py": "xpy"
+        },
+        {
+          "id": "ne_troponin",
+          "name": "复查高敏肌钙蛋白 + BNP",
+          "py": "jgdb"
+        },
+        {
+          "id": "ne_ct_chest",
+          "name": "完善胸部 CT 平扫",
+          "py": "xbct"
+        },
+        {
+          "id": "ne_ct_head",
+          "name": "急诊头颅 CT 平扫",
+          "py": "tlct"
+        },
+        {
+          "id": "ne_echo",
+          "name": "床旁经胸心脏超声",
+          "py": "xccs"
+        }
+      ],
+      "nursing": [
+        {
+          "id": "nu_mon",
+          "name": "持续心电、血压、指脉氧监护",
+          "py": "xdjh"
+        },
+        {
+          "id": "nu_l1",
+          "name": "一级护理",
+          "py": "yjhl"
+        },
+        {
+          "id": "nu_io",
+          "name": "准确记录 24 小时出入量",
+          "py": "crl"
+        },
+        {
+          "id": "nu_npo",
+          "name": "禁食禁水",
+          "py": "jsjs"
+        },
+        {
+          "id": "nu_o2",
+          "name": "鼻导管吸氧 2–4 L/min",
+          "py": "xy"
+        },
+        {
+          "id": "nu_bg7",
+          "name": "测三餐前、餐后 2h 及睡前指尖血糖",
+          "py": "xt"
+        },
+        {
+          "id": "nu_bed",
+          "name": "绝对卧床休息防跌倒",
+          "py": "wc"
+        },
+        {
+          "id": "nu_bw",
+          "name": "每日晨起空腹测体重",
+          "py": "tz"
+        }
+      ]
+    },
+    "quickOrderPresets": [
+      {
+        "label": "静推葡酸钙",
+        "category": "drug",
+        "kind": "rescue",
+        "itemName": "10% 葡萄糖酸钙注射液",
+        "dose": "10",
+        "unit": "mL",
+        "route": "iv",
+        "freq": "st",
+        "solvent": "5% GS 100mL",
+        "reason": "高钾稳心肌"
+      },
+      {
+        "label": "高糖静推",
+        "category": "drug",
+        "kind": "rescue",
+        "itemName": "50% 葡萄糖注射液",
+        "dose": "40",
+        "unit": "mL",
+        "route": "iv",
+        "freq": "st",
+        "solvent": "",
+        "reason": "严重低血糖"
+      },
+      {
+        "label": "NS 扩容",
+        "category": "drug",
+        "kind": "stat",
+        "itemName": "0.9% 氯化钠注射液",
+        "dose": "500",
+        "unit": "mL",
+        "route": "ivgtt",
+        "freq": "st",
+        "solvent": "",
+        "reason": "容量复苏"
+      },
+      {
+        "label": "呋塞米利尿",
+        "category": "drug",
+        "kind": "stat",
+        "itemName": "呋塞米",
+        "dose": "20",
+        "unit": "mg",
+        "route": "iv",
+        "freq": "st",
+        "solvent": "",
+        "reason": "利尿减负荷"
+      },
+      {
+        "label": "胰岛素微泵",
+        "category": "drug",
+        "kind": "long",
+        "itemName": "常规胰岛素",
+        "dose": "50",
+        "unit": "U",
+        "route": "iv pump",
+        "freq": "持续泵入",
+        "solvent": "0.9% NS 至 50mL",
+        "reason": "静脉泵控糖"
+      },
+      {
+        "label": "急查血气电解质",
+        "category": "lab_exam",
+        "kind": "stat",
+        "itemName": "急查动脉血气分析 + 电解质 + 乳酸",
+        "dose": "",
+        "unit": "",
+        "route": "",
+        "freq": "st",
+        "solvent": "",
+        "reason": "动态复查内环境"
+      }
+    ],
+    "vitalNotes": [
+      "神清安睡",
+      "呼吸平稳",
+      "端坐喘憋",
+      "发热寒战",
+      "胸闷胸痛",
+      "湿冷低灌注"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "emergency-septic-shock",
+  "title": "脓毒症与脓毒性休克",
+  "kindLabel": "急诊ICU · 休克与血流动力学",
+  "deptTitle": "急诊ICU",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "ssc-sepsis",
+    "intl-consensus-sepsis",
+    "cn-consensus-er-shock",
+    "ucsf-hospitalist"
+  ],
+  "verifiedEditions": {
+    "ssc-sepsis": "2021 (Latest Full Edition)",
+    "intl-consensus-sepsis": "Sepsis-3",
+    "cn-consensus-er-shock": "2024 共识",
+    "ucsf-hospitalist": "2024 Online/Print"
+  },
+  "relatedCalcs": [
+    "qsofa",
+    "pump",
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "norepinephrine",
+    "hydrocortisone_steroids",
+    "meropenem",
+    "crystalloids_ns_rl"
+  ],
+  "relatedScripts": [
+    "shock-sepsis",
+    "acls"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>诊断核心 (<code>Sepsis-3</code>)</strong>：疑似或明确感染 + 威胁生命的器官功能障碍（<code>ΔSOFA ≥2</code>；床旁 <code>qSOFA</code> 预警：RR ≥22、意识改变、SBP ≤100 占 <code>≥2</code> 项立刻深入排查）。",
+        "<strong>脓毒性休克</strong>：充分液体复苏后仍需升压药维持 <code>MAP ≥65 mmHg</code> <strong>且</strong> 血乳酸 <code>Lac &gt;2.0 mmol/L</code>（<strong>双指标均具备死亡率 &gt;40%！</strong>）。",
+        "<strong>黄金 1 小时五动作</strong>：<strong>测乳酸 → 留双套血培养 → 广谱首剂抗菌药 → 低血压/Lac≥4 给平衡晶体 <code>30 mL/kg</code> → 持续低血压首上 <code>去甲肾上腺素</code></strong>！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "📖 诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>动态容量反应性取代死板灌水</strong>：不能无脑一口气灌 2000–3000 mL；每快输 <code>500 mL</code> 复评一次下腔静脉塌陷度、脉压差、呼吸频率及肺底啰音；乳酸 2–4h 复测看清除率 <code>≥10–20%</code>。",
+        "<strong>必须同查排查的“伪装休克”</strong>：有激素停药史/PD-1 免疫治疗史者兼查皮质醇排除<strong>肾上腺危象</strong>；突发胸痛/低氧排<strong>心源性休克 / PE / 夹层</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "💊 治疗方案",
+      "anchorLabel": "治疗方案",
+      "html": "💊 治疗方案"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>血管活性药阶梯</strong>：首选 <strong>去甲肾上腺素 (<code>12 mg + 5%GS 至 50 mL</code>)</strong> 稳住 <code>MAP ≥65 mmHg</code>（既往顽固高血基线可略提高至 70）；去甲肾用量偏高 (<code>≥0.25–0.5 μg/kg/min</code>) 联合 <strong>垂体后叶素 (<code>0.03 U/min</code>)</strong> + 应激剂量 <strong>氢化可的松 <code>200 mg/d</code></strong>。",
+        "<strong>重症血糖管理</strong>：脓毒症应激高血糖采用静脉胰岛素维持 <strong><code>7.8–10.0 mmol/L</code></strong>（严禁追求 4.4–6.1 强化降糖诱发严重低血糖增加死亡率！）。",
+        "<strong>感染源控制</strong>：任何深静脉导管疑似感染立刻拔除送尖端培养；急性梗阻性化脓胆管炎/肾积脓 6–12h 内尽早引流减压。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "抢救室绝不容许的错误",
+      "bodyHtml": "- <strong>等培养结果或等护工慢悠悠抽完血耽误首剂抗菌药超过 1 小时</strong>（每延误 1 小时休克死亡率显著上升！）。<br>- <strong>用 <code>qSOFA &lt;2</code> 单项排除脓毒症</strong>（2021 SSC 明确反对把 qSOFA 当作唯一排除门坎！）。<br>- <strong>大量无节制单灌 0.9% NS 引发高氯代酸与 AKI</strong>，优先使用平衡晶体液。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-4",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动感染科『抗菌药物 24h 后按 AKI/eGFR 精准降量与降阶梯』与内分泌科『重症应激高血糖 &amp; 难治休克应激氢化可的松』。"
+      ]
+    }
+  ]
+}

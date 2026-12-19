@@ -1,0 +1,112 @@
+{
+  "id": "script-adrenal-thyroid-crisis",
+  "rawId": "adrenal-thyroid-crisis",
+  "title": "内分泌危象",
+  "kindLabel": "夜班抢救剧本 · 内分泌危象",
+  "isScript": true,
+  "isSymptom": false,
+  "timerMinutes": 60,
+  "timerLoop": false,
+  "timerLabel": "内分泌危象 1h 监测血压/体温/血糖/电解质",
+  "sources": [
+    "williams-endo",
+    "ata-endo",
+    "cn-consensus-irae",
+    "intl-consensus-ese-eta"
+  ],
+  "verifiedEditions": {
+    "williams-endo": "15e (2024)",
+    "ata-endo": "2023–2025",
+    "cn-consensus-irae": "2024 共识",
+    "intl-consensus-ese-eta": "2023–2024"
+  },
+  "relatedCalcs": [
+    "corrCa",
+    "corrNa",
+    "pump"
+  ],
+  "relatedDrugs": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策（先救命，后等激素报告！）",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策（先救命，后等激素报告！）"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "危象",
+        "一眼识别画像（尤其有肿瘤 ICI / 激素骤停 / 甲亢史）",
+        "第 1 分钟保命操作"
+      ],
+      "rows": [
+        [
+          "<strong>1. 肾上腺危象</strong>",
+          "难治性低血压休克 + 剧烈腹痛呕吐 + <strong>低钠 + (原发高钾) + 低血糖 + EOS%不降反升</strong>",
+          "<strong>留 1 管血(Cor/ACTH)即刻静推 氢化可的松 100 mg iv</strong> + 快速输 0.9% NS 500–1000 mL（+ 5% GS 防低血糖）！"
+        ],
+        [
+          "<strong>2. 甲亢危象</strong>",
+          "高热 ≥39℃ + 心率飙 ≥140 + 烦躁谵妄/黄疸/心衰（感染/停药/手术诱发，Burch-Wartofsky ≥45）",
+          "严格遵循顺序：① <strong>PTU 负荷 500–1000 mg</strong> (胃管/直肠) + <strong>普萘洛尔/艾司洛尔控率</strong> → ② <strong>1 小时后加复方碘液</strong> → ③ <strong>氢化可的松 100 mg q8h</strong> + 冰毯降温！"
+        ],
+        [
+          "<strong>3. 黏液性水肿昏迷</strong>",
+          "严寒季节高龄甲减/停药 → <strong>极低体温 (&lt;35.5℃) + 昏迷 + 低通气高 PaCO₂ + 低钠 + 心动过缓</strong>",
+          "<strong>先推氢化可的松 100 mg iv q8h（防肾皮减并存!）</strong> + 再予 <strong>左甲状腺素 L-T4 负荷 200–400 μg</strong> + 机械通气 + <strong>被动保暖</strong>（禁电热毯猛烤致血管扩张休克!）"
+        ],
+        [
+          "<strong>4. 高钙危象</strong>",
+          "<strong>校正 Ca²⁺ &gt;3.5 mmol/L</strong> + 极度烦渴多尿脱水 + 嗜睡昏迷/短 QT 心律失常",
+          "<strong>禁林格!</strong> <strong>0.9% NS 大量水化 200–300 mL/h</strong> + <strong>降钙素 4–8 IU/kg ih q6–12h</strong> + <strong>唑来膦酸 4 mg (或地舒单抗 120 mg 肾衰时)</strong> + 查 iPTH"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "✅ 危象抢救通用 Checklist",
+      "anchorLabel": "危象抢救通用 Checklist",
+      "html": "✅ 危象抢救通用 Checklist"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "raw": "肾上腺危象/垂体卒中怀疑瞬间：是否问清近期有无停用泼尼松/中药偏方、有无产后大出血史或用 PD-1/PD-L1 免疫治疗？——先抽随机皮质醇+ACTH+电解质，针头不拔直接推注水溶性琥珀酸氢化可的松 100 mg iv！ 后继每 24h 持续泵或 50 mg iv q6h 共 200 mg/d。",
+          "html": "<strong>肾上腺危象/垂体卒中怀疑瞬间</strong>：是否问清近期有无停用泼尼松/中药偏方、有无产后大出血史或用 <strong>PD-1/PD-L1 免疫治疗</strong>？——先抽随机皮质醇+ACTH+电解质，<strong>针头不拔直接推注水溶性琥珀酸氢化可的松 100 mg iv！</strong> 后继每 24h 持续泵或 <code>50 mg iv q6h</code> 共 200 mg/d。"
+        },
+        {
+          "raw": "甲亢危象给药严格卡时间差：先给 ATD (首选 PTU 兼阻断 T4→T3 转换) 阻住甲状腺新合成，等待满 1 小时后再给碘剂（否则提前给碘如同『给火堆添柴』加重甲状腺激素合成！）；退烧禁用阿司匹林（置换结合蛋白反增游离 T4！优选对乙酰氨基酚 + 物理降温）。",
+          "html": "<strong>甲亢危象给药严格卡时间差</strong>：先给 ATD (首选 PTU 兼阻断 T4→T3 转换) 阻住甲状腺新合成，<strong>等待满 1 小时后再给碘剂</strong>（否则提前给碘如同『给火堆添柴』加重甲状腺激素合成！）；退烧禁用阿司匹林（置换结合蛋白反增游离 T4！优选对乙酰氨基酚 + 物理降温）。"
+        },
+        {
+          "raw": "黏液性水肿昏迷切忌两件事：① 绝不先给 L-T4 忘给氢化可的松；② 绝不用热水袋直接暴烤皮肤引发周围血管扩张休克，改用普通棉被缓慢被动复温 + 纠正通气！",
+          "html": "<strong>黏液性水肿昏迷切忌两件事</strong>：① 绝不先给 L-T4 忘给氢化可的松；② 绝不用热水袋直接暴烤皮肤引发周围血管扩张休克，改用普通棉被缓慢被动复温 + 纠正通气！"
+        },
+        {
+          "raw": "高钙危象利尿剂陷阱：未充分补液扩容前严禁上来就推呋塞米！（加重脱水恶化肾衰和血钙浓缩）；充分水化达尿量稳定且出现容量过负荷风险时才辅助小剂量呋塞米。",
+          "html": "<strong>高钙危象利尿剂陷阱</strong>：<strong>未充分补液扩容前严禁上来就推呋塞米！</strong>（加重脱水恶化肾衰和血钙浓缩）；充分水化达尿量稳定且出现容量过负荷风险时才辅助小剂量呋塞米。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "绝不容错的三条铁律",
+      "bodyHtml": "- 怀疑肾上腺危象/垂体卒中时，<strong>等激素检验报告回来再给氢化可的松 = 延误抢救致死！</strong><br>- 怀疑甲亢危象时，<strong>先上碘剂没先给 PTU/MMI</strong>、或用<strong>水杨酸(阿司匹林)退热</strong>均属高危误治！<br>- 高钙危象 <strong>严禁使用乳酸林格液水化</strong>（含钙！）且未补足容量前<strong>禁用大剂量呋塞米</strong>！"
+    }
+  ]
+}

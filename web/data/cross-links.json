@@ -1,0 +1,225 @@
+{
+  "version": "2.0",
+  "note": "通用双向跨科协同联动矩阵。当医生设定『我的专业』后，所有涉及本专业的联动卡片自动置顶高亮。",
+  "links": [
+    {
+      "id": "cardio-nephro-crs",
+      "title": "心肾综合征与利尿剂抵抗",
+      "specialties": [
+        "cardio",
+        "nephro",
+        "emergency"
+      ],
+      "summary": "急性失代偿心衰伴 SCr 轻升（≤30%）多为血液动力学适应而非停止利尿指征，结合 NT-proBNP 与下腔静脉评估容积状态",
+      "keyActions": [
+        "区分真性肾前性低灌注 vs 静脉淤血型心肾综合征（淤血型应继续积极脱水利尿）",
+        "HFrEF 启动新四联与非奈利酮时盯紧 eGFR 与血钾（K⁺ >5.5 先降钾再评估停减）"
+      ],
+      "sources": [
+        "cma-hf",
+        "kdigo-ckd"
+      ]
+    },
+    {
+      "id": "endo-cardio-nephro-ckm",
+      "title": "糖 · 心 · 肾代谢共管（CKM 轴）",
+      "specialties": [
+        "endo",
+        "cardio",
+        "nephro"
+      ],
+      "summary": "合并 ASCVD、心衰或蛋白尿型 CKD 的 T2DM，不依赖基线 HbA1c 优先启用 SGLT2i 和/或 GLP-1RA + RASi + 非奈利酮",
+      "keyActions": [
+        "按 eGFR 阶梯复核二甲双胍（<45 减半，<30 禁用）及 SGLT2i 启动阈值",
+        "T2DM + CKD 首选 UACR 与 eGFR 每年双筛，目标血压 <130/80 mmHg（耐受前提）"
+      ],
+      "sources": [
+        "ada-soc",
+        "kdigo-ckd",
+        "cma-dm"
+      ]
+    },
+    {
+      "id": "endo-cardio-thyroid-af",
+      "title": "甲亢相关性房颤与胺碘酮诱导甲功异常",
+      "specialties": [
+        "endo",
+        "cardio"
+      ],
+      "summary": "新发房颤常规必查 TSH 排甲亢；长期使用胺碘酮每 3–6 个月筛 TSH/FT4 区分 AIH（甲减）与 AIT I/II 型（甲亢）",
+      "keyActions": [
+        "甲亢合并快房颤/甲亢危象：无心衰哮喘首选非选择性 β 阻滞剂（普萘洛尔）兼抑 T4→T3 转换",
+        "怀疑甲亢危象时慎用强心除颤后遗漏抗甲状腺药，遵循 ATD → 1h 后碘剂 → 糖皮质激素顺序"
+      ],
+      "sources": [
+        "ata-endo",
+        "esc-guidelines"
+      ]
+    },
+    {
+      "id": "emergency-endo-stress-bg",
+      "title": "危重症应激高血糖与四大内分泌危象首诊",
+      "specialties": [
+        "emergency",
+        "endo"
+      ],
+      "summary": "休克/脓毒症/DKA/HHS 住院血糖稳守 7.8–10.0 mmol/L；难治性休克警惕肾上腺危象，低体温+低钠+高PaCO2警惕黏液性水肿昏迷",
+      "keyActions": [
+        "怀疑肾上腺危象先留 1 管随机皮质醇/ACTH 血样即刻静推氢化可的松 100 mg，绝不等报告",
+        "DKA/HHS 启用静脉胰岛素前必须先确认血钾 ≥3.5 mmol/L（<3.3 先补钾！）"
+      ],
+      "sources": [
+        "ada-soc",
+        "ssc-sepsis",
+        "ucsf-hospitalist"
+      ]
+    },
+    {
+      "id": "rheum-nephro-ln-vasculitis",
+      "title": "狼疮性肾炎与 ANCA 相关性血管炎肾损",
+      "specialties": [
+        "rheum",
+        "nephro"
+      ],
+      "summary": "育龄女性或全身症状患者出现畸形红细胞血尿、蛋白尿或急进性肾衰竭（RPGN），急查 ANA/dsDNA/C3/C4/ANCA 并尽早肾穿",
+      "keyActions": [
+        "RPGN 呈新月体肾炎表现时防误诊为单纯泌尿系感染而延误甲泼尼龙冲击与环磷酰胺",
+        "大剂量激素期间同步启动骨保护（钙+VitD）、PCP 预防（复方新诺明按 eGFR 减量）与血糖监测"
+      ],
+      "sources": [
+        "kdigo-ckd",
+        "pmph-im"
+      ]
+    },
+    {
+      "id": "infect-emergency-nephro-abx",
+      "title": "脓毒症 1h 集束化与 AKI 抗菌药精准调量",
+      "specialties": [
+        "infect",
+        "emergency",
+        "nephro"
+      ],
+      "summary": "血培养双套（抗菌前）+ 乳酸 + 广谱抗感染不延误，但脓毒症合并 AKI 时第 24h 后所有经肾排泄抗菌药必须按实测/估算 eGFR 调量",
+      "keyActions": [
+        "碳青霉烯（亚胺培南易致癫痫，肾衰优选美罗培南调量）、万古霉素（测谷浓度 10–20 μg/mL）、喹诺酮须动态跟进 Cr",
+        "感染性休克对双联升压反应差时加氢化可的松 200 mg/d（50 mg q6h 或持续泵）"
+      ],
+      "sources": [
+        "ssc-sepsis",
+        "sanford-abx",
+        "cma-ckd"
+      ]
+    },
+    {
+      "id": "gastro-nephro-neuro-cirrhosis",
+      "title": "肝硬化腹水 · 肝肾综合征与肝性脑病联动",
+      "specialties": [
+        "gastro",
+        "nephro",
+        "neuro"
+      ],
+      "summary": "肝硬化伴少尿/肌酐飙升先停利尿剂并予白蛋白扩容鉴别 HRS-AKI；意识模糊查血氨、排上消化道出血诱发肝性脑病",
+      "keyActions": [
+        "HRS-AKI 一线特利加压素 + 人血白蛋白（20–40 g/d）；警惕大量放腹水诱发 PICD",
+        "肝性脑病纠正低钾碱中毒（低钾增肾脏产氨并促氨过血脑屏障）+ 乳果糖保持每日 2–3 次软便"
+      ],
+      "sources": [
+        "pmph-im",
+        "kdigo-ckd"
+      ]
+    },
+    {
+      "id": "neuro-cardio-af-stroke",
+      "title": "心源性卒中 · 房颤抗凝时机与溶栓血压红线",
+      "specialties": [
+        "neuro",
+        "cardio",
+        "emergency"
+      ],
+      "summary": "急性脑梗拟行阿替普酶/替奈普酶溶栓前血压必须 <185/110（未溶栓 24h 容许 <220/120）；房颤新发脑梗后按梗死灶大小 1-3-6-12 天原则重启抗凝",
+      "keyActions": [
+        "突发偏瘫先 30 秒测指尖血糖排除低血糖模拟卒中！再快速头颅 CT 排出血",
+        "不明原因栓塞性卒中 (ESUS) 完善心超+长程 Holter 筛查阵发房颤及卵圆孔未闭"
+      ],
+      "sources": [
+        "esc-guidelines",
+        "pmph-im"
+      ]
+    },
+    {
+      "id": "pulm-cardio-emergency-pe-copd",
+      "title": "AECOPD / 急性呼衰与肺栓塞鉴别及氧疗红线",
+      "specialties": [
+        "pulm",
+        "cardio",
+        "emergency"
+      ],
+      "summary": "突发喘憋+心动过速+低氧切勿一律按慢阻肺或心衰处理，先评估肺栓塞（Wells/CTPA）；慢阻肺 II 型呼衰严格控制性氧疗",
+      "keyActions": [
+        "COPD/CO₂ 潴留患者 SpO₂ 目标严守 88%–92%，高流量吸氧可诱发 CO₂ 麻醉",
+        "喘憋伴有 PaCO₂ 进行性升高（pH <7.35）尽早无创正压通气（NIV）"
+      ],
+      "sources": [
+        "gina-gold",
+        "esc-guidelines"
+      ]
+    },
+    {
+      "id": "heme-onco-infect-nephro-tls",
+      "title": "粒缺伴发热与肿瘤溶解综合征 (TLS)",
+      "specialties": [
+        "heme",
+        "onco",
+        "infect",
+        "nephro"
+      ],
+      "summary": "ANC <0.5×10⁹/L 伴单次体温 ≥38.3℃（或 ≥38.0℃ 持续 1h）为急症，留血培养后 60 分钟内上抗假单胞菌 β-内酰胺；高肿瘤负荷化疗后防 TLS 致高钾肾衰",
+      "keyActions": [
+        "TLS 四联征：高尿酸、高钾、高磷、低钙 → 充分水化 + 别嘌醇/拉布立酶，无症状轻低钙切忌盲目补钙防钙磷沉积肾小管",
+        "同时服用甲巯咪唑(ATD)、抗精神病药或化疗药出现发热咽痛，第一时间查血常规看 ANC"
+      ],
+      "sources": [
+        "pmph-im",
+        "sanford-abx",
+        "cha-critical"
+      ]
+    },
+    {
+      "id": "onco-endo-irae",
+      "title": "免疫检查点抑制剂 (ICI) 内分泌 irAE 共管",
+      "specialties": [
+        "onco",
+        "endo",
+        "emergency"
+      ],
+      "summary": "PD-1/PD-L1/CTLA-4 抑制剂常诱发无痛性甲状腺炎（一过性甲亢转甲减）、垂体炎（孤立性 ACTH 缺乏低钠休克）及暴发性 T1DM（骤发 DKA）",
+      "keyActions": [
+        "ICI 治疗后突发乏力低血压伴顽固低钠，首选查清晨皮质醇 + ACTH + TSH/FT4，警惕垂体炎肾上腺危象",
+        "ICI 诱发暴发 T1DM 时 HbA1c 可接近正常但已重度 DKA，需永久胰岛素替代"
+      ],
+      "sources": [
+        "ada-soc",
+        "ata-endo"
+      ]
+    },
+    {
+      "id": "endo-neuro-nephro-lytes",
+      "title": "严重低钾软瘫 · 低钠脑病与高钙昏迷跨科协同",
+      "specialties": [
+        "endo",
+        "neuro",
+        "nephro"
+      ],
+      "summary": "急性对称性肢体软瘫切勿只做头颅 CT 漏查血钾；低钠昏迷 24h 补钠严防超 8 mmol/L 致渗透性脱髓鞘 (ODS)；高钙 >3.5 mmol/L 为危象先充分水化",
+      "keyActions": [
+        "低钾软瘫合并甲亢提示甲亢性周期性麻痹 (TPP)，补钾同时加普萘洛尔可减少反跳性高钾",
+        "无明显病因的嗜睡/意识障碍常规测『血糖 + 电解质 + 血气 + 血氨』四联"
+      ],
+      "sources": [
+        "pmph-im",
+        "cha-critical",
+        "cma-ckd"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "version": "2.0",
+  "note": "根据患者临床画像标签与基线检验自动推导个体化推荐控制范围（兼顾检验指标与生命体征）。",
+  "patientTags": [
+    {
+      "id": "dm",
+      "label": "糖尿病",
+      "autoKeywords": [
+        "糖尿病",
+        "T2DM",
+        "T1DM",
+        "LADA",
+        "DKA",
+        "HHS"
+      ]
+    },
+    {
+      "id": "inpatient_bg",
+      "label": "住院应激状态",
+      "autoKeywords": [
+        "住院",
+        "急性",
+        "感染",
+        "术后",
+        "激素",
+        "危象"
+      ]
+    },
+    {
+      "id": "elderly",
+      "label": "高龄衰弱",
+      "autoKeywords": [
+        "衰弱",
+        "高龄",
+        "失能",
+        "痴呆"
+      ],
+      "minAge": 75
+    },
+    {
+      "id": "pregnancy",
+      "label": "妊娠期",
+      "autoKeywords": [
+        "妊娠",
+        "孕",
+        "GDM"
+      ]
+    },
+    {
+      "id": "ascvd",
+      "label": "ASCVD 极高危",
+      "autoKeywords": [
+        "冠心病",
+        "心梗",
+        "ACS",
+        "PCI",
+        "支架",
+        "脑梗",
+        "卒中",
+        "ASCVD",
+        "动脉粥样硬化"
+      ]
+    },
+    {
+      "id": "hf",
+      "label": "心力衰竭",
+      "autoKeywords": [
+        "心衰",
+        "HFrEF",
+        "HFpEF",
+        "HFmrEF",
+        "肺水肿"
+      ]
+    },
+    {
+      "id": "ckd",
+      "label": "慢性肾脏病",
+      "autoKeywords": [
+        "CKD",
+        "肾病",
+        "肾衰",
+        "透析",
+        "DKD",
+        "尿毒症",
+        "eGFR<60"
+      ]
+    },
+    {
+      "id": "copd",
+      "label": "慢阻肺 / 呼衰",
+      "autoKeywords": [
+        "COPD",
+        "慢阻肺",
+        "II型呼衰",
+        "肺心病",
+        "CO2潴留"
+      ]
+    },
+    {
+      "id": "af_warfarin",
+      "label": "抗凝管理",
+      "autoKeywords": [
+        "房颤",
+        "肺栓塞",
+        "DVT",
+        "华法林"
+      ]
+    },
+    {
+      "id": "mech_valve",
+      "label": "机械瓣膜置换",
+      "autoKeywords": [
+        "机械瓣",
+        "换瓣"
+      ]
+    },
+    {
+      "id": "gout",
+      "label": "痛风",
+      "autoKeywords": [
+        "痛风"
+      ]
+    },
+    {
+      "id": "gout_tophi",
+      "label": "痛风石",
+      "autoKeywords": [
+        "痛风石",
+        "慢性痛风"
+      ]
+    },
+    {
+      "id": "dtc_postop",
+      "label": "甲癌术后抑制",
+      "autoKeywords": [
+        "甲癌",
+        "甲状腺癌",
+        "DTC",
+        "乳头状癌"
+      ]
+    },
+    {
+      "id": "cirrhosis",
+      "label": "失代偿肝硬化",
+      "autoKeywords": [
+        "肝硬化",
+        "腹水",
+        "肝性脑病",
+        "食管静脉"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "key": "fpg",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 3.9,
+        "high": 6.1,
+        "label": "3.9–6.1 mmol/L",
+        "rationale": "非糖尿病一般成人正常空腹参考范围",
+        "sources": [
+          "wst-lab-std"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "pregnancy"
+          ],
+          "low": 3.3,
+          "high": 5.3,
+          "label": "<5.3 mmol/L (防 <3.3)",
+          "rationale": "妊娠期/GDM 严格空腹目标 <5.3 mmol/L",
+          "sources": [
+            "cma-dm",
+            "ada-soc"
+          ]
+        },
+        {
+          "whenAny": [
+            "elderly"
+          ],
+          "whenAll": [
+            "dm"
+          ],
+          "low": 5,
+          "high": 8.3,
+          "label": "5.0–8.3 mmol/L",
+          "rationale": "高龄衰弱糖尿病患者适当放宽防夜间低血糖",
+          "sources": [
+            "ada-soc",
+            "cma-dm"
+          ]
+        },
+        {
+          "whenAny": [
+            "inpatient_bg"
+          ],
+          "low": 5.6,
+          "high": 10,
+          "label": "住院一般 6.1–7.8 (宽至 10.0)",
+          "rationale": "住院期间重在杜绝院内低血糖 (<3.9)，多数稳定控制在 7.8–10.0",
+          "sources": [
+            "ada-soc",
+            "cn-consensus-hgc-bg"
+          ]
+        },
+        {
+          "whenAny": [
+            "dm"
+          ],
+          "low": 4.4,
+          "high": 7,
+          "label": "4.4–7.0 mmol/L",
+          "rationale": "一般成人糖尿病非妊娠空腹控糖靶标",
+          "sources": [
+            "cma-dm",
+            "ada-soc"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ppg2h",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 3.9,
+        "high": 7.8,
+        "label": "<7.8 mmol/L",
+        "rationale": "一般成人正常餐后 2h 水平",
+        "sources": [
+          "wst-lab-std"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "pregnancy"
+          ],
+          "low": 3.9,
+          "high": 6.7,
+          "label": "<6.7 mmol/L",
+          "rationale": "妊娠期/GDM 餐后 2h 控制上限",
+          "sources": [
+            "cma-dm",
+            "ada-soc"
+          ]
+        },
+        {
+          "whenAny": [
+            "elderly"
+          ],
+          "whenAll": [
+            "dm"
+          ],
+          "low": 5,
+          "high": 11.1,
+          "label": "5.0–11.1 mmol/L",
+          "rationale": "高龄衰弱糖尿病放宽餐后目标",
+          "sources": [
+            "ada-soc"
+          ]
+        },
+        {
+          "whenAny": [
+            "dm",
+            "inpatient_bg"
+          ],
+          "low": 4.4,
+          "high": 10,
+          "label": "<10.0 mmol/L",
+          "rationale": "糖尿病与非危重住院餐后血糖黄金控制上限",
+          "sources": [
+            "cma-dm",
+            "ada-soc"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "glu_rand",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 3.9,
+        "high": 11,
+        "label": "3.9–10.0 mmol/L",
+        "rationale": "一般住院/随机安全区间，严格防范 <3.9",
+        "sources": [
+          "ada-soc"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "inpatient_bg",
+            "dm"
+          ],
+          "low": 7.8,
+          "high": 10,
+          "label": "7.8–10.0 mmol/L (容许 6.1–10.0)",
+          "rationale": "绝大多数住院及危重患者黄金血糖安全区间，防止院内低血糖致心律失常",
+          "sources": [
+            "ada-soc",
+            "cn-consensus-hgc-bg"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hba1c",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 4,
+        "high": 6,
+        "label": "4.0–6.0%",
+        "rationale": "非糖尿病正常成人参考",
+        "sources": [
+          "wst-lab-std"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "pregnancy"
+          ],
+          "low": 4,
+          "high": 6,
+          "label": "<6.0% (孕中晚 <6.5%)",
+          "rationale": "妊娠合并糖尿病低低血糖前提下控 <6.0%–6.5%",
+          "sources": [
+            "ada-soc",
+            "cma-dm"
+          ]
+        },
+        {
+          "whenAny": [
+            "elderly"
+          ],
+          "whenAll": [
+            "dm"
+          ],
+          "low": 6.5,
+          "high": 8,
+          "label": "<7.5%–8.0%",
+          "rationale": "高龄衰弱、多共病或低血糖高危者放宽防严重低血糖",
+          "sources": [
+            "ada-soc",
+            "cma-dm"
+          ]
+        },
+        {
+          "whenAny": [
+            "ckd",
+            "hf"
+          ],
+          "whenAll": [
+            "dm"
+          ],
+          "low": 6.5,
+          "high": 7.5,
+          "label": "<7.0%–7.5% (避免低血糖)",
+          "rationale": "合并 CKD/心衰时贫血可使 HbA1c 偏低，宜个体化在 7.0% 左右兼顾 GA/CGM",
+          "sources": [
+            "kdigo-ckd",
+            "cma-dm"
+          ]
+        },
+        {
+          "whenAny": [
+            "dm"
+          ],
+          "low": 5.5,
+          "high": 7,
+          "label": "<7.0% (年轻无低糖 <6.5%)",
+          "rationale": "绝大多数非妊娠成人糖尿病标准控制靶标",
+          "sources": [
+            "cma-dm",
+            "ada-soc"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ldl",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 0,
+        "high": 3.4,
+        "label": "<3.4 mmol/L",
+        "rationale": "低危一般成人边缘上限",
+        "sources": [
+          "esc-guidelines"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "ascvd"
+          ],
+          "low": 0,
+          "high": 1.4,
+          "label": "<1.4 mmol/L 且降幅 ≥50%",
+          "rationale": "ASCVD / 极高危极严格双重降脂目标（他汀 → 依折麦布 → PCSK9i）",
+          "sources": [
+            "esc-guidelines",
+            "acc-aha"
+          ]
+        },
+        {
+          "whenAny": [
+            "dm",
+            "ckd"
+          ],
+          "low": 0,
+          "high": 1.8,
+          "label": "<1.8 mmol/L (低/中危 <2.6)",
+          "rationale": "糖尿病及 CKD G3–G5 属高/极高危人群，至少压至 <1.8–2.6",
+          "sources": [
+            "cma-dm",
+            "kdigo-ckd"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "non_hdl",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 0,
+        "high": 4.1,
+        "label": "<4.1 mmol/L",
+        "rationale": "一般成人参考",
+        "sources": [
+          "esc-guidelines"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "ascvd"
+          ],
+          "low": 0,
+          "high": 2.2,
+          "label": "<2.2 mmol/L",
+          "rationale": "ASCVD 极高危对应非 HDL-C 目标",
+          "sources": [
+            "esc-guidelines"
+          ]
+        },
+        {
+          "whenAny": [
+            "dm",
+            "ckd"
+          ],
+          "low": 0,
+          "high": 2.6,
+          "label": "<2.6 mmol/L",
+          "rationale": "高危 DM/CKD 患者对应非 HDL-C 目标",
+          "sources": [
+            "cma-dm"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tg",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 0,
+        "high": 1.7,
+        "label": "<1.7 mmol/L",
+        "rationale": "理想甘油三酯目标；≥5.6 为急性胰腺炎高危警戒",
+        "sources": [
+          "esc-guidelines",
+          "cma-gi"
+        ]
+      },
+      "overrides": []
+    },
+    {
+      "key": "k",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 3.5,
+        "high": 5.3,
+        "label": "3.5–5.3 mmol/L",
+        "rationale": "成人血清钾一般参考区间",
+        "sources": [
+          "wst-lab-std"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "hf",
+            "ascvd"
+          ],
+          "low": 4,
+          "high": 5,
+          "label": "4.0–5.0 mmol/L",
+          "rationale": "心衰/急性心梗/心律失常患者血钾稳守 4.0–5.0，降低恶性室性心律失常风险",
+          "sources": [
+            "cma-hf",
+            "cn-consensus-lytes"
+          ]
+        },
+        {
+          "whenAny": [
+            "ckd"
+          ],
+          "low": 3.8,
+          "high": 5,
+          "label": "3.8–5.0 mmol/L (用药守 ≤5.0)",
+          "rationale": "CKD 使用 RASi / 非奈利酮监测高钾底线，≤5.0 安全启动/维持护肾药",
+          "sources": [
+            "kdigo-ckd",
+            "cn-consensus-lytes"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hb",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 115,
+        "high": 175,
+        "label": "男 130–175 / 女 115–150 g/L",
+        "rationale": "WS/T 成人血红蛋白标准（具体按性别匹配）",
+        "sources": [
+          "wst-lab-std"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "ckd"
+          ],
+          "low": 100,
+          "high": 115,
+          "label": "肾性贫血 ESA 目标 100–115 g/L (忌 >130)",
+          "rationale": "CKD 用 ESA/罗沙司他纠正贫血不追求正常上限，>130 增加卒中与血栓死亡风险",
+          "sources": [
+            "kdigo-ckd",
+            "cma-ckd"
+          ]
+        },
+        {
+          "whenAny": [
+            "ascvd",
+            "hf"
+          ],
+          "low": 90,
+          "high": 160,
+          "label": "维持 ≥80–90 g/L (避免严重贫血)",
+          "rationale": "冠心病/心衰贫血耐受差，Hb <80 常需评估输血或补铁",
+          "sources": [
+            "cma-hf"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ua",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 150,
+        "high": 420,
+        "label": "<420 (男) / <360 (女) μmol/L",
+        "rationale": "一般成人血尿酸参考",
+        "sources": [
+          "wst-lab-std"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "gout_tophi"
+          ],
+          "low": 180,
+          "high": 300,
+          "label": "<300 μmol/L (不建议 <180)",
+          "rationale": "痛风石/慢性痛风关节炎长期达标靶值 <300 促尿酸结晶溶解",
+          "sources": [
+            "cma-rheum",
+            "eular-acr"
+          ]
+        },
+        {
+          "whenAny": [
+            "gout"
+          ],
+          "low": 180,
+          "high": 360,
+          "label": "<360 μmol/L",
+          "rationale": "一般痛风患者持续达标目标 <360 μmol/L",
+          "sources": [
+            "cma-rheum",
+            "eular-acr"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "inr",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 0.8,
+        "high": 1.2,
+        "label": "0.8–1.2",
+        "rationale": "未抗凝患者正常凝血基线",
+        "sources": [
+          "wst-lab-std"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "mech_valve"
+          ],
+          "low": 2.5,
+          "high": 3.5,
+          "label": "2.5–3.5 (二尖瓣/高危)",
+          "rationale": "机械瓣（尤二尖瓣或合并危险因素）华法林抗凝推荐范围，主动脉单瓣多 2.0–3.0",
+          "sources": [
+            "esc-guidelines",
+            "cma-af"
+          ]
+        },
+        {
+          "whenAny": [
+            "af_warfarin"
+          ],
+          "low": 2,
+          "high": 3,
+          "label": "2.0–3.0",
+          "rationale": "房颤 / VTE 使用华法林标准抗凝达标区间",
+          "sources": [
+            "cma-af",
+            "esc-guidelines"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tsh",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 0.4,
+        "high": 4,
+        "label": "0.40–4.00 mIU/L",
+        "rationale": "一般成人参考范围",
+        "sources": [
+          "ata-endo"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "dtc_postop"
+          ],
+          "low": 0.05,
+          "high": 0.5,
+          "label": "高危 <0.1 ｜ 中危 0.1–0.5 ｜ 低危 0.5–2.0",
+          "rationale": "分化型甲状腺癌术后按复发风险分级行 TSH 抑制治疗（兼顾心衰/房颤/骨松副作用）",
+          "sources": [
+            "ata-endo"
+          ]
+        },
+        {
+          "whenAny": [
+            "pregnancy"
+          ],
+          "low": 0.1,
+          "high": 2.5,
+          "label": "孕早期 0.1–2.5 mIU/L (中晚 <3.0)",
+          "rationale": "妊娠期甲减/L-T4 替代推荐更严格孕期上限",
+          "sources": [
+            "ata-endo"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "p",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 0.85,
+        "high": 1.51,
+        "label": "0.85–1.51 mmol/L",
+        "rationale": "正常成人生理血磷范围",
+        "sources": [
+          "wst-lab-std"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "ckd"
+          ],
+          "low": 0.85,
+          "high": 1.45,
+          "label": "趋近正常上限 ≤1.45 mmol/L",
+          "rationale": "CKD G3–G5 积极限磷及磷结合剂控磷至正常范围减缓血管钙化",
+          "sources": [
+            "kdigo-ckd"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ipth",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 15,
+        "high": 65,
+        "label": "15–65 pg/mL",
+        "rationale": "正常成人甲状旁腺激素区间",
+        "sources": [
+          "williams-endo"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "ckd"
+          ],
+          "low": 65,
+          "high": 585,
+          "label": "非透析略高观察 ｜ 透析 130–585 (2–9×ULN)",
+          "rationale": "CKD 伴肾性骨病过度压低 PTH 反易诱发无动力骨病",
+          "sources": [
+            "kdigo-ckd"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ferritin",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 30,
+        "high": 400,
+        "label": "30–400 ng/mL",
+        "rationale": "一般成人充足储备参考",
+        "sources": [
+          "pmph-lab-diag"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "ckd",
+            "hf"
+          ],
+          "low": 100,
+          "high": 500,
+          "label": "≥100–200 ng/mL (合并 TSAT ≥20%)",
+          "rationale": "CKD 及慢性心衰处于炎症状态，需更高铁储备支持造血与心肌能量",
+          "sources": [
+            "kdigo-ckd",
+            "cma-hf"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "anc",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 1.8,
+        "high": 6.3,
+        "label": "1.8–6.3 ×10⁹/L (<0.5 粒缺危象)",
+        "rationale": "ATD 与化疗患者必须重点守卫 ≥1.5，低于 0.5 立刻停药隔离抗感染",
+        "sources": [
+          "cha-critical",
+          "csco-heme-onco"
+        ]
+      },
+      "overrides": []
+    },
+    {
+      "key": "plt",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 125,
+        "high": 350,
+        "label": "125–350 ×10⁹/L (<50 慎操作)",
+        "rationale": "抗栓期间 <50–80 需重估出血风险，<20 危急防自发颅内出血",
+        "sources": [
+          "cha-critical",
+          "cecil"
+        ]
+      },
+      "overrides": []
+    },
+    {
+      "key": "egfr",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 60,
+        "high": 140,
+        "label": "≥60 (理想 ≥90) mL/min/1.73m²",
+        "rationale": "<60 调抗菌药/DOAC，<45 二甲双胍减半，<30 禁用二甲双胍并做造影水化",
+        "sources": [
+          "kdigo-ckd",
+          "cma-dm"
+        ]
+      },
+      "overrides": []
+    },
+    {
+      "key": "paco2",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 35,
+        "high": 45,
+        "label": "35–45 mmHg",
+        "rationale": "正常动脉二氧化碳分压",
+        "sources": [
+          "pmph-lab-diag"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "copd"
+          ],
+          "low": 40,
+          "high": 55,
+          "label": "慢性高碳酸可容许 45–55 (守 pH ≥7.35)",
+          "rationale": "COPD 慢性 CO₂ 潴留不强求降回 40，核心是维持 pH ≥7.35 与控制性氧疗",
+          "sources": [
+            "gina-gold",
+            "cma-resp"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lac",
+      "category": "lab",
+      "defaultTarget": {
+        "low": 0.5,
+        "high": 2,
+        "label": "0.5–2.0 mmol/L (≥4.0 极高危)",
+        "rationale": "组织灌注核心复苏目标 <2.0，2–4h 复测清除率",
+        "sources": [
+          "ssc-sepsis",
+          "cha-critical"
+        ]
+      },
+      "overrides": []
+    },
+    {
+      "key": "sbp",
+      "category": "vital",
+      "defaultTarget": {
+        "low": 95,
+        "high": 135,
+        "label": "95–135 mmHg (<130–140)",
+        "rationale": "成人理想日间收缩压参考",
+        "sources": [
+          "cma-htn"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "elderly"
+          ],
+          "low": 100,
+          "high": 145,
+          "label": "100–145 mmHg (忌过度低血压)",
+          "rationale": "高龄衰弱避免收缩压过度低于 110–120 防跌倒与脑/肾低灌注",
+          "sources": [
+            "cma-htn"
+          ]
+        },
+        {
+          "whenAny": [
+            "dm",
+            "ckd",
+            "ascvd"
+          ],
+          "low": 100,
+          "high": 129,
+          "label": "耐受下 <130 (推荐 120–129) mmHg",
+          "rationale": "糖尿病、CKD 与 ASCVD 患者血压控制核心靶标，同时防 DBP <60",
+          "sources": [
+            "cma-htn",
+            "esc-guidelines",
+            "kdigo-ckd"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dbp",
+      "category": "vital",
+      "defaultTarget": {
+        "low": 60,
+        "high": 85,
+        "label": "60–85 mmHg",
+        "rationale": "保持舒张压 ≥60 以保证冠脉舒张期灌注",
+        "sources": [
+          "cma-htn",
+          "esc-guidelines"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "dm",
+            "ckd",
+            "ascvd"
+          ],
+          "low": 60,
+          "high": 79,
+          "label": "60–79 mmHg",
+          "rationale": "目标 <80 mmHg（同时忌降至 <60）",
+          "sources": [
+            "cma-htn",
+            "esc-guidelines"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hr",
+      "category": "vital",
+      "defaultTarget": {
+        "low": 60,
+        "high": 100,
+        "label": "60–100 次/分",
+        "rationale": "成人正常静息窦性心率",
+        "sources": [
+          "pmph-im"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "hf",
+            "ascvd"
+          ],
+          "low": 55,
+          "high": 70,
+          "label": "HFrEF/冠心病静息 55–60 (≤70) 次/分",
+          "rationale": "HFrEF 启用 β 阻滞剂干体重平稳后推荐静息 HR 55–60 次/分显著降死亡率",
+          "sources": [
+            "cma-hf",
+            "esc-guidelines"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "spo2",
+      "category": "vital",
+      "defaultTarget": {
+        "low": 94,
+        "high": 100,
+        "label": "94%–100%",
+        "rationale": "一般住院患者常规氧饱和目标",
+        "sources": [
+          "gina-gold"
+        ]
+      },
+      "overrides": [
+        {
+          "whenAny": [
+            "copd"
+          ],
+          "low": 88,
+          "high": 92,
+          "label": "严格 88%–92%",
+          "rationale": "COPD / CO₂ 潴留风险严格控制性低流量吸氧 88%–92%，严禁盲目高流量吸氧致肺性脑病",
+          "sources": [
+            "gina-gold",
+            "cma-resp"
+          ]
+        }
+      ]
+    }
+  ]
+}

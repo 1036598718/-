@@ -1,0 +1,100 @@
+{
+  "id": "gastro-ugib",
+  "title": "上消化道出血",
+  "kindLabel": "消化 · 消化道出血与溃疡",
+  "deptTitle": "消化",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-gi",
+    "aasld-easl",
+    "sleisenger-gi"
+  ],
+  "verifiedEditions": {
+    "cma-gi": "2023–2024 版",
+    "aasld-easl": "2024",
+    "sleisenger-gi": "11e (2021)"
+  },
+  "relatedCalcs": [
+    "childPugh",
+    "egfr",
+    "pump"
+  ],
+  "relatedDrugs": [
+    "pantoprazole",
+    "terlipressin_somatostatin",
+    "ceftriaxone",
+    "crystalloids_ns_rl"
+  ],
+  "relatedScripts": [
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>接诊第 1 分钟</strong>：<strong>绝对禁食水</strong> + 开通 <strong>2 条粗大静脉通路 (18G+)</strong> + 心电吸氧 + 交叉配血备悬浮红细胞 + 急查 <strong>血常规、凝血全套、肝肾功(盯 BUN/Cr 飙高线索)、血气乳酸</strong>！",
+        "<strong>第一时间区分两大类用药方案</strong>：",
+        "<strong>非静脉曲张性 (消化性溃疡/NSAIDs)</strong>：<strong>大剂量静脉 PPI（如泮托拉唑 80 mg iv 负荷 + 8 mg/h 微泵 × 72h）</strong>，准备 24h 内胃镜下止血；",
+        "<strong>肝硬化静脉曲张出血（蜘蛛痣/腹水/脾大/已知乙肝肝硬化！）</strong>：① <strong>生长抑素/奥曲肽/特利加压素即刻上泵</strong> + ② <strong>PPI</strong> + ③ <strong>预防性抗生素（头孢曲松 <code>1–2 g ivgtt qd</code> 防 SBP 感染！）</strong>，12h 内急诊内镜套扎！"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "📖 诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "📖 诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>限制性输血铁律（防止越输压力越高冲掉血痂再出血！）</strong>：多数无急性心梗/休克稳定性患者以 <strong>Hb <code>&lt;70 g/L</code></strong> 为输血阈值，维持于 <strong><code>70–90 g/L</code></strong>（活动性暴发休克呕血则按生命体征直接配血冲输！）。",
+        "<strong>警惕抗栓药患者出血</strong>：若正在服华法林致大出血伴 INR 飙升 → <strong>PCC + Vit K1 10 mg 慢滴</strong>；非致命高危冠脉支架患者双抗停药时机必请心内会诊（一般活动大出血暂止抗血小板但勿轻易长期全停支架 3 月内 P2Y12）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "消化道大出血夜班避坑",
+      "bodyHtml": "- <strong>看到刚发病 1 小时 Hb 还是 115 g/L 就判断『出血不多不用配血建两路』</strong>——急性失血尚未血液稀释！立刻看心率血压体位性变化与休克指数 (<code>HR/SBP &gt;1</code>)！<br>- <strong>肝硬化呕血漏掉经验预防性头孢曲松 + 乳果糖防肝性脑病</strong>——血液入肠极易在 24h 内诱发致命自发性腹膜炎 (SBP) 与重度肝性脑病昏迷！<br>- <strong>大呕血患者清醒度低防窒息误吸</strong> → 头偏一侧及时吸痰，极重度呕血内镜前先保护性气管插管！"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-3",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动心内科（冠脉支架抗栓平衡）、肾内科（出血致肾前性氮质血症与 BUN/Cr 明显升高）及急诊科休克复苏。"
+      ]
+    }
+  ]
+}

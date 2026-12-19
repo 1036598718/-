@@ -1,0 +1,1178 @@
+{
+  "version": "2.0",
+  "standard": "国家医保版疾病诊断编码 ICD-10-CN 2.0",
+  "items": [
+    {
+      "code": "I50.900",
+      "name": "心力衰竭",
+      "py": "xlsj",
+      "specialty": "cardio",
+      "subgroup": "心力衰竭",
+      "autoTags": [
+        "hf"
+      ],
+      "topicId": "cardio-hf"
+    },
+    {
+      "code": "I50.100",
+      "name": "急性左心衰竭",
+      "py": "jxzxsj",
+      "specialty": "cardio",
+      "subgroup": "心力衰竭",
+      "autoTags": [
+        "hf"
+      ],
+      "topicId": "cardio-hf"
+    },
+    {
+      "code": "I10.x00",
+      "name": "原发性高血压",
+      "py": "yfxgxy",
+      "specialty": "cardio",
+      "subgroup": "高血压与主动脉",
+      "autoTags": [],
+      "topicId": "cardio-htn"
+    },
+    {
+      "code": "I10.x03",
+      "name": "高血压1级",
+      "py": "gxy1j",
+      "specialty": "cardio",
+      "subgroup": "高血压与主动脉",
+      "autoTags": [],
+      "topicId": "cardio-htn"
+    },
+    {
+      "code": "I10.x04",
+      "name": "高血压2级",
+      "py": "gxy2j",
+      "specialty": "cardio",
+      "subgroup": "高血压与主动脉",
+      "autoTags": [],
+      "topicId": "cardio-htn"
+    },
+    {
+      "code": "I10.x05",
+      "name": "高血压3级",
+      "py": "gxy3j",
+      "specialty": "cardio",
+      "subgroup": "高血压与主动脉",
+      "autoTags": [],
+      "topicId": "cardio-htn"
+    },
+    {
+      "code": "I10.x06",
+      "name": "高血压危象",
+      "py": "gxywx",
+      "specialty": "cardio",
+      "subgroup": "高血压与主动脉",
+      "autoTags": [],
+      "topicId": "cardio-htn"
+    },
+    {
+      "code": "I10.x10",
+      "name": "高血压急症",
+      "py": "gxyjz",
+      "specialty": "cardio",
+      "subgroup": "高血压与主动脉",
+      "autoTags": [],
+      "topicId": "cardio-htn"
+    },
+    {
+      "code": "I21.900",
+      "name": "急性心肌梗死",
+      "py": "jxxjgs",
+      "specialty": "cardio",
+      "subgroup": "冠心病与胸痛",
+      "autoTags": [
+        "ascvd"
+      ]
+    },
+    {
+      "code": "I20.000",
+      "name": "不稳定型心绞痛",
+      "py": "bwdxxjt",
+      "specialty": "cardio",
+      "subgroup": "冠心病与胸痛",
+      "autoTags": [
+        "ascvd"
+      ]
+    },
+    {
+      "code": "I25.103",
+      "name": "冠状动脉粥样硬化性心脏病",
+      "py": "gxb",
+      "specialty": "cardio",
+      "subgroup": "冠心病与胸痛",
+      "autoTags": [
+        "ascvd"
+      ]
+    },
+    {
+      "code": "I48.901",
+      "name": "心房颤动",
+      "py": "xfcd",
+      "specialty": "cardio",
+      "subgroup": "心律失常与电生理",
+      "autoTags": [
+        "af_warfarin"
+      ],
+      "topicId": "cardio-af"
+    },
+    {
+      "code": "I47.200",
+      "name": "室性心动过速",
+      "py": "sxxdgs",
+      "specialty": "cardio",
+      "subgroup": "心律失常与电生理",
+      "autoTags": []
+    },
+    {
+      "code": "I44.200",
+      "name": "三度房室传导阻滞",
+      "py": "sdfscdzz",
+      "specialty": "cardio",
+      "subgroup": "心律失常与电生理",
+      "autoTags": []
+    },
+    {
+      "code": "I71.000",
+      "name": "主动脉夹层",
+      "py": "zdmjc",
+      "specialty": "cardio",
+      "subgroup": "高血压与主动脉",
+      "autoTags": []
+    },
+    {
+      "code": "Z95.200",
+      "name": "心脏机械瓣膜置换术后",
+      "py": "jxbmzhsh",
+      "specialty": "cardio",
+      "subgroup": "瓣膜与心肌病",
+      "autoTags": [
+        "mech_valve",
+        "af_warfarin"
+      ]
+    },
+    {
+      "code": "J44.100",
+      "name": "慢阻肺伴有急性加重",
+      "py": "mzfjj",
+      "specialty": "pulm",
+      "subgroup": "慢阻肺与哮喘",
+      "autoTags": [
+        "copd"
+      ],
+      "topicId": "pulm-aecopd"
+    },
+    {
+      "code": "J45.903",
+      "name": "支气管哮喘急性发作",
+      "py": "zqgxch",
+      "specialty": "pulm",
+      "subgroup": "慢阻肺与哮喘",
+      "autoTags": []
+    },
+    {
+      "code": "J96.000",
+      "name": "急性呼吸衰竭",
+      "py": "jxhxsj",
+      "specialty": "pulm",
+      "subgroup": "呼吸衰竭与通气",
+      "autoTags": [
+        "copd"
+      ]
+    },
+    {
+      "code": "J96.900x003",
+      "name": "II型呼吸衰竭",
+      "py": "2xhxsj",
+      "specialty": "pulm",
+      "subgroup": "呼吸衰竭与通气",
+      "autoTags": [
+        "copd"
+      ]
+    },
+    {
+      "code": "I26.900",
+      "name": "肺栓塞",
+      "py": "fss",
+      "specialty": "pulm",
+      "subgroup": "胸膜与肺血管",
+      "autoTags": [
+        "af_warfarin"
+      ],
+      "topicId": "pulm-pe"
+    },
+    {
+      "code": "J15.902",
+      "name": "重症肺炎",
+      "py": "zzfy",
+      "specialty": "pulm",
+      "subgroup": "肺部感染",
+      "autoTags": [],
+      "topicId": "infect-cap-sepsis"
+    },
+    {
+      "code": "J90.x00",
+      "name": "胸腔积液",
+      "py": "xqjy",
+      "specialty": "pulm",
+      "subgroup": "胸膜与肺血管",
+      "autoTags": []
+    },
+    {
+      "code": "J93.000",
+      "name": "自发性张力性气胸",
+      "py": "zlxqx",
+      "specialty": "pulm",
+      "subgroup": "胸膜与肺血管",
+      "autoTags": []
+    },
+    {
+      "code": "R04.200",
+      "name": "大咯血",
+      "py": "dkx",
+      "specialty": "pulm",
+      "subgroup": "胸膜与肺血管",
+      "autoTags": []
+    },
+    {
+      "code": "J47.x00",
+      "name": "支气管扩张伴感染",
+      "py": "zqgkz",
+      "specialty": "pulm",
+      "subgroup": "肺部感染",
+      "autoTags": []
+    },
+    {
+      "code": "N17.900",
+      "name": "急性肾损伤",
+      "py": "jxss",
+      "specialty": "nephro",
+      "subgroup": "急性肾损伤",
+      "autoTags": [
+        "ckd"
+      ],
+      "topicId": "nephro-aki"
+    },
+    {
+      "code": "N18.300",
+      "name": "慢性肾脏病 3 期",
+      "py": "mxszb3q",
+      "specialty": "nephro",
+      "subgroup": "慢性肾脏病",
+      "autoTags": [
+        "ckd"
+      ],
+      "topicId": "nephro-ckd"
+    },
+    {
+      "code": "N18.400",
+      "name": "慢性肾脏病 4 期",
+      "py": "mxszb4q",
+      "specialty": "nephro",
+      "subgroup": "慢性肾脏病",
+      "autoTags": [
+        "ckd"
+      ],
+      "topicId": "nephro-ckd"
+    },
+    {
+      "code": "N18.500",
+      "name": "终末期肾脏病",
+      "py": "zmqszb",
+      "specialty": "nephro",
+      "subgroup": "慢性肾脏病",
+      "autoTags": [
+        "ckd"
+      ],
+      "topicId": "nephro-ckd"
+    },
+    {
+      "code": "E11.201+N08.3*",
+      "name": "2型糖尿病性肾病",
+      "py": "tnbsb dkd 2xtnbsb",
+      "specialty": "nephro",
+      "subgroup": "慢性肾脏病",
+      "autoTags": [
+        "dm",
+        "ckd"
+      ],
+      "topicId": "nephro-ckd"
+    },
+    {
+      "code": "N04.900",
+      "name": "肾病综合征",
+      "py": "sbzhz",
+      "specialty": "nephro",
+      "subgroup": "肾小球疾病",
+      "autoTags": []
+    },
+    {
+      "code": "N01.900",
+      "name": "急进性肾小球肾炎",
+      "py": "jjxsxsy",
+      "specialty": "nephro",
+      "subgroup": "肾小球疾病",
+      "autoTags": [
+        "ckd"
+      ]
+    },
+    {
+      "code": "E87.500",
+      "name": "高钾血症",
+      "py": "gjxz",
+      "specialty": "nephro",
+      "subgroup": "水电解质与酸碱",
+      "autoTags": [
+        "ckd"
+      ]
+    },
+    {
+      "code": "E87.102",
+      "name": "低钠血症",
+      "py": "dnxz",
+      "specialty": "nephro",
+      "subgroup": "水电解质与酸碱",
+      "autoTags": []
+    },
+    {
+      "code": "E87.200",
+      "name": "代谢性酸中毒",
+      "py": "dxxszd",
+      "specialty": "nephro",
+      "subgroup": "水电解质与酸碱",
+      "autoTags": []
+    },
+    {
+      "code": "K92.201",
+      "name": "急性上消化道出血",
+      "py": "jxsxhdcx",
+      "specialty": "gastro",
+      "subgroup": "消化道出血与溃疡",
+      "autoTags": [],
+      "topicId": "gastro-ugib"
+    },
+    {
+      "code": "K25.000",
+      "name": "胃溃疡伴出血",
+      "py": "wkybcx",
+      "specialty": "gastro",
+      "subgroup": "消化道出血与溃疡",
+      "autoTags": [],
+      "topicId": "gastro-ugib"
+    },
+    {
+      "code": "K85.900",
+      "name": "急性胰腺炎",
+      "py": "jxyxy",
+      "specialty": "gastro",
+      "subgroup": "肝胆胰急重症",
+      "autoTags": [],
+      "topicId": "gastro-pancreatitis"
+    },
+    {
+      "code": "K74.607",
+      "name": "失代偿期肝硬化",
+      "py": "sdcqgyh",
+      "specialty": "gastro",
+      "subgroup": "慢性肝病与腹水",
+      "autoTags": [
+        "cirrhosis"
+      ]
+    },
+    {
+      "code": "K72.900",
+      "name": "肝性脑病",
+      "py": "gxnb",
+      "specialty": "gastro",
+      "subgroup": "慢性肝病与腹水",
+      "autoTags": [
+        "cirrhosis"
+      ]
+    },
+    {
+      "code": "I85.000",
+      "name": "食管静脉曲张破裂出血",
+      "py": "sgjmqzpl",
+      "specialty": "gastro",
+      "subgroup": "消化道出血与溃疡",
+      "autoTags": [
+        "cirrhosis"
+      ],
+      "topicId": "gastro-ugib"
+    },
+    {
+      "code": "K83.001",
+      "name": "急性梗阻性化脓性胆管炎",
+      "py": "jxhnxdgy",
+      "specialty": "gastro",
+      "subgroup": "肝胆胰急重症",
+      "autoTags": []
+    },
+    {
+      "code": "K56.600",
+      "name": "肠梗阻",
+      "py": "cgz",
+      "specialty": "gastro",
+      "subgroup": "炎症性肠病与功能性",
+      "autoTags": []
+    },
+    {
+      "code": "K50.900",
+      "name": "克罗恩病",
+      "py": "kleb",
+      "specialty": "gastro",
+      "subgroup": "炎症性肠病与功能性",
+      "autoTags": []
+    },
+    {
+      "code": "K51.900",
+      "name": "溃疡性结肠炎",
+      "py": "kyxjcy",
+      "specialty": "gastro",
+      "subgroup": "炎症性肠病与功能性",
+      "autoTags": []
+    },
+    {
+      "code": "I63.900",
+      "name": "急性缺血性脑卒中",
+      "py": "jxqxxncz",
+      "specialty": "neuro",
+      "subgroup": "脑血管病",
+      "autoTags": [
+        "ascvd"
+      ],
+      "topicId": "neuro-ais"
+    },
+    {
+      "code": "G45.900",
+      "name": "短暂性脑缺血发作",
+      "py": "tia",
+      "specialty": "neuro",
+      "subgroup": "脑血管病",
+      "autoTags": [
+        "ascvd"
+      ],
+      "topicId": "neuro-ais"
+    },
+    {
+      "code": "I61.900",
+      "name": "自发性脑出血",
+      "py": "ncx",
+      "specialty": "neuro",
+      "subgroup": "脑血管病",
+      "autoTags": [
+        "ascvd"
+      ],
+      "topicId": "neuro-ich"
+    },
+    {
+      "code": "I60.900",
+      "name": "蛛网膜下腔出血",
+      "py": "zwmxqcx",
+      "specialty": "neuro",
+      "subgroup": "脑血管病",
+      "autoTags": []
+    },
+    {
+      "code": "G41.900",
+      "name": "癫痫持续状态",
+      "py": "dxcxzt",
+      "specialty": "neuro",
+      "subgroup": "癫痫与意识障碍",
+      "autoTags": []
+    },
+    {
+      "code": "G03.900",
+      "name": "中枢神经系统感染",
+      "py": "zssjxtgr",
+      "specialty": "neuro",
+      "subgroup": "中枢感染与脱髓鞘",
+      "autoTags": []
+    },
+    {
+      "code": "G61.000",
+      "name": "吉兰-巴雷综合征",
+      "py": "jlblzhz",
+      "specialty": "neuro",
+      "subgroup": "眩晕、头痛与肌无力",
+      "autoTags": []
+    },
+    {
+      "code": "G70.000",
+      "name": "重症肌无力危象",
+      "py": "zzjwlwx",
+      "specialty": "neuro",
+      "subgroup": "眩晕、头痛与肌无力",
+      "autoTags": []
+    },
+    {
+      "code": "H81.100",
+      "name": "良性阵发性位置性眩晕",
+      "py": "bppv",
+      "specialty": "neuro",
+      "subgroup": "眩晕、头痛与肌无力",
+      "autoTags": []
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "py": "2xtnb",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E11.101",
+      "name": "2型糖尿病伴酮症酸中毒",
+      "py": "dka",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E11.001",
+      "name": "糖尿病高渗性高血糖状态",
+      "py": "hhs",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E11.401+G63.2*",
+      "name": "2型糖尿病性周围神经病",
+      "py": "dpn 2xtnbzwsjbb 2型糖尿病周围神经病变",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E11.402+G99.0*",
+      "name": "2型糖尿病性自主神经病变",
+      "py": "dan 2xtnbzzsjbb",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E11.406+G99.0*",
+      "name": "2型糖尿病性胃轻瘫",
+      "py": "wqt 2xtnbwqt",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E11.301+H36.0*",
+      "name": "2型糖尿病性视网膜病变",
+      "py": "dr 2xtnbswmbb",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E11.501+I79.2*",
+      "name": "2型糖尿病性周围血管病变",
+      "py": "pad 2xtnbzwxgbb",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "ascvd",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E11.503",
+      "name": "2型糖尿病足病",
+      "py": "dfu tnbz 糖尿病足",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E10.900",
+      "name": "1型糖尿病",
+      "py": "1xtnb",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "inpatient_bg"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "O24.400",
+      "name": "妊娠期糖尿病",
+      "py": "rsqtnb",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm",
+        "pregnancy"
+      ],
+      "topicId": "endo-gdm"
+    },
+    {
+      "code": "E16.200",
+      "name": "低血糖症",
+      "py": "dxtz",
+      "specialty": "endo",
+      "subgroup": "糖代谢与低血糖",
+      "autoTags": [
+        "dm"
+      ],
+      "topicId": "endo-dm-dka"
+    },
+    {
+      "code": "E05.000",
+      "name": "甲状腺功能亢进症",
+      "py": "jk",
+      "specialty": "endo",
+      "subgroup": "甲状腺疾病",
+      "autoTags": [],
+      "topicId": "endo-hyperthyroidism"
+    },
+    {
+      "code": "E03.900",
+      "name": "甲状腺功能减退症",
+      "py": "jj",
+      "specialty": "endo",
+      "subgroup": "甲状腺疾病",
+      "autoTags": [],
+      "topicId": "endo-hypothyroidism"
+    },
+    {
+      "code": "E06.100",
+      "name": "亚急性甲状腺炎",
+      "py": "yjy",
+      "specialty": "endo",
+      "subgroup": "甲状腺疾病",
+      "autoTags": [],
+      "topicId": "endo-thyroiditis"
+    },
+    {
+      "code": "C73.x00",
+      "name": "甲状腺恶性肿瘤术后",
+      "py": "jazxzl",
+      "specialty": "endo",
+      "subgroup": "甲状腺疾病",
+      "autoTags": [
+        "dtc_postop"
+      ],
+      "topicId": "endo-thyroid-cancer"
+    },
+    {
+      "code": "E26.000",
+      "name": "原发性醛固酮增多症",
+      "py": "yfq",
+      "specialty": "endo",
+      "subgroup": "肾上腺疾病",
+      "autoTags": [],
+      "topicId": "endo-primary-aldosteronism"
+    },
+    {
+      "code": "E27.407",
+      "name": "肾上腺皮质功能减退症",
+      "py": "ssxpzgnjt",
+      "specialty": "endo",
+      "subgroup": "肾上腺疾病",
+      "autoTags": [],
+      "topicId": "endo-adrenal-insufficiency"
+    },
+    {
+      "code": "E24.900",
+      "name": "库欣综合征",
+      "py": "kxzhz",
+      "specialty": "endo",
+      "subgroup": "肾上腺疾病",
+      "autoTags": [
+        "dm"
+      ],
+      "topicId": "endo-cushing"
+    },
+    {
+      "code": "D35.001",
+      "name": "嗜铬细胞瘤",
+      "py": "sgxbl",
+      "specialty": "endo",
+      "subgroup": "肾上腺疾病",
+      "autoTags": [],
+      "topicId": "endo-pheochromocytoma"
+    },
+    {
+      "code": "D35.200",
+      "name": "垂体腺瘤",
+      "py": "ctxl",
+      "specialty": "endo",
+      "subgroup": "下丘脑-垂体",
+      "autoTags": [],
+      "topicId": "endo-pituitary-adenoma"
+    },
+    {
+      "code": "E22.100",
+      "name": "高泌乳素血症",
+      "py": "gmr",
+      "specialty": "endo",
+      "subgroup": "下丘脑-垂体",
+      "autoTags": [],
+      "topicId": "endo-pituitary-adenoma"
+    },
+    {
+      "code": "E23.000",
+      "name": "腺垂体功能减退症",
+      "py": "xctgnjt",
+      "specialty": "endo",
+      "subgroup": "下丘脑-垂体",
+      "autoTags": [],
+      "topicId": "endo-hypopituitarism-di"
+    },
+    {
+      "code": "E23.200",
+      "name": "尿崩症",
+      "py": "nbz",
+      "specialty": "endo",
+      "subgroup": "下丘脑-垂体",
+      "autoTags": [],
+      "topicId": "endo-hypopituitarism-di"
+    },
+    {
+      "code": "E28.200",
+      "name": "多囊卵巢综合征",
+      "py": "pcos",
+      "specialty": "endo",
+      "subgroup": "性腺与MEN",
+      "autoTags": [],
+      "topicId": "endo-gonadal-pcos"
+    },
+    {
+      "code": "D44.800",
+      "name": "多发性内分泌腺肿瘤",
+      "py": "men",
+      "specialty": "endo",
+      "subgroup": "性腺与MEN",
+      "autoTags": [],
+      "topicId": "endo-men-incidentaloma"
+    },
+    {
+      "code": "D44.100",
+      "name": "肾上腺意外瘤",
+      "py": "ssxywl",
+      "specialty": "endo",
+      "subgroup": "性腺与MEN",
+      "autoTags": [],
+      "topicId": "endo-men-incidentaloma"
+    },
+    {
+      "code": "E83.501",
+      "name": "高钙血症",
+      "py": "ggxz",
+      "specialty": "endo",
+      "subgroup": "甲状旁腺与钙磷",
+      "autoTags": [],
+      "topicId": "endo-parathyroid-calcium"
+    },
+    {
+      "code": "M81.900",
+      "name": "骨质疏松症",
+      "py": "gzssz",
+      "specialty": "endo",
+      "subgroup": "骨松与水盐代谢",
+      "autoTags": [],
+      "topicId": "endo-osteoporosis"
+    },
+    {
+      "code": "E87.100",
+      "name": "低钠血症与水盐失衡",
+      "py": "dnxz",
+      "specialty": "endo",
+      "subgroup": "骨松与水盐代谢",
+      "autoTags": [],
+      "topicId": "endo-hyponatremia"
+    },
+    {
+      "code": "E66.900",
+      "name": "肥胖症与代谢综合征",
+      "py": "fpz",
+      "specialty": "endo",
+      "subgroup": "血脂肥胖与痛风",
+      "autoTags": [
+        "dm"
+      ],
+      "topicId": "endo-obesity-ms"
+    },
+    {
+      "code": "E78.500",
+      "name": "血脂异常",
+      "py": "xzyc",
+      "specialty": "endo",
+      "subgroup": "血脂肥胖与痛风",
+      "autoTags": [
+        "ascvd"
+      ],
+      "topicId": "endo-gout-dyslipidemia"
+    },
+    {
+      "code": "M10.000",
+      "name": "急性痛风性关节炎",
+      "py": "jxtfxgjy",
+      "specialty": "rheum",
+      "subgroup": "关节炎与晶体病",
+      "autoTags": [
+        "gout"
+      ],
+      "topicId": "rheum-gout"
+    },
+    {
+      "code": "M10.900",
+      "name": "慢性痛风石性痛风",
+      "py": "tfs",
+      "specialty": "rheum",
+      "subgroup": "关节炎与晶体病",
+      "autoTags": [
+        "gout",
+        "gout_tophi"
+      ],
+      "topicId": "rheum-gout"
+    },
+    {
+      "code": "M32.900",
+      "name": "系统性红斑狼疮",
+      "py": "sle",
+      "specialty": "rheum",
+      "subgroup": "结缔组织病",
+      "autoTags": [],
+      "topicId": "rheum-sle"
+    },
+    {
+      "code": "M32.101+N08.5*",
+      "name": "狼疮性肾炎",
+      "py": "lcxsy",
+      "specialty": "rheum",
+      "subgroup": "结缔组织病",
+      "autoTags": [
+        "ckd"
+      ],
+      "topicId": "rheum-sle"
+    },
+    {
+      "code": "M05.900",
+      "name": "类风湿关节炎",
+      "py": "lfsgjy",
+      "specialty": "rheum",
+      "subgroup": "关节炎与晶体病",
+      "autoTags": []
+    },
+    {
+      "code": "M31.300",
+      "name": "ANCA 相关性血管炎",
+      "py": "anca",
+      "specialty": "rheum",
+      "subgroup": "系统性血管炎",
+      "autoTags": [
+        "ckd"
+      ]
+    },
+    {
+      "code": "M35.000",
+      "name": "干燥综合征",
+      "py": "gzzhz",
+      "specialty": "rheum",
+      "subgroup": "结缔组织病",
+      "autoTags": []
+    },
+    {
+      "code": "M33.200",
+      "name": "多发性肌炎与皮肌炎",
+      "py": "pjy",
+      "specialty": "rheum",
+      "subgroup": "结缔组织病",
+      "autoTags": []
+    },
+    {
+      "code": "J18.900",
+      "name": "社区获得性肺炎",
+      "py": "cap",
+      "specialty": "infect",
+      "subgroup": "抗菌药物精用",
+      "autoTags": [],
+      "topicId": "infect-cap-sepsis"
+    },
+    {
+      "code": "N39.000",
+      "name": "复杂性尿路感染",
+      "py": "nlg",
+      "specialty": "infect",
+      "subgroup": "抗菌药物精用",
+      "autoTags": [],
+      "topicId": "infect-uti"
+    },
+    {
+      "code": "A41.900",
+      "name": "脓毒症",
+      "py": "ndz",
+      "specialty": "infect",
+      "subgroup": "脓毒症与发热待查",
+      "autoTags": [
+        "inpatient_bg"
+      ],
+      "topicId": "emergency-septic-shock"
+    },
+    {
+      "code": "R50.901",
+      "name": "发热待查",
+      "py": "frdc",
+      "specialty": "infect",
+      "subgroup": "脓毒症与发热待查",
+      "autoTags": []
+    },
+    {
+      "code": "B18.107",
+      "name": "慢性乙型病毒性肝炎",
+      "py": "yg",
+      "specialty": "infect",
+      "subgroup": "病毒性肝炎与肝衰竭",
+      "autoTags": []
+    },
+    {
+      "code": "K72.000",
+      "name": "急性肝衰竭",
+      "py": "jxgsj",
+      "specialty": "infect",
+      "subgroup": "病毒性肝炎与肝衰竭",
+      "autoTags": [
+        "cirrhosis"
+      ]
+    },
+    {
+      "code": "A15.000",
+      "name": "肺结核",
+      "py": "fjh",
+      "specialty": "infect",
+      "subgroup": "真菌与结核感染",
+      "autoTags": []
+    },
+    {
+      "code": "B37.700",
+      "name": "侵袭性真菌感染",
+      "py": "zjgr",
+      "specialty": "infect",
+      "subgroup": "真菌与结核感染",
+      "autoTags": []
+    },
+    {
+      "code": "D70.x03",
+      "name": "粒细胞缺乏伴发热",
+      "py": "lqfr",
+      "specialty": "heme",
+      "subgroup": "血液肿瘤急症",
+      "autoTags": [
+        "inpatient_bg"
+      ],
+      "topicId": "heme-febrile-neutropenia"
+    },
+    {
+      "code": "D50.900",
+      "name": "缺铁性贫血",
+      "py": "qtxpx",
+      "specialty": "heme",
+      "subgroup": "红细胞与贫血",
+      "autoTags": [],
+      "topicId": "heme-anemia"
+    },
+    {
+      "code": "D64.900",
+      "name": "重度贫血",
+      "py": "zdpx",
+      "specialty": "heme",
+      "subgroup": "红细胞与贫血",
+      "autoTags": [],
+      "topicId": "heme-anemia"
+    },
+    {
+      "code": "D69.301",
+      "name": "免疫性血小板减少症",
+      "py": "itp",
+      "specialty": "heme",
+      "subgroup": "血小板与出凝血",
+      "autoTags": []
+    },
+    {
+      "code": "D65.x00",
+      "name": "弥散性血管内凝血",
+      "py": "dic",
+      "specialty": "heme",
+      "subgroup": "血小板与出凝血",
+      "autoTags": []
+    },
+    {
+      "code": "C92.000",
+      "name": "急性髓系白血病",
+      "py": "aml",
+      "specialty": "heme",
+      "subgroup": "白血病与骨髓瘤",
+      "autoTags": []
+    },
+    {
+      "code": "C90.000",
+      "name": "多发性骨髓瘤",
+      "py": "dfxgs",
+      "specialty": "heme",
+      "subgroup": "白血病与骨髓瘤",
+      "autoTags": [
+        "ckd"
+      ]
+    },
+    {
+      "code": "E88.300",
+      "name": "肿瘤溶解综合征",
+      "py": "zlrjzhz",
+      "specialty": "onco",
+      "subgroup": "肿瘤急症",
+      "autoTags": [
+        "ckd"
+      ],
+      "topicId": "onco-hypercalcemia-tls"
+    },
+    {
+      "code": "G89.300",
+      "name": "慢性癌痛",
+      "py": "mxat",
+      "specialty": "onco",
+      "subgroup": "癌痛与姑息支持",
+      "autoTags": [],
+      "topicId": "onco-cancer-pain"
+    },
+    {
+      "code": "D70.x01",
+      "name": "化疗后骨髓抑制",
+      "py": "gsyz",
+      "specialty": "onco",
+      "subgroup": "骨髓抑制与止吐",
+      "autoTags": []
+    },
+    {
+      "code": "T45.100",
+      "name": "免疫检查点抑制剂相关性毒性",
+      "py": "irae",
+      "specialty": "onco",
+      "subgroup": "免疫治疗不良反应",
+      "autoTags": []
+    },
+    {
+      "code": "I87.101",
+      "name": "上腔静脉压迫综合征",
+      "py": "sqjmyp",
+      "specialty": "onco",
+      "subgroup": "肿瘤急症",
+      "autoTags": []
+    },
+    {
+      "code": "G95.200",
+      "name": "恶性脊髓压迫症",
+      "py": "jsyp",
+      "specialty": "onco",
+      "subgroup": "肿瘤急症",
+      "autoTags": []
+    },
+    {
+      "code": "C34.900",
+      "name": "肺恶性肿瘤",
+      "py": "fexzl",
+      "specialty": "onco",
+      "subgroup": "常见实体瘤原则",
+      "autoTags": []
+    },
+    {
+      "code": "R57.200",
+      "name": "脓毒性休克",
+      "py": "ndxxk",
+      "specialty": "emergency",
+      "subgroup": "休克与血流动力学",
+      "autoTags": [
+        "inpatient_bg"
+      ],
+      "topicId": "emergency-septic-shock"
+    },
+    {
+      "code": "I46.900",
+      "name": "心脏骤停复苏后",
+      "py": "xzzt",
+      "specialty": "emergency",
+      "subgroup": "急诊分流与危象",
+      "autoTags": []
+    },
+    {
+      "code": "T78.200",
+      "name": "过敏性休克",
+      "py": "gmxxk",
+      "specialty": "emergency",
+      "subgroup": "休克与血流动力学",
+      "autoTags": []
+    },
+    {
+      "code": "T65.900",
+      "name": "急性药物与毒物中毒",
+      "py": "jxzd",
+      "specialty": "emergency",
+      "subgroup": "中毒与物理损伤",
+      "autoTags": [],
+      "topicId": "emergency-poisoning"
+    },
+    {
+      "code": "T58.x00",
+      "name": "一氧化碳中毒",
+      "py": "yyhtzd",
+      "specialty": "emergency",
+      "subgroup": "中毒与物理损伤",
+      "autoTags": [],
+      "topicId": "emergency-poisoning"
+    },
+    {
+      "code": "T67.001",
+      "name": "热射病",
+      "py": "rsb",
+      "specialty": "emergency",
+      "subgroup": "中毒与物理损伤",
+      "autoTags": [
+        "ckd"
+      ]
+    }
+  ]
+}

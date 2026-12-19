@@ -1,0 +1,75 @@
+{
+  "id": "pulm-pe",
+  "title": "急性肺栓塞",
+  "kindLabel": "呼吸 · 胸膜与肺血管",
+  "deptTitle": "呼吸",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-resp",
+    "esc-guidelines",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "cma-resp": "2024 修订版",
+    "esc-guidelines": "2024–2025",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "egfr",
+    "cha2ds2"
+  ],
+  "relatedDrugs": [
+    "enoxaparin",
+    "rivaroxaban"
+  ],
+  "relatedScripts": [
+    "shock-sepsis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>疑似即启动</strong>：不明原因胸闷、呼吸困难、晕厥伴低氧与心动过速，立即查心电图（S₁Q₃T₃ 或新发不完全右束支）、<strong>CTPA</strong> 及床旁右心超声；高度可疑无高出血风险者在等 CTPA 前先行低分子肝素抗凝。",
+        "<strong>危险分层决定处置</strong>：",
+        "<strong>高危</strong>：持续休克低血压 → 立即 <strong>静脉溶栓</strong>，备介入碎栓或 ECMO。",
+        "<strong>中高危</strong>：无休克但右心室扩张/肺动脉高压伴肌钙蛋白/BNP 升高 → 抗凝加重症监护备抢救溶栓。",
+        "<strong>低危</strong>：立即抗凝后可口服 DOAC 序贯。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>D-二聚体年龄校正</strong>：大于 50 岁低中危患者切点按 <strong>年龄 × 10 μg/L</strong>（FEU），高于切点直接行 CTPA。",
+        "<strong>抗凝疗程</strong>：明确一过性诱因抗凝 <strong>3 个月</strong>；无明显诱因或易栓症/活动肿瘤持续延长抗凝。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "肺栓塞处置四大禁忌",
+      "bodyHtml": "1. 大面积肺栓塞右心已极度扩张时严禁大量快速补液，会进一步压迫左心室降低心输出量。<br>2. 抗磷脂综合征三阳性或严重肾衰 eGFR &lt;15 时禁忌使用 DOAC，须用肝素/华法林。<br>3. 疑肺栓塞合并休克严禁搬动患者长途检查延误抢救，优先床旁心超确认右心负荷增高。"
+    }
+  ]
+}

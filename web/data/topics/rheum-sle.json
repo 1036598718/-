@@ -1,0 +1,71 @@
+{
+  "id": "rheum-sle",
+  "title": "系统性红斑狼疮",
+  "kindLabel": "风湿 · 结缔组织病",
+  "deptTitle": "风湿",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "eular-acr",
+    "cma-rheum",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "eular-acr": "2024",
+    "cma-rheum": "2024 版",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "methylprednisolone",
+    "hydroxychloroquine"
+  ],
+  "relatedScripts": [
+    "hyperkalemia"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>基石治疗</strong>：所有无禁忌 SLE 患者均应长期使用 <strong>羟氯喹</strong>（按真实体重 ≤5 mg/kg/d，定期查眼底视野），减少复发与器官损害。",
+        "<strong>活动性大脏器受累</strong>：狼疮肾炎、神经精神狼疮或严重溶血/血小板减少启动 <strong>甲泼尼龙冲击</strong> 联合 <strong>环磷酰胺 / 吗替麦考酚酯</strong> 诱导缓解，激素尽快减停至 ≤5 mg/d 泼尼松当量。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>狼疮活动指标</strong>：抗 dsDNA 滴度升高、补体 C3/C4 进行性下降、尿红细胞管型与蛋白尿增多。",
+        "<strong>必查血栓风险</strong>：常规测抗磷脂抗体三项（LAC/aCL/抗 β2GP1）；三阳性者严防动静脉血栓与习惯性流产。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "狼疮病房四大避坑",
+      "bodyHtml": "1. 狼疮突发发热首先鉴别 <strong>疾病活动 vs 机会性感染</strong>，抗感染前留足血培养。<br>2. 狼疮肾炎不明肾活检分型或伴高钾/少尿慎用大剂量 NSAIDs 镇痛退热。<br>3. 启动大剂量免疫抑制前排查 <strong>乙肝激活、结核及肺孢子菌风险</strong>。<br>4. 长期用激素患者同步护胃补钙及维生素 D，密切监控血糖波动。"
+    }
+  ]
+}

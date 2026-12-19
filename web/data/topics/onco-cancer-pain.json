@@ -1,0 +1,71 @@
+{
+  "id": "onco-cancer-pain",
+  "title": "癌痛规范化管理",
+  "kindLabel": "肿瘤 · 癌痛与姑息支持",
+  "deptTitle": "肿瘤",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "nccn-esmo",
+    "csco-heme-onco",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "nccn-esmo": "2025 v1/v2",
+    "csco-heme-onco": "2025 版",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "morphine",
+    "oxycodone"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>三阶梯原则</strong>：轻度疼痛（NRS 1–3）用对乙酰氨基酚或 NSAIDs；中重度癌痛（NRS ≥4）直接启用 <strong>强阿片类（羟考酮或吗啡缓释制剂）</strong>，不再使用弱阿片或杜冷丁。",
+        "<strong>爆发痛解救</strong>：每日预先按按时给药总量的 <strong>10%–20%</strong> 开立 <strong>即释吗啡或羟考酮</strong> 备用，口服 1 小时评估；次日将 24h 解救总量并入缓释基础剂量。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>神经病理性痛叠加</strong>：肿瘤压迫神经引起电击、烧灼或麻木痛单用阿片欠佳，尽早联用 <strong>普瑞巴林 / 加巴喷丁 / 度洛西汀</strong> 或短程地塞米松减水肿。",
+        "<strong>两项伴随医嘱必须同步开</strong>：所有强阿片患者默认开具 <strong>通便药物（乳果糖或聚乙二醇）</strong>（便秘终身不耐受），初用 1 周内备好止吐药。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "癌痛用药四大禁忌",
+      "bodyHtml": "1. <strong>严禁使用哌替啶（杜冷丁）</strong> 治疗慢性癌痛，其代谢产物去甲哌替啶蓄积可诱发震颤与癫痫。<br>2. <strong>eGFR &lt;30</strong> 尽量避免长期使用 <strong>吗啡</strong>（M3G/M6G 活性产物蓄积致嗜睡呼吸抑制），优先改用 <strong>芬太尼或美沙酮</strong>。<br>3. 强阿片缓释片或芬太尼贴剂 <strong>严禁掰开、咀嚼或碾碎</strong>，防药物突释致死。<br>4. 呼吸抑制 (RR &lt;8–10) 立刻用 <strong>纳洛酮</strong> 稀释后小步静脉滴定逆转。"
+    }
+  ]
+}

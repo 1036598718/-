@@ -1,0 +1,406 @@
+{
+  "id": "endo-parathyroid-calcium",
+  "title": "甲状旁腺疾病与钙磷代谢紊乱",
+  "kindLabel": "内分泌 · 甲状旁腺与钙磷",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "williams-endo",
+    "nccn-esmo",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "williams-endo": "15e (2024)",
+    "nccn-esmo": "2025 v1/v2",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "corrCa",
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "sodium_bicarb_ca_gluconate",
+    "calcitriol",
+    "zoledronic_acid",
+    "denosumab"
+  ],
+  "relatedScripts": [
+    "hyperkalemia"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>先用白蛋白校正血钙</strong>：<code>校正钙 (mmol/L) = 实测 Ca²⁺ + 0.02 × (40 - 白蛋白 g/L)</code>（有条件直接看静脉游离钙 <code>iCa²⁺</code> 更准）。",
+        "<strong>高钙分型只看第一组化验（同步血钙 + PTH）</strong>：高钙伴 <strong>PTH 升高或不适当地正常</strong> = <strong>PTH 依赖性（原发甲旁亢 PHPT 为主）</strong>；高钙伴 <strong>PTH 显著受抑 (<code>&lt;20 pg/mL</code>)</strong> = <strong>非 PTH 依赖性（重点查恶性肿瘤 PTHrP、骨髓瘤 M 蛋白、Vit D 中毒或肉芽肿）</strong>。",
+        "<strong>低钙反复发作先查「血镁」</strong>：严重低镁 (<code>Mg²⁺ &lt;0.5 mmol/L</code>) 既抑制 PTH 分泌又造成靶器官抵抗，不补镁单补钙必然无效。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床危机 / 病症",
+        "床旁标准化急救与维持方案",
+        "关键注意事项"
+      ],
+      "rows": [
+        [
+          "<strong>高钙危象 (<code>Ca²⁺ &gt;3.5</code> 或神志异常)</strong>",
+          "① <strong><code>0.9% NS 200–300 mL/h</code> 充分水化</strong>（尿量维持 <code>100–150 mL/h</code>）→ ② <strong>降钙素 <code>4–8 IU/kg ih/im q6–12h</code></strong>（头 48h 桥接）→ ③ <strong>唑来膦酸 <code>4 mg ivgtt</code> (≥15–30 min)</strong>",
+          "<strong>水化未足前严禁先猛推呋塞米</strong>；<code>CrCl &lt;35</code> 禁双膦酸，改用 <strong>地舒单抗 <code>120 mg ih</code></strong>"
+        ],
+        [
+          "<strong>急性低钙抽搐 / QTc 延长</strong>",
+          "<strong><code>10% 葡萄糖酸钙 10–20 mL</code></strong> 加 <code>5% GS</code> 缓推 <code>≥10 min</code>，随后持续微泵并同步查纠血镁",
+          "绝禁钙剂与碳酸氢钠/磷酸盐同管输注"
+        ],
+        [
+          "<strong>慢性甲旁减维持</strong>",
+          "元素钙 <code>1000–2000 mg/d</code> 分次随餐 + <strong>骨化三醇 <code>0.25–0.5 μg po bid</code></strong>",
+          "校正血钙控制在 <strong>正常低限 (<code>2.00–2.15 mmol/L</code>)</strong> 即可防肾结石"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>恶性高钙合并肾衰首选地舒单抗（2023–2025 指南更新）</strong>：对于 <code>CrCl &lt;35 mL/min</code> 或对双膦酸盐耐药的重度肿瘤相关性高钙，国际指南明确推荐采用不经肾脏清除的 <strong>地舒单抗 (<code>120 mg ih</code>)</strong>，但给药后 <code>7–14 天</code> 必须警惕并复查血钙预防反跳性重度低钙。",
+        "<strong>慢性甲旁减治疗原则刷新</strong>：明确反对为消除轻微麻木感而将血钙强行补到正常高限 (<code>&gt;2.3–2.4 mmol/L</code>)，过度补钙会大幅增加高尿钙、肾钙质沉着症与 CKD 进展；难以控制者可评估长效 PTH 替代制剂（如帕洛佩特立帕肽）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "钙磷代谢五大临床禁忌",
+      "bodyHtml": "- 高钙脱水患者未先足量输生理盐水扩容就立刻猛推呋塞米，严重恶化脱水与急性肾损伤并反向抬高血钙。<br>- 未排查停用高钙患者正在口服的 <strong>噻嗪类利尿剂、锂盐或过量维生素 D / 钙片</strong>。<br>- 把家族性良性低尿钙高钙血症（FHH，<code>24h 尿钙/肌酐清除比 &lt;0.01</code>）误诊为甲旁亢送去切除甲状旁腺（术后依旧高钙且白挨一刀）。<br>- 年轻或伴复发消化道溃疡/垂体瘤的高钙患者不排查 <strong>MEN1 多发性内分泌腺肿瘤</strong>。<br>- 将钙制剂直接混入含碳酸氢钠或磷酸盐的输液袋或经同一静脉通道推注，立致白色结晶沉淀栓塞。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状旁腺激素 (PTH)、活性维生素 D (<code>1,25-(OH)₂D</code>) 与降钙素共同精确调控细胞外液钙离子浓度。"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>高钙血症核心病因谱</strong>（原发性甲旁亢与恶性肿瘤合占 <code>&gt;90%</code>）："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>原发性甲状旁腺功能亢进症 (PHPT)</strong>：单发良性甲状旁腺腺瘤 (<code>80–85%</code>)、四腺体增生（常提示 <strong>MEN1 / MEN2A</strong>）或罕见甲状旁腺癌。过量 PTH 促进破骨细胞骨吸收、增强肾远曲小管重吸收钙并减少磷重吸收（呈 <strong>高钙 + 低磷倾向</strong>）。",
+        "<strong>恶性肿瘤相关性高钙血症 (MAH)</strong>：由实体瘤（肺鳞癌、肾癌、乳腺癌）分泌 <strong>PTHrP</strong>、多发性骨髓瘤或骨转移局灶溶骨，或淋巴瘤组织异位高表达 1α-羟化酶生成过多 <code>1,25-(OH)₂D</code> 所致。",
+        "<strong>家族性良性低尿钙高钙血症 (FHH)</strong>：钙敏感受体 (<em>CaSR</em>) 失活突变导致调定点上移，患者终身轻中度高钙但尿钙排泄极少，一般无靶器官损害且无需手术。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>低钙血症与甲状旁腺功能减退</strong>：最常见于甲状腺/颈部手术损伤或切除甲状旁腺、自身免疫破坏 (APS-1)；亦可见于 <strong>假性甲旁减</strong>（靶器官 <em>GNAS</em> 信号抵抗，表现为低钙+高磷+高 PTH + 特征性 AHO 短指畸形体型）、重度低镁血症及维生素 D 极度缺乏。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高钙血症（“结石、骨痛、腹痛、精神异常”）</strong>：早期常无症状仅体检发现；随着血钙攀升，高钙拮抗肾集合管 AVP 反应导致 <strong>肾性尿崩（多尿烦渴脱水）</strong>、反复泌尿系结石、全身骨痛与纤维囊性骨炎、顽固恶心便秘甚至急性胰腺炎，直至高钙危象呈嗜睡昏迷、ECG <strong>QTc 间期缩短</strong> 及室性心律失常。",
+        "<strong>低钙血症</strong>：典型呈口周四肢麻木刺痛、手足搐搦、<strong>Chvostek 征（叩面神经肌颤）</strong> 与 <strong>Trousseau 征（袖带加压诱发助产士手）</strong>、喉痉挛窒息感、癫痫发作及 <strong>QTc 显著延长</strong>（谨防尖端扭转室速）；长期慢性甲旁减易伴双侧基底节钙化（Fahr 征）与白内障。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高钙鉴诊套件</strong>：校正血钙 / 游离钙、血磷、<strong>PTH</strong>、血肌酐、AKP、25-(OH)D；当 PTH 未受抑且无明显靶器官症状/有家族史时，务必留取 <strong>24h 尿钙+尿肌酐计算钙肌酐清除率比值 (CCCR)</strong>（<code>&gt;0.02</code> 支持 PHPT，<code>&lt;0.01</code> 高度提示 FHH！）。当 PTH 受抑时追查 <strong>PTHrP、血尿免疫固定电泳 (M 蛋白)、1,25-(OH)₂D 与胸腹 CT</strong>。",
+        "<strong>低钙鉴诊关键</strong>：同步看 <strong>血磷与 PTH</strong>——真性甲旁减为 <strong>“低钙 + 高磷 + PTH↓”</strong>；假性甲旁减为 <strong>“低钙 + 高磷 + PTH↑”</strong>；维生素 D 缺乏为 <strong>“低钙 + 低磷 + PTH↑”</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"校正血钙 >2.60 mmol/L<br>高钙危象 >3.5 mmol/L\"] --> B[\"同步测 PTH + 血磷 + eGFR\"]\n  B -- \"PTH升高或未受抑\" --> C[\"查 24h 尿钙 CCCR<br>CCCR >0.02 确诊 PHPT; <0.01 排查 FHH\"]\n  B -- \"PTH受抑 <20 pg/mL\" --> D[\"非 PTH 依赖性高钙<br>查 PTHrP / M蛋白 / 1,25(OH)2D / 影像排肿瘤\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>双并存陷阱</strong>：确诊恶性肿瘤患者如遇高钙但 PTH 未受抑，须怀疑是否同时并发隐匿性 PHPT 腺瘤，避免误判为晚期溶骨转移。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>无症状 PHPT 手术指征 vs 药物控钙</strong>：满足以下任一项建议 <strong>颈超声 + ⁹⁹ᵐTc-MIBI 定位后行微创切除</strong>：校正血钙高出上限 <code>&gt;0.25 mmol/L</code> (<code>&gt;2.85</code>)、年龄 <strong><code>&lt;50 岁</code></strong>、<strong><code>eGFR &lt;60</code> / 24h 尿钙 <code>&gt;10 mmol</code> / 肾结石</strong>、<strong>DXA <code>T ≤ -2.5</code> 或椎体骨折</strong>；无法或不愿手术者可用拟钙剂 <strong>西那卡塞 (Cinacalcet)</strong> 降钙。",
+        "<strong>术后“骨饥饿综合征”与跨科联动</strong>：长程严重甲旁亢伴溶骨患者腺瘤切除后，成骨细胞猛烈吸钙回填骨骼可致数周至数月顽固持久低钙+低磷+低镁，须配合 <strong>甲乳外科</strong> 大剂量静脉/口服钙加骨化三醇护航；<strong>肿瘤科与肾内科</strong> 联合处理恶性高钙及 CKD-MBD 继发/三发甲旁亢。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>先用白蛋白校正血钙</strong>：<code>校正钙 (mmol/L) = 实测 Ca²⁺ + 0.02 × (40 - 白蛋白 g/L)</code>（有条件直接看静脉游离钙 <code>iCa²⁺</code> 更准）。",
+        "<strong>高钙分型只看第一组化验（同步血钙 + PTH）</strong>：高钙伴 <strong>PTH 升高或不适当地正常</strong> = <strong>PTH 依赖性（原发甲旁亢 PHPT 为主）</strong>；高钙伴 <strong>PTH 显著受抑 (<code>&lt;20 pg/mL</code>)</strong> = <strong>非 PTH 依赖性（重点查恶性肿瘤 PTHrP、骨髓瘤 M 蛋白、Vit D 中毒或肉芽肿）</strong>。",
+        "<strong>低钙反复发作先查「血镁」</strong>：严重低镁 (<code>Mg²⁺ &lt;0.5 mmol/L</code>) 既抑制 PTH 分泌又造成靶器官抵抗，不补镁单补钙必然无效。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床危机 / 病症",
+        "床旁标准化急救与维持方案",
+        "关键注意事项"
+      ],
+      "rows": [
+        [
+          "<strong>高钙危象 (<code>Ca²⁺ &gt;3.5</code> 或神志异常)</strong>",
+          "① <strong><code>0.9% NS 200–300 mL/h</code> 充分水化</strong>（尿量维持 <code>100–150 mL/h</code>）→ ② <strong>降钙素 <code>4–8 IU/kg ih/im q6–12h</code></strong>（头 48h 桥接）→ ③ <strong>唑来膦酸 <code>4 mg ivgtt</code> (≥15–30 min)</strong>",
+          "<strong>水化未足前严禁先猛推呋塞米</strong>；<code>CrCl &lt;35</code> 禁双膦酸，改用 <strong>地舒单抗 <code>120 mg ih</code></strong>"
+        ],
+        [
+          "<strong>急性低钙抽搐 / QTc 延长</strong>",
+          "<strong><code>10% 葡萄糖酸钙 10–20 mL</code></strong> 加 <code>5% GS</code> 缓推 <code>≥10 min</code>，随后持续微泵并同步查纠血镁",
+          "绝禁钙剂与碳酸氢钠/磷酸盐同管输注"
+        ],
+        [
+          "<strong>慢性甲旁减维持</strong>",
+          "元素钙 <code>1000–2000 mg/d</code> 分次随餐 + <strong>骨化三醇 <code>0.25–0.5 μg po bid</code></strong>",
+          "校正血钙控制在 <strong>正常低限 (<code>2.00–2.15 mmol/L</code>)</strong> 即可防肾结石"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>恶性高钙合并肾衰首选地舒单抗（2023–2025 指南更新）</strong>：对于 <code>CrCl &lt;35 mL/min</code> 或对双膦酸盐耐药的重度肿瘤相关性高钙，国际指南明确推荐采用不经肾脏清除的 <strong>地舒单抗 (<code>120 mg ih</code>)</strong>，但给药后 <code>7–14 天</code> 必须警惕并复查血钙预防反跳性重度低钙。",
+        "<strong>慢性甲旁减治疗原则刷新</strong>：明确反对为消除轻微麻木感而将血钙强行补到正常高限 (<code>&gt;2.3–2.4 mmol/L</code>)，过度补钙会大幅增加高尿钙、肾钙质沉着症与 CKD 进展；难以控制者可评估长效 PTH 替代制剂（如帕洛佩特立帕肽）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "钙磷代谢五大临床禁忌",
+      "bodyHtml": "- 高钙脱水患者未先足量输生理盐水扩容就立刻猛推呋塞米，严重恶化脱水与急性肾损伤并反向抬高血钙。<br>- 未排查停用高钙患者正在口服的 <strong>噻嗪类利尿剂、锂盐或过量维生素 D / 钙片</strong>。<br>- 把家族性良性低尿钙高钙血症（FHH，<code>24h 尿钙/肌酐清除比 &lt;0.01</code>）误诊为甲旁亢送去切除甲状旁腺（术后依旧高钙且白挨一刀）。<br>- 年轻或伴复发消化道溃疡/垂体瘤的高钙患者不排查 <strong>MEN1 多发性内分泌腺肿瘤</strong>。<br>- 将钙制剂直接混入含碳酸氢钠或磷酸盐的输液袋或经同一静脉通道推注，立致白色结晶沉淀栓塞。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "甲状旁腺激素 (PTH)、活性维生素 D (<code>1,25-(OH)₂D</code>) 与降钙素共同精确调控细胞外液钙离子浓度。"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>高钙血症核心病因谱</strong>（原发性甲旁亢与恶性肿瘤合占 <code>&gt;90%</code>）："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>原发性甲状旁腺功能亢进症 (PHPT)</strong>：单发良性甲状旁腺腺瘤 (<code>80–85%</code>)、四腺体增生（常提示 <strong>MEN1 / MEN2A</strong>）或罕见甲状旁腺癌。过量 PTH 促进破骨细胞骨吸收、增强肾远曲小管重吸收钙并减少磷重吸收（呈 <strong>高钙 + 低磷倾向</strong>）。",
+        "<strong>恶性肿瘤相关性高钙血症 (MAH)</strong>：由实体瘤（肺鳞癌、肾癌、乳腺癌）分泌 <strong>PTHrP</strong>、多发性骨髓瘤或骨转移局灶溶骨，或淋巴瘤组织异位高表达 1α-羟化酶生成过多 <code>1,25-(OH)₂D</code> 所致。",
+        "<strong>家族性良性低尿钙高钙血症 (FHH)</strong>：钙敏感受体 (<em>CaSR</em>) 失活突变导致调定点上移，患者终身轻中度高钙但尿钙排泄极少，一般无靶器官损害且无需手术。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>低钙血症与甲状旁腺功能减退</strong>：最常见于甲状腺/颈部手术损伤或切除甲状旁腺、自身免疫破坏 (APS-1)；亦可见于 <strong>假性甲旁减</strong>（靶器官 <em>GNAS</em> 信号抵抗，表现为低钙+高磷+高 PTH + 特征性 AHO 短指畸形体型）、重度低镁血症及维生素 D 极度缺乏。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高钙血症（“结石、骨痛、腹痛、精神异常”）</strong>：早期常无症状仅体检发现；随着血钙攀升，高钙拮抗肾集合管 AVP 反应导致 <strong>肾性尿崩（多尿烦渴脱水）</strong>、反复泌尿系结石、全身骨痛与纤维囊性骨炎、顽固恶心便秘甚至急性胰腺炎，直至高钙危象呈嗜睡昏迷、ECG <strong>QTc 间期缩短</strong> 及室性心律失常。",
+        "<strong>低钙血症</strong>：典型呈口周四肢麻木刺痛、手足搐搦、<strong>Chvostek 征（叩面神经肌颤）</strong> 与 <strong>Trousseau 征（袖带加压诱发助产士手）</strong>、喉痉挛窒息感、癫痫发作及 <strong>QTc 显著延长</strong>（谨防尖端扭转室速）；长期慢性甲旁减易伴双侧基底节钙化（Fahr 征）与白内障。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>高钙鉴诊套件</strong>：校正血钙 / 游离钙、血磷、<strong>PTH</strong>、血肌酐、AKP、25-(OH)D；当 PTH 未受抑且无明显靶器官症状/有家族史时，务必留取 <strong>24h 尿钙+尿肌酐计算钙肌酐清除率比值 (CCCR)</strong>（<code>&gt;0.02</code> 支持 PHPT，<code>&lt;0.01</code> 高度提示 FHH！）。当 PTH 受抑时追查 <strong>PTHrP、血尿免疫固定电泳 (M 蛋白)、1,25-(OH)₂D 与胸腹 CT</strong>。",
+        "<strong>低钙鉴诊关键</strong>：同步看 <strong>血磷与 PTH</strong>——真性甲旁减为 <strong>“低钙 + 高磷 + PTH↓”</strong>；假性甲旁减为 <strong>“低钙 + 高磷 + PTH↑”</strong>；维生素 D 缺乏为 <strong>“低钙 + 低磷 + PTH↑”</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"校正血钙 >2.60 mmol/L<br>高钙危象 >3.5 mmol/L\"] --> B[\"同步测 PTH + 血磷 + eGFR\"]\n  B -- \"PTH升高或未受抑\" --> C[\"查 24h 尿钙 CCCR<br>CCCR >0.02 确诊 PHPT; <0.01 排查 FHH\"]\n  B -- \"PTH受抑 <20 pg/mL\" --> D[\"非 PTH 依赖性高钙<br>查 PTHrP / M蛋白 / 1,25(OH)2D / 影像排肿瘤\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>双并存陷阱</strong>：确诊恶性肿瘤患者如遇高钙但 PTH 未受抑，须怀疑是否同时并发隐匿性 PHPT 腺瘤，避免误判为晚期溶骨转移。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>无症状 PHPT 手术指征 vs 药物控钙</strong>：满足以下任一项建议 <strong>颈超声 + ⁹⁹ᵐTc-MIBI 定位后行微创切除</strong>：校正血钙高出上限 <code>&gt;0.25 mmol/L</code> (<code>&gt;2.85</code>)、年龄 <strong><code>&lt;50 岁</code></strong>、<strong><code>eGFR &lt;60</code> / 24h 尿钙 <code>&gt;10 mmol</code> / 肾结石</strong>、<strong>DXA <code>T ≤ -2.5</code> 或椎体骨折</strong>；无法或不愿手术者可用拟钙剂 <strong>西那卡塞 (Cinacalcet)</strong> 降钙。",
+        "<strong>术后“骨饥饿综合征”与跨科联动</strong>：长程严重甲旁亢伴溶骨患者腺瘤切除后，成骨细胞猛烈吸钙回填骨骼可致数周至数月顽固持久低钙+低磷+低镁，须配合 <strong>甲乳外科</strong> 大剂量静脉/口服钙加骨化三醇护航；<strong>肿瘤科与肾内科</strong> 联合处理恶性高钙及 CKD-MBD 继发/三发甲旁亢。"
+      ]
+    }
+  ]
+}

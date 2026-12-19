@@ -1,0 +1,117 @@
+{
+  "id": "onco-hypercalcemia-tls",
+  "title": "肿瘤急症",
+  "kindLabel": "肿瘤 · 肿瘤急症",
+  "deptTitle": "肿瘤",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "nccn-esmo",
+    "csco-heme-onco",
+    "cn-consensus-irae",
+    "harrisons"
+  ],
+  "verifiedEditions": {
+    "nccn-esmo": "2025 v1/v2",
+    "csco-heme-onco": "2025 版",
+    "cn-consensus-irae": "2024 共识",
+    "harrisons": "21e/22e (2025)"
+  },
+  "relatedCalcs": [
+    "corrCa",
+    "egfr",
+    "corrNa"
+  ],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 速查决策",
+      "anchorLabel": "速查决策",
+      "html": "⚡ 速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>恶性高钙危象 (<code>校正 Ca²⁺ &gt;3.5 mmol/L</code> 或伴神志改变)</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第一针</strong>：<strong>0.9% NS 猛水化 <code>200–300 mL/h</code></strong>（盯肺啰音；<strong>严禁林格液！未充分补足液体前禁推呋塞米！</strong>）；",
+        "<strong>第二针（快速降钙 48h 桥接）</strong>：<strong>鲑鱼降钙素 <code>4–8 IU/kg ih q6–12h</code></strong>（~4h 起效但 48h 快速耐受）；",
+        "<strong>第三针（长效稳压）</strong>：<strong>唑来膦酸 <code>4 mg</code> (CrCl ≥35)</strong> 或 <strong>地舒单抗 <code>120 mg ih</code>（重度肾衰可用，后盯低钙！）</strong>；合并淋巴瘤/骨髓瘤高活性骨吸收或 1,25-(OH)₂D 升高加<strong>糖皮质激素</strong>！"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>肿瘤溶解综合征 (TLS：高尿酸、高钾、高磷、低钙四联征)</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>预防与抢救核心</strong>：化疗前充分水化 (保持尿量 <code>≥100 mL/h</code>) + <strong>别嘌醇 / 拉布立酶（重度高危直接上拉布立酶降尿酸！）</strong> + 严防 K⁺≥6.0；<strong>无搐搦轻中度低钙切忌盲目推钙</strong>（致磷酸钙在肾小管剧烈沉积闭尿！）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 3,
+      "items": [
+        "<strong>免疫检查点抑制剂 (PD-1/PD-L1/CTLA-4) 三大急危内分泌 irAE</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>垂体炎 (孤立性 ACTH 缺乏)</strong> → 不明顽固低血压 + 低钠疲乏 → <strong>立刻查清晨皮质醇 + ACTH</strong>，急诊抢救直接给 <strong>氢化可的松 100 mg iv</strong>！",
+        "<strong>暴发性 T1DM</strong> → 突发性重度 DKA（HbA1c 常常接近正常!）→ 走 <strong>DKA 急救流</strong> 并终身胰岛素替代；",
+        "<strong>无痛性甲状腺炎</strong> → 一过性甲亢（TRAb 阴，禁开甲巯咪唑，用普萘洛尔控症!）随后常转为甲减用 L-T4 替代。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "🚨 绝对红线",
+      "anchorLabel": "绝对红线",
+      "html": "🚨 绝对红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "肿瘤急症四大误操作",
+      "bodyHtml": "- <strong>肿瘤高钙一上来只用呋塞米猛利尿不补生理盐水</strong> → 越利越浓缩高钙急性肾衰昏迷！<br>- <strong>TLS 见到血钙 1.85（无抽搐）大量静推葡萄糖酸钙</strong> → 钙磷乘积暴炸致急性肾小管钙化梗阻死肾！<br>- <strong>免疫治疗患者低钠低血压只补盐水不查皮质醇/ACTH</strong> → 漏诊垂体炎诱发肾上腺危象休克！<br>- <strong>双磷酸盐/唑来膦酸注射给 CrCl &lt;30 严重肾衰患者</strong> → 直接加重急性肾小管坏死（重度肾衰高钙换地舒单抗！）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-2",
+      "raw": "🔗 跨科联动",
+      "anchorLabel": "跨科联动",
+      "html": "🔗 跨科联动"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "联动内分泌科（高钙、ICI 内分泌 irAE 共管）、血液科（淋巴瘤/骨髓瘤 TLS）及肾内科（急性高钙与 TLS 急诊透析保护）。"
+      ]
+    }
+  ]
+}

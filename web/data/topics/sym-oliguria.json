@@ -1,0 +1,54 @@
+{
+  "id": "sym-oliguria",
+  "title": "急性少尿 / 无尿处理流程",
+  "kindLabel": "急诊主诉分流 SOP",
+  "isScript": false,
+  "isSymptom": true,
+  "sources": [
+    "kdigo-ckd",
+    "cma-ckd",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "kdigo-ckd": "2024–2025",
+    "cma-ckd": "2023 版",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [],
+  "relatedDrugs": [],
+  "relatedScripts": [],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "⚡ 30 秒床旁查房第一步：先摸下腹部 + 扫膀胱超声！",
+      "anchorLabel": "30 秒床旁查房第一步：先摸下腹部 + 扫膀胱超声！",
+      "html": "⚡ 30 秒床旁查房第一步：先摸下腹部 + 扫膀胱超声！"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>肾后性梗阻（最易被忽略、最快可逆！）</strong>：检查是否已有尿管堵塞（NS 冲通或重插!）或下腹耻骨上膨隆尿潴留（前列腺/结石）——<strong>在排除机械性梗阻前，严禁盲目推呋塞米！</strong>",
+        "<strong>肾前性低灌注</strong>（占住院多数）：脱水/出血/心衰低排 → 看生命体征/IVC/尿钠 <code>&lt;20</code> → <strong>低容量补 NS 试验</strong>（心衰淤血则改善心排与静脉减压）；立刻停 <strong>SADMANS</strong> 肾毒药！",
+        "<strong>肾性实质 AKI</strong>（ATN / RPGN / 间质肾炎）：查尿沉渣（红细胞管型 vs 泥棕色颗粒管型）、血钾 K⁺、血气酸中毒。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "🚨 立刻呼叫急诊透析/CRRT 指针 (AEIOU)",
+      "anchorLabel": "立刻呼叫急诊透析/CRRT 指针",
+      "html": "🚨 立刻呼叫急诊透析/CRRT 指针 (<code>AEIOU</code>)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>A</strong>：难治性严重代谢性酸中毒；<strong>E</strong>：药物难纠的高钾血症 <code>K⁺ ≥6.5</code> 或心电改变；<strong>I</strong>：药物中毒可透析物；<strong>O</strong>：无尿伴药物抵抗性急性肺水肿；<strong>U</strong>：尿毒症心包炎/脑病！"
+      ]
+    }
+  ]
+}

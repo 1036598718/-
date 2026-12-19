@@ -1,0 +1,422 @@
+{
+  "id": "endo-cushing",
+  "title": "库欣综合征",
+  "kindLabel": "内分泌 · 肾上腺疾病",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "williams-endo",
+    "intl-consensus-ese-eta",
+    "xiehe-im",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "williams-endo": "15e (2024)",
+    "intl-consensus-ese-eta": "2023–2024",
+    "xiehe-im": "2023 版",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "tdd"
+  ],
+  "relatedDrugs": [
+    "hydrocortisone_steroids"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第一铁律：先彻底排除外源性糖皮质激素</strong>：详细追问皮肤外用药膏、哮喘/鼻炎吸入喷雾、关节封闭针及“祖传治痛风/风湿黑药丸/保健品”。",
+        "<strong>三大一线筛查（需至少 2 项明确阳性方可推进定位！）</strong>：① <strong>1 mg 过夜地塞米松抑制试验 (ODST)</strong> 次晨血清皮质醇 <strong><code>≥50 nmol/L</code> (<code>1.8 μg/dL</code>)</strong>；② <strong>24h 尿游离皮质醇 (UFC)</strong> <code>≥2 次</code> 升高；③ <strong>午夜 (24:00) 唾液或血清皮质醇</strong> 升高 / 节律丧失。",
+        "<strong>围术期保护重点</strong>：极高皮质醇状态处于极度高凝与免疫抑制，术前术后积极评估低分子肝素预防 <strong>VTE 肺栓塞</strong>；重度高皮质醇 (<code>UFC &gt;5×ULN</code>) 评估预防 <strong>卡氏肺孢子菌肺炎 (PJP)</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "诊疗阶段 / 分型",
+        "床旁标准处理与药物处方",
+        "关键监测节点"
+      ],
+      "rows": [
+        [
+          "<strong>1 mg ODST 筛查开单</strong>",
+          "<code>23:00</code> 口服地塞米松 <code>1 mg</code>；次晨 <code>08:00</code> 抽血查血清皮质醇",
+          "停用口服含雌激素避孕药 <code>6 周</code>；排查卡马西平/利福平加速地米代谢"
+        ],
+        [
+          "<strong>库欣病 / 单侧腺瘤术后</strong>",
+          "术后窗口停应急激素后测晨皮质醇 <code>&lt;50 nmol/L</code> 提示缓解；<strong>立刻启动氢化可的松 <code>15–25 mg/d</code></strong>",
+          "健侧或正常 HPA 轴深睡受抑，替代常需维持数月至 <code>1–2 年</code> 逐步减停"
+        ],
+        [
+          "<strong>重度高皮质醇过渡/未缓解</strong>",
+          "酮康唑、美替拉酮或 <strong>奥西卓司他 (Osilodrostat)</strong>；垂体未缓解可用帕瑞肽",
+          "用合成抑制剂必须紧盯 <strong>低钾血症、肝功及药源性肾上腺不全</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2021–2024 库欣病国际专家共识更新</strong>：重申对垂体 MRI 阴性或微腺瘤直径 <strong><code>&lt;6 mm</code></strong> 者，<strong>双侧岩下窦静脉采血 (BIPSS)</strong> 仍是鉴别库欣病 vs 异位 ACTH 的核心定性标准（仅明确 <code>≥10 mm</code> 典型垂体腺瘤且大剂量地米/CRH/去氨加压素试验高度一致时可免 BIPSS）。",
+        "<strong>新型高效类固醇合成酶抑制剂</strong>：<strong>奥西卓司他（11β-羟化酶抑制剂）</strong> 与左旋酮康唑获批/纳入国际共识，皮质醇达标率显著优于传统单一用药。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "库欣综合征五大临床红线",
+      "bodyHtml": "- 未问清秘方药丸、风湿贴膏与激素喷雾史就诊断内源库欣并推送手术（自身 HPA 轴已萎缩致灾难）。<br>- 未测清清晨血浆 ACTH 依赖性或见到 3 mm 垂体微腺瘤不做 BIPSS 就直接开颅切垂体（约 10% 健康人群存在无功能微腺瘤，切错易漏异位肺癌 ACTH）。<br>- 单侧库欣腺瘤切除或库欣病治愈术后忘记及时给予 <strong>氢化可的松</strong> 替代，术后 <code>24–72 小时</code> 内极易死于急性肾上腺危象。<br>- 忽略重度库欣的深静脉血栓/肺栓塞与 PJP 感染风险，导致围术期非肿瘤并发症死亡。<br>- 对突现顽固低钾碱中毒 (<code>K⁺ &lt;2.5</code>) + 近端肌萎缩 + 皮肤变黑 + 高糖患者只顾着补钾调糖，漏诊几周即可夺命的 <strong>异位 ACTH 综合征（如小细胞肺癌）</strong>。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "库欣综合征是指各种病因引起肾上腺皮质长期过度分泌糖皮质激素（主要为皮质醇）产生的临床症候群。临床按 ACTH 依赖与否分两大阵营："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>ACTH 依赖性库欣综合征（占内源性 <code>80%–85%</code>）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>库欣病（垂体 ACTH 腺瘤，约 <code>70%</code>）</strong>：垂体前叶微腺瘤自主分泌过多 ACTH，驱动双侧肾上腺皮质束状带/网状带弥漫增生并丧失昼夜节律；",
+        "<strong>异位 ACTH 综合征 (<code>10%–15%</code>)</strong>：垂体外神经内分泌肿瘤自主分泌 ACTH（以 <strong>小细胞肺癌、支气管/胸腺类癌</strong> 最常见，亦见于胰腺 NET、甲状腺髓样癌、嗜铬细胞瘤）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>非 ACTH 依赖性库欣综合征（<code>15%–20%</code>，血浆 ACTH 负反馈深度受抑）</strong>：<strong>单侧肾上腺皮质腺瘤</strong>、<strong>肾上腺皮质癌 (ACC)</strong>（常巨大且混合分泌过量雄激素），以及少见的双侧大结节样肾上腺增生 (PBMAH) 和 Carney 复合征相关性 PPNAD。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>经典库欣外貌与靶器官损伤</strong>：向心性肥胖（四肢相对瘦弱）、满月脸、水牛背、锁骨上脂肪垫、多血质面容、皮肤菲薄易瘀斑、下腹/股内侧宽大紫纹 (<code>&gt;1 cm</code>)、<strong>近端骨骼肌无力萎缩</strong>（下蹲起立、登梯困难，极具特异鉴别意义！）、继发性高血压、高血糖、严重骨松致椎体无痛性压缩骨折、低钾碱中毒及女性多毛闭经。",
+        "<strong>重度异位 ACTH 暴发型 vs 假库欣</strong>：高恶性度小细胞肺癌等所致异位 ACTH 往往进展极快，患者来不及发胖便已呈现 <strong>重度低钾性碱中毒、全身明显色素沉着、剧烈肌无力与难控高血糖</strong>；而酗酒、重度肥胖、抑郁症与重度睡眠呼吸暂停所致的 <strong>非肿瘤性高皮质醇血症（假库欣）</strong> 虽有轻微 UFC 升高，通常无肌萎缩、宽紫纹及瘀斑。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "定位阶段",
+        "核心检查与切点",
+        "临床判读陷阱"
+      ],
+      "rows": [
+        [
+          "<strong>一线初筛</strong>",
+          "<code>1 mg ODST</code> (<code>≥50 nmol/L</code>) / 2 次 <code>24h UFC</code> / 午夜 <code>24:00</code> 唾液或血清皮质醇",
+          "<strong>饮水 <code>&gt;5 L/d</code></strong> 假拉高 UFC；<code>eGFR &lt;30–60</code> 排泄受阻致假阴性；可疑吸收异常可加测次晨血地塞米松浓度"
+        ],
+        [
+          "<strong>定因 ACTH</strong>",
+          "清晨 <code>08:00</code> 血浆 ACTH 多次均值",
+          "<code>&lt;10 pg/mL</code> 提示 <strong>非 ACTH 依赖</strong>；<code>&gt;20 pg/mL</code> 提示 <strong>ACTH 依赖</strong>（<code>10–20</code> 灰区建议结合 CRH/去氨加压素兴奋）"
+        ],
+        [
+          "<strong>鉴别库欣病 vs 异位</strong>",
+          "大剂量地米抑制试验 (<code>8 mg</code> 抑制 <code>&gt;50%</code> 支持库欣病) + <strong>BIPSS</strong>",
+          "少数支气管类癌亦可被大剂量地米抑制；<strong>BIPSS（刺激后岩下窦/外周 ACTH 比 <code>≥3</code>）最权威</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"已排除外源激素与假库欣<br>一线筛查 2项阳性确诊库欣\"] --> B[\"复测 08:00 血浆 ACTH 均值\"]\n  B -- \"ACTH受抑 <10 pg/mL\" --> C[\"非 ACTH 依赖性<br>肾上腺薄层 CT 辨腺瘤/ACC/双侧增生\"]\n  B -- \"ACTH升高或未受抑 >20 pg/mL\" --> D[\"ACTH 依赖性<br>垂体动态增强 MRI + 胸腹 CT\"]\n  D -- \"垂体结节 <6–10mm 或阴性\" --> E[\"行 BIPSS 双侧岩下窦采血<br>明确中枢性 vs 异位分泌\"]"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>手术为主、综合控瘤</strong>：库欣病首选神经外科经鼻蝶微创切除；单侧肾上腺腺瘤首选腹腔镜切除；肾上腺皮质癌 (ACC) 根治后高复发者评估 <strong>米托坦</strong> 辅助治疗（因米托坦强诱 CYP3A4 加速皮质醇代谢并毁损肾上腺，同步替代氢化可的松须加大剂量！）。无法明确病灶或高危重度高皮质醇不能耐受手术时，除药物合成抑制外，双侧肾上腺全切亦能迅速保命（术后须终身双激素替代并每年监测垂体瘤增大 <strong>Nelson 综合征</strong>）。",
+        "<strong>跨科联动</strong>：<strong>神经外科与泌尿外科</strong>（微创切除与早期 HPA 轴抑制替代）；<strong>胸外科/呼吸/肿瘤科</strong>（搜寻隐匿性支气管类癌或肺小细胞癌并配合 ⁶⁸Ga-DOTATATE PET 显像）。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>第一铁律：先彻底排除外源性糖皮质激素</strong>：详细追问皮肤外用药膏、哮喘/鼻炎吸入喷雾、关节封闭针及“祖传治痛风/风湿黑药丸/保健品”。",
+        "<strong>三大一线筛查（需至少 2 项明确阳性方可推进定位！）</strong>：① <strong>1 mg 过夜地塞米松抑制试验 (ODST)</strong> 次晨血清皮质醇 <strong><code>≥50 nmol/L</code> (<code>1.8 μg/dL</code>)</strong>；② <strong>24h 尿游离皮质醇 (UFC)</strong> <code>≥2 次</code> 升高；③ <strong>午夜 (24:00) 唾液或血清皮质醇</strong> 升高 / 节律丧失。",
+        "<strong>围术期保护重点</strong>：极高皮质醇状态处于极度高凝与免疫抑制，术前术后积极评估低分子肝素预防 <strong>VTE 肺栓塞</strong>；重度高皮质醇 (<code>UFC &gt;5×ULN</code>) 评估预防 <strong>卡氏肺孢子菌肺炎 (PJP)</strong>。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "诊疗阶段 / 分型",
+        "床旁标准处理与药物处方",
+        "关键监测节点"
+      ],
+      "rows": [
+        [
+          "<strong>1 mg ODST 筛查开单</strong>",
+          "<code>23:00</code> 口服地塞米松 <code>1 mg</code>；次晨 <code>08:00</code> 抽血查血清皮质醇",
+          "停用口服含雌激素避孕药 <code>6 周</code>；排查卡马西平/利福平加速地米代谢"
+        ],
+        [
+          "<strong>库欣病 / 单侧腺瘤术后</strong>",
+          "术后窗口停应急激素后测晨皮质醇 <code>&lt;50 nmol/L</code> 提示缓解；<strong>立刻启动氢化可的松 <code>15–25 mg/d</code></strong>",
+          "健侧或正常 HPA 轴深睡受抑，替代常需维持数月至 <code>1–2 年</code> 逐步减停"
+        ],
+        [
+          "<strong>重度高皮质醇过渡/未缓解</strong>",
+          "酮康唑、美替拉酮或 <strong>奥西卓司他 (Osilodrostat)</strong>；垂体未缓解可用帕瑞肽",
+          "用合成抑制剂必须紧盯 <strong>低钾血症、肝功及药源性肾上腺不全</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2021–2024 库欣病国际专家共识更新</strong>：重申对垂体 MRI 阴性或微腺瘤直径 <strong><code>&lt;6 mm</code></strong> 者，<strong>双侧岩下窦静脉采血 (BIPSS)</strong> 仍是鉴别库欣病 vs 异位 ACTH 的核心定性标准（仅明确 <code>≥10 mm</code> 典型垂体腺瘤且大剂量地米/CRH/去氨加压素试验高度一致时可免 BIPSS）。",
+        "<strong>新型高效类固醇合成酶抑制剂</strong>：<strong>奥西卓司他（11β-羟化酶抑制剂）</strong> 与左旋酮康唑获批/纳入国际共识，皮质醇达标率显著优于传统单一用药。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "库欣综合征五大临床红线",
+      "bodyHtml": "- 未问清秘方药丸、风湿贴膏与激素喷雾史就诊断内源库欣并推送手术（自身 HPA 轴已萎缩致灾难）。<br>- 未测清清晨血浆 ACTH 依赖性或见到 3 mm 垂体微腺瘤不做 BIPSS 就直接开颅切垂体（约 10% 健康人群存在无功能微腺瘤，切错易漏异位肺癌 ACTH）。<br>- 单侧库欣腺瘤切除或库欣病治愈术后忘记及时给予 <strong>氢化可的松</strong> 替代，术后 <code>24–72 小时</code> 内极易死于急性肾上腺危象。<br>- 忽略重度库欣的深静脉血栓/肺栓塞与 PJP 感染风险，导致围术期非肿瘤并发症死亡。<br>- 对突现顽固低钾碱中毒 (<code>K⁺ &lt;2.5</code>) + 近端肌萎缩 + 皮肤变黑 + 高糖患者只顾着补钾调糖，漏诊几周即可夺命的 <strong>异位 ACTH 综合征（如小细胞肺癌）</strong>。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "库欣综合征是指各种病因引起肾上腺皮质长期过度分泌糖皮质激素（主要为皮质醇）产生的临床症候群。临床按 ACTH 依赖与否分两大阵营："
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>ACTH 依赖性库欣综合征（占内源性 <code>80%–85%</code>）</strong>："
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>库欣病（垂体 ACTH 腺瘤，约 <code>70%</code>）</strong>：垂体前叶微腺瘤自主分泌过多 ACTH，驱动双侧肾上腺皮质束状带/网状带弥漫增生并丧失昼夜节律；",
+        "<strong>异位 ACTH 综合征 (<code>10%–15%</code>)</strong>：垂体外神经内分泌肿瘤自主分泌 ACTH（以 <strong>小细胞肺癌、支气管/胸腺类癌</strong> 最常见，亦见于胰腺 NET、甲状腺髓样癌、嗜铬细胞瘤）。"
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "items": [
+        "<strong>非 ACTH 依赖性库欣综合征（<code>15%–20%</code>，血浆 ACTH 负反馈深度受抑）</strong>：<strong>单侧肾上腺皮质腺瘤</strong>、<strong>肾上腺皮质癌 (ACC)</strong>（常巨大且混合分泌过量雄激素），以及少见的双侧大结节样肾上腺增生 (PBMAH) 和 Carney 复合征相关性 PPNAD。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>经典库欣外貌与靶器官损伤</strong>：向心性肥胖（四肢相对瘦弱）、满月脸、水牛背、锁骨上脂肪垫、多血质面容、皮肤菲薄易瘀斑、下腹/股内侧宽大紫纹 (<code>&gt;1 cm</code>)、<strong>近端骨骼肌无力萎缩</strong>（下蹲起立、登梯困难，极具特异鉴别意义！）、继发性高血压、高血糖、严重骨松致椎体无痛性压缩骨折、低钾碱中毒及女性多毛闭经。",
+        "<strong>重度异位 ACTH 暴发型 vs 假库欣</strong>：高恶性度小细胞肺癌等所致异位 ACTH 往往进展极快，患者来不及发胖便已呈现 <strong>重度低钾性碱中毒、全身明显色素沉着、剧烈肌无力与难控高血糖</strong>；而酗酒、重度肥胖、抑郁症与重度睡眠呼吸暂停所致的 <strong>非肿瘤性高皮质醇血症（假库欣）</strong> 虽有轻微 UFC 升高，通常无肌萎缩、宽紫纹及瘀斑。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "定位阶段",
+        "核心检查与切点",
+        "临床判读陷阱"
+      ],
+      "rows": [
+        [
+          "<strong>一线初筛</strong>",
+          "<code>1 mg ODST</code> (<code>≥50 nmol/L</code>) / 2 次 <code>24h UFC</code> / 午夜 <code>24:00</code> 唾液或血清皮质醇",
+          "<strong>饮水 <code>&gt;5 L/d</code></strong> 假拉高 UFC；<code>eGFR &lt;30–60</code> 排泄受阻致假阴性；可疑吸收异常可加测次晨血地塞米松浓度"
+        ],
+        [
+          "<strong>定因 ACTH</strong>",
+          "清晨 <code>08:00</code> 血浆 ACTH 多次均值",
+          "<code>&lt;10 pg/mL</code> 提示 <strong>非 ACTH 依赖</strong>；<code>&gt;20 pg/mL</code> 提示 <strong>ACTH 依赖</strong>（<code>10–20</code> 灰区建议结合 CRH/去氨加压素兴奋）"
+        ],
+        [
+          "<strong>鉴别库欣病 vs 异位</strong>",
+          "大剂量地米抑制试验 (<code>8 mg</code> 抑制 <code>&gt;50%</code> 支持库欣病) + <strong>BIPSS</strong>",
+          "少数支气管类癌亦可被大剂量地米抑制；<strong>BIPSS（刺激后岩下窦/外周 ACTH 比 <code>≥3</code>）最权威</strong>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"已排除外源激素与假库欣<br>一线筛查 2项阳性确诊库欣\"] --> B[\"复测 08:00 血浆 ACTH 均值\"]\n  B -- \"ACTH受抑 <10 pg/mL\" --> C[\"非 ACTH 依赖性<br>肾上腺薄层 CT 辨腺瘤/ACC/双侧增生\"]\n  B -- \"ACTH升高或未受抑 >20 pg/mL\" --> D[\"ACTH 依赖性<br>垂体动态增强 MRI + 胸腹 CT\"]\n  D -- \"垂体结节 <6–10mm 或阴性\" --> E[\"行 BIPSS 双侧岩下窦采血<br>明确中枢性 vs 异位分泌\"]"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>手术为主、综合控瘤</strong>：库欣病首选神经外科经鼻蝶微创切除；单侧肾上腺腺瘤首选腹腔镜切除；肾上腺皮质癌 (ACC) 根治后高复发者评估 <strong>米托坦</strong> 辅助治疗（因米托坦强诱 CYP3A4 加速皮质醇代谢并毁损肾上腺，同步替代氢化可的松须加大剂量！）。无法明确病灶或高危重度高皮质醇不能耐受手术时，除药物合成抑制外，双侧肾上腺全切亦能迅速保命（术后须终身双激素替代并每年监测垂体瘤增大 <strong>Nelson 综合征</strong>）。",
+        "<strong>跨科联动</strong>：<strong>神经外科与泌尿外科</strong>（微创切除与早期 HPA 轴抑制替代）；<strong>胸外科/呼吸/肿瘤科</strong>（搜寻隐匿性支气管类癌或肺小细胞癌并配合 ⁶⁸Ga-DOTATATE PET 显像）。"
+      ]
+    }
+  ]
+}

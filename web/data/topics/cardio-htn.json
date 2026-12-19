@@ -1,0 +1,72 @@
+{
+  "id": "cardio-htn",
+  "title": "高血压",
+  "kindLabel": "心内 · 高血压与主动脉",
+  "deptTitle": "心内",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "cma-htn",
+    "esc-guidelines",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "cma-htn": "2024 年修订版",
+    "esc-guidelines": "2024–2025",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "egfr"
+  ],
+  "relatedDrugs": [
+    "amlodipine",
+    "sacubitril_valsartan",
+    "spironolactone"
+  ],
+  "relatedScripts": [
+    "hypertensive-emergency"
+  ],
+  "hasDualTracks": false,
+  "quickBlocks": null,
+  "studyBlocks": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-0",
+      "raw": "速查决策",
+      "anchorLabel": "速查决策",
+      "html": "速查决策"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>一般控制目标</strong>：多数中青年及合并糖尿病、CKD、冠心病能耐受者控制于 <strong>&lt;130/80 mmHg</strong>；高龄衰弱老人放宽至 <strong>&lt;140/90 mmHg</strong>，防舒张压低于 60 mmHg 影响冠脉灌注。",
+        "<strong>一线五类首选</strong>：RASi（ACEI/ARB）+ CCB（氨氯地平）+ 噻嗪样利尿剂为常见黄金联合；合并冠心病/心衰加 β 阻滞剂。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "sec-1",
+      "raw": "诊断与评估",
+      "anchorLabel": "诊断与评估",
+      "html": "诊断与评估"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>急诊分层</strong>：血压 ≥180/120 mmHg <strong>无新发靶器官损害</strong> 为高血压亚急症，予口服慢降压 24–48 小时回稳，严禁舌下含服硝苯地平骤降引发脑梗。",
+        "<strong>继发筛查指征</strong>：年轻起病、&lt;30 岁、顽固性高血压 3 药未控或自发低钾，必查 <strong>原醛 ARR、肾动脉超声、夜间血氧与儿茶酚胺代谢物 MN/NMN</strong>。"
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "降压避坑红线",
+      "bodyHtml": "1. 严禁 ACEI 联合 ARB 双重阻断，显著增加高钾和 AKI 风险。<br>2. 疑双侧肾动脉狭窄、妊娠期严禁使用 ACEI / ARB。<br>3. 嗜铬细胞瘤未经 α 受体阻滞剂充分阻断前严禁单用 β 阻滞剂，防反常高血压危象。"
+    }
+  ]
+}

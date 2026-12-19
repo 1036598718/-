@@ -1,0 +1,461 @@
+{
+  "id": "endo-hypopituitarism-di",
+  "title": "腺垂体功能减退与尿崩症",
+  "kindLabel": "内分泌 · 下丘脑-垂体",
+  "deptTitle": "内分泌",
+  "isScript": false,
+  "isSymptom": false,
+  "sources": [
+    "shiyong-im",
+    "williams-endo",
+    "cn-consensus-irae",
+    "xiehe-im",
+    "pmph-im"
+  ],
+  "verifiedEditions": {
+    "shiyong-im": "第 16 版 (2022)",
+    "williams-endo": "15e (2024)",
+    "cn-consensus-irae": "2024 共识",
+    "xiehe-im": "2023 版",
+    "pmph-im": "第 10 版 (2024)"
+  },
+  "relatedCalcs": [
+    "osm",
+    "freeWater"
+  ],
+  "relatedDrugs": [
+    "hydrocortisone_steroids",
+    "levothyroxine",
+    "desmopressin"
+  ],
+  "relatedScripts": [
+    "adrenal-thyroid-crisis"
+  ],
+  "hasDualTracks": true,
+  "quickBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>清晨多轴筛查</strong>：<code>08:00</code> 同步抽皮质醇、ACTH、FT4、TSH、LH/FSH、雌二醇/睾酮及 IGF-1；怀疑垂体危象（低体温、低血压、低血糖、低钠昏迷）时抽留 1 管急诊血后<strong>立即静脉推注氢化可的松</strong>，不等化验结果。",
+        "<strong>尿崩症分诊门槛</strong>：24 小时尿量 <code>&gt;3 L</code>（或 <code>&gt;40–50 mL/kg</code>）且尿渗透压 <code>&lt;300 mOsm/kg</code>，排除高血糖渗透性利尿与原发性多饮后归入 AVP 缺乏症（AVP-D）或 AVP 抵抗症（AVP-R）。",
+        "<strong>肿瘤免疫治疗预警</strong>：接受 PD-1 / CTLA-4 治疗者若新发头痛、重度乏力或顽固低钠，首选排查 <strong>ICI 免疫性垂体炎</strong>（常突出表现为孤立性 ACTH 缺乏）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床场景",
+        "床旁标准化处方",
+        "关键执行细则"
+      ],
+      "rows": [
+        [
+          "<strong>多轴联合替代启动顺序</strong>",
+          "① 氢化可的松 <code>15–20 mg/d</code> 先补足 → ② <code>2–3 天</code> 后加 L-T4 <code>25–50 μg/d</code> → ③ 最后补性激素",
+          "中枢性甲减调量<strong>只看 FT4</strong>（维持正常中上 1/2 区间），不看 TSH"
+        ],
+        [
+          "<strong>垂体危象急性抢救</strong>",
+          "氢化可的松琥珀酸钠 <code>100 mg iv st</code>，继以 <code>200 mg/24h</code> 静滴 + <code>50% GS</code> 纠低血糖",
+          "同步缓慢纠低钠与毛毯被动复温，切忌电热毯快速加热致血管扩张休克"
+        ],
+        [
+          "<strong>中枢性尿崩症 (AVP-D)</strong>",
+          "醋酸去氨加压素 (DDAVP) <code>0.05–0.1 mg po qn/bid</code>；术后按需临时静注 <code>1–2 μg</code>",
+          "每日必须留出 <code>1–2 小时</code> 轻度口渴多尿“逃逸窗”再服下一剂，预防稀释性低钠"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2023–2024 国际尿崩症共识更名</strong>：推荐采用 <strong>精氨酸加压素缺乏症 (AVP-D)</strong> 与 <strong>精氨酸加压素抵抗症 (AVP-R)</strong> 替代传统“尿崩症”命名，从源头杜绝医护将之与糖尿病 (Diabetes) 混淆。",
+        "<strong>肽素 (Copeptin) 逐步替代漫长禁水试验</strong>：高渗盐水或精氨酸刺激下的血浆 Copeptin 测定准确度显著优于传统禁水试验，大幅降低患者重度脱水不适。",
+        "<strong>ICI 垂体炎管理共识 (2024)</strong>：轻中度症状予生理剂量糖皮质激素替代即可，<strong>无需盲目使用大剂量冲击激素或永久停用抗肿瘤免疫治疗</strong>（仅合并视野压迫大肿大时才考虑短程高剂量）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "床旁必须规避的四项致命错误",
+      "bodyHtml": "- 垂体减退伴低钠低体温时先补左甲状腺素却未先补氢化可的松，可直接加速皮质醇清除并诱发致命肾上腺危象。<br>- 鞍区术后刚出现多尿就下固定长期 <code>DDAVP 0.2 mg tid</code> 医嘱且不每日查血钠，术后第 <code>5–8 天</code> 极易撞上第 2 相内源 AVP 骤释高峰导致急性脑水肿脑疝。<br>- 给习惯性/精神性多饮患者处方去氨加压素，可在数小时内引发急性水中毒抽搐。<br>- 下丘脑损伤所致无渴感尿崩仍嘱“口渴才喝水”，必致反复重度高钠昏迷；必须制定每日固定饮水量与定期血钠监测方案。"
+    }
+  ],
+  "studyBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "腺垂体功能减退症是指下丘脑、垂体柄或垂体前叶受损，导致一种或多种垂体前叶促激素（GH、LH/FSH、TSH、ACTH、PRL）合成与分泌不足的内分泌综合征；全垂体受累则称为全垂体功能减退症。"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>下丘脑-垂体占位及医源性损伤</strong>：成人最常见的原因为垂体腺瘤、颅咽管瘤、脑膜瘤、Rathke 囊肿等占位压迫正常垂体或阻断垂体门脉系统，以及经鼻蝶手术或局部放疗后的继发性损伤。",
+        "<strong>缺血性坏死与卒中</strong>：产后大出血伴休克引起垂体前叶门脉血管痉挛与血栓形成，导致腺垂体缺血坏死（<strong>席汉综合征</strong>）；此外，垂体瘤内突发缺血出血（垂体卒中）亦可在数小时内摧毁腺垂体功能。",
+        "<strong>自身免疫、浸润与感染</strong>：包括淋巴细胞性垂体炎、IgG4 相关垂体炎、CTLA-4/PD-1 免疫检查点抑制剂相关性垂体炎、结节病、朗格汉斯组织细胞增生症及颅脑创伤后遗症。",
+        "<strong>尿崩症病理生理</strong>：下丘脑视上核与室旁核合成 AVP（ADH）经神经垂体释放。中枢性 AVP-D 源于合成/分泌或垂体柄输送障碍；肾性 AVP-R 源于肾脏集合管主细胞 V2 受体或水通道蛋白-2（AQP2）对 AVP 抵抗，常见获得性诱因为长期锂盐治疗、慢性高钙血症及重度低钾血症。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "paragraph",
+      "html": "垂体前叶激素受累通常呈现特征性的先后顺序：<strong>最早受损多为 GH 与促性腺激素（LH/FSH），随后累及 TSH，最后累及 ACTH</strong>；若伴发产后垂体坏死则 PRL 同步缺如，但若为鞍上占位压迫垂体柄阻断多巴胺抑制通道，PRL 反而呈轻中度升高。"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>慢性期表现</strong>：育龄女性表现为产后无乳、闭经与外阴萎缩；男女均可出现腋毛阴毛稀疏脱落、性欲减退、持续乏力畏寒；皮肤因缺乏 ACTH 与促黑素刺激而呈特征性的 <strong>苍白萎黄外观</strong>（与原发性 Addison 病的黑褐色色素沉着正好相反）。",
+        "<strong>危象期分型</strong>：在感染、腹泻、饥饿、外伤或不当使用镇静麻醉药与甲状腺素诱发下，可演变为垂体危象，临床可见低血糖型（最常见）、低体温型、低血压休克型及稀释性低钠水中毒型。",
+        "<strong>鞍区术后三相尿崩规律</strong>：术后第 <code>1–3 天</code> 因垂体柄水肿休克表现为一过性多尿（第 1 相）；术后第 <code>5–8 天</code> 受损神经垂体轴突崩解、大量贮存 AVP 失控释放进入血循环，反而转为 <strong>少尿伴急性低钠血症（SIADH 期，第 2 相）</strong>；此后第 <code>10 天</code> 左右进入持久性 AVP 缺乏（第 3 相）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>基础激素联合测定</strong>：清晨 <code>08:00</code> 测定血清皮质醇与血浆 ACTH、FT4 与 TSH、LH/FSH 与雌二醇/睾酮、IGF-1 及 PRL。注意：<strong>未治疗的 ACTH 缺乏可因肾脏自由水排泄延迟而隐匿掩盖并发的中枢性尿崩症</strong>——一经补足氢化可的松恢复肾脏排水能力，隐藏的多尿症状即刻显露。",
+        "<strong>禁水-加压素试验原理与判读</strong>：适用于尚未借助 Copeptin 鉴别的慢性多尿（排除溶质性利尿、高钙、低钾与肾衰后进行；<strong>禁水期间患者体重下降超 <code>3%</code> 或血钠 <code>&gt;145 mmol/L</code> 必须立刻中止试验</strong>）。"
+      ]
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "鉴诊类型",
+        "禁水后尿渗透压",
+        "注射 DDAVP 2 μg 后尿渗透压变化",
+        "临床病理核心"
+      ],
+      "rows": [
+        [
+          "<strong>完全性 AVP-D</strong>",
+          "仍低渗 (<code>&lt;300 mOsm/kg</code>)",
+          "<strong>上升幅度 <code>&gt;50%</code></strong>",
+          "垂体后叶 AVP 严重缺乏，外源激素迅速恢复浓缩功能"
+        ],
+        [
+          "<strong>部分性 AVP-D</strong>",
+          "可轻度浓缩 (<code>300–800</code>)",
+          "上升 <code>9%–50%</code>",
+          "残余部分 AVP 释放，需结合血渗透压与 Copeptin"
+        ],
+        [
+          "<strong>肾性 AVP-R</strong>",
+          "仍低渗 (<code>&lt;300 mOsm/kg</code>)",
+          "<strong>无明显升高 (<code>&lt;10%</code>)</strong>",
+          "集合管受体/通道抵抗，外源 DDAVP 无效"
+        ],
+        [
+          "<strong>原发性多饮</strong>",
+          "逐渐升至 <code>&gt;600–750</code>",
+          "上升 <code>&lt;9%</code>（基础渗透压偏低）",
+          "长期大量饮水冲刷肾髓质高渗梯度，并无真性 AVP 缺乏"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"疑诊多轴垂体减退 / 难治低钠\"] --> B[\"08:00 同步查皮质醇+ACTH+FT4+TSH+性激素\"]\n  B -- \"靶腺激素低且垂体促激素低/不适当正常\" --> C[\"鞍区动态增强 MRI 明确占位/空泡蝶鞍/垂体炎\"]\n  C --> D[\"先补氢化可的松再观察尿量<br>排查隐匿性 AVP-D\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：临床最容易将继发性肾上腺皮质减退导致的等容量低钠误诊为 SIADH，或在老年患者中单查 TSH 正常而漏诊中枢性甲减。同时应注意与重症消耗引起的 <strong>正常甲状腺病态综合征 (ESS)</strong> 鉴别，后者随原发病好转多可自行恢复，切忌盲目按中枢性甲减长期替代。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>长期多轴替代管理</strong>：肾上腺轴首选短效氢化可的松模拟清晨高峰节律，一般无需联用盐皮质激素（RAAS 轴完整保留）；甲状腺轴在糖皮质激素补足后平稳滴定至 FT4 正常中上区间；50 岁以下女性长期规范补充雌孕激素有助于维持骨密度与心血管健康，男性按年龄与生育需求决定睾酮或促性腺激素生精方案；存在垂体瘤或鞍区术后者定期复查鞍区 MRI 与视野。",
+        "<strong>尿崩症长期随访</strong>：能自主感受口渴的 AVP-D 患者在口服 DDAVP 基础上鼓励按渴饮水，每 3–6 个月复查血钠与 24 小时尿量；<strong>跨科联动</strong>涵盖神经外科术后早期三相管控、产科产后大出血远期闭经无乳筛查及肿瘤科免疫治疗安全监控。"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-0",
+      "raw": "诊断切点与分诊",
+      "anchorLabel": "诊断切点与分诊",
+      "html": "诊断切点与分诊"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>清晨多轴筛查</strong>：<code>08:00</code> 同步抽皮质醇、ACTH、FT4、TSH、LH/FSH、雌二醇/睾酮及 IGF-1；怀疑垂体危象（低体温、低血压、低血糖、低钠昏迷）时抽留 1 管急诊血后<strong>立即静脉推注氢化可的松</strong>，不等化验结果。",
+        "<strong>尿崩症分诊门槛</strong>：24 小时尿量 <code>&gt;3 L</code>（或 <code>&gt;40–50 mL/kg</code>）且尿渗透压 <code>&lt;300 mOsm/kg</code>，排除高血糖渗透性利尿与原发性多饮后归入 AVP 缺乏症（AVP-D）或 AVP 抵抗症（AVP-R）。",
+        "<strong>肿瘤免疫治疗预警</strong>：接受 PD-1 / CTLA-4 治疗者若新发头痛、重度乏力或顽固低钠，首选排查 <strong>ICI 免疫性垂体炎</strong>（常突出表现为孤立性 ACTH 缺乏）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-1",
+      "raw": "床旁方案与处方",
+      "anchorLabel": "床旁方案与处方",
+      "html": "床旁方案与处方"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "临床场景",
+        "床旁标准化处方",
+        "关键执行细则"
+      ],
+      "rows": [
+        [
+          "<strong>多轴联合替代启动顺序</strong>",
+          "① 氢化可的松 <code>15–20 mg/d</code> 先补足 → ② <code>2–3 天</code> 后加 L-T4 <code>25–50 μg/d</code> → ③ 最后补性激素",
+          "中枢性甲减调量<strong>只看 FT4</strong>（维持正常中上 1/2 区间），不看 TSH"
+        ],
+        [
+          "<strong>垂体危象急性抢救</strong>",
+          "氢化可的松琥珀酸钠 <code>100 mg iv st</code>，继以 <code>200 mg/24h</code> 静滴 + <code>50% GS</code> 纠低血糖",
+          "同步缓慢纠低钠与毛毯被动复温，切忌电热毯快速加热致血管扩张休克"
+        ],
+        [
+          "<strong>中枢性尿崩症 (AVP-D)</strong>",
+          "醋酸去氨加压素 (DDAVP) <code>0.05–0.1 mg po qn/bid</code>；术后按需临时静注 <code>1–2 μg</code>",
+          "每日必须留出 <code>1–2 小时</code> 轻度口渴多尿“逃逸窗”再服下一剂，预防稀释性低钠"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-2",
+      "raw": "指南核心更新",
+      "anchorLabel": "指南核心更新",
+      "html": "指南核心更新"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>2023–2024 国际尿崩症共识更名</strong>：推荐采用 <strong>精氨酸加压素缺乏症 (AVP-D)</strong> 与 <strong>精氨酸加压素抵抗症 (AVP-R)</strong> 替代传统“尿崩症”命名，从源头杜绝医护将之与糖尿病 (Diabetes) 混淆。",
+        "<strong>肽素 (Copeptin) 逐步替代漫长禁水试验</strong>：高渗盐水或精氨酸刺激下的血浆 Copeptin 测定准确度显著优于传统禁水试验，大幅降低患者重度脱水不适。",
+        "<strong>ICI 垂体炎管理共识 (2024)</strong>：轻中度症状予生理剂量糖皮质激素替代即可，<strong>无需盲目使用大剂量冲击激素或永久停用抗肿瘤免疫治疗</strong>（仅合并视野压迫大肿大时才考虑短程高剂量）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "q-3",
+      "raw": "临床红线",
+      "anchorLabel": "临床红线",
+      "html": "临床红线"
+    },
+    {
+      "type": "callout",
+      "calloutType": "danger",
+      "title": "床旁必须规避的四项致命错误",
+      "bodyHtml": "- 垂体减退伴低钠低体温时先补左甲状腺素却未先补氢化可的松，可直接加速皮质醇清除并诱发致命肾上腺危象。<br>- 鞍区术后刚出现多尿就下固定长期 <code>DDAVP 0.2 mg tid</code> 医嘱且不每日查血钠，术后第 <code>5–8 天</code> 极易撞上第 2 相内源 AVP 骤释高峰导致急性脑水肿脑疝。<br>- 给习惯性/精神性多饮患者处方去氨加压素，可在数小时内引发急性水中毒抽搐。<br>- 下丘脑损伤所致无渴感尿崩仍嘱“口渴才喝水”，必致反复重度高钠昏迷；必须制定每日固定饮水量与定期血钠监测方案。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-0",
+      "raw": "病因与发病机制",
+      "anchorLabel": "病因与发病机制",
+      "html": "病因与发病机制"
+    },
+    {
+      "type": "paragraph",
+      "html": "腺垂体功能减退症是指下丘脑、垂体柄或垂体前叶受损，导致一种或多种垂体前叶促激素（GH、LH/FSH、TSH、ACTH、PRL）合成与分泌不足的内分泌综合征；全垂体受累则称为全垂体功能减退症。"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>下丘脑-垂体占位及医源性损伤</strong>：成人最常见的原因为垂体腺瘤、颅咽管瘤、脑膜瘤、Rathke 囊肿等占位压迫正常垂体或阻断垂体门脉系统，以及经鼻蝶手术或局部放疗后的继发性损伤。",
+        "<strong>缺血性坏死与卒中</strong>：产后大出血伴休克引起垂体前叶门脉血管痉挛与血栓形成，导致腺垂体缺血坏死（<strong>席汉综合征</strong>）；此外，垂体瘤内突发缺血出血（垂体卒中）亦可在数小时内摧毁腺垂体功能。",
+        "<strong>自身免疫、浸润与感染</strong>：包括淋巴细胞性垂体炎、IgG4 相关垂体炎、CTLA-4/PD-1 免疫检查点抑制剂相关性垂体炎、结节病、朗格汉斯组织细胞增生症及颅脑创伤后遗症。",
+        "<strong>尿崩症病理生理</strong>：下丘脑视上核与室旁核合成 AVP（ADH）经神经垂体释放。中枢性 AVP-D 源于合成/分泌或垂体柄输送障碍；肾性 AVP-R 源于肾脏集合管主细胞 V2 受体或水通道蛋白-2（AQP2）对 AVP 抵抗，常见获得性诱因为长期锂盐治疗、慢性高钙血症及重度低钾血症。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-1",
+      "raw": "临床表现与分型",
+      "anchorLabel": "临床表现与分型",
+      "html": "临床表现与分型"
+    },
+    {
+      "type": "paragraph",
+      "html": "垂体前叶激素受累通常呈现特征性的先后顺序：<strong>最早受损多为 GH 与促性腺激素（LH/FSH），随后累及 TSH，最后累及 ACTH</strong>；若伴发产后垂体坏死则 PRL 同步缺如，但若为鞍上占位压迫垂体柄阻断多巴胺抑制通道，PRL 反而呈轻中度升高。"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>慢性期表现</strong>：育龄女性表现为产后无乳、闭经与外阴萎缩；男女均可出现腋毛阴毛稀疏脱落、性欲减退、持续乏力畏寒；皮肤因缺乏 ACTH 与促黑素刺激而呈特征性的 <strong>苍白萎黄外观</strong>（与原发性 Addison 病的黑褐色色素沉着正好相反）。",
+        "<strong>危象期分型</strong>：在感染、腹泻、饥饿、外伤或不当使用镇静麻醉药与甲状腺素诱发下，可演变为垂体危象，临床可见低血糖型（最常见）、低体温型、低血压休克型及稀释性低钠水中毒型。",
+        "<strong>鞍区术后三相尿崩规律</strong>：术后第 <code>1–3 天</code> 因垂体柄水肿休克表现为一过性多尿（第 1 相）；术后第 <code>5–8 天</code> 受损神经垂体轴突崩解、大量贮存 AVP 失控释放进入血循环，反而转为 <strong>少尿伴急性低钠血症（SIADH 期，第 2 相）</strong>；此后第 <code>10 天</code> 左右进入持久性 AVP 缺乏（第 3 相）。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-2",
+      "raw": "实验室与动态功能检查",
+      "anchorLabel": "实验室与动态功能检查",
+      "html": "实验室与动态功能检查"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>基础激素联合测定</strong>：清晨 <code>08:00</code> 测定血清皮质醇与血浆 ACTH、FT4 与 TSH、LH/FSH 与雌二醇/睾酮、IGF-1 及 PRL。注意：<strong>未治疗的 ACTH 缺乏可因肾脏自由水排泄延迟而隐匿掩盖并发的中枢性尿崩症</strong>——一经补足氢化可的松恢复肾脏排水能力，隐藏的多尿症状即刻显露。",
+        "<strong>禁水-加压素试验原理与判读</strong>：适用于尚未借助 Copeptin 鉴别的慢性多尿（排除溶质性利尿、高钙、低钾与肾衰后进行；<strong>禁水期间患者体重下降超 <code>3%</code> 或血钠 <code>&gt;145 mmol/L</code> 必须立刻中止试验</strong>）。"
+      ]
+    },
+    {
+      "type": "wideTable",
+      "headers": [
+        "鉴诊类型",
+        "禁水后尿渗透压",
+        "注射 DDAVP 2 μg 后尿渗透压变化",
+        "临床病理核心"
+      ],
+      "rows": [
+        [
+          "<strong>完全性 AVP-D</strong>",
+          "仍低渗 (<code>&lt;300 mOsm/kg</code>)",
+          "<strong>上升幅度 <code>&gt;50%</code></strong>",
+          "垂体后叶 AVP 严重缺乏，外源激素迅速恢复浓缩功能"
+        ],
+        [
+          "<strong>部分性 AVP-D</strong>",
+          "可轻度浓缩 (<code>300–800</code>)",
+          "上升 <code>9%–50%</code>",
+          "残余部分 AVP 释放，需结合血渗透压与 Copeptin"
+        ],
+        [
+          "<strong>肾性 AVP-R</strong>",
+          "仍低渗 (<code>&lt;300 mOsm/kg</code>)",
+          "<strong>无明显升高 (<code>&lt;10%</code>)</strong>",
+          "集合管受体/通道抵抗，外源 DDAVP 无效"
+        ],
+        [
+          "<strong>原发性多饮</strong>",
+          "逐渐升至 <code>&gt;600–750</code>",
+          "上升 <code>&lt;9%</code>（基础渗透压偏低）",
+          "长期大量饮水冲刷肾髓质高渗梯度，并无真性 AVP 缺乏"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-3",
+      "raw": "诊断思路与鉴别诊断",
+      "anchorLabel": "诊断思路与鉴别诊断",
+      "html": "诊断思路与鉴别诊断"
+    },
+    {
+      "type": "mermaid",
+      "code": "flowchart LR\n  A[\"疑诊多轴垂体减退 / 难治低钠\"] --> B[\"08:00 同步查皮质醇+ACTH+FT4+TSH+性激素\"]\n  B -- \"靶腺激素低且垂体促激素低/不适当正常\" --> C[\"鞍区动态增强 MRI 明确占位/空泡蝶鞍/垂体炎\"]\n  C --> D[\"先补氢化可的松再观察尿量<br>排查隐匿性 AVP-D\"]"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<strong>鉴别重点</strong>：临床最容易将继发性肾上腺皮质减退导致的等容量低钠误诊为 SIADH，或在老年患者中单查 TSH 正常而漏诊中枢性甲减。同时应注意与重症消耗引起的 <strong>正常甲状腺病态综合征 (ESS)</strong> 鉴别，后者随原发病好转多可自行恢复，切忌盲目按中枢性甲减长期替代。"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "s-4",
+      "raw": "治疗原则、预后与随访",
+      "anchorLabel": "治疗原则、预后与随访",
+      "html": "治疗原则、预后与随访"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>长期多轴替代管理</strong>：肾上腺轴首选短效氢化可的松模拟清晨高峰节律，一般无需联用盐皮质激素（RAAS 轴完整保留）；甲状腺轴在糖皮质激素补足后平稳滴定至 FT4 正常中上区间；50 岁以下女性长期规范补充雌孕激素有助于维持骨密度与心血管健康，男性按年龄与生育需求决定睾酮或促性腺激素生精方案；存在垂体瘤或鞍区术后者定期复查鞍区 MRI 与视野。",
+        "<strong>尿崩症长期随访</strong>：能自主感受口渴的 AVP-D 患者在口服 DDAVP 基础上鼓励按渴饮水，每 3–6 个月复查血钠与 24 小时尿量；<strong>跨科联动</strong>涵盖神经外科术后早期三相管控、产科产后大出血远期闭经无乳筛查及肿瘤科免疫治疗安全监控。"
+      ]
+    }
+  ]
+}

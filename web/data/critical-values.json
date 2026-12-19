@@ -1,0 +1,198 @@
+{
+  "version": "2.0",
+  "note": "三甲医院高频检验危急值及床旁『立即处理 → 关联剧本 → 开临时医嘱 → 挂锁屏复查计时器』闭环表。",
+  "items": [
+    {
+      "id": "cv-hyperk",
+      "labKey": "k",
+      "condition": "K⁺ ≥ 6.0 mmol/L",
+      "title": "重度高钾血症危急值",
+      "severity": "danger",
+      "actionSummary": "立查 12 导联 ECG → 10% 葡酸钙 10–20 mL 慢推稳心肌 → RI 10 U + 50% GS 50 mL 移钾（防低糖！）→ 雾化沙丁胺醇 + 呋塞米/SZC/透析排钾",
+      "scriptId": "hyperkalemia",
+      "recheckMinutes": 60,
+      "recheckLabel": "高钾处置后复查电解质+血糖",
+      "quickOrder": "1) 急查 12 导联 ECG; 2) 10% 葡萄糖酸钙 10mL + 5%GS 20mL iv 慢推 (>5min); 3) 50%GS 50mL + RI 10U ivgtt (确认非低血糖) + 1h 后复查 K⁺/指尖血糖",
+      "sources": [
+        "cha-critical",
+        "cn-consensus-lytes"
+      ]
+    },
+    {
+      "id": "cv-hypok",
+      "labKey": "k",
+      "condition": "K⁺ < 2.8 mmol/L",
+      "title": "重度低钾血症危急值",
+      "severity": "danger",
+      "actionSummary": "心电监护（防 U 波/QT 延长 TdP!）→ 停暂停胰岛素/排钾利尿 → 见尿补钾 + 口服 10% KCl + 同步查血镁 Mg²⁺",
+      "scriptId": "hyperkalemia",
+      "recheckMinutes": 120,
+      "recheckLabel": "深静脉补钾后复查 K⁺/Mg²⁺",
+      "quickOrder": "10% KCl 15mL + 0.9%NS 500mL ivgtt + 10% KCl 口服液 20mL po tid + 急查血镁 Mg²⁺/ECG",
+      "sources": [
+        "cha-critical",
+        "cn-consensus-lytes"
+      ]
+    },
+    {
+      "id": "cv-hypoglu",
+      "labKey": "glu_rand",
+      "condition": "血糖 < 2.8 (或 <3.9 伴症状)",
+      "title": "严重低血糖危急值",
+      "severity": "danger",
+      "actionSummary": "清醒口服 15–20 g 糖（15-15 法则）；意识不清/不能吞咽禁口服！立即 50% 葡萄糖 40 mL (或 10% GS 150–200 mL) iv，立刻查找致低血糖长效磺脲/胰岛素！",
+      "scriptId": "hypoglycemia",
+      "recheckMinutes": 15,
+      "recheckLabel": "低血糖救治 15 min 复测指尖血糖",
+      "quickOrder": "50% 葡萄糖注射液 40mL iv st (即刻暂停降糖药/胰岛素泵)，15 min 后复测指尖血糖！",
+      "sources": [
+        "cha-critical",
+        "ada-soc"
+      ]
+    },
+    {
+      "id": "cv-dka-hhs",
+      "labKey": "bohb",
+      "condition": "血糖 ≥13.9 / β-OHB ≥3.0 / Posm ≥320",
+      "title": "DKA / eDKA / HHS 高血糖危象",
+      "severity": "danger",
+      "actionSummary": "立刻查血气+血钾+β-OHB！先 0.9% NS 扩容 500–1000 mL/h；确认血钾 ≥3.5 后再启常规胰岛素 0.1 (HHS 0.05) U/kg/h 微泵",
+      "scriptId": "dka-hhs",
+      "recheckMinutes": 60,
+      "recheckLabel": "DKA/HHS 每 1h 血糖 · 2–4h 血钾/血气",
+      "quickOrder": "0.9%NS 1000mL ivgtt 扩容 + 急查动脉血气/电解质/血酮 β-OHB（先核实 K⁺ ≥3.5 再上胰岛素泵！）",
+      "sources": [
+        "intl-consensus-hgc",
+        "ada-soc"
+      ]
+    },
+    {
+      "id": "cv-acidosis",
+      "labKey": "ph",
+      "condition": "pH < 7.20 (或 >7.60)",
+      "title": "危重酸碱失衡",
+      "severity": "danger",
+      "actionSummary": "立即区分呼吸性 (PaCO₂ 飙高 → 通气支持/NIV) vs 代谢性 (算 AG 排 DKA/乳酸性酸中毒/尿毒症)；pH <7.15 且非 DKA/或 DKA pH <6.9 慎重评估小剂量 NaHCO₃",
+      "scriptId": "dka-hhs",
+      "recheckMinutes": 60,
+      "recheckLabel": "纠酸/通气后复查 ABG",
+      "quickOrder": "即刻复核生命体征/神志 + 吸氧或备无创通气 + 1h 后复查动脉血气分析+乳酸",
+      "sources": [
+        "cha-critical",
+        "brenner-kidney"
+      ]
+    },
+    {
+      "id": "cv-lac",
+      "labKey": "lac",
+      "condition": "Lac ≥ 4.0 mmol/L",
+      "title": "重度高乳酸 / 隐匿休克警报",
+      "severity": "danger",
+      "actionSummary": "按休克/脓毒症 1h 集束化：查血培养双套 + 平衡盐 30 mL/kg 液体反应评估 + 查动脉压/去甲肾上腺素 + 停二甲双胍排 MALA/肠坏死",
+      "scriptId": "shock-sepsis",
+      "recheckMinutes": 120,
+      "recheckLabel": "复苏 2h 复测血乳酸清除率",
+      "quickOrder": "留血培养双套 + 复方电解质 500mL 快速静滴评估容量反应 + 2h 复查血乳酸 Lac",
+      "sources": [
+        "ssc-sepsis",
+        "cha-critical"
+      ]
+    },
+    {
+      "id": "cv-hypona",
+      "labKey": "na",
+      "condition": "Na⁺ < 120 (或 >160) mmol/L",
+      "title": "极危高低钠血症",
+      "severity": "danger",
+      "actionSummary": "高糖先算校正血钠！重度低钠伴昏迷/抽搐用 3% NS 100 mL 20min 急推 1–2 次；严格把关 24h 升/降幅均不超过 8 mmol/L 防 ODS 或脑水肿！",
+      "scriptId": "dka-hhs",
+      "recheckMinutes": 120,
+      "recheckLabel": "高渗/纠钠 2–4h 复查血钠防过快",
+      "quickOrder": "1) 若抽搐昏迷：3% 高渗盐水 100mL ivgtt (20min)；2) 严禁 24h 血钠升高 >8 mmol/L，每 2–4h 复查 Na⁺",
+      "sources": [
+        "cha-critical",
+        "cn-consensus-lytes"
+      ]
+    },
+    {
+      "id": "cv-hyperca",
+      "labKey": "ca",
+      "condition": "校正 Ca²⁺ > 3.5 mmol/L (或 <1.65)",
+      "title": "高钙危象 / 重度低钙惊厥",
+      "severity": "danger",
+      "actionSummary": "高钙危象立刻 0.9% NS 大量水化 (200–300 mL/h，防肺水肿) + 降钙素 + 唑来膦酸 + 查 PTH；重度低钙抽搐立刻 10% 葡酸钙 10–20 mL 慢推 + 补镁!",
+      "scriptId": "adrenal-thyroid-crisis",
+      "recheckMinutes": 240,
+      "recheckLabel": "水化/纠钙后复查 Ca²⁺/K⁺",
+      "quickOrder": "高钙危象：0.9%NS 500mL ivgtt 水化 + 鲑鱼降钙素 4IU/kg ih q12h + 急查 iPTH/Cr (勿用林格液!)",
+      "sources": [
+        "cha-critical",
+        "nccn-esmo"
+      ]
+    },
+    {
+      "id": "cv-anc",
+      "labKey": "anc",
+      "condition": "ANC < 0.5 ×10⁹/L",
+      "title": "重度粒细胞缺乏警报",
+      "severity": "danger",
+      "actionSummary": "立刻翻药历停用甲巯咪唑/PTU/化疗药/怀疑药！保护性隔离；一旦测体温 ≥38.0–38.3℃ 必须 60 分钟内上抗假单胞菌 β-内酰胺（头孢他啶/哌他/美罗培南）+ rhG-CSF",
+      "scriptId": "shock-sepsis",
+      "recheckMinutes": 1440,
+      "recheckLabel": "粒缺期间每日监测血常规/体温",
+      "quickOrder": "1) 立刻停可疑致粒缺药（ATD等）并保护性隔离; 2) 若体温 ≥38.0℃ 留双套血培养后 60min 内上哌他/美罗培南",
+      "sources": [
+        "cha-critical",
+        "csco-heme-onco"
+      ]
+    },
+    {
+      "id": "cv-plt",
+      "labKey": "plt",
+      "condition": "PLT < 20 ×10⁹/L",
+      "title": "极危血小板减少（自发出血警报）",
+      "severity": "danger",
+      "actionSummary": "即排 EDTA 假性血小板减少（枸橼酸管+涂片）！绝对卧床防摔伤、停所有抗栓药/肌注/有创操作、备血小板输注；排除 TTP (碎裂红细胞禁盲目输血小板!) 与 HIT",
+      "scriptId": "shock-sepsis",
+      "recheckMinutes": 360,
+      "recheckLabel": "复查枸橼酸抗凝血小板与涂片",
+      "quickOrder": "立刻暂停抗血小板/抗凝药 + 绝对卧床防跌倒 + 急查外周血涂片(排 TTP/假性减少)及凝血全套",
+      "sources": [
+        "cha-critical",
+        "cecil"
+      ]
+    },
+    {
+      "id": "cv-troponin",
+      "labKey": "hscTn",
+      "condition": "hs-cTnI/T 显著飙升或倍增",
+      "title": "心肌损伤危急值",
+      "severity": "danger",
+      "actionSummary": "10 min 内拉 12 导联 ECG + 问胸痛气促 + 排除主动脉夹层/PE 再定 ACS 双抗与导管室绿色通道！结合肾功与 0h→1/2h Delta 变化鉴别",
+      "scriptId": "acls",
+      "recheckMinutes": 60,
+      "recheckLabel": "1h 后复测 hs-cTn 与动态 ECG",
+      "quickOrder": "即刻行 12 导联 ECG + 测量双上肢血压(排夹层) + 1h 复查高敏肌钙蛋白动态演变",
+      "sources": [
+        "esc-guidelines",
+        "acc-aha"
+      ]
+    },
+    {
+      "id": "cv-inr",
+      "labKey": "inr",
+      "condition": "INR ≥ 5.0 (或活动出血)",
+      "title": "重度抗凝过度危急值",
+      "severity": "danger",
+      "actionSummary": "立刻停华法林并排查活动出血/黑便/神经定位体征！无出血予口服 Vit K1 2.5–5 mg；严重出血立即静滴 Vit K1 10 mg (≥30min 忌推!) + 四因子 PCC/FFP",
+      "scriptId": "shock-sepsis",
+      "recheckMinutes": 360,
+      "recheckLabel": "停药/拮抗 6–12h 复查 INR",
+      "quickOrder": "停用华法林/抗栓药 + 查血常规及大便潜血 + 视出血予 Vit K1 5–10mg + 5%GS 100mL 慢滴",
+      "sources": [
+        "cha-critical",
+        "cma-af"
+      ]
+    }
+  ]
+}
