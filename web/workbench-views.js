@@ -26,11 +26,11 @@
         ${item.critLow !== undefined || item.critHigh !== undefined ? `<span class="pill pill-danger">▲ 危急 ${item.critLow ?? '-'} ～ ${item.critHigh ?? '-'}</span>` : ''}
       </div>
       <div class="card card-accent-teal" style="background:var(--hb-tip-bg)">
-        <div style="font-weight:700;color:var(--hb-tip-title);font-size:12.5px">
+        <div style="font-weight:700;color:var(--hb-tip-title);font-size:calc(12.5px * var(--hb-font-scale,1))">
           ${pt ? `${HB.escapeHtml(pt.bed)} ${HB.escapeHtml(pt.name)} · 个体化目标` : '通用控制目标'}
         </div>
-        <div style="font-size:16px;font-weight:700;color:var(--hb-text);margin:4px 0">${HB.escapeHtml(tgt.label)}</div>
-        <div style="font-size:13px;line-height:1.45">${HB.escapeHtml(tgt.rationale)}</div>
+        <div style="font-size:calc(16px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-text);margin:4px 0">${HB.escapeHtml(tgt.label)}</div>
+        <div style="font-size:calc(13px * var(--hb-font-scale,1));line-height:1.45">${HB.escapeHtml(tgt.rationale)}</div>
         ${pt ? `
           <div class="lab-tgt-bar">
             <span class="lab-tgt-active">推导依据：${HB.escapeHtml(activeLabels || '通用成人标准')}</span>
@@ -46,13 +46,13 @@
       </div>
       <div class="card" style="background:var(--hb-zebra)">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-          <span style="font-size:13px"><strong>参考区间</strong>：${HB.escapeHtml(dispRef.text || '')}</span>
+          <span style="font-size:calc(13px * var(--hb-font-scale,1))"><strong>参考区间</strong>：${HB.escapeHtml(dispRef.text || '')}</span>
           <button class="table-switch-btn" id="btnOverrideLabRef" type="button">${ov ? '修改' : '校正本院'}</button>
         </div>
-        ${item.convertHint ? `<div style="font-size:12.5px;color:var(--hb-blue);margin-top:5px">换算：${HB.escapeHtml(item.convertHint)}</div>` : ''}
+        ${item.convertHint ? `<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-blue);margin-top:5px">换算：${HB.escapeHtml(item.convertHint)}</div>` : ''}
       </div>
       <div class="card">
-        <div style="font-size:13.5px;line-height:1.55">
+        <div style="font-size:calc(13.5px * var(--hb-font-scale,1));line-height:1.55">
           <div style="margin-bottom:6px"><strong style="color:var(--hb-danger-title)">↑ 升高</strong>：${HB.escapeHtml(item.significance?.high || '-')}</div>
           <div style="margin-bottom:6px"><strong style="color:var(--hb-blue)">↓ 降低</strong>：${HB.escapeHtml(item.significance?.low || '-')}</div>
           <div style="color:var(--hb-warn-title)"><strong>◆ 注意</strong>：${HB.escapeHtml(item.significance?.pitfall || '-')}</div>
@@ -353,7 +353,7 @@
         ].filter((x) => diagKeyOf(x.diag));
 
         if (!allDiags.length) {
-          diagMedsListEl.innerHTML = '<div style="font-size:12px;color:var(--hb-muted);padding:4px 2px">选择主诊断或核心副诊断后，可为每条诊断附加当前用药</div>';
+          diagMedsListEl.innerHTML = '<div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);padding:4px 2px">选择主诊断或核心副诊断后，可为每条诊断附加当前用药</div>';
           return;
         }
 
@@ -366,7 +366,7 @@
               <div class="diag-med-head">
                 <div style="display:flex;align-items:center;gap:6px;min-width:0;flex:1">
                   <span class="pill ${isMain ? 'pill-id' : 'pill-meta'}">${isMain ? '主' : '副'}</span>
-                  <span style="font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${HB.escapeHtml(diag.name)}</span>
+                  <span style="font-size:calc(13px * var(--hb-font-scale,1));font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${HB.escapeHtml(diag.name)}</span>
                 </div>
                 <button type="button" class="table-switch-btn" data-dm-toggle="${HB.escapeHtml(dk)}" style="flex-shrink:0">${isAdding ? '收起' : '+ 附加用药'}</button>
               </div>
@@ -395,12 +395,12 @@
                     ` : ''}
                     <div id="${prefix}DmDrugBox" style="margin-bottom:6px"></div>
                     <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:5px">
-                      <input class="form-input" id="${prefix}DmDose" placeholder="起始剂量" style="padding:6px 8px;font-size:12.5px">
-                      <select class="form-select" id="${prefix}DmUnit" style="padding:6px 6px;font-size:12.5px">${drugVocab.units.map((u) => `<option value="${HB.escapeHtml(u)}">${HB.escapeHtml(u)}</option>`).join('')}</select>
+                      <input class="form-input" id="${prefix}DmDose" placeholder="起始剂量" style="padding:6px 8px;font-size:calc(12.5px * var(--hb-font-scale,1))">
+                      <select class="form-select" id="${prefix}DmUnit" style="padding:6px 6px;font-size:calc(12.5px * var(--hb-font-scale,1))">${drugVocab.units.map((u) => `<option value="${HB.escapeHtml(u)}">${HB.escapeHtml(u)}</option>`).join('')}</select>
                     </div>
                     <div style="display:grid;grid-template-columns:0.85fr 1.45fr;gap:5px;margin-bottom:6px">
-                      <select class="form-select" id="${prefix}DmRoute" style="padding:6px 6px;font-size:12.5px">${drugVocab.routes.map((r) => `<option value="${HB.escapeHtml(r.code)}">${HB.escapeHtml(r.label)}</option>`).join('')}</select>
-                      <select class="form-select" id="${prefix}DmFreq" style="padding:6px 6px;font-size:12.5px">${drugVocab.freqs.map((f) => `<option value="${HB.escapeHtml(f.code)}" ${f.code === 'qd8' ? 'selected' : ''}>${HB.escapeHtml(f.label)}</option>`).join('')}</select>
+                      <select class="form-select" id="${prefix}DmRoute" style="padding:6px 6px;font-size:calc(12.5px * var(--hb-font-scale,1))">${drugVocab.routes.map((r) => `<option value="${HB.escapeHtml(r.code)}">${HB.escapeHtml(r.label)}</option>`).join('')}</select>
+                      <select class="form-select" id="${prefix}DmFreq" style="padding:6px 6px;font-size:calc(12.5px * var(--hb-font-scale,1))">${drugVocab.freqs.map((f) => `<option value="${HB.escapeHtml(f.code)}" ${f.code === 'qd8' ? 'selected' : ''}>${HB.escapeHtml(f.label)}</option>`).join('')}</select>
                     </div>
                     <button type="button" class="primary-btn xs" id="${prefix}DmConfirm" style="width:100%">确认附加至「${HB.escapeHtml(diag.name)}」</button>
                   </div>
@@ -555,13 +555,13 @@
           return `
             <div class="alg-bound-card ${sevCls}">
               <div style="min-width:0;flex:1">
-                <div style="font-size:13px;font-weight:700;color:var(--hb-ink-strong)">${HB.escapeHtml(a.name)}${catTxt ? ` <span style="font-size:11px;font-weight:500;color:var(--hb-muted)">(${HB.escapeHtml(catTxt)})</span>` : ''}</div>
-                <div style="font-size:12px;color:var(--hb-danger-title);margin-top:2px"><strong>${HB.escapeHtml(a.severity || '中度')}</strong> · ${HB.escapeHtml(a.reaction || '表现未注明')}</div>
+                <div style="font-size:calc(13px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-ink-strong)">${HB.escapeHtml(a.name)}${catTxt ? ` <span style="font-size:calc(11px * var(--hb-font-scale,1));font-weight:500;color:var(--hb-muted)">(${HB.escapeHtml(catTxt)})</span>` : ''}</div>
+                <div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-danger-title);margin-top:2px"><strong>${HB.escapeHtml(a.severity || '中度')}</strong> · ${HB.escapeHtml(a.reaction || '表现未注明')}</div>
               </div>
               <button class="table-switch-btn" data-rm-alg="${idx}" type="button" style="flex-shrink:0">移除</button>
             </div>
           `;
-        }).join('') || '<div style="font-size:12px;color:var(--hb-muted);padding:2px 2px 4px">请在下方选择过敏原并绑定对应症状反应</div>';
+        }).join('') || '<div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);padding:2px 2px 4px">请在下方选择过敏原并绑定对应症状反应</div>';
         algBoundList.querySelectorAll('[data-rm-alg]').forEach((b) => {
           b.onclick = () => {
             boundAlgs.splice(Number(b.dataset.rmAlg), 1);
@@ -729,7 +729,7 @@
           <div class="card" style="display:flex;align-items:center;justify-content:space-between;gap:10px">
             <div style="flex:1;cursor:pointer" data-go-pt="${pt.id}">
               <div><span class="pt-bed">${HB.escapeHtml(pt.bed)}</span> <strong>${HB.escapeHtml(pt.name)}</strong></div>
-              <div style="font-size:13.5px;margin-top:4px">${HB.escapeHtml(todo.text)}</div>
+              <div style="font-size:calc(13.5px * var(--hb-font-scale,1));margin-top:4px">${HB.escapeHtml(todo.text)}</div>
             </div>
             <button class="primary-btn xs" data-done-todo="${pt.id}:${todo.id}" type="button">完成</button>
           </div>
@@ -757,7 +757,7 @@
             <strong>全病区 SBAR 交班</strong>
             <button class="primary-btn xs" id="btnCopyWardSbar" type="button">复制</button>
           </div>
-          <pre style="white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.5;background:var(--hb-zebra);padding:10px;border-radius:10px;margin:0">${HB.escapeHtml(text)}</pre>
+          <pre style="white-space:pre-wrap;font-family:inherit;font-size:calc(13px * var(--hb-font-scale,1));line-height:1.5;background:var(--hb-zebra);padding:10px;border-radius:10px;margin:0">${HB.escapeHtml(text)}</pre>
         </div>
       `;
       document.getElementById('btnCopyWardSbar').onclick = () => HB.copyText(text, '已复制交班表');
@@ -810,8 +810,8 @@
       }).join('') || `
         <div class="card empty-state" style="padding:36px 20px">
           <div class="row-icon" style="width:48px;height:48px;border-radius:14px;margin:0 auto 12px">${HB.ico('user', 24)}</div>
-          <div style="font-size:16px;font-weight:700;color:var(--hb-text);margin-bottom:5px">暂无在管患者</div>
-          <div style="font-size:13px;color:var(--hb-muted);margin-bottom:16px">管理体征、检验、医嘱与交班</div>
+          <div style="font-size:calc(16px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-text);margin-bottom:5px">暂无在管患者</div>
+          <div style="font-size:calc(13px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:16px">管理体征、检验、医嘱与交班</div>
           <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
             <button class="primary-btn" id="btnEmptyNewPt" type="button">新建患者</button>
             <button class="primary-btn secondary" id="btnDemoEmpty" type="button">载入示例病例</button>
@@ -876,23 +876,23 @@
         <div class="form-field">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
             <label style="margin:0">出院带药与治疗方案（自动汇总长嘱 + 院前用药）</label>
-            <span style="font-size:11.5px;color:var(--hb-muted)" id="disMedCnt">${draft.meds.length} 项</span>
+            <span style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted)" id="disMedCnt">${draft.meds.length} 项</span>
           </div>
-          ${baseMeds.length ? `<div style="font-size:11.5px;color:var(--hb-blue);margin-bottom:6px">院前绑定：${HB.escapeHtml(baseMeds.map((b) => `${b.diagName}:${b.med.name}`).join(' · '))}</div>` : ''}
+          ${baseMeds.length ? `<div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-blue);margin-bottom:6px">院前绑定：${HB.escapeHtml(baseMeds.map((b) => `${b.diagName}:${b.med.name}`).join(' · '))}</div>` : ''}
           <div id="disMedList"></div>
           <div class="diag-med-adder" style="margin-top:6px">
             <div id="disDrugBox" style="margin-bottom:6px"></div>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:5px">
-              <input class="form-input" id="disDose" placeholder="起始剂量" style="padding:6px 8px;font-size:12.5px">
-              <select class="form-select" id="disUnit" style="padding:6px 6px;font-size:12.5px">${drugVocab.units.map((u) => `<option value="${HB.escapeHtml(u)}">${HB.escapeHtml(u)}</option>`).join('')}</select>
+              <input class="form-input" id="disDose" placeholder="起始剂量" style="padding:6px 8px;font-size:calc(12.5px * var(--hb-font-scale,1))">
+              <select class="form-select" id="disUnit" style="padding:6px 6px;font-size:calc(12.5px * var(--hb-font-scale,1))">${drugVocab.units.map((u) => `<option value="${HB.escapeHtml(u)}">${HB.escapeHtml(u)}</option>`).join('')}</select>
             </div>
             <div style="display:grid;grid-template-columns:0.85fr 1.45fr;gap:5px;margin-bottom:6px">
-              <select class="form-select" id="disRoute" style="padding:6px 6px;font-size:12.5px">${drugVocab.routes.map((r) => `<option value="${HB.escapeHtml(r.code)}">${HB.escapeHtml(r.label)}</option>`).join('')}</select>
-              <select class="form-select" id="disFreq" style="padding:6px 6px;font-size:12.5px">${drugVocab.freqs.map((f) => `<option value="${HB.escapeHtml(f.code)}" ${f.code === 'qd8' ? 'selected' : ''}>${HB.escapeHtml(f.label)}</option>`).join('')}</select>
+              <select class="form-select" id="disRoute" style="padding:6px 6px;font-size:calc(12.5px * var(--hb-font-scale,1))">${drugVocab.routes.map((r) => `<option value="${HB.escapeHtml(r.code)}">${HB.escapeHtml(r.label)}</option>`).join('')}</select>
+              <select class="form-select" id="disFreq" style="padding:6px 6px;font-size:calc(12.5px * var(--hb-font-scale,1))">${drugVocab.freqs.map((f) => `<option value="${HB.escapeHtml(f.code)}" ${f.code === 'qd8' ? 'selected' : ''}>${HB.escapeHtml(f.label)}</option>`).join('')}</select>
             </div>
             <div style="display:flex;gap:6px">
-              <select class="form-select" id="disAction" style="width:86px;padding:6px;font-size:12.5px">${actions.map((a) => `<option value="${a}">${a}</option>`).join('')}</select>
-              <input class="form-input" id="disDuration" placeholder="疗程/注意事项（如 长期规律）" style="flex:1;padding:6px 8px;font-size:12.5px">
+              <select class="form-select" id="disAction" style="width:86px;padding:6px;font-size:calc(12.5px * var(--hb-font-scale,1))">${actions.map((a) => `<option value="${a}">${a}</option>`).join('')}</select>
+              <input class="form-input" id="disDuration" placeholder="疗程/注意事项（如 长期规律）" style="flex:1;padding:6px 8px;font-size:calc(12.5px * var(--hb-font-scale,1))">
               <button class="primary-btn xs" id="btnDisAddMed" type="button" style="flex-shrink:0">+ 添加</button>
             </div>
           </div>
@@ -943,14 +943,14 @@
             <div class="dis-med-card">
               <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px">
                 <div style="min-width:0;flex:1">
-                  <div style="font-size:13px;font-weight:700;color:var(--hb-ink-strong)">${HB.escapeHtml(m.regimen || m.name)}</div>
-                  ${m.diagRef ? `<div style="font-size:11.5px;color:var(--hb-muted);margin-top:2px">对应诊断：${HB.escapeHtml(m.diagRef)}</div>` : ''}
+                  <div style="font-size:calc(13px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-ink-strong)">${HB.escapeHtml(m.regimen || m.name)}</div>
+                  ${m.diagRef ? `<div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-top:2px">对应诊断：${HB.escapeHtml(m.diagRef)}</div>` : ''}
                 </div>
                 <button type="button" class="table-switch-btn" data-dis-rm="${idx}" style="flex-shrink:0">移除</button>
               </div>
               <div class="dis-act-row">
                 ${actions.map((ac) => `<button type="button" class="dis-act-pill ${m.action === ac ? 'active' : ''}" data-dis-act="${idx}::${ac}">${ac}</button>`).join('')}
-                <input class="form-input" data-dis-dur="${idx}" value="${HB.escapeHtml(m.duration || '')}" placeholder="疗程与嘱托" style="flex:1;min-width:110px;padding:4px 8px;font-size:11.5px">
+                <input class="form-input" data-dis-dur="${idx}" value="${HB.escapeHtml(m.duration || '')}" placeholder="疗程与嘱托" style="flex:1;min-width:110px;padding:4px 8px;font-size:calc(11.5px * var(--hb-font-scale,1))">
               </div>
             </div>
           `).join('') || '<div class="empty-state" style="padding:12px">暂无出院带药条目，可在下方搜索添加</div>';
@@ -1270,7 +1270,7 @@
 
       HB.modal.open(`快录 · ${item.abbr} ${item.name}`, `
         <div class="card card-accent-teal" style="background:var(--hb-tip-bg);padding:8px 11px;margin-bottom:10px">
-          <div style="font-size:12px;color:var(--hb-muted)">个体化目标：<strong style="color:var(--hb-text)">${HB.escapeHtml(tgt.label || '-')}</strong>${prevVal !== undefined && prevVal !== '' ? ` · 上次：<strong class="num-tab">${HB.escapeHtml(String(prevVal))}</strong>` : ''}</div>
+          <div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted)">个体化目标：<strong style="color:var(--hb-text)">${HB.escapeHtml(tgt.label || '-')}</strong>${prevVal !== undefined && prevVal !== '' ? ` · 上次：<strong class="num-tab">${HB.escapeHtml(String(prevVal))}</strong>` : ''}</div>
         </div>
         <div class="form-field" style="margin-bottom:8px">
           <label>采血 / 回报时间</label>
@@ -1364,11 +1364,11 @@
         </div>
         <div id="leFieldsHost"></div>
         <div class="lab-custom-add">
-          <div style="font-size:11.5px;font-weight:700;color:var(--hb-muted);margin-bottom:5px">自定义其他指标（可连续添加）</div>
+          <div style="font-size:calc(11.5px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-muted);margin-bottom:5px">自定义其他指标（可连续添加）</div>
           <div style="display:grid;grid-template-columns:1.2fr 0.9fr 0.7fr auto;gap:5px">
-            <input class="form-input" id="leCustomK" placeholder="指标名" style="padding:6px 7px;font-size:12px">
-            <input class="form-input" id="leCustomV" placeholder="数值/结果" style="padding:6px 7px;font-size:12px">
-            <input class="form-input" id="leCustomU" placeholder="单位" style="padding:6px 7px;font-size:12px">
+            <input class="form-input" id="leCustomK" placeholder="指标名" style="padding:6px 7px;font-size:calc(12px * var(--hb-font-scale,1))">
+            <input class="form-input" id="leCustomV" placeholder="数值/结果" style="padding:6px 7px;font-size:calc(12px * var(--hb-font-scale,1))">
+            <input class="form-input" id="leCustomU" placeholder="单位" style="padding:6px 7px;font-size:calc(12px * var(--hb-font-scale,1))">
             <button class="primary-btn xs secondary" id="leCustomAddBtn" type="button" style="padding:0 10px">添加</button>
           </div>
         </div>
@@ -1723,11 +1723,11 @@
         </div>
         <div id="exFieldsHost"></div>
         <div class="lab-custom-add">
-          <div style="font-size:11.5px;font-weight:700;color:var(--hb-muted);margin-bottom:5px">自定义其他检查（可连续添加）</div>
+          <div style="font-size:calc(11.5px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-muted);margin-bottom:5px">自定义其他检查（可连续添加）</div>
           <div style="display:grid;grid-template-columns:1fr 1.2fr auto auto;gap:5px">
-            <input class="form-input" id="exCustomName" placeholder="检查名" style="padding:6px 7px;font-size:12px">
-            <input class="form-input" id="exCustomImp" placeholder="结论/所见" style="padding:6px 7px;font-size:12px">
-            <select class="form-select" id="exCustomSt" style="padding:6px 6px;font-size:12px">
+            <input class="form-input" id="exCustomName" placeholder="检查名" style="padding:6px 7px;font-size:calc(12px * var(--hb-font-scale,1))">
+            <input class="form-input" id="exCustomImp" placeholder="结论/所见" style="padding:6px 7px;font-size:calc(12px * var(--hb-font-scale,1))">
+            <select class="form-select" id="exCustomSt" style="padding:6px 6px;font-size:calc(12px * var(--hb-font-scale,1))">
               <option value="normal">正常</option>
               <option value="abnormal">异常</option>
               <option value="crit">危急</option>
@@ -1845,13 +1845,13 @@
             ${isExtraOpen ? `
               <div class="exam-extra-panel">
                 <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
-                  <span style="font-size:11px;font-weight:700;color:var(--hb-muted)">详细所见</span>
+                  <span style="font-size:calc(11px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-muted)">详细所见</span>
                   <div style="display:flex;gap:8px;align-items:center">
-                    ${item.template ? `<button type="button" class="table-switch-btn" data-ex-tpl="${item.id}" style="font-size:11px">填入模板</button>` : ''}
-                    <button type="button" class="table-switch-btn" data-ex-img="${item.id}" style="font-size:11px">${d?.mediaDataUrl ? '✓ 已附图片' : '附图片'}</button>
+                    ${item.template ? `<button type="button" class="table-switch-btn" data-ex-tpl="${item.id}" style="font-size:calc(11px * var(--hb-font-scale,1))">填入模板</button>` : ''}
+                    <button type="button" class="table-switch-btn" data-ex-img="${item.id}" style="font-size:calc(11px * var(--hb-font-scale,1))">${d?.mediaDataUrl ? '✓ 已附图片' : '附图片'}</button>
                   </div>
                 </div>
-                <textarea class="form-textarea" data-ex-find="${item.id}" style="min-height:58px;font-size:12.5px" placeholder="${HB.escapeHtml(item.template || '输入检查关键所见')}">${HB.escapeHtml(curFind)}</textarea>
+                <textarea class="form-textarea" data-ex-find="${item.id}" style="min-height:58px;font-size:calc(12.5px * var(--hb-font-scale,1))" placeholder="${HB.escapeHtml(item.template || '输入检查关键所见')}">${HB.escapeHtml(curFind)}</textarea>
                 <input type="file" accept="image/*" data-ex-file="${item.id}" hidden>
               </div>
             ` : ''}
@@ -2206,7 +2206,7 @@
         <div class="form-field"><label>记录时间</label><input class="form-input" id="symTime" type="datetime-local" value="${HB.nowDateTimeLocal()}"></div>
         <div class="form-field"><label>主要症状 / 病情变化</label><input class="form-input" id="symSummary" placeholder="如：口干多饮加重伴呼吸深快、或症状较前明显缓解"></div>
         <div class="form-field"><label>体查补充与诱因细节</label><textarea class="form-textarea" id="symDetail" placeholder="持续时间、诱因、神志/肺部啰音/腹部压痛等床旁所见"></textarea></div>
-        <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--hb-danger-title);margin-bottom:12px;cursor:pointer">
+        <label style="display:flex;align-items:center;gap:8px;font-size:calc(13px * var(--hb-font-scale,1));font-weight:600;color:var(--hb-danger-title);margin-bottom:12px;cursor:pointer">
           <input type="checkbox" id="symCrit"> 标记为危急加重节点（大表标红高亮）
         </label>
         <button class="primary-btn" id="btnSaveSym" type="button" style="width:100%">保存症状记录</button>
@@ -2290,7 +2290,7 @@
       const renderExistingListHtml = () => {
         const list = curSupp();
         if (!list.length) {
-          return '<div style="font-size:12.5px;color:var(--hb-muted);padding:6px 0">暂无补充或修正诊断</div>';
+          return '<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);padding:6px 0">暂无补充或修正诊断</div>';
         }
         return list.map((sd, idx) => `
           <div class="supp-diag-item ${sd.kind === 'revised' ? 'is-revised' : ''} ${sd.supersededBy ? 'is-superseded' : ''}">
@@ -2315,7 +2315,7 @@
       const renderReviseTargetsHtml = () => {
         const targets = getExistingDiagTargets();
         if (!targets.length) {
-          return '<div style="font-size:12px;color:var(--hb-muted);padding:6px 0">当前无既有诊断，请先使用「补充诊断」</div>';
+          return '<div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);padding:6px 0">当前无既有诊断，请先使用「补充诊断」</div>';
         }
         if (!targets.some((t) => t.key === pickedTargetKey)) pickedTargetKey = targets[0].key;
         return targets.map((t) => `
@@ -2335,7 +2335,7 @@
         <div id="sdExistingList" style="margin-bottom:10px">${renderExistingListHtml()}</div>
 
         <div class="supp-diag-form">
-          <div style="font-size:13px;font-weight:700;color:var(--hb-ink-strong);margin-bottom:7px">新增诊断演变</div>
+          <div style="font-size:calc(13px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-ink-strong);margin-bottom:7px">新增诊断演变</div>
           <div class="form-grid-2" style="gap:7px;margin-bottom:8px;align-items:end">
             <div class="form-field" style="margin-bottom:0">
               <label>类型</label>
@@ -2346,14 +2346,14 @@
             </div>
             <div class="form-field" style="margin-bottom:0">
               <label>确诊时刻</label>
-              <input class="form-input" id="sdTime" type="datetime-local" value="${HB.nowDateTimeLocal()}" style="padding:6px 8px;font-size:12.5px">
+              <input class="form-input" id="sdTime" type="datetime-local" value="${HB.nowDateTimeLocal()}" style="padding:6px 8px;font-size:calc(12.5px * var(--hb-font-scale,1))">
             </div>
           </div>
 
           <div class="form-field" id="sdReviseWrap" style="margin-bottom:8px" hidden>
             <label>选择要修正的已有诊断（必选）</label>
             <div class="sd-target-list" id="sdTargetList">${renderReviseTargetsHtml()}</div>
-            <label style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--hb-text);margin-top:6px;cursor:pointer;font-weight:500">
+            <label style="display:flex;align-items:center;gap:6px;font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-text);margin-top:6px;cursor:pointer;font-weight:500">
               <input type="checkbox" id="sdSyncDiag" checked> 同步更新患者当前主/副诊断（原诊断在演变流水留痕）
             </label>
           </div>
@@ -2365,7 +2365,7 @@
 
           <div class="form-field" style="margin-bottom:8px">
             <label>诊断依据 / 来源</label>
-            <input class="form-input" id="sdBasis" placeholder="诊断依据/检查结果/会诊意见（选填）" style="font-size:13px;margin-bottom:6px">
+            <input class="form-input" id="sdBasis" placeholder="诊断依据/检查结果/会诊意见（选填）" style="font-size:calc(13px * var(--hb-font-scale,1));margin-bottom:6px">
             <div class="chip-scroll" style="margin:0">
               ${basisPresets.map((bp) => `<button class="chip" data-sd-bp="${HB.escapeHtml(bp)}" type="button">${HB.escapeHtml(bp)}</button>`).join('')}
             </div>
@@ -2466,7 +2466,7 @@
           }
           recBox.hidden = false;
           recBox.innerHTML = `
-            <div style="font-size:11.5px;font-weight:700;color:var(--hb-blue);margin-bottom:5px">关联推荐药物（点选后可用于快速开嘱）</div>
+            <div style="font-size:calc(11.5px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-blue);margin-bottom:5px">关联推荐药物（点选后可用于快速开嘱）</div>
             <div class="chip-row" style="margin:0">
               ${recs.map((dr, i) => `<button class="chip diag-rec-chip" data-sd-rec="${i}" type="button">${HB.escapeHtml(dr.name)}</button>`).join('')}
             </div>
@@ -2927,10 +2927,10 @@
                   </svg>
                 </div>
                 <div class="ptl-band ptl-band-labs" style="height:${LAB_H}px">
-                  ${labHtml || `<span style="position:absolute;left:${PAD_L + 10}px;top:14px;font-size:11px;color:var(--hb-muted)">此时段无异常检验</span>`}
+                  ${labHtml || `<span style="position:absolute;left:${PAD_L + 10}px;top:14px;font-size:calc(11px * var(--hb-font-scale,1));color:var(--hb-muted)">此时段无异常检验</span>`}
                 </div>
                 <div class="ptl-band ptl-band-events" style="height:${EV_H}px">
-                  ${evHtml || `<span style="position:absolute;left:${PAD_L + 10}px;top:15px;font-size:11px;color:var(--hb-muted)">暂无症状/检查节点</span>`}
+                  ${evHtml || `<span style="position:absolute;left:${PAD_L + 10}px;top:15px;font-size:calc(11px * var(--hb-font-scale,1));color:var(--hb-muted)">暂无症状/检查节点</span>`}
                 </div>
                 <div class="ptl-band ptl-band-axis" style="height:${AXIS_H}px">
                   ${axisDots}
@@ -2940,7 +2940,7 @@
                 <div class="ptl-band" style="height:${ORD_H}px">
                   ${statOrdHtml}
                   ${longOrdHtml}
-                  ${!placedStatOrders.length && !data.longOrders.length ? `<span style="position:absolute;left:${PAD_L + 10}px;top:16px;font-size:11px;color:var(--hb-muted)">此时段暂无医嘱记录</span>` : ''}
+                  ${!placedStatOrders.length && !data.longOrders.length ? `<span style="position:absolute;left:${PAD_L + 10}px;top:16px;font-size:calc(11px * var(--hb-font-scale,1));color:var(--hb-muted)">此时段暂无医嘱记录</span>` : ''}
                 </div>
               </div>
             </div>
@@ -2996,9 +2996,9 @@
                         <input type="checkbox" data-mp-k="${HB.escapeHtml(s.key)}" ${checked ? 'checked' : ''} style="margin-right:9px;accent-color:var(--hb-blue);width:17px;height:17px">
                         <span class="ptl-dot" style="background:${s.color};margin-right:7px"></span>
                         <div class="row-body">
-                          <div class="row-title">${HB.escapeHtml(s.label)}${s.fullName && s.fullName !== s.label ? ` <span style="font-size:12px;color:var(--hb-muted)">${HB.escapeHtml(s.fullName)}</span>` : ''}</div>
+                          <div class="row-title">${HB.escapeHtml(s.label)}${s.fullName && s.fullName !== s.label ? ` <span style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted)">${HB.escapeHtml(s.fullName)}</span>` : ''}</div>
                         </div>
-                        <span class="row-right num-tab" style="font-size:12px">${HB.escapeHtml(valTxt)}</span>
+                        <span class="row-right num-tab" style="font-size:calc(12px * var(--hb-font-scale,1))">${HB.escapeHtml(valTxt)}</span>
                       </label>
                     `;
                   }).join('')}
@@ -3061,7 +3061,7 @@
                     <div class="mon-lab-item">
                       <button class="mon-lab-row" data-open-lab="${HB.escapeHtml(k)}" type="button">
                         <div class="mon-lab-left">
-                          <div class="mon-lab-name">${HB.escapeHtml(meta?.abbr || k)} <span style="font-weight:500;color:var(--hb-muted);font-size:12px">${HB.escapeHtml(meta?.name || '')}</span></div>
+                          <div class="mon-lab-name">${HB.escapeHtml(meta?.abbr || k)} <span style="font-weight:500;color:var(--hb-muted);font-size:calc(12px * var(--hb-font-scale,1))">${HB.escapeHtml(meta?.name || '')}</span></div>
                         </div>
                         <div class="mon-lab-right">
                           <span class="mon-lab-val ${st === 'crit' ? 'is-crit' : st === 'warn' ? 'is-warn' : ''}">${HB.escapeHtml(String(val))} ${HB.escapeHtml(meta?.unit || '')}</span>
@@ -3093,11 +3093,11 @@
                 <div class="card ${item.crit ? 'card-accent-red' : item.warn ? 'card-accent-amber' : ''}" style="margin-bottom:8px">
                   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
                     <span class="pill ${item.crit ? 'pill-danger' : 'pill-id'}">${tag}</span>
-                    <span style="font-size:11.5px;color:var(--hb-muted)">${HB.escapeHtml(item.timeStr)}</span>
+                    <span style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted)">${HB.escapeHtml(item.timeStr)}</span>
                   </div>
-                  <div style="font-size:14px;font-weight:700;color:var(--hb-ink-strong)">${HB.escapeHtml(item.label)}</div>
-                  ${item.sub ? `<div style="font-size:13px;color:var(--hb-text);margin-top:4px;line-height:1.5">${HB.escapeHtml(item.sub)}</div>` : ''}
-                  ${item.findings ? `<div style="font-size:12.5px;color:var(--hb-muted);margin-top:4px;line-height:1.5">${HB.escapeHtml(item.findings)}</div>` : ''}
+                  <div style="font-size:calc(14px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-ink-strong)">${HB.escapeHtml(item.label)}</div>
+                  ${item.sub ? `<div style="font-size:calc(13px * var(--hb-font-scale,1));color:var(--hb-text);margin-top:4px;line-height:1.5">${HB.escapeHtml(item.sub)}</div>` : ''}
+                  ${item.findings ? `<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-top:4px;line-height:1.5">${HB.escapeHtml(item.findings)}</div>` : ''}
                   ${imgHtml}
                 </div>
               `;
@@ -3112,9 +3112,9 @@
             HB.haptic('light');
             const kindLbl = o.kind === 'rescue' ? '▲ 抢救医嘱' : o.kind === 'stat' ? '◆ 临时医嘱' : '长期医嘱';
             HB.modal.open(kindLbl, `
-              <div style="font-size:15px;font-weight:700;color:var(--hb-ink-strong);margin-bottom:8px">${HB.escapeHtml(o.content)}</div>
-              <div style="font-size:12.5px;color:var(--hb-muted);margin-bottom:8px">开始时间：${HB.escapeHtml(o.startAt || '-')}${o.stoppedAt ? ` · 停止：${HB.escapeHtml(o.stoppedAt)}` : ''}</div>
-              ${o.reason ? `<div style="font-size:13.5px;background:var(--hb-zebra);padding:10px 12px;border-radius:10px;color:var(--hb-text)">${HB.escapeHtml(o.reason)}</div>` : ''}
+              <div style="font-size:calc(15px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-ink-strong);margin-bottom:8px">${HB.escapeHtml(o.content)}</div>
+              <div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:8px">开始时间：${HB.escapeHtml(o.startAt || '-')}${o.stoppedAt ? ` · 停止：${HB.escapeHtml(o.stoppedAt)}` : ''}</div>
+              ${o.reason ? `<div style="font-size:calc(13.5px * var(--hb-font-scale,1));background:var(--hb-zebra);padding:10px 12px;border-radius:10px;color:var(--hb-text)">${HB.escapeHtml(o.reason)}</div>` : ''}
             `);
           };
         });
@@ -3227,7 +3227,7 @@
                 <div class="fc-fs-bar">
                   <div class="fc-fs-title">${HB.escapeHtml(pt.bed)} ${HB.escapeHtml(pt.name)} · 全景病程图</div>
                   <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;flex-shrink:0">
-                    <button class="ptl-filter-btn" id="btnOvMetricPicker" type="button" style="padding:4px 8px;font-size:11px">指标筛选 (${(HB.state.ptChartMetrics || []).length}) ▾</button>
+                    <button class="ptl-filter-btn" id="btnOvMetricPicker" type="button" style="padding:4px 8px;font-size:calc(11px * var(--hb-font-scale,1))">指标筛选 (${(HB.state.ptChartMetrics || []).length}) ▾</button>
                     <div class="ptl-range-seg">
                       <button class="ptl-range-btn ${ovRange === '24h' ? 'active' : ''}" data-ov-range="24h" type="button">24h</button>
                       <button class="ptl-range-btn ${ovRange === '3d' ? 'active' : ''}" data-ov-range="3d" type="button">3天</button>
@@ -3298,29 +3298,29 @@
                   <input class="form-input" id="qlTime" type="datetime-local" value="${HB.nowDateTimeLocal()}">
                 </div>
                 <div class="card" style="padding:10px 12px;margin-bottom:8px">
-                  <div style="font-size:12.5px;font-weight:700;margin-bottom:6px;color:var(--hb-ink-strong)">生命体征</div>
+                  <div style="font-size:calc(12.5px * var(--hb-font-scale,1));font-weight:700;margin-bottom:6px;color:var(--hb-ink-strong)">生命体征</div>
                   <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:6px">
-                    <input class="form-input" id="qlT" type="number" step="0.1" placeholder="体温 ℃" style="padding:6px 7px;font-size:12.5px">
-                    <input class="form-input" id="qlSbp" type="number" placeholder="收缩压" style="padding:6px 7px;font-size:12.5px">
-                    <input class="form-input" id="qlDbp" type="number" placeholder="舒张压" style="padding:6px 7px;font-size:12.5px">
-                    <input class="form-input" id="qlHr" type="number" placeholder="心率 /分" style="padding:6px 7px;font-size:12.5px">
-                    <input class="form-input" id="qlRr" type="number" placeholder="呼吸 /分" style="padding:6px 7px;font-size:12.5px">
-                    <input class="form-input" id="qlSpo2" type="number" placeholder="血氧 %" style="padding:6px 7px;font-size:12.5px">
+                    <input class="form-input" id="qlT" type="number" step="0.1" placeholder="体温 ℃" style="padding:6px 7px;font-size:calc(12.5px * var(--hb-font-scale,1))">
+                    <input class="form-input" id="qlSbp" type="number" placeholder="收缩压" style="padding:6px 7px;font-size:calc(12.5px * var(--hb-font-scale,1))">
+                    <input class="form-input" id="qlDbp" type="number" placeholder="舒张压" style="padding:6px 7px;font-size:calc(12.5px * var(--hb-font-scale,1))">
+                    <input class="form-input" id="qlHr" type="number" placeholder="心率 /分" style="padding:6px 7px;font-size:calc(12.5px * var(--hb-font-scale,1))">
+                    <input class="form-input" id="qlRr" type="number" placeholder="呼吸 /分" style="padding:6px 7px;font-size:calc(12.5px * var(--hb-font-scale,1))">
+                    <input class="form-input" id="qlSpo2" type="number" placeholder="血氧 %" style="padding:6px 7px;font-size:calc(12.5px * var(--hb-font-scale,1))">
                   </div>
-                  <input class="form-input" id="qlVNote" placeholder="体征备注（选填）" style="padding:6px 8px;font-size:12.5px">
+                  <input class="form-input" id="qlVNote" placeholder="体征备注（选填）" style="padding:6px 8px;font-size:calc(12.5px * var(--hb-font-scale,1))">
                   ${vNotes.length ? `<div class="chip-scroll" style="margin:6px 0 0">${vNotes.map((n) => `<button type="button" class="chip" data-ql-vnote="${HB.escapeHtml(n)}">${HB.escapeHtml(n)}</button>`).join('')}</div>` : ''}
                 </div>
                 <div class="card" style="padding:10px 12px;margin-bottom:8px">
-                  <div style="font-size:12.5px;font-weight:700;margin-bottom:6px;color:var(--hb-ink-strong)">症状与病情变化</div>
+                  <div style="font-size:calc(12.5px * var(--hb-font-scale,1));font-weight:700;margin-bottom:6px;color:var(--hb-ink-strong)">症状与病情变化</div>
                   <div class="chip-scroll" style="margin:0 0 6px">${symPresets.map((p) => `<button class="chip" data-ql-symp="${HB.escapeHtml(p)}" type="button">${HB.escapeHtml(p)}</button>`).join('')}</div>
-                  <input class="form-input" id="qlSymSummary" placeholder="如：喘憋缓解 / 发热寒战 / 尿量减少" style="padding:6px 8px;font-size:12.5px;margin-bottom:6px">
-                  <input class="form-input" id="qlSymDetail" placeholder="体查补充与诱因细节（选填）" style="padding:6px 8px;font-size:12.5px;margin-bottom:6px">
-                  <label style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--hb-danger-title);cursor:pointer">
+                  <input class="form-input" id="qlSymSummary" placeholder="如：喘憋缓解 / 发热寒战 / 尿量减少" style="padding:6px 8px;font-size:calc(12.5px * var(--hb-font-scale,1));margin-bottom:6px">
+                  <input class="form-input" id="qlSymDetail" placeholder="体查补充与诱因细节（选填）" style="padding:6px 8px;font-size:calc(12.5px * var(--hb-font-scale,1));margin-bottom:6px">
+                  <label style="display:flex;align-items:center;gap:6px;font-size:calc(12px * var(--hb-font-scale,1));font-weight:600;color:var(--hb-danger-title);cursor:pointer">
                     <input type="checkbox" id="qlSymCrit"> 标记为危急加重节点
                   </label>
                 </div>
                 <details class="card" style="padding:9px 12px;margin-bottom:8px">
-                  <summary style="font-size:12.5px;font-weight:700;cursor:pointer;color:var(--hb-text)">同时记录出入量（选填）</summary>
+                  <summary style="font-size:calc(12.5px * var(--hb-font-scale,1));font-weight:700;cursor:pointer;color:var(--hb-text)">同时记录出入量（选填）</summary>
                   <div class="form-grid-2" style="gap:6px;margin-top:8px">
                     <select class="form-select" id="qlIoPeriod"><option value="24h">24h</option><option value="白班">白班</option><option value="夜班">夜班</option></select>
                     <input class="form-input" id="qlIoIv" type="number" placeholder="静脉入 mL">
@@ -3330,9 +3330,9 @@
                   </div>
                 </details>
                 <details class="card" style="padding:9px 12px;margin-bottom:10px">
-                  <summary style="font-size:12.5px;font-weight:700;cursor:pointer;color:var(--hb-text)">同时记录指尖/7点血糖（选填）</summary>
+                  <summary style="font-size:calc(12.5px * var(--hb-font-scale,1));font-weight:700;cursor:pointer;color:var(--hb-text)">同时记录指尖/7点血糖（选填）</summary>
                   <div class="bg7-grid" style="margin-top:8px">
-                    ${bgSlots.map((s) => `<div><div class="bg7-k">${s.l}</div><input class="form-input" style="padding:4px;text-align:center;font-size:12px" data-ql-bgk="${s.k}" type="number" step="0.1" placeholder="-"></div>`).join('')}
+                    ${bgSlots.map((s) => `<div><div class="bg7-k">${s.l}</div><input class="form-input" style="padding:4px;text-align:center;font-size:calc(12px * var(--hb-font-scale,1))" data-ql-bgk="${s.k}" type="number" step="0.1" placeholder="-"></div>`).join('')}
                   </div>
                 </details>
                 <button class="primary-btn" id="btnQlSaveBedside" type="button" style="width:100%">保存床旁记录</button>
@@ -3511,7 +3511,7 @@
         ];
 
         const ioCardHtml = (() => {
-          if (!latestIo) return '<div style="font-size:12.5px;color:var(--hb-muted)">暂无出入量记录</div>';
+          if (!latestIo) return '<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted)">暂无出入量记录</div>';
           const totIn = (Number(latestIo.ivIn) || 0) + (Number(latestIo.poIn) || 0);
           const totOut = (Number(latestIo.urineOut) || 0) + (Number(latestIo.otherOut) || 0);
           const net = totIn - totOut;
@@ -3520,18 +3520,18 @@
           const oligo = latestIo.period === '24h' && latestIo.urineOut !== '' && Number(latestIo.urineOut) < 400;
           return `
             <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
-              <span style="font-size:12.5px;color:var(--hb-muted)">${HB.escapeHtml(latestIo.time || latestIo.date)} · ${HB.escapeHtml(latestIo.period)}</span>
+              <span style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted)">${HB.escapeHtml(latestIo.time || latestIo.date)} · ${HB.escapeHtml(latestIo.period)}</span>
               <span class="pill ${net > 500 ? 'pill-danger' : 'pill-done'} num-tab">净 ${net >= 0 ? '+' : ''}${net} mL</span>
             </div>
             <div class="io-bar-wrap">
               <div class="io-bar-in" style="width:${inPct}%"></div>
               <div class="io-bar-out" style="width:${100 - inPct}%"></div>
             </div>
-            <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--hb-text)" class="num-tab">
+            <div style="display:flex;justify-content:space-between;font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-text)" class="num-tab">
               <span>总入 <strong>${totIn}</strong> mL</span>
               <span>总出 <strong>${totOut}</strong> mL · 尿 ${latestIo.urineOut || 0}</span>
             </div>
-            ${oligo ? '<div style="font-size:12px;font-weight:700;color:var(--hb-danger-title);margin-top:4px">▲ 少尿 &lt;400 mL/24h</div>' : ''}
+            ${oligo ? '<div style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-danger-title);margin-top:4px">▲ 少尿 &lt;400 mL/24h</div>' : ''}
           `;
         })();
 
@@ -3539,8 +3539,8 @@
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
               <div>
-                <span style="font-weight:700;font-size:14.5px">生命体征</span>
-                ${latestV ? `<span style="font-size:11.5px;color:var(--hb-muted);margin-left:6px">${HB.escapeHtml(latestV.time)}</span>` : ''}
+                <span style="font-weight:700;font-size:calc(14.5px * var(--hb-font-scale,1))">生命体征</span>
+                ${latestV ? `<span style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-left:6px">${HB.escapeHtml(latestV.time)}</span>` : ''}
               </div>
               <button class="primary-btn xs" id="btnOpenVitalModal" type="button">+ 记录</button>
             </div>
@@ -3566,7 +3566,7 @@
             ${vList.length > 1 ? `
               <button class="table-switch-btn" id="btnTogVHist" type="button" style="width:100%">${showVHist ? '收起历史体征 ▲' : `历史记录 (${vList.length} 次) ▾`}</button>
               ${showVHist ? vList.map((v) => `
-                <div style="padding:7px 2px;border-bottom:0.5px solid var(--hb-sep);font-size:12.5px" class="num-tab">
+                <div style="padding:7px 2px;border-bottom:0.5px solid var(--hb-sep);font-size:calc(12.5px * var(--hb-font-scale,1))" class="num-tab">
                   <span style="color:var(--hb-muted)">${HB.escapeHtml(v.time)}</span> · BP ${v.sbp || '-'}/${v.dbp || '-'} · HR ${v.hr || '-'} · T ${v.t || '-'} · SpO₂ ${v.spo2 || '-'}%
                 </div>
               `).join('') : ''}
@@ -3575,7 +3575,7 @@
 
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-              <span style="font-weight:700;font-size:14.5px">24h 出入量</span>
+              <span style="font-weight:700;font-size:calc(14.5px * var(--hb-font-scale,1))">24h 出入量</span>
               <button class="primary-btn xs secondary" id="btnOpenIoModal" type="button">+ 记录</button>
             </div>
             ${ioCardHtml}
@@ -3588,8 +3588,8 @@
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
               <div>
-                <span style="font-weight:700;font-size:14.5px">7 点血糖谱</span>
-                ${latestBg ? `<span style="font-size:11.5px;color:var(--hb-muted);margin-left:6px">${HB.escapeHtml(latestBg.time || latestBg.date)}</span>` : ''}
+                <span style="font-weight:700;font-size:calc(14.5px * var(--hb-font-scale,1))">7 点血糖谱</span>
+                ${latestBg ? `<span style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-left:6px">${HB.escapeHtml(latestBg.time || latestBg.date)}</span>` : ''}
               </div>
               <button class="primary-btn xs secondary" id="btnOpenBg7Modal" type="button">+ 记录</button>
             </div>
@@ -3601,12 +3601,12 @@
                   return `<div class="bg7-cell ${cls} num-tab"><div class="bg7-k">${s.l}</div><div class="bg7-v">${latestBg[s.k] || '-'}</div></div>`;
                 }).join('')}
               </div>
-            ` : '<div style="font-size:12.5px;color:var(--hb-muted)">暂无 7 点血糖记录</div>'}
+            ` : '<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted)">暂无 7 点血糖记录</div>'}
             ${bgList.length > 1 ? `
               <button class="table-switch-btn" id="btnTogBgHist" type="button" style="width:100%;margin-top:8px">${showBgHist ? '收起历史记录 ▲' : `历史血糖谱 (${bgList.length} 次) ▾`}</button>
               ${showBgHist ? bgList.slice(1).map((row) => `
                 <div style="margin-top:8px;padding-top:8px;border-top:0.5px solid var(--hb-sep)">
-                  <div style="font-size:12px;font-weight:700;margin-bottom:5px">${HB.escapeHtml(row.time || row.date)}</div>
+                  <div style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:700;margin-bottom:5px">${HB.escapeHtml(row.time || row.date)}</div>
                   <div class="bg7-grid">
                     ${bgSlots.map((s) => {
                       const val = parseFloat(row[s.k]);
@@ -3620,18 +3620,18 @@
           </div>
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-              <span style="font-weight:700;font-size:14.5px">症状与病情演变</span>
+              <span style="font-weight:700;font-size:calc(14.5px * var(--hb-font-scale,1))">症状与病情演变</span>
               <button class="primary-btn xs secondary" id="btnOpenSymFromMon" type="button">+ 记录</button>
             </div>
             ${(pt.symptomLogs || []).length ? (pt.symptomLogs || []).slice(0, 5).map((s) => `
               <div style="padding:7px 0;border-bottom:0.5px solid var(--hb-sep)">
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
-                  <span style="font-size:13.5px;font-weight:600;color:${s.crit ? 'var(--hb-danger-title)' : 'var(--hb-ink-strong)'}">${s.crit ? '▲ ' : ''}${HB.escapeHtml(s.summary || '病情记录')}</span>
-                  <span style="font-size:11.5px;color:var(--hb-muted);flex-shrink:0" class="num-tab">${HB.escapeHtml(s.time || '')}</span>
+                  <span style="font-size:calc(13.5px * var(--hb-font-scale,1));font-weight:600;color:${s.crit ? 'var(--hb-danger-title)' : 'var(--hb-ink-strong)'}">${s.crit ? '▲ ' : ''}${HB.escapeHtml(s.summary || '病情记录')}</span>
+                  <span style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);flex-shrink:0" class="num-tab">${HB.escapeHtml(s.time || '')}</span>
                 </div>
-                ${s.detail ? `<div style="font-size:12px;color:var(--hb-muted);margin-top:2px;line-height:1.45">${HB.escapeHtml(s.detail)}</div>` : ''}
+                ${s.detail ? `<div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);margin-top:2px;line-height:1.45">${HB.escapeHtml(s.detail)}</div>` : ''}
               </div>
-            `).join('') : '<div style="font-size:12.5px;color:var(--hb-muted)">暂无症状演变记录</div>'}
+            `).join('') : '<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted)">暂无症状演变记录</div>'}
           </div>
         `;
         mb.querySelectorAll('[data-vm]').forEach((b) => { b.onclick = () => { HB.state.ptVitalMetric = b.dataset.vm; HB.views.renderPatientDetail(pt.id); }; });
@@ -3724,7 +3724,7 @@
             <div class="mon-trend-card">
               <div class="mon-trend-head">
                 <div style="display:flex;align-items:center;gap:6px;min-width:0">
-                  <span style="font-size:12px;font-weight:700;color:var(--hb-muted);white-space:nowrap">趋势折线</span>
+                  <span style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-muted);white-space:nowrap">趋势折线</span>
                   <select class="mon-trend-sel" id="monLabTrendSel">
                     ${chartableItems.map((it) => `<option value="${HB.escapeHtml(it.key)}" ${it.key === curK ? 'selected' : ''}>${HB.escapeHtml(it.meta?.abbr || it.key)} · ${HB.escapeHtml(String(it.latestVal))} (${it.pts.length}次)</option>`).join('')}
                   </select>
@@ -3752,11 +3752,11 @@
               <div class="mon-lab-item">
                 <div class="mon-lab-row" data-open-labinfo="${HB.escapeHtml(k)}" style="cursor:pointer">
                   <div class="mon-lab-left">
-                    <div class="mon-lab-name">${HB.escapeHtml(meta?.abbr || k)} <span style="font-weight:500;color:var(--hb-muted);font-size:12px">${HB.escapeHtml(meta?.name || '')}</span></div>
+                    <div class="mon-lab-name">${HB.escapeHtml(meta?.abbr || k)} <span style="font-weight:500;color:var(--hb-muted);font-size:calc(12px * var(--hb-font-scale,1))">${HB.escapeHtml(meta?.name || '')}</span></div>
                     <div class="mon-lab-sub">目标: ${HB.escapeHtml(tgt.label || '-')}</div>
                   </div>
                   <div class="mon-lab-right">
-                    <button class="primary-btn xs secondary" data-quick-rec-lab="${HB.escapeHtml(k)}" type="button" style="padding:4px 8px;font-size:11.5px">+ 录值</button>
+                    <button class="primary-btn xs secondary" data-quick-rec-lab="${HB.escapeHtml(k)}" type="button" style="padding:4px 8px;font-size:calc(11.5px * var(--hb-font-scale,1))">+ 录值</button>
                     <span class="row-chev">${HB.ico('chevron', 14)}</span>
                   </div>
                 </div>
@@ -3785,7 +3785,7 @@
                   <div class="mon-lab-sub">${HB.escapeHtml(meta?.name || '')}${tgtLbl ? ` · 目标 ${HB.escapeHtml(tgtLbl)}` : ''}${cmpTxt ? `<span style="color:var(--hb-blue);font-weight:600">${HB.escapeHtml(cmpTxt)}</span>` : ''}</div>
                 </div>
                 <div class="mon-lab-right">
-                  <span class="mon-lab-val ${st === 'crit' ? 'is-crit' : st === 'warn' ? 'is-warn' : ''}">${HB.escapeHtml(String(item.latestVal))} <span style="font-size:11px;font-weight:500;color:var(--hb-muted)">${HB.escapeHtml(meta?.unit || '')}</span></span>
+                  <span class="mon-lab-val ${st === 'crit' ? 'is-crit' : st === 'warn' ? 'is-warn' : ''}">${HB.escapeHtml(String(item.latestVal))} <span style="font-size:calc(11px * var(--hb-font-scale,1));font-weight:500;color:var(--hb-muted)">${HB.escapeHtml(meta?.unit || '')}</span></span>
                   <span class="row-chev">${HB.ico('chevron', 14)}</span>
                 </div>
               </button>
@@ -3864,10 +3864,10 @@
                   const ks = Object.keys(lab.values || {}).filter((k) => lab.values[k] !== '');
                   return `<div class="card" style="margin-top:8px">
                     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-                      <strong style="font-size:13px">${HB.escapeHtml(lab.time || lab.date)}</strong>
+                      <strong style="font-size:calc(13px * var(--hb-font-scale,1))">${HB.escapeHtml(lab.time || lab.date)}</strong>
                       <span class="pill pill-meta">${ks.length} 项</span>
                     </div>
-                    <div style="font-size:12.5px;line-height:1.6;color:var(--hb-text)" class="num-tab">
+                    <div style="font-size:calc(12.5px * var(--hb-font-scale,1));line-height:1.6;color:var(--hb-text)" class="num-tab">
                       ${ks.map((k) => `${HB.escapeHtml(HB.labMap.get(k)?.abbr || k)} <strong>${HB.escapeHtml(String(lab.values[k]))}</strong>`).join(' · ')}
                     </div>
                   </div>`;
@@ -3979,8 +3979,8 @@
                 <span class="pill ${ex.status === 'crit' ? 'pill-danger' : ex.status === 'abnormal' ? 'pill-todo' : 'pill-done'} num-tab">${HB.escapeHtml(ex.time)}</span>
               </div>
               ${Array.isArray(ex.metrics) && ex.metrics.length ? `<div class="chip-row" style="margin:5px 0 0">${ex.metrics.map((m) => `<span class="pill pill-id num-tab">${HB.escapeHtml(m.label)} ${HB.escapeHtml(String(m.value))}${HB.escapeHtml(m.unit || '')}</span>`).join('')}</div>` : ''}
-              <div style="font-size:13.5px;font-weight:700;margin-top:4px">${HB.escapeHtml(ex.impression || '')}</div>
-              ${ex.findings ? `<div style="font-size:12.5px;color:var(--hb-muted);white-space:pre-line;margin-top:3px">${HB.escapeHtml(ex.findings)}</div>` : ''}
+              <div style="font-size:calc(13.5px * var(--hb-font-scale,1));font-weight:700;margin-top:4px">${HB.escapeHtml(ex.impression || '')}</div>
+              ${ex.findings ? `<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);white-space:pre-line;margin-top:3px">${HB.escapeHtml(ex.findings)}</div>` : ''}
               ${ex.mediaId ? `<div class="exam-thumb-row"><button class="table-switch-btn" data-open-media="${ex.mediaId}" data-media-title="${HB.escapeHtml(ex.name)}" type="button">查看原图</button></div>` : ''}
             </div>
           `;
@@ -3992,11 +3992,11 @@
                 <div class="mon-lab-item">
                   <div class="mon-lab-row">
                     <div class="mon-lab-left">
-                      <div class="mon-lab-name">${HB.escapeHtml(item.name)}${item.abbr ? ` <span style="font-weight:500;color:var(--hb-blue);font-size:12px">${HB.escapeHtml(item.abbr)}</span>` : ''}</div>
+                      <div class="mon-lab-name">${HB.escapeHtml(item.name)}${item.abbr ? ` <span style="font-weight:500;color:var(--hb-blue);font-size:calc(12px * var(--hb-font-scale,1))">${HB.escapeHtml(item.abbr)}</span>` : ''}</div>
                       <div class="mon-lab-sub">${HB.escapeHtml(cat.shortName || cat.name)}</div>
                     </div>
                     <div class="mon-lab-right">
-                      <button class="primary-btn xs secondary" data-quick-rec-exam="${HB.escapeHtml(item.id)}" type="button" style="padding:4px 8px;font-size:11.5px">+ 录入</button>
+                      <button class="primary-btn xs secondary" data-quick-rec-exam="${HB.escapeHtml(item.id)}" type="button" style="padding:4px 8px;font-size:calc(11.5px * var(--hb-font-scale,1))">+ 录入</button>
                     </div>
                   </div>
                 </div>
@@ -4104,7 +4104,7 @@
         const isLong = o.kind === 'long';
         return `<div class="order-card ${o.kind} ${o.stoppedAt || o.done ? 'stopped' : ''}">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
-            <span style="font-size:12px;font-weight:700;color:var(--hb-muted)">${isLong ? '长嘱' : o.kind === 'rescue' ? '▲ 抢救' : '◆ 临嘱'} · ${HB.escapeHtml(o.startAt)}</span>
+            <span style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-muted)">${isLong ? '长嘱' : o.kind === 'rescue' ? '▲ 抢救' : '◆ 临嘱'} · ${HB.escapeHtml(o.startAt)}</span>
             <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end">
               <button class="table-switch-btn" data-reuse-ord="${o.id}" type="button">复用</button>
               ${isLong && !o.stoppedAt ? `<button class="table-switch-btn" data-stop-ord="${o.id}" type="button">停嘱</button>` : ''}
@@ -4112,10 +4112,10 @@
               <button class="table-switch-btn" data-del-ord="${o.id}" type="button" style="color:var(--hb-danger-title)">删除</button>
             </div>
           </div>
-          <div style="font-weight:700;font-size:14.5px;margin-top:5px">${HB.escapeHtml(o.content)}</div>
+          <div style="font-weight:700;font-size:calc(14.5px * var(--hb-font-scale,1));margin-top:5px">${HB.escapeHtml(o.content)}</div>
           ${renderOrderPills(o)}
-          ${o.reason ? `<div style="font-size:12.5px;color:var(--hb-muted);margin-top:4px">${HB.escapeHtml(o.reason)}</div>` : ''}
-          ${o.stoppedAt ? `<div style="font-size:11.5px;color:var(--hb-danger-title);margin-top:3px">已于 ${HB.escapeHtml(o.stoppedAt)} 停止</div>` : ''}
+          ${o.reason ? `<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-top:4px">${HB.escapeHtml(o.reason)}</div>` : ''}
+          ${o.stoppedAt ? `<div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-danger-title);margin-top:3px">已于 ${HB.escapeHtml(o.stoppedAt)} 停止</div>` : ''}
         </div>`;
       };
 
@@ -4135,7 +4135,7 @@
         return `
           <div class="order-group-card ${head.kind} ${allStoppedOrDone ? 'stopped' : ''}">
             <div class="order-group-head">
-              <span style="font-size:12px;font-weight:700;color:var(--hb-muted)">成组 ${kindLbl} · ${items.length} 项 · ${HB.escapeHtml(head.startAt)}</span>
+              <span style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-muted)">成组 ${kindLbl} · ${items.length} 项 · ${HB.escapeHtml(head.startAt)}</span>
               <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end">
                 <button class="table-switch-btn" data-reuse-grp="${HB.escapeHtml(blk.groupId)}" type="button">整组复用</button>
                 ${hasActiveLong ? `<button class="table-switch-btn" data-stop-grp="${HB.escapeHtml(blk.groupId)}" type="button">整组停嘱</button>` : ''}
@@ -4149,14 +4149,14 @@
                 return `
                   <div class="order-group-row ${o.stoppedAt || o.done ? 'is-muted' : ''}">
                     <div style="flex:1;min-width:0">
-                      <div style="font-weight:700;font-size:14px;color:var(--hb-ink-strong)">${HB.escapeHtml(o.content)}</div>
+                      <div style="font-weight:700;font-size:calc(14px * var(--hb-font-scale,1));color:var(--hb-ink-strong)">${HB.escapeHtml(o.content)}</div>
                       ${renderOrderPills(o)}
-                      ${o.stoppedAt ? `<div style="font-size:11px;color:var(--hb-danger-title);margin-top:2px">已于 ${HB.escapeHtml(o.stoppedAt)} 停止</div>` : ''}
+                      ${o.stoppedAt ? `<div style="font-size:calc(11px * var(--hb-font-scale,1));color:var(--hb-danger-title);margin-top:2px">已于 ${HB.escapeHtml(o.stoppedAt)} 停止</div>` : ''}
                     </div>
                     <div style="display:flex;gap:4px;flex-shrink:0;align-items:center">
-                      ${isLong && !o.stoppedAt ? `<button class="table-switch-btn" data-stop-ord="${o.id}" type="button" style="font-size:11px;padding:3px 7px">停</button>` : ''}
-                      ${!isLong ? `<button class="table-switch-btn" data-done-ord="${o.id}" type="button" style="font-size:11px;padding:3px 7px">${o.done ? '✓' : '执行'}</button>` : ''}
-                      <button class="table-switch-btn" data-del-ord="${o.id}" type="button" style="font-size:11px;padding:3px 7px;color:var(--hb-danger-title)">删</button>
+                      ${isLong && !o.stoppedAt ? `<button class="table-switch-btn" data-stop-ord="${o.id}" type="button" style="font-size:calc(11px * var(--hb-font-scale,1));padding:3px 7px">停</button>` : ''}
+                      ${!isLong ? `<button class="table-switch-btn" data-done-ord="${o.id}" type="button" style="font-size:calc(11px * var(--hb-font-scale,1));padding:3px 7px">${o.done ? '✓' : '执行'}</button>` : ''}
+                      <button class="table-switch-btn" data-del-ord="${o.id}" type="button" style="font-size:calc(11px * var(--hb-font-scale,1));padding:3px 7px;color:var(--hb-danger-title)">删</button>
                     </div>
                   </div>
                 `;
@@ -4301,10 +4301,10 @@
         </div>
         ${(pt.todos || []).map((t) => `
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:0.5px solid var(--hb-sep)">
-            <span style="cursor:pointer;font-size:13.5px;flex:1;min-width:0;${t.done ? 'text-decoration:line-through;color:var(--hb-muted)' : ''}" data-tog-todo="${t.id}">${t.done ? '☑' : '☐'} ${HB.escapeHtml(t.text)}</span>
+            <span style="cursor:pointer;font-size:calc(13.5px * var(--hb-font-scale,1));flex:1;min-width:0;${t.done ? 'text-decoration:line-through;color:var(--hb-muted)' : ''}" data-tog-todo="${t.id}">${t.done ? '☑' : '☐'} ${HB.escapeHtml(t.text)}</span>
             <button class="table-switch-btn" data-del-todo="${t.id}" type="button" style="flex-shrink:0;white-space:nowrap">删除</button>
           </div>
-        `).join('') || '<div style="font-size:12.5px;color:var(--hb-muted)">暂无待办</div>'}
+        `).join('') || '<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted)">暂无待办</div>'}
       </div>
     `;
 
@@ -4448,13 +4448,13 @@
       <div class="sec-label">外观与数据</div>
       <div class="ios-group">
         <div class="setting-row">
-          <span style="font-weight:600;font-size:14px">主题模式</span>
+          <span style="font-weight:600;font-size:calc(14px * var(--hb-font-scale,1))">主题模式</span>
           <div class="chip-row" style="margin:0">
             ${['auto', 'light', 'dark'].map((t) => `<button class="chip ${HB.state.theme === t ? 'active' : ''}" data-set-theme="${t}" type="button">${t === 'auto' ? '自动' : t === 'light' ? '浅色' : '深色'}</button>`).join('')}
           </div>
         </div>
         <div class="setting-row">
-          <span style="font-weight:600;font-size:14px">正文字号</span>
+          <span style="font-weight:600;font-size:calc(14px * var(--hb-font-scale,1))">正文字号</span>
           <div class="chip-row" style="margin:0">
             ${[{ k: 'sm', l: '小' }, { k: 'md', l: '标准' }, { k: 'lg', l: '大' }, { k: 'xl', l: '特大' }].map((f) => `<button class="chip ${(HB.state.fontSize || 'md') === f.k ? 'active' : ''}" data-set-font="${f.k}" type="button">${f.l}</button>`).join('')}
           </div>
@@ -4638,7 +4638,7 @@
 
     container.innerHTML = `
       ${opts.compact ? '' : `<div class="subtab-bar">${allItems.map((x) => `<button class="subtab-btn ${x.id === cid ? 'active' : ''}" data-csw="${x.id}" type="button">${HB.escapeHtml(x.short)}</button>`).join('')}</div>`}
-      ${activePt ? `<div style="margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px"><span>联动 · <strong>${HB.escapeHtml(activePt.bed)} ${HB.escapeHtml(activePt.name)}</strong></span><div style="display:flex;gap:5px;flex-shrink:0"><button class="table-switch-btn" data-calc-switch-pt type="button">切换</button><button class="table-switch-btn" data-calc-autofill type="button">自动填参</button></div></div>` : ((HB.patientsRepo.list() || []).some((p) => !p.archived) ? `<div style="margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--hb-muted)"><span>未联动患者</span><button class="table-switch-btn" data-calc-switch-pt type="button">选择联动患者</button></div>` : '')}
+      ${activePt ? `<div style="margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:calc(13px * var(--hb-font-scale,1))"><span>联动 · <strong>${HB.escapeHtml(activePt.bed)} ${HB.escapeHtml(activePt.name)}</strong></span><div style="display:flex;gap:5px;flex-shrink:0"><button class="table-switch-btn" data-calc-switch-pt type="button">切换</button><button class="table-switch-btn" data-calc-autofill type="button">自动填参</button></div></div>` : ((HB.patientsRepo.list() || []).some((p) => !p.archived) ? `<div style="margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted)"><span>未联动患者</span><button class="table-switch-btn" data-calc-switch-pt type="button">选择联动患者</button></div>` : '')}
       <div class="res-panel ${res.level}" data-res-panel>
         <div class="res-label">${HB.escapeHtml(calcObj?.name || '')}</div>
         <div class="res-main"><span class="res-num" data-res-num>${HB.escapeHtml(res.value)}</span><span class="res-unit" data-res-unit>${HB.escapeHtml(res.unit)}</span></div>
@@ -4803,18 +4803,18 @@
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
           <span style="font-weight:700">绑定患者</span>
-          <span style="font-size:11.5px;color:var(--hb-muted)">${selPt ? `将绑定 ${HB.escapeHtml(selPt.bed)} ${HB.escapeHtml(selPt.name)}` : '通用计时（不绑定床位）'}</span>
+          <span style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted)">${selPt ? `将绑定 ${HB.escapeHtml(selPt.bed)} ${HB.escapeHtml(selPt.name)}` : '通用计时（不绑定床位）'}</span>
         </div>
         <div class="chip-scroll" style="margin-bottom:10px">
           <button class="chip ${!selPtId ? 'active' : ''}" data-tm-bind="" type="button">通用</button>
           ${activePts.map((p) => `<button class="chip ${selPtId === p.id ? 'active' : ''}" data-tm-bind="${HB.escapeHtml(p.id)}" type="button">${HB.escapeHtml(p.bed)} ${HB.escapeHtml(p.name)}</button>`).join('')}
         </div>
 
-        <div style="font-weight:700;margin-bottom:7px;font-size:13.5px">快速启动</div>
+        <div style="font-weight:700;margin-bottom:7px;font-size:calc(13.5px * var(--hb-font-scale,1))">快速启动</div>
         <div class="grid-2" style="margin-bottom:10px">
           ${presets.map((p, i) => `
             <div class="tile-card" style="min-height:62px;padding:10px 12px" data-preset="${i}">
-              <div class="tile-card-title" style="font-size:14px">${p.m} 分钟${p.loop ? ' · 循环' : ''}</div>
+              <div class="tile-card-title" style="font-size:calc(14px * var(--hb-font-scale,1))">${p.m} 分钟${p.loop ? ' · 循环' : ''}</div>
               <div class="tile-card-sub">${HB.escapeHtml(p.l)}</div>
             </div>
           `).join('')}
@@ -4824,7 +4824,7 @@
           <input class="form-input" id="tmCustL" placeholder="提醒内容（如 复查血气）" style="flex:1">
         </div>
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
-          <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;cursor:pointer">
+          <label style="display:inline-flex;align-items:center;gap:6px;font-size:calc(13px * var(--hb-font-scale,1));cursor:pointer">
             <input type="checkbox" id="tmCustLoop" style="width:16px;height:16px"> 循环提醒
           </label>
           <button class="primary-btn xs" id="btnCustTm" type="button">+ 启动倒计时</button>
@@ -4863,7 +4863,7 @@
                 : '<span class="pill pill-meta">通用计时</span>'}
               <div style="display:flex;gap:5px;align-items:center">
                 ${t.loop ? '<span class="pill pill-id">循环</span>' : ''}
-                <span style="font-size:11.5px;color:var(--hb-muted)">预计 ${fmtEta(t.endAt)}</span>
+                <span style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted)">预计 ${fmtEta(t.endAt)}</span>
               </div>
             </div>
             <div class="timer-card-lbl">${HB.escapeHtml(t.label)}</div>
@@ -4987,7 +4987,7 @@
         const ref = HB.getLabDisplayRef(it, activePt);
         return `<div class="ios-row" data-open-lab="${it.key}">
           <div class="row-body">
-            <div class="row-title">${HB.escapeHtml(it.name)} <span style="color:var(--hb-blue);font-size:13px">${HB.escapeHtml(it.abbr)}</span></div>
+            <div class="row-title">${HB.escapeHtml(it.name)} <span style="color:var(--hb-blue);font-size:calc(13px * var(--hb-font-scale,1))">${HB.escapeHtml(it.abbr)}</span></div>
             <div class="row-sub">${HB.escapeHtml(it.significance?.high || '')}</div>
           </div>
           <span class="row-right"><span class="pill pill-id">${HB.escapeHtml(ref.text || it.unit || '')}</span><span class="row-chev">${HB.ico('chevron', 16)}</span></span>
@@ -5040,7 +5040,7 @@
             <span class="pill ${hasPdf ? 'pill-done' : 'pill-meta'}">${hasPdf ? '✓ 已绑定原文' : HB.escapeHtml(s.currentEdition)}</span>
           </div>
           <div style="font-weight:600;margin:6px 0 3px">${HB.escapeHtml(s.shortName)}</div>
-          <div style="font-size:12.5px;color:var(--hb-muted);margin-bottom:9px">${HB.escapeHtml(s.scope)}</div>
+          <div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:9px">${HB.escapeHtml(s.scope)}</div>
           <div style="display:flex;gap:7px;flex-wrap:wrap">
             <button class="primary-btn xs" data-lib-info="${s.id}" type="button">核心要点</button>
             <button class="primary-btn xs secondary" data-lib-imp="${s.id}" type="button">${hasPdf ? '替换原文' : '导入原文'}</button>
@@ -5076,7 +5076,7 @@
         ${list.map((p) => `<div class="phone-row">
           <div>
             <div style="font-weight:700">${HB.escapeHtml(p.name)} <span class="pill pill-meta">${HB.escapeHtml(p.dept)}</span></div>
-            <div style="font-size:12.5px;color:var(--hb-muted)">${HB.escapeHtml(p.note || '')}</div>
+            <div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted)">${HB.escapeHtml(p.note || '')}</div>
           </div>
           <div style="display:flex;gap:6px;align-items:center">
             <a class="tel-link" href="tel:${HB.escapeHtml(p.ext)}">${HB.escapeHtml(p.ext)}</a>
@@ -5143,10 +5143,10 @@
       </div>
       ${cur ? `
         <div class="flashcard" id="fcCard">
-          <div style="display:flex;justify-content:space-between"><span class="pill ${cur.kind === 'danger' ? 'pill-danger' : 'pill-id'}">${cur.kind === 'danger' ? '▲ 临床红线' : '核心术语'}</span><span style="font-size:12px;color:var(--hb-muted)">${idx + 1} / ${pool.length}</span></div>
+          <div style="display:flex;justify-content:space-between"><span class="pill ${cur.kind === 'danger' ? 'pill-danger' : 'pill-id'}">${cur.kind === 'danger' ? '▲ 临床红线' : '核心术语'}</span><span style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted)">${idx + 1} / ${pool.length}</span></div>
           <div class="fc-front-q">${HB.escapeHtml(cur.q)}</div>
           <div class="fc-back-a" id="fcBack" ${HB.state.fcFlipped ? '' : 'hidden'}>${HB.escapeHtml(cur.a)}</div>
-          <div style="font-size:12px;color:var(--hb-muted);text-align:center">${HB.state.fcFlipped ? '选择掌握状态' : '点击卡片查看答案'}</div>
+          <div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);text-align:center">${HB.state.fcFlipped ? '选择掌握状态' : '点击卡片查看答案'}</div>
         </div>
         <div class="fc-actions">
           <button class="primary-btn secondary" id="btnFcReview" type="button">再复习</button>

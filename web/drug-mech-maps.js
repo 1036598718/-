@@ -698,45 +698,73 @@
 
   HB.drugMechMaps = CHAPTER_MECH_MAPS;
 
-  HB.renderChapterMechSvg = function renderChapterMechSvg(chapterId) {
+  HB.renderChapterMechSvg = function renderChapterMechSvg(chapterId, opts = {}) {
     const data = CHAPTER_MECH_MAPS[chapterId];
     if (!data) return '';
 
-    const W = 760;
-    const M = 14;
+    const narrow = opts.narrow !== undefined
+      ? Boolean(opts.narrow)
+      : (typeof window !== 'undefined' && window.innerWidth > 0 && window.innerWidth <= 560);
+
+    const W = narrow ? 360 : 760;
+    const M = narrow ? 10 : 14;
     const GAP = 10;
-    const FULL_W = W - M * 2; // 732
-    const COL_W = Math.floor((FULL_W - GAP) / 2); // 361
+    const FULL_W = W - M * 2;
+    const COL_W = narrow ? FULL_W : Math.floor((FULL_W - GAP) / 2);
+
+    const titleLines = narrow ? wrapLines(data.title, 22, 2) : [data.title];
+    const subText = narrow ? `${data.subtitle}（点击药物看专论）` : `${data.subtitle}（点击任意药物节点查看专论与调量）`;
+    const subLines = narrow ? wrapLines(subText, 29, 2) : [subText];
+    const titleY0 = narrow ? 21 : 26;
+    const titleStep = 17;
+    const subY0 = titleY0 + (titleLines.length - 1) * titleStep + 16;
+    const subStep = 13.5;
+    const flowY = subY0 + (subLines.length - 1) * subStep + 11;
+
+    const headerTxtSvg = [
+      ...titleLines.map((ln, i) => `<text x="${M}" y="${titleY0 + i * titleStep}" font-size="${narrow ? '13.5' : '15'}" font-weight="700" fill="var(--hb-ink-strong)">${esc(ln)}</text>`),
+      ...subLines.map((ln, i) => `<text x="${M}" y="${subY0 + i * subStep}" font-size="${narrow ? '9.8' : '10.8'}" fill="var(--hb-muted)">${esc(ln)}</text>`),
+    ].join('');
 
     const flow = data.flow || [];
     const flowCount = flow.length || 1;
-    const flowY = 54;
-    const flowH = 32;
-    const flowGap = 24;
+    const flowGap = narrow ? 12 : 24;
     const flowW = Math.floor((FULL_W - flowGap * (flowCount - 1)) / flowCount);
-    const flowSvg = flow.map((step, i) => {
+    const wrappedFlow = narrow ? flow.map((s) => wrapLines(s, 8.5, 2)) : flow.map((s) => [s]);
+    const flowMaxLines = Math.max(1, ...wrappedFlow.map((ls) => ls.length));
+    const flowH = narrow ? (flowMaxLines > 1 ? 36 : 28) : 32;
+    const flowSvg = wrappedFlow.map((lines, i) => {
       const fx = M + i * (flowW + flowGap);
       const isLast = i === flowCount - 1;
       const boxFill = isLast ? 'var(--hb-blue-soft)' : 'var(--hb-zebra)';
       const boxStroke = isLast ? 'var(--hb-blue-border)' : 'var(--hb-border)';
       const txtCol = isLast ? 'var(--hb-blue-deep)' : 'var(--hb-text)';
       const arrow = !isLast
-        ? `<line x1="${fx + flowW + 3}" y1="${flowY + flowH / 2}" x2="${fx + flowW + flowGap - 6}" y2="${flowY + flowH / 2}" stroke="var(--hb-muted)" stroke-width="1.4"/>
-           <polygon points="${fx + flowW + flowGap - 6},${flowY + flowH / 2 - 4} ${fx + flowW + flowGap - 1},${flowY + flowH / 2} ${fx + flowW + flowGap - 6},${flowY + flowH / 2 + 4}" fill="var(--hb-muted)"/>`
+        ? `<line x1="${fx + flowW + 2}" y1="${flowY + flowH / 2}" x2="${fx + flowW + flowGap - 4}" y2="${flowY + flowH / 2}" stroke="var(--hb-muted)" stroke-width="1.3"/>
+           <polygon points="${fx + flowW + flowGap - 5},${flowY + flowH / 2 - 3.5} ${fx + flowW + flowGap - 1},${flowY + flowH / 2} ${fx + flowW + flowGap - 5},${flowY + flowH / 2 + 3.5}" fill="var(--hb-muted)"/>`
         : '';
+      const lineStep = 11.5;
+      const textStartY = flowY + flowH / 2 - ((lines.length - 1) * lineStep) / 2 + 3.5;
+      const textSvg = lines.map((ln, li) =>
+        `<text x="${fx + flowW / 2}" y="${textStartY + li * lineStep}" text-anchor="middle" font-size="${narrow ? '9.2' : '11.5'}" font-weight="600" fill="${txtCol}">${esc(ln)}</text>`
+      ).join('');
       return `
         <rect x="${fx}" y="${flowY}" width="${flowW}" height="${flowH}" rx="8" fill="${boxFill}" stroke="${boxStroke}" stroke-width="1"/>
-        <text x="${fx + flowW / 2}" y="${flowY + flowH / 2 + 4}" text-anchor="middle" font-size="11.5" font-weight="600" fill="${txtCol}">${esc(step)}</text>
+        ${textSvg}
         ${arrow}
       `;
     }).join('');
 
-    // Build rows (2 lanes per row; odd trailing lane spans full width)
+    // Build rows (1 lane per row on narrow phones, 2 lanes per row on wide/fullscreen)
     const lanes = data.lanes || [];
     const rows = [];
-    for (let i = 0; i < lanes.length; i += 2) {
-      if (i + 1 < lanes.length) rows.push([lanes[i], lanes[i + 1]]);
-      else rows.push([lanes[i]]);
+    if (narrow) {
+      for (const ln of lanes) rows.push([ln]);
+    } else {
+      for (let i = 0; i < lanes.length; i += 2) {
+        if (i + 1 < lanes.length) rows.push([lanes[i], lanes[i + 1]]);
+        else rows.push([lanes[i]]);
+      }
     }
 
     const measureLane = (lane, w) => {
@@ -744,20 +772,22 @@
       const perRow = w > 500 ? 4 : 2;
       const chipH = 30;
       const chipGapY = 6;
-      const mechLines = wrapLines(lane.mechanism, w > 500 ? 52 : 25, 2);
-      const pearlLines = wrapLines(lane.pearl, w > 500 ? 54 : 26, 2);
+      const siteLines = narrow ? wrapLines(`靶点：${lane.site}`, 28, 2) : [`靶点：${lane.site}`];
+      const mechLines = wrapLines(lane.mechanism, w > 500 ? 52 : (narrow ? 24 : 25), narrow ? 3 : 2);
+      const pearlLines = wrapLines(lane.pearl, w > 500 ? 54 : (narrow ? 25 : 26), narrow ? 3 : 2);
       const drugRows = Math.ceil((lane.drugs || []).length / perRow);
       const drugsH = drugRows * chipH + Math.max(0, drugRows - 1) * chipGapY;
-      const h = 44 + mechLines.length * 14 + 8 + drugsH + 9 + pearlLines.length * 13.5 + 11;
-      return { w, innerW, perRow, chipH, chipGapY, mechLines, pearlLines, drugsH, h };
+      const topH = 27 + siteLines.length * 13 + 5;
+      const h = topH + mechLines.length * 14 + 8 + drugsH + 9 + pearlLines.length * 13.5 + 11;
+      return { w, innerW, perRow, chipH, chipGapY, siteLines, mechLines, pearlLines, drugsH, topH, h };
     };
 
-    let yCursor = flowY + flowH + 22;
+    let yCursor = flowY + flowH + (narrow ? 14 : 22);
     const laneBlocksSvg = [];
 
     // Vertical connector line from flow bar into lane grid
-    laneBlocksSvg.push(`<line x1="${W / 2}" y1="${flowY + flowH}" x2="${W / 2}" y2="${yCursor - 8}" stroke="var(--hb-border)" stroke-width="1.5"/>`);
-    if (rows.length) {
+    laneBlocksSvg.push(`<line x1="${W / 2}" y1="${flowY + flowH}" x2="${W / 2}" y2="${narrow ? yCursor : yCursor - 8}" stroke="var(--hb-border)" stroke-width="1.5"/>`);
+    if (!narrow && rows.length) {
       laneBlocksSvg.push(`<line x1="${M + COL_W / 2}" y1="${yCursor - 8}" x2="${W - M - COL_W / 2}" y2="${yCursor - 8}" stroke="var(--hb-border)" stroke-width="1.5"/>`);
       laneBlocksSvg.push(`<line x1="${M + COL_W / 2}" y1="${yCursor - 8}" x2="${M + COL_W / 2}" y2="${yCursor}" stroke="var(--hb-border)" stroke-width="1.5"/>`);
       if (rows[0].length === 2) {
@@ -776,7 +806,12 @@
         const y = yCursor;
         const pal = tonePalette(lane.tone);
 
-        const mechY0 = y + 48;
+        const siteY0 = y + 33;
+        const siteSvg = m.siteLines.map((ln, li) =>
+          `<text x="${x + 12}" y="${siteY0 + li * 13}" font-size="9.6" fill="var(--hb-muted)">${esc(ln)}</text>`
+        ).join('');
+
+        const mechY0 = y + m.topH + 4;
         const mechSvg = m.mechLines.map((ln, li) =>
           `<text x="${x + 12}" y="${mechY0 + li * 14}" font-size="10.5" fill="var(--hb-text)">${esc(ln)}</text>`
         ).join('');
@@ -789,11 +824,12 @@
           const gc = di % m.perRow;
           const cx = x + 11 + gc * (chipW + chipGapX);
           const cy = chipsY0 + gr * (m.chipH + m.chipGapY);
-          const labelTxt = visualLen(dr.label) > (chipW > 170 ? 11.5 : 9.8) ? dr.label.slice(0, 9) + '…' : dr.label;
+          const maxLabelLen = chipW > 170 ? 11.5 : (chipW > 145 ? 10 : 8.5);
+          const labelTxt = visualLen(dr.label) > maxLabelLen ? dr.label.slice(0, Math.floor(maxLabelLen)) + '…' : dr.label;
           return `
             <g class="mech-drug-node" data-mech-drug="${esc(dr.id)}" role="button" tabindex="0">
               <rect x="${cx}" y="${cy}" width="${chipW}" height="${m.chipH}" rx="7" fill="var(--hb-surface)" stroke="${pal.stroke}" stroke-width="1"/>
-              <text x="${cx + chipW / 2}" y="${cy + (dr.tag ? 13 : 19)}" text-anchor="middle" font-size="10.8" font-weight="700" fill="var(--hb-ink-strong)">${esc(labelTxt)}</text>
+              <text x="${cx + chipW / 2}" y="${cy + (dr.tag ? 13 : 19)}" text-anchor="middle" font-size="10.6" font-weight="700" fill="var(--hb-ink-strong)">${esc(labelTxt)}</text>
               ${dr.tag ? `<text x="${cx + chipW / 2}" y="${cy + 24.5}" text-anchor="middle" font-size="8.6" fill="${pal.title}">${esc(dr.tag)}</text>` : ''}
             </g>
           `;
@@ -807,8 +843,8 @@
         laneBlocksSvg.push(`
           <rect x="${x}" y="${y}" width="${m.w}" height="${rowH}" rx="12" fill="${pal.bg}" stroke="${pal.stroke}" stroke-opacity="0.38" stroke-width="1.2"/>
           <rect x="${x}" y="${y}" width="4" height="${rowH}" rx="2" fill="${pal.stroke}"/>
-          <text x="${x + 12}" y="${y + 19}" font-size="12.5" font-weight="700" fill="${pal.title}">${esc(lane.title)}</text>
-          <text x="${x + 12}" y="${y + 33}" font-size="9.6" fill="var(--hb-muted)">靶点：${esc(lane.site)}</text>
+          <text x="${x + 12}" y="${y + 19}" font-size="${narrow ? '11.8' : '12.5'}" font-weight="700" fill="${pal.title}">${esc(lane.title)}</text>
+          ${siteSvg}
           ${mechSvg}
           ${chipsSvg}
           ${pearlSvg}
@@ -818,12 +854,11 @@
       yCursor += rowH + 10;
     }
 
-    const totalH = yCursor + 12;
+    const totalH = yCursor + 10;
     return `
-      <svg class="mech-svg" viewBox="0 0 ${W} ${totalH}" width="${W}" height="${totalH}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(data.title)}">
+      <svg class="mech-svg ${narrow ? 'is-narrow' : 'is-wide'}" viewBox="0 0 ${W} ${totalH}" width="${W}" height="${totalH}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(data.title)}">
         <rect x="0" y="0" width="${W}" height="${totalH}" rx="14" fill="var(--hb-surface)"/>
-        <text x="${M}" y="26" font-size="15" font-weight="700" fill="var(--hb-ink-strong)">${esc(data.title)}</text>
-        <text x="${M}" y="43" font-size="10.8" fill="var(--hb-muted)">${esc(data.subtitle)}（点击任意药物节点查看专论与调量）</text>
+        ${headerTxtSvg}
         ${flowSvg}
         ${laneBlocksSvg.join('')}
       </svg>
@@ -856,7 +891,7 @@
             ${chaps.map((c) => `<button class="chip ${c.id === curChapId ? 'active' : ''}" data-mech-ch="${c.id}" type="button">${esc(c.number)} ${esc(c.title.slice(0, 4))}</button>`).join('')}
           </div>
           <div class="mech-fs-body">
-            ${HB.renderChapterMechSvg(curChapId)}
+            ${HB.renderChapterMechSvg(curChapId, { narrow: false })}
           </div>
         </div>
       `;

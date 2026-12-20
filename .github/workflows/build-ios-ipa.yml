@@ -40,6 +40,8 @@ jobs:
         run: |
           APP_PATH="build/Build/Products/Release-iphoneos/ClinicalRotation.app"
           test -d "$APP_PATH"
+          plutil -p "$APP_PATH/Info.plist" | grep -q "UILaunchScreen" || { echo "ERROR: Missing UILaunchScreen in built Info.plist"; exit 1; }
+          plutil -p "$APP_PATH/Info.plist" | grep -q "NSCameraUsageDescription" || { echo "ERROR: Missing NSCameraUsageDescription in built Info.plist"; exit 1; }
           mkdir -p Payload
           cp -R "$APP_PATH" Payload/
           zip -qry ClinicalRotation.ipa Payload

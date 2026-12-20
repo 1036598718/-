@@ -99,7 +99,11 @@ struct WebViewContainer: UIViewRepresentable {
         webView.scrollView.contentInsetAdjustmentBehavior = .never
         webView.scrollView.bounces = true
         webView.isOpaque = false
-        webView.backgroundColor = UIColor(red: 22/255, green: 66/255, blue: 104/255, alpha: 1)
+        let initialBg = isDark
+            ? UIColor(red: 20/255, green: 23/255, blue: 26/255, alpha: 1)
+            : UIColor(red: 245/255, green: 244/255, blue: 240/255, alpha: 1)
+        webView.backgroundColor = initialBg
+        webView.scrollView.backgroundColor = initialBg
         webView.navigationDelegate = context.coordinator
         context.coordinator.webView = webView
         let coord = context.coordinator
@@ -114,9 +118,11 @@ struct WebViewContainer: UIViewRepresentable {
     }
 
     func updateUIView(_ uiView: WKWebView, context: Context) {
-        uiView.backgroundColor = isDark
-            ? UIColor(red: 12/255, green: 18/255, blue: 27/255, alpha: 1)
-            : UIColor(red: 242/255, green: 245/255, blue: 249/255, alpha: 1)
+        let bg = isDark
+            ? UIColor(red: 20/255, green: 23/255, blue: 26/255, alpha: 1)
+            : UIColor(red: 245/255, green: 244/255, blue: 240/255, alpha: 1)
+        uiView.backgroundColor = bg
+        uiView.scrollView.backgroundColor = bg
     }
 
     final class Coordinator: NSObject, WKScriptMessageHandler, WKNavigationDelegate {

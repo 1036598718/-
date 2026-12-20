@@ -29,7 +29,7 @@
       return;
     }
     HB.modal.open('选择具体单药开嘱', `
-      <div style="font-size:12.5px;color:var(--hb-muted);margin-bottom:8px">当前专论涵盖多个代表药，请选择要开立的具体单药：</div>
+      <div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:8px">当前专论涵盖多个代表药，请选择要开立的具体单药：</div>
       <div class="ios-group" style="margin-bottom:0">
         ${names.map((nm) => `
           <div class="ios-row" data-pick-mono-drug="${HB.escapeHtml(nm)}">
@@ -80,8 +80,8 @@
         ${opts.hideHeader ? '' : `
           <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:4px">
             <div>
-              <div style="font-size:16px;font-weight:700;color:var(--hb-text)">${HB.escapeHtml(d.name)}</div>
-              <div style="font-size:12px;color:var(--hb-blue);font-weight:600">${HB.escapeHtml(d.enName)} · ${HB.escapeHtml(d.subclass)}</div>
+              <div style="font-size:calc(16px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-text)">${HB.escapeHtml(d.name)}</div>
+              <div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-blue);font-weight:600">${HB.escapeHtml(d.enName)} · ${HB.escapeHtml(d.subclass)}</div>
             </div>
             <button class="primary-btn xs" data-add-drug-order="${HB.escapeHtml(d.id)}" type="button">+ 医嘱</button>
           </div>
@@ -102,14 +102,14 @@
         </div>
         <div class="drug-note-danger"><strong>▲ 禁忌与警示</strong>：${HB.escapeHtml(d.contraindications)}</div>
         <div class="drug-note-tip"><strong>床旁要点</strong>：${HB.escapeHtml(d.pearls)}</div>
-        <div style="font-size:12px;font-weight:600;color:var(--hb-muted);margin-top:10px">eGFR 分档调量${Number.isFinite(latestEgfr) ? ` · 当前 ${latestEgfr}` : ''}</div>
+        <div style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:600;color:var(--hb-muted);margin-top:10px">eGFR 分档调量${Number.isFinite(latestEgfr) ? ` · 当前 ${latestEgfr}` : ''}</div>
         <div class="renal-list">
           ${bands.map((b, i) => `<div class="renal-row ${b.cls} ${i === bIdx ? 'is-current' : ''}">
             <span class="renal-badge">${bandMark(b.cls)} ${b.lbl}</span>
             <span class="renal-desc">${HB.escapeHtml(d.renalBands?.[b.k] || '免调')}</span>
           </div>`).join('')}
         </div>
-        <div style="font-size:12px;color:var(--hb-muted);margin-top:8px">肝损：${HB.escapeHtml(d.hepatic)} · 妊娠：${HB.escapeHtml(d.pregnancy)}</div>
+        <div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);margin-top:8px">肝损：${HB.escapeHtml(d.hepatic)} · 妊娠：${HB.escapeHtml(d.pregnancy)}</div>
         ${Array.isArray(d.orderTemplates) && d.orderTemplates.length ? `
           <div class="drug-tpl-wrap">
             <div class="drug-tpl-lbl">一键套用场景医嘱</div>
@@ -319,11 +319,11 @@
     ];
     const activeForPt = pt ? HB.sortTimersByUrgency((HB.state.activeTimers || []).filter((t) => t.patientId === pt.id)) : [];
     const html = `
-      <div style="font-size:12.5px;color:var(--hb-muted);margin-bottom:10px">绑定对象：<strong style="color:var(--hb-text)">${HB.escapeHtml(ptTitle)}</strong>${pt ? ` · ${HB.escapeHtml(HB.formatPatientMainDiag(pt) || '当前床旁患者')}` : ''}</div>
+      <div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:10px">绑定对象：<strong style="color:var(--hb-text)">${HB.escapeHtml(ptTitle)}</strong>${pt ? ` · ${HB.escapeHtml(HB.formatPatientMainDiag(pt) || '当前床旁患者')}` : ''}</div>
       <div class="grid-2" style="margin-bottom:10px">
         ${presets.map((p, i) => `
           <div class="tile-card" style="min-height:66px;padding:10px 12px" data-qt-preset="${i}">
-            <div class="tile-card-title" style="font-size:14px">${p.m} 分钟${p.loop ? ' · 循环' : ''}</div>
+            <div class="tile-card-title" style="font-size:calc(14px * var(--hb-font-scale,1))">${p.m} 分钟${p.loop ? ' · 循环' : ''}</div>
             <div class="tile-card-sub">${HB.escapeHtml(p.l)}</div>
           </div>
         `).join('')}
@@ -333,7 +333,7 @@
         <input class="form-input" id="qtLblInp" placeholder="如 复查血气 / 停微泵复评" style="flex:1">
       </div>
       <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px">
-        <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--hb-text);cursor:pointer">
+        <label style="display:inline-flex;align-items:center;gap:6px;font-size:calc(13px * var(--hb-font-scale,1));color:var(--hb-text);cursor:pointer">
           <input type="checkbox" id="qtLoopChk" style="width:16px;height:16px"> 循环提醒
         </label>
         <button class="primary-btn xs" id="btnQtStart" type="button">启动倒计时</button>
@@ -344,7 +344,7 @@
           ${activeForPt.map((t) => `
             <div class="ios-row" style="padding:9px 12px">
               <div class="row-body">
-                <div class="row-title" style="font-size:13.5px">${HB.escapeHtml(t.label)} ${t.loop ? '<span class="pill pill-id">循环</span>' : ''}</div>
+                <div class="row-title" style="font-size:calc(13.5px * var(--hb-font-scale,1))">${HB.escapeHtml(t.label)} ${t.loop ? '<span class="pill pill-id">循环</span>' : ''}</div>
                 <div class="row-sub" data-tm-countdown="${HB.escapeHtml(t.id)}">${HB.fmtTimerClock(Math.ceil((t.endAt - Date.now()) / 1000))}</div>
               </div>
               <div style="display:flex;gap:5px">
@@ -400,14 +400,14 @@
         <span class="pill pill-meta">${regionLbl} · ${catLbl}</span>
         <span class="pill pill-done">${HB.escapeHtml(src.currentEdition)}</span>
       </div>
-      <div style="font-weight:700;font-size:15.5px;color:var(--hb-text);margin-bottom:4px">${HB.escapeHtml(src.fullTitle)}</div>
-      <div style="font-size:12.5px;color:var(--hb-muted);margin-bottom:10px">${HB.escapeHtml(src.scope)} · 下次复核 ${HB.escapeHtml(src.nextCheckDate)}</div>
+      <div style="font-weight:700;font-size:calc(15.5px * var(--hb-font-scale,1));color:var(--hb-text);margin-bottom:4px">${HB.escapeHtml(src.fullTitle)}</div>
+      <div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:10px">${HB.escapeHtml(src.scope)} · 下次复核 ${HB.escapeHtml(src.nextCheckDate)}</div>
       ${section ? `<div class="card" style="background:var(--hb-blue-soft)"><strong>定位章节</strong>：${HB.escapeHtml(section)} · 第 ${page || 1} 页</div>` : ''}
-      ${(src.keyHighlights || []).length ? `<div class="card"><div style="font-weight:700;margin-bottom:5px">核心要点</div><ul style="margin:0;padding-left:18px;font-size:13.5px">${src.keyHighlights.map((h) => `<li>${HB.escapeHtml(h)}</li>`).join('')}</ul></div>` : ''}
-      ${src.changelog ? `<div style="font-size:12.5px;color:var(--hb-muted);margin-bottom:12px">版本更新：${HB.escapeHtml(src.changelog)}</div>` : ''}
+      ${(src.keyHighlights || []).length ? `<div class="card"><div style="font-weight:700;margin-bottom:5px">核心要点</div><ul style="margin:0;padding-left:18px;font-size:calc(13.5px * var(--hb-font-scale,1))">${src.keyHighlights.map((h) => `<li>${HB.escapeHtml(h)}</li>`).join('')}</ul></div>` : ''}
+      ${src.changelog ? `<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:12px">版本更新：${HB.escapeHtml(src.changelog)}</div>` : ''}
       <div class="card" style="background:var(--hb-zebra)">
-        <div style="font-weight:700;font-size:13.5px;margin-bottom:4px">原文文件 · ${HB.escapeHtml(src.defaultFilename)}</div>
-        <div style="font-size:12px;color:var(--hb-muted);margin-bottom:10px">${imported ? '✓ 已绑定本机原文，可直接跳转指定页码' : '尚未导入原文文件，绑定后支持直接翻页'}</div>
+        <div style="font-weight:700;font-size:calc(13.5px * var(--hb-font-scale,1));margin-bottom:4px">原文文件 · ${HB.escapeHtml(src.defaultFilename)}</div>
+        <div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:10px">${imported ? '✓ 已绑定本机原文，可直接跳转指定页码' : '尚未导入原文文件，绑定后支持直接翻页'}</div>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
           <button class="primary-btn xs" id="btnEvOpenPdf" type="button">打开第 ${page || 1} 页</button>
           <button class="primary-btn xs secondary" id="btnEvImportPdf" type="button">${imported ? '替换原文' : '导入原文'}</button>
@@ -595,7 +595,7 @@
 
       ${moreScripts.length ? `
       <div class="chip-scroll" style="margin-bottom:10px">
-        <span style="flex-shrink:0;font-size:12px;font-weight:700;color:var(--hb-muted);align-self:center">更多抢救</span>
+        <span style="flex-shrink:0;font-size:calc(12px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-muted);align-self:center">更多抢救</span>
         ${moreScripts.map((s) => `<button class="chip" style="border-color:rgba(184,80,66,0.28);color:var(--hb-danger-title);background:var(--hb-danger-bg)" data-jump-topic="${HB.escapeHtml(s.topicId)}" type="button">${HB.ico('bolt', 13)} ${HB.escapeHtml(s.title)}</button>`).join('')}
       </div>` : ''}
 
@@ -611,9 +611,9 @@
               <span class="row-icon tone-red">${HB.ico('alert', 16)}</span>
               <div class="row-body">
                 <div class="row-title">${HB.escapeHtml(cv.title)}</div>
+                <div class="row-sub is-cv-val">${HB.escapeHtml(cv.condition)}</div>
               </div>
               <span class="row-right">
-                <span style="color:var(--hb-danger-title);font-weight:700">${HB.escapeHtml(cv.condition)}</span>
                 <span class="row-chev">${HB.ico('chevron', 16)}</span>
               </span>
             </div>
@@ -665,7 +665,7 @@
         HB.modal.open(cv.title, `
           <div style="margin-bottom:10px"><span class="pill pill-danger">▲ ${HB.escapeHtml(cv.condition)}</span></div>
           <div class="card card-accent-red" style="background:var(--hb-danger-bg)">
-            <div style="font-size:14px;line-height:1.55;font-weight:600;color:var(--hb-text)">${HB.escapeHtml(cv.actionSummary)}</div>
+            <div style="font-size:calc(14px * var(--hb-font-scale,1));line-height:1.55;font-weight:600;color:var(--hb-text)">${HB.escapeHtml(cv.actionSummary)}</div>
           </div>
           <div style="display:flex;flex-direction:column;gap:8px">
             <button class="primary-btn" id="cvGoScript" type="button">查看抢救流程</button>
@@ -726,11 +726,11 @@
             </div>
             ${isOverridden ? '<button class="table-switch-btn" id="btnRpSyncNow" type="button" style="flex-shrink:0">按计划同步</button>' : '<span class="pill pill-done" style="flex-shrink:0">自动同步中</span>'}
           </div>
-          ${isOverridden ? `<div style="margin-top:4px;font-size:11.5px;color:var(--hb-muted)">当前已手动切换为「${HB.escapeHtml(specShort(HB.state.currentRotation) || '未设定')}」，进入下一站计划时会自动恢复同步。</div>` : ''}
+          ${isOverridden ? `<div style="margin-top:4px;font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted)">当前已手动切换为「${HB.escapeHtml(specShort(HB.state.currentRotation) || '未设定')}」，进入下一站计划时会自动恢复同步。</div>` : ''}
         ` : (status.items.length ? '<div>今日不在任何轮转时段内，到达下一站开始日期后将自动切换。</div>' : '<div>添加各科轮转起止日期，到期后「轮转」科室会自动更新。</div>');
 
         const nextHtml = status.next ? `
-          <div style="margin-top:${status.active || status.items.length ? '4px' : '0'};font-size:12px;color:var(--hb-muted)">
+          <div style="margin-top:${status.active || status.items.length ? '4px' : '0'};font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted)">
             下一站：${HB.escapeHtml(specShort(status.next.specialtyId))}（${HB.escapeHtml(status.next.startDate)} 起，${HB.diffDays(today, status.next.startDate)} 天后）
           </div>
         ` : '';
@@ -770,7 +770,7 @@
         host.innerHTML = `
           <div class="rp-status">${activeHtml}${nextHtml}</div>
           <div class="card" style="margin-bottom:8px">
-            <div style="font-size:13px;font-weight:700;margin-bottom:8px">${editingId ? '编辑轮转时段' : '新增轮转时段'}</div>
+            <div style="font-size:calc(13px * var(--hb-font-scale,1));font-weight:700;margin-bottom:8px">${editingId ? '编辑轮转时段' : '新增轮转时段'}</div>
             <div class="form-field" style="margin-bottom:8px">
               <label>轮转科室</label>
               <select class="form-select" id="rpSpec">
@@ -1226,7 +1226,7 @@
           }
           const matchedIcds = (dis.icdCodes || []).map((c) => icdAll.find((x) => x.code === c) || { code: c, name: dis.name });
           HB.modal.open(dis.name, `
-            <div style="font-size:13.5px;color:var(--hb-muted);margin-bottom:10px">${HB.escapeHtml(dis.brief || spec.name)}</div>
+            <div style="font-size:calc(13.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:10px">${HB.escapeHtml(dis.brief || spec.name)}</div>
             <div class="sec-label" style="margin-top:4px">对应医保 ICD-10 诊断编码</div>
             <div class="ios-group">
               ${matchedIcds.map((ic) => `
@@ -1293,7 +1293,7 @@
         return `
           <div class="card ${isMine ? 'card-accent-blue' : ''}">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px">
-              <span style="font-weight:600;font-size:15px">${HB.escapeHtml(lk.title)}</span>
+              <span style="font-weight:600;font-size:calc(15px * var(--hb-font-scale,1))">${HB.escapeHtml(lk.title)}</span>
               ${isMine ? '<span class="pill pill-done">本专业相关</span>' : ''}
             </div>
             <div class="chip-row" style="margin:0 0 6px">
@@ -1302,8 +1302,8 @@
                 return `<span class="pill pill-id">${sp ? sp.shortName : id}</span>`;
               }).join('')}
             </div>
-            <div style="font-size:13.5px;margin-bottom:6px">${HB.escapeHtml(lk.summary)}</div>
-            <ul style="margin:0;padding-left:18px;font-size:13px;color:var(--hb-muted)">
+            <div style="font-size:calc(13.5px * var(--hb-font-scale,1));margin-bottom:6px">${HB.escapeHtml(lk.summary)}</div>
+            <ul style="margin:0;padding-left:18px;font-size:calc(13px * var(--hb-font-scale,1));color:var(--hb-muted)">
               ${(lk.keyActions || []).map((a) => `<li>${HB.escapeHtml(a)}</li>`).join('')}
             </ul>
             <div class="chip-row" style="margin:8px 0 0">
@@ -1877,7 +1877,7 @@
         </div>
         <div class="fc-fs-foot">
           <button class="fc-act-btn" id="btnFcOut" type="button">－</button>
-          <span style="font-size:12px;font-weight:700;color:var(--hb-ink-strong);min-width:44px;text-align:center" id="fcFsPct">100%</span>
+          <span style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-ink-strong);min-width:44px;text-align:center" id="fcFsPct">100%</span>
           <button class="fc-act-btn" id="btnFcIn" type="button">＋</button>
           <button class="fc-act-btn" id="btnFcFit" type="button">复原全览</button>
         </div>
@@ -2155,7 +2155,7 @@
         const ts = chk && typeof chk === 'string' ? chk : '';
         return `<li class="oncall-step ${chk ? 'is-checked' : ''}" data-chk-idx="${idx}">
           <span class="oncall-box">${chk ? '☑' : '☐'}</span>
-          <div style="flex:1"><div>${decorateInlineHtml(it.html)}</div>${ts ? `<div style="font-size:11.5px;color:var(--hb-tip-title);font-weight:600;margin-top:2px">完成于 ${HB.escapeHtml(ts)}</div>` : ''}</div>
+          <div style="flex:1"><div>${decorateInlineHtml(it.html)}</div>${ts ? `<div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-tip-title);font-weight:600;margin-top:2px">完成于 ${HB.escapeHtml(ts)}</div>` : ''}</div>
         </li>`;
       }).join('')}</ul>`;
     }
@@ -2576,7 +2576,7 @@
                   return `
                     <button class="sc-check-row ${isOn ? 'active' : ''}" data-sc-chk="${i}" type="button">
                       <span class="sc-chk-box">${isOn ? '✓' : ''}</span>
-                      <span style="flex:1">${HB.escapeHtml(it.label)}${it.sub ? `<span style="display:block;font-size:11.5px;color:var(--hb-muted);font-weight:400">${HB.escapeHtml(it.sub)}</span>` : ''}</span>
+                      <span style="flex:1">${HB.escapeHtml(it.label)}${it.sub ? `<span style="display:block;font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);font-weight:400">${HB.escapeHtml(it.sub)}</span>` : ''}</span>
                       <span class="sc-item-pts ${isOn ? 'has-pts' : ''}">+${pts}</span>
                     </button>
                   `;
@@ -2801,7 +2801,7 @@
               <button class="table-switch-btn" id="btnScriptSwitchPt" type="button">${activePt ? '切换患者' : '选择患者'}</button>
             </div>
           ` : ''}
-          ${weightTips ? `<div style="margin-top:8px;padding:8px 11px;border-radius:10px;background:var(--hb-blue-soft);font-size:12.5px;color:var(--hb-blue);font-weight:600">${HB.escapeHtml(weightTips)}</div>` : ''}
+          ${weightTips ? `<div style="margin-top:8px;padding:8px 11px;border-radius:10px;background:var(--hb-blue-soft);font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-blue);font-weight:600">${HB.escapeHtml(weightTips)}</div>` : ''}
         </div>
 
         ${headings.length > 1 ? `<div class="anchor-bar-sticky"><div class="chip-scroll">${headings.map((h, idx) => `<button class="anchor-tab ${(isBookMode ? idx === bookPageIdx : idx === 0) ? 'active' : ''}" data-anchor="${HB.escapeHtml(h.anchor)}" data-anchor-idx="${idx}" type="button">${HB.escapeHtml(h.anchorLabel || h.html.replace(/<[^>]+>/g, ''))}</button>`).join('')}</div></div>` : ''}
@@ -2867,7 +2867,7 @@
             <span>本院备注</span>
             <button class="table-switch-btn" id="btnTopicNote" type="button">${hospNote ? '编辑' : '添加'}</button>
           </div>
-          ${hospNote ? `<div style="margin-top:6px;font-size:13.5px">${HB.escapeHtml(hospNote)}</div>` : '<div style="margin-top:4px;font-size:12.5px;color:var(--hb-muted)">暂无备注</div>'}
+          ${hospNote ? `<div style="margin-top:6px;font-size:calc(13.5px * var(--hb-font-scale,1))">${HB.escapeHtml(hospNote)}</div>` : '<div style="margin-top:4px;font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted)">暂无备注</div>'}
         </div>
 
         ${(() => {
@@ -3398,13 +3398,13 @@
           ${nd.category ? `<span class="pill pill-meta">${HB.escapeHtml(nd.category)}</span>` : ''}
         </div>
         <div class="card">
-          <div style="font-size:13px;line-height:1.55">
+          <div style="font-size:calc(13px * var(--hb-font-scale,1));line-height:1.55">
             <div><strong>剂型归类</strong>：${HB.escapeHtml((nd.forms || []).join('、') || '见说明书')}</div>
             <div style="margin-top:4px"><strong>默认途径 / 频次</strong>：${HB.escapeHtml(reg.route)} · ${HB.escapeHtml(reg.freq)}</div>
             ${nd.note ? `<div style="margin-top:6px;color:var(--hb-warn-title)"><strong>支付 / 使用限定</strong>：${HB.escapeHtml(nd.note)}</div>` : ''}
           </div>
         </div>
-        <div style="font-size:11.5px;color:var(--hb-muted);margin:6px 0 12px">来源：国家基本医疗保险药品目录（2026年版 · 依《中国药典》2025年版校名）。具体用量请结合患者肾功与法定说明书核对。</div>
+        <div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin:6px 0 12px">来源：国家基本医疗保险药品目录（2026年版 · 依《中国药典》2025年版校名）。具体用量请结合患者肾功与法定说明书核对。</div>
         <button class="primary-btn" id="btnNrdlToOrder" type="button" style="width:100%">+ 写入患者医嘱</button>
       `, () => {
         document.getElementById('btnNrdlToOrder').onclick = () => {
@@ -3498,7 +3498,7 @@
                 const offCnt = officialDrugs.filter((d) => d.chapter === ch.id).length;
                 return `
                   <div class="ios-row" data-open-dchap="${ch.id}">
-                    <span class="row-icon" style="font-size:12px;font-weight:700">${HB.escapeHtml(ch.number)}</span>
+                    <span class="row-icon" style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:700">${HB.escapeHtml(ch.number)}</span>
                     <div class="row-body">
                       <div class="row-title">${HB.escapeHtml(ch.title)}</div>
                       <div class="row-sub">${HB.escapeHtml((ch.subclasses || []).join(' · '))}</div>
@@ -3555,11 +3555,11 @@
                   <div class="drug-sum-head" data-tog-drug="${idx}">
                     <div style="flex:1;min-width:0">
                       <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
-                        <span style="font-size:15.5px;font-weight:700;color:var(--hb-ink-strong)">${HB.escapeHtml(d.name)}</span>
+                        <span style="font-size:calc(15.5px * var(--hb-font-scale,1));font-weight:700;color:var(--hb-ink-strong)">${HB.escapeHtml(d.name)}</span>
                         ${flagBadge}
                       </div>
-                      <div style="font-size:12px;color:var(--hb-blue);font-weight:600;margin-top:2px">${HB.escapeHtml(d.enName)} · ${HB.escapeHtml(d.subclass)}</div>
-                      <div style="font-size:12px;color:var(--hb-muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${HB.escapeHtml(d.dosage)}</div>
+                      <div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-blue);font-weight:600;margin-top:2px">${HB.escapeHtml(d.enName)} · ${HB.escapeHtml(d.subclass)}</div>
+                      <div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${HB.escapeHtml(d.dosage)}</div>
                     </div>
                     <div style="display:flex;align-items:center;gap:6px;flex-shrink:0">
                       <button class="primary-btn xs" data-add-drug-order="${HB.escapeHtml(d.id)}" type="button">+ 医嘱</button>
@@ -3637,15 +3637,15 @@
             return `
               <div class="card card-accent-blue">
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-                  <span style="font-weight:600;font-size:15.5px">${HB.escapeHtml(p.name)}</span>
+                  <span style="font-weight:600;font-size:calc(15.5px * var(--hb-font-scale,1))">${HB.escapeHtml(p.name)}</span>
                   <div style="display:flex;align-items:center;gap:6px">
                     <span class="pill pill-done">${rate.toFixed(1)} mL/h</span>
                     <button class="primary-btn xs" data-pump-order="${idx}:${rate.toFixed(1)}" type="button">+ 医嘱</button>
                   </div>
                 </div>
-                <div style="font-size:13px;color:var(--hb-blue);margin-top:5px">配法：${p.defaultMg} + ${p.defaultMl} mL · 常用 ${HB.escapeHtml(p.rangeText)}</div>
-                <div style="font-size:12.5px;color:var(--hb-muted);margin-top:3px">溶媒：${HB.escapeHtml(p.solvent)}</div>
-                <div style="font-size:12.5px;color:var(--hb-danger-title);margin-top:3px">▲ ${HB.escapeHtml(p.lineRule)}</div>
+                <div style="font-size:calc(13px * var(--hb-font-scale,1));color:var(--hb-blue);margin-top:5px">配法：${p.defaultMg} + ${p.defaultMl} mL · 常用 ${HB.escapeHtml(p.rangeText)}</div>
+                <div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-top:3px">溶媒：${HB.escapeHtml(p.solvent)}</div>
+                <div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-danger-title);margin-top:3px">▲ ${HB.escapeHtml(p.lineRule)}</div>
               </div>
             `;
           }).join('')}
@@ -3676,25 +3676,25 @@
               ${Number.isFinite(latestEgfr) ? `<button class="chip ${Math.abs(testEgfr - latestEgfr) <= 0.5 ? 'active' : ''}" data-segfr="${latestEgfr}" type="button">患者 ${latestEgfr}</button>` : ''}
               ${[75, 50, 35, 22, 10].map((v) => `<button class="chip ${Math.abs(testEgfr - v) <= 6 && !(Number.isFinite(latestEgfr) && Math.abs(testEgfr - latestEgfr) <= 0.5) ? 'active' : ''}" data-segfr="${v}" type="button">${v}</button>`).join('')}
             </div>
-            <div style="font-size:13px;margin-bottom:6px"><strong style="color:var(--hb-danger-title)">✕ 禁用 · ${avoidDrugs.length}</strong><div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px">${avoidDrugs.map((d) => `<button class="pill pill-danger" data-safety-drug="${HB.escapeHtml(d.id)}" type="button" style="cursor:pointer;border:none">✕ ${HB.escapeHtml(d.name)}</button>`).join('') || '<span style="color:var(--hb-muted)">无</span>'}</div></div>
-            <div style="font-size:13px;margin-top:8px"><strong style="color:var(--hb-warn-title)">◆ 减量 · ${adjustDrugs.length}</strong><div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px">${adjustDrugs.map((d) => `<button class="pill pill-todo" data-safety-drug="${HB.escapeHtml(d.id)}" type="button" style="cursor:pointer;border:none">◆ ${HB.escapeHtml(d.name)}</button>`).join('') || '<span style="color:var(--hb-muted)">无</span>'}</div></div>
+            <div style="font-size:calc(13px * var(--hb-font-scale,1));margin-bottom:6px"><strong style="color:var(--hb-danger-title)">✕ 禁用 · ${avoidDrugs.length}</strong><div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px">${avoidDrugs.map((d) => `<button class="pill pill-danger" data-safety-drug="${HB.escapeHtml(d.id)}" type="button" style="cursor:pointer;border:none">✕ ${HB.escapeHtml(d.name)}</button>`).join('') || '<span style="color:var(--hb-muted)">无</span>'}</div></div>
+            <div style="font-size:calc(13px * var(--hb-font-scale,1));margin-top:8px"><strong style="color:var(--hb-warn-title)">◆ 减量 · ${adjustDrugs.length}</strong><div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px">${adjustDrugs.map((d) => `<button class="pill pill-todo" data-safety-drug="${HB.escapeHtml(d.id)}" type="button" style="cursor:pointer;border:none">◆ ${HB.escapeHtml(d.name)}</button>`).join('') || '<span style="color:var(--hb-muted)">无</span>'}</div></div>
           </div>
 
           <div class="card card-accent-amber">
             <div style="font-weight:600;color:var(--hb-warn-title);margin-bottom:6px">SADMANS 病假停药原则</div>
-            ${sad.map((m) => `<div style="font-size:13px;margin-bottom:4px"><strong>${m.letter} · ${HB.escapeHtml(m.class)}</strong>：${HB.escapeHtml(m.action)}</div>`).join('')}
-            ${HB.sadmansDoc?.contrastPrep ? `<div style="margin-top:8px;padding:8px 10px;background:var(--hb-blue-soft);border-radius:8px;font-size:12.5px">${HB.escapeHtml(HB.sadmansDoc.contrastPrep)}</div>` : ''}
+            ${sad.map((m) => `<div style="font-size:calc(13px * var(--hb-font-scale,1));margin-bottom:4px"><strong>${m.letter} · ${HB.escapeHtml(m.class)}</strong>：${HB.escapeHtml(m.action)}</div>`).join('')}
+            ${HB.sadmansDoc?.contrastPrep ? `<div style="margin-top:8px;padding:8px 10px;background:var(--hb-blue-soft);border-radius:8px;font-size:calc(12.5px * var(--hb-font-scale,1))">${HB.escapeHtml(HB.sadmansDoc.contrastPrep)}</div>` : ''}
           </div>
 
           <div class="sec-label">高危药物相互作用 · ${ddis.length} 组</div>
           ${ddis.map((x) => `
             <div class="card ${x.severity === 'danger' ? 'card-accent-red' : 'card-accent-amber'}">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-                <span style="font-weight:700;font-size:14.5px">${HB.escapeHtml(x.title)}</span>
+                <span style="font-weight:700;font-size:calc(14.5px * var(--hb-font-scale,1))">${HB.escapeHtml(x.title)}</span>
                 <span class="pill ${x.severity === 'danger' ? 'pill-danger' : 'pill-todo'}">${x.severity === 'danger' ? '▲ 禁用' : '◆ 谨慎'}</span>
               </div>
-              <div style="font-size:13px;margin-top:5px;color:var(--hb-danger-title)">风险：${HB.escapeHtml(x.risk)}</div>
-              <div style="font-size:13px;margin-top:3px">对策：${HB.escapeHtml(x.action)}</div>
+              <div style="font-size:calc(13px * var(--hb-font-scale,1));margin-top:5px;color:var(--hb-danger-title)">风险：${HB.escapeHtml(x.risk)}</div>
+              <div style="font-size:calc(13px * var(--hb-font-scale,1));margin-top:3px">对策：${HB.escapeHtml(x.action)}</div>
             </div>
           `).join('')}
         `;

@@ -3833,12 +3833,12 @@
       const renderFontPop = () => {
         const cur = HB.state.fontSize || 'md';
         const defs = [
-          { k: 'sm', l: '小', px: '13px' },
-          { k: 'md', l: '标准', px: '14px' },
-          { k: 'lg', l: '大', px: '15.5px' },
-          { k: 'xl', l: '特大', px: '17px' },
+          { k: 'sm', l: '小', px: '82%' },
+          { k: 'md', l: '标准', px: '92%' },
+          { k: 'lg', l: '大', px: '104%' },
+          { k: 'xl', l: '特大', px: '118%' },
         ];
-        const curPx = defs.find((d) => d.k === cur)?.px || '14px';
+        const curPx = defs.find((d) => d.k === cur)?.px || '92%';
         pop.innerHTML = `
           <div class="font-pop-head"><span>正文字号</span><span>${curPx}</span></div>
           <div class="font-pop-grid">
