@@ -90,19 +90,31 @@
           <span><strong>规格</strong>：${HB.escapeHtml(ov?.spec || d.defaultSpec)}${ov ? ' · 本院' : ''}</span>
           ${opts.hideSpecEdit ? '' : `<button class="table-switch-btn" data-edit-drug-spec="${HB.escapeHtml(d.id)}" type="button">修改</button>`}
         </div>
+        ${(d.mechanism || d.indications || d.pk) ? `
+          <div class="drug-sec-hd">药理机制与体内过程</div>
+          <div class="drug-kv-list">
+            ${d.mechanism ? `<div class="drug-kv-row"><div class="drug-kv-k">作用机制</div><div class="drug-kv-v">${HB.escapeHtml(d.mechanism)}</div></div>` : ''}
+            ${d.indications ? `<div class="drug-kv-row"><div class="drug-kv-k">临床应用与定位</div><div class="drug-kv-v">${HB.escapeHtml(d.indications)}</div></div>` : ''}
+            ${d.pk ? `<div class="drug-kv-row"><div class="drug-kv-k">药代动力学与时机</div><div class="drug-kv-v">${HB.escapeHtml(d.pk)}</div></div>` : ''}
+          </div>
+        ` : ''}
+        <div class="drug-sec-hd">临床用法与滴定</div>
         <div class="drug-kv-list">
           <div class="drug-kv-row">
             <div class="drug-kv-k">用法与滴定</div>
             <div class="drug-kv-v">${HB.escapeHtml(d.dosage)}${d.titration ? `；${HB.escapeHtml(d.titration)}` : ''}</div>
           </div>
           ${d.maxDose ? `<div class="drug-kv-row"><div class="drug-kv-k">极量与调速</div><div class="drug-kv-v">${HB.escapeHtml(d.maxDose)}</div></div>` : ''}
-          ${d.pk ? `<div class="drug-kv-row"><div class="drug-kv-k">药代与时机</div><div class="drug-kv-v">${HB.escapeHtml(d.pk)}</div></div>` : ''}
+        </div>
+        <div class="drug-sec-hd">安全、相互作用与监护</div>
+        <div class="drug-kv-list">
           ${d.adverseReactions ? `<div class="drug-kv-row"><div class="drug-kv-k">不良反应分级处置</div><div class="drug-kv-v">${HB.escapeHtml(d.adverseReactions)}</div></div>` : ''}
           ${d.ddi ? `<div class="drug-kv-row"><div class="drug-kv-k">高危相互作用</div><div class="drug-kv-v">${HB.escapeHtml(d.ddi)}</div></div>` : ''}
+          ${d.monitoring ? `<div class="drug-kv-row"><div class="drug-kv-k">用药监护与随访</div><div class="drug-kv-v">${HB.escapeHtml(d.monitoring)}</div></div>` : ''}
         </div>
         <div class="drug-note-danger"><strong>▲ 禁忌与警示</strong>：${HB.escapeHtml(d.contraindications)}</div>
         <div class="drug-note-tip"><strong>床旁要点</strong>：${HB.escapeHtml(d.pearls)}</div>
-        <div style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:600;color:var(--hb-muted);margin-top:10px">eGFR 分档调量${Number.isFinite(latestEgfr) ? ` · 当前 ${latestEgfr}` : ''}</div>
+        <div class="drug-sec-hd">特殊人群调量${Number.isFinite(latestEgfr) ? ` · eGFR ${latestEgfr}` : ''}</div>
         <div class="renal-list">
           ${bands.map((b, i) => `<div class="renal-row ${b.cls} ${i === bIdx ? 'is-current' : ''}">
             <span class="renal-badge">${bandMark(b.cls)} ${b.lbl}</span>
@@ -3648,7 +3660,7 @@
       const officialDrugs = (HB.nrdlDrugList || []).filter((x) => x._officialCatalog);
 
       if (q) {
-        const hits = allDrugs.filter((d) => `${d.name} ${d.enName} ${d.subclass} ${d.dosage} ${d.pk || ''} ${d.adverseReactions || ''} ${d.ddi || ''} ${d.pearls} ${d.contraindications}`.toLowerCase().includes(q));
+        const hits = allDrugs.filter((d) => `${d.name} ${d.enName} ${d.subclass} ${d.mechanism || ''} ${d.indications || ''} ${d.dosage} ${d.pk || ''} ${d.adverseReactions || ''} ${d.ddi || ''} ${d.monitoring || ''} ${d.pearls} ${d.contraindications}`.toLowerCase().includes(q));
         const offHits = officialDrugs.filter((nd) => nd._lc && nd._lc.includes(q));
         bodyEl.innerHTML = `
           <div class="sec-label">精编专论匹配 · ${hits.length} 项</div>

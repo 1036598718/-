@@ -8,9 +8,11 @@
       "title": "传出神经与血管活性药",
       "file": "drugs/ch01-autonomic-vasoactive.json",
       "subclasses": [
+        "拟胆碱与抗胆碱酯酶药",
+        "M 胆碱受体阻断与肌松药",
         "α/β 受体激动升压强心药",
-        "M 胆碱受体阻断药",
-        "血管张力应急调节药"
+        "α/β 阻滞与中枢降压药",
+        "血管张力应急与非儿茶酚胺正性肌力药"
       ],
       "relatedSpecialties": [
         "emergency",
@@ -31,11 +33,11 @@
       "file": "drugs/ch02-cardiovascular.json",
       "subclasses": [
         "RAAS 抑制剂 (ACEI/ARB/ARNI)",
-        "β 受体阻滞剂与 α 阻滞剂",
-        "钙通道阻滞剂 (CCB)",
-        "抗心律失常药 (I–IV 类)",
-        "硝酸酯与肺血管扩张药",
-        "调脂稳斑药物"
+        "β/α/α+β 受体阻滞剂",
+        "钙通道阻滞剂 (DHP / 非 DHP)",
+        "抗心律失常药 (Ia/Ib/Ic/II/III/IV 类与腺苷)",
+        "硝酸酯、新型扩冠与肺动脉高压靶向药",
+        "调脂稳斑药物 (他汀/PCSK9i/贝特/依折麦布)"
       ],
       "relatedSpecialties": [
         "cardio",
@@ -58,11 +60,11 @@
       "title": "血液与抗栓系统药物",
       "file": "drugs/ch03-hematology-antithrombotic.json",
       "subclasses": [
-        "抗血小板药",
+        "抗血小板药与 GPIIb/IIIa 拮抗剂",
         "口服抗凝药 (华法林 / DOAC)",
-        "肠外抗凝药 (肝素 / LMWH)",
-        "溶栓药",
-        "造血与止血药 (铁剂 / ESA / 止血)"
+        "肠外抗凝药 (肝素/LMWH/磺达肝癸钠/比伐卢定)",
+        "溶栓与抗纤溶止血药",
+        "造血与升血小板药 (铁剂/巨幼/ESA/HIF-PHI/TPO)"
       ],
       "relatedSpecialties": [
         "cardio",
@@ -86,10 +88,11 @@
       "subclasses": [
         "胰岛素全品系",
         "非胰岛素降糖药 (九大类)",
+        "下丘脑-垂体激素与子宫兴奋药",
         "甲状腺激素与抗甲状腺药",
-        "糖皮质激素（等效换算）",
-        "钙磷骨代谢与抗骨松药",
-        "降尿酸与痛风治疗药"
+        "糖皮质激素与盐皮质激素",
+        "性激素与拮抗调节药",
+        "钙磷骨代谢与降尿酸痛风药"
       ],
       "relatedSpecialties": [
         "endo",
@@ -114,11 +117,12 @@
       "subclasses": [
         "青霉素与 β-内酰胺酶抑制剂",
         "头孢菌素 (1–4 代)",
-        "碳青霉烯与单环类",
-        "氟喹诺酮类",
-        "大环内酯与林可酰胺",
-        "糖肽与抗耐药革兰阳性菌",
-        "抗真菌药与抗病毒药"
+        "碳青霉烯与单环 β-内酰胺类",
+        "氨基糖苷、四环素与甘氨酰环素",
+        "大环内酯、林可胺与氟喹诺酮",
+        "糖肽、利奈唑胺与多黏菌素/脂肽",
+        "硝基咪唑、磺胺与一线抗结核 (HRZE)",
+        "抗真菌、抗病毒与抗寄生虫药"
       ],
       "relatedSpecialties": [
         "infect",
@@ -140,9 +144,9 @@
       "title": "利尿剂与水电解质酸碱药",
       "file": "drugs/ch06-diuretics-electrolytes.json",
       "subclasses": [
-        "袢利尿剂 / 噻嗪类 / 保钾与 MRA",
+        "碳酸酐酶抑制、袢/噻嗪、ENaC 与 MRA 利尿药",
         "V2 受体拮抗剂 (托伐普坦)",
-        "补钾与降钾树脂",
+        "补钾、降钾树脂与无钙磷结合剂",
         "高渗盐、碳酸氢钠与钙镁补剂"
       ],
       "relatedSpecialties": [
@@ -168,7 +172,8 @@
         "短/长效 β2 激动剂 (SABA/LABA)",
         "抗胆碱能支气管舒张剂 (SAMA/LAMA)",
         "吸入糖皮质激素 (ICS) 及复方",
-        "茶碱类、祛痰镇咳与平喘靶向药"
+        "茶碱、祛痰镇咳、抗组胺与呼吸兴奋剂",
+        "重症哮喘靶向生物制剂"
       ],
       "relatedSpecialties": [
         "pulm",
@@ -187,10 +192,10 @@
       "title": "消化系统药物",
       "file": "drugs/ch08-gastrointestinal.json",
       "subclasses": [
-        "抑酸药 (PPI / P-CAB / H2RA) 与黏膜保护",
-        "止吐、促动力与解痉药",
-        "降门脉压与胰酶抑制药 (生长抑素/特利加压素)",
-        "保肝降酶、利胆与降血氨通便药"
+        "抑酸药 (PPI/P-CAB/H2RA) 与黏膜保护 (铋剂/硫糖铝)",
+        "止吐、促动力、止泻与泻药/清肠剂",
+        "降门脉压与胰酶抑制药",
+        "5-ASA 肠道抗炎、保肝利胆与抗病毒 (HBV/HCV)"
       ],
       "relatedSpecialties": [
         "gastro",
@@ -210,10 +215,13 @@
       "title": "中枢神经与镇痛镇静药",
       "file": "drugs/ch09-cns-analgesia.json",
       "subclasses": [
-        "抗癫痫与止惊药",
-        "镇静催眠与谵妄控制 (咪达唑仑/右美)",
-        "三阶梯镇痛 (NSAIDs/阿片滴定)",
-        "脱水降颅压与脑血管痉挛防治"
+        "全身麻醉药与局部麻醉药",
+        "镇静催眠、谵妄控制与抗癫痫药",
+        "抗帕金森与抗痴呆改善认知药",
+        "典型/非典型抗精神病与心境稳定剂",
+        "抗抑郁药 (SSRI / SNRI / TCA / NaSSA)",
+        "阿片类、对乙酰氨基酚与 NSAIDs 镇痛",
+        "脱水降颅压、脑血管与偏头痛药"
       ],
       "relatedSpecialties": [
         "neuro",
@@ -233,10 +241,11 @@
       "title": "免疫调节与抗风湿/肿瘤支持",
       "file": "drugs/ch10-immune-oncology-support.json",
       "subclasses": [
-        "传统 DMARDs 与免疫抑制剂",
-        "生物制剂与 JAK 抑制剂",
-        "粒细胞集落刺激因子 (G-CSF) 与升板",
-        "骨相关事件 (SRE) 防治与化疗止吐"
+        "传统 DMARDs、CNI 与 mTOR 免疫抑制剂",
+        "生物制剂 (bDMARDs) 与 JAK 抑制剂",
+        "细胞毒化疗 (铂/抗代谢/微管/拓扑异构酶)",
+        "肿瘤靶向 TKI、单抗与 PD-1 免疫检查点抑制剂",
+        "G-CSF 升白与骨相关事件防治"
       ],
       "relatedSpecialties": [
         "rheum",
@@ -257,8 +266,9 @@
       "file": "drugs/ch11-antidotes-emergency.json",
       "subclasses": [
         "阿片/苯二氮卓拮抗剂 (纳洛酮/氟马西尼)",
-        "抗凝逆转 (Vit K1/鱼精蛋白/PCC)",
-        "毒物解毒 (NAC/亚甲蓝/解磷定/亚叶酸钙)"
+        "抗凝逆转 (VitK1/鱼精蛋白/PCC/依达赛珠)",
+        "毒物解毒 (解磷定/NAC/亚甲蓝/脂肪乳/丹曲林)",
+        "化疗毒性解救 (亚叶酸钙/美司钠)"
       ],
       "relatedSpecialties": [
         "emergency",
@@ -278,9 +288,10 @@
       "title": "液体治疗与临床营养",
       "file": "drugs/ch12-fluids-nutrition.json",
       "subclasses": [
-        "等渗/低渗晶体液与平衡盐溶液",
+        "等渗/低渗晶体液与葡萄糖补液",
         "胶体液 (人血白蛋白)",
-        "肠内营养配方与肠外营养热量计算"
+        "肠内营养 (EN) 与全肠外营养 (TPN)",
+        "肾病 α-酮酸、维生素 B1 与叶酸"
       ],
       "relatedSpecialties": [
         "emergency",

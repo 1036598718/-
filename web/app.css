@@ -1435,8 +1435,19 @@ html[data-theme="dark"] .segmented { background: rgba(255, 255, 255, 0.09); }
    ========================================================================== */
 
 
+.drug-sec-hd {
+  margin-top: 11px;
+  padding: 4px 8px;
+  border-radius: 7px;
+  background: var(--hb-blue-soft);
+  border-left: 3px solid var(--hb-blue);
+  font-size: calc(11.5px * var(--hb-font-scale, 1));
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--hb-blue-deep);
+}
 .drug-kv-list {
-  margin-top: 8px;
+  margin-top: 4px;
   border-top: 0.5px solid var(--hb-sep);
 }
 .drug-kv-row {
