@@ -855,7 +855,7 @@
     const mainDiag = HB.formatPatientMainDiag(pt);
     const secDiags = pt.secondaryDiagnoses || [];
     const suppDiags = pt.supplementDiagnoses || [];
-    const latestEgfr = pt.labs?.[0]?.values?.egfr ? parseFloat(pt.labs[0].values.egfr) : null;
+    const latestEgfr = HB.getPatientLatestEgfr(pt).value;
     const tags = Array.from(HB.detectPatientTags(pt));
 
     const openDischargeModal = () => {
@@ -4381,7 +4381,7 @@
     const bmList = HB.state.bookmarks || [];
     const activePt = HB.getActivePatient();
     const activePts = (HB.patientsRepo.list() || []).filter((p) => !p.archived);
-    const latestEgfr = activePt?.labs?.[0]?.values?.egfr ? parseFloat(activePt.labs[0].values.egfr) : null;
+    const latestEgfr = HB.getPatientLatestEgfr(activePt).value;
     const main = document.getElementById('appMain');
     main.innerHTML = `
       <button class="ios-search-btn" id="tlSearch" type="button">

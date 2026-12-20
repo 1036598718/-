@@ -132,8 +132,8 @@
     const d = HB.drugMap.get(drugId);
     if (!d) { HB.showToast('未找到药物条目'); return; }
     const activePt = HB.getActivePatient();
-    const lv = activePt?.labs?.[0]?.values || {};
-    const latestEgfr = Number.parseFloat(lv.egfr);
+    const egfrInfo = HB.getPatientLatestEgfr(activePt);
+    const latestEgfr = egfrInfo.value;
 
     HB.modal.open(drugChipName(d), `
       ${buildDrugCardHtml(d, latestEgfr, { flat: true, hideSpecEdit: true })}
@@ -537,7 +537,7 @@
     const cvs = HB.criticalValues?.items || [];
     const activePt = HB.getActivePatient();
     const activePts = (HB.patientsRepo.list() || []).filter((p) => !p.archived);
-    const latestEgfr = activePt?.labs?.[0]?.values?.egfr ? parseFloat(activePt.labs[0].values.egfr) : null;
+    const latestEgfr = HB.getPatientLatestEgfr(activePt).value;
 
     const heroItems = [
       { id: 'script-acls', title: '心脏骤停', cue: 'ACLS 流程', ico: 'bolt', tone: '' },
@@ -3300,7 +3300,9 @@
     const stdOrder = Boolean(HB.state.drugStdOrder);
     const activePt = HB.getActivePatient();
     const activePts = (HB.patientsRepo.list() || []).filter((p) => !p.archived);
-    const latestEgfr = activePt?.labs?.[0]?.values?.egfr ? parseFloat(activePt.labs[0].values.egfr) : null;
+    const egfrInfo = HB.getPatientLatestEgfr(activePt);
+    const latestEgfr = egfrInfo.value;
+    const egfrDisplayStr = Number.isFinite(latestEgfr) ? `eGFR ${latestEgfr}${egfrInfo.estimated ? '（估算）' : ''}` : '待录肾功';
     const activeWt = activePt?.weight ? parseFloat(activePt.weight) : null;
     const query = (HB.state.drugQuery || '').trim().toLowerCase();
 
@@ -3318,7 +3320,7 @@
           <span class="row-icon tone-teal" style="width:28px;height:28px;border-radius:8px">${HB.ico('user', 14)}</span>
           <div style="min-width:0;flex:1">
             <div class="pt-link-title">联动 · ${HB.escapeHtml(activePt.bed)} ${HB.escapeHtml(activePt.name)}</div>
-            <div class="pt-link-sub">${Number.isFinite(latestEgfr) ? `eGFR ${latestEgfr}` : '待录肾功'}${Number.isFinite(activeWt) ? ` · ${activeWt}kg` : ''}</div>
+            <div class="pt-link-sub">${egfrDisplayStr}${Number.isFinite(activeWt) ? ` · ${activeWt}kg` : ''}</div>
           </div>
         </div>
         <div class="pt-link-actions">
@@ -3397,11 +3399,38 @@
       const { ddis, sadmans } = HB.matchDrugSafetySignals(nd, guide);
       const ybCls = nd.ybClass === '甲' ? 'pill-done' : nd.ybClass === '国谈' ? 'pill-danger' : nd.ybClass === '竞价' ? 'pill-todo' : 'pill-id';
       const isTraditional = matchedKey === 'XV09G' || matchedKey === 'NONE';
+      const renalEval = HB.evaluateDrugRenalRisk(nd, latestEgfr);
       const renalFlag = guide?.renalFlag || 'ok';
-      const showEgfrAlert = activePt && Number.isFinite(latestEgfr) && latestEgfr < 60 && renalFlag !== 'ok';
-      const egfrDanger = renalFlag === 'avoid_severe' && latestEgfr < 30;
-      const renalBadgeText = renalFlag === 'avoid_severe' ? '✕ 严重肾损高危' : renalFlag === 'adjust' ? '◆ 肾损多需调量' : renalFlag === 'caution' ? '◆ 肾损谨慎评估' : '✓ 常规多免调';
+      const renalBadgeText = renalEval.label;
       const renalRowCls = renalFlag === 'avoid_severe' ? 'avoid' : renalFlag === 'ok' ? 'ok' : 'adjust';
+      const egfrEstTag = egfrInfo.estimated ? '（估算）' : '';
+      let ptEgfrBannerHtml = '';
+      if (activePt && Number.isFinite(latestEgfr)) {
+        const cls = renalEval.level === 'avoid' ? 'is-danger' : renalEval.level === 'ok' ? 'is-ok' : '';
+        const headText = renalEval.level === 'avoid'
+          ? '✕ 联动患者肾功高危提醒'
+          : renalEval.level === 'adjust'
+            ? '◆ 联动患者肾功调量提醒'
+            : renalEval.level === 'caution'
+              ? '◆ 联动患者肾功关注提醒'
+              : '✓ 联动患者肾功已核查';
+        ptEgfrBannerHtml = `
+          <div class="nrdl-egfr-alert ${cls}">
+            <strong>${headText}</strong>：${HB.escapeHtml(activePt.bed)} ${HB.escapeHtml(activePt.name)} · eGFR <strong>${latestEgfr}</strong>${egfrEstTag} · ${HB.escapeHtml(renalBadgeText)}<div style="margin-top:2px;opacity:0.92">${HB.escapeHtml(renalEval.level === 'ok' ? '本类在该 eGFR 分档常规多免调，开立仍请核对单药法定说明书。' : renalEval.detail)}</div>
+          </div>`;
+      } else if (activePt) {
+        ptEgfrBannerHtml = `
+          <div class="nrdl-egfr-alert is-neutral">
+            <span>已联动 ${HB.escapeHtml(activePt.bed)} ${HB.escapeHtml(activePt.name)}，暂无 eGFR 或肌酐记录（待录肾功后自动分档警示）</span>
+            <button type="button" class="nrdl-egfr-inline-btn" id="btnNrdlGoEgfr">录检验/估算 ›</button>
+          </div>`;
+      } else {
+        ptEgfrBannerHtml = `
+          <div class="nrdl-egfr-alert is-neutral">
+            <span>未联动患者（通用参考）。联动患者后可自动按 eGFR 分档提醒。</span>
+            ${activePts.length ? '<button type="button" class="nrdl-egfr-inline-btn" id="btnNrdlPickPt">选择联动 ›</button>' : ''}
+          </div>`;
+      }
 
       HB.modal.open(nd.name, `
         <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">
@@ -3419,11 +3448,7 @@
           </div>
         ` : ''}
 
-        ${showEgfrAlert ? `
-          <div class="nrdl-egfr-alert ${egfrDanger ? 'is-danger' : ''}">
-            <strong>${egfrDanger ? '✕ 联动患者肾功高危提醒' : '◆ 联动患者肾功提醒'}</strong>：当前患者 ${HB.escapeHtml(activePt.bed)} ${HB.escapeHtml(activePt.name)} eGFR <strong>${latestEgfr}</strong> · ${HB.escapeHtml(renalBadgeText)}，开立前务必逐项核对单药法定说明书肾损阈值。
-          </div>
-        ` : ''}
+        ${ptEgfrBannerHtml}
 
         <div class="card">
           <div style="font-size:calc(13px * var(--hb-font-scale,1));line-height:1.58">
@@ -3450,6 +3475,16 @@
           </div>
 
           <div class="drug-note-danger"><strong>▲ 禁忌与警示</strong>：${HB.escapeHtml(guide.contraindications)}</div>
+
+          <div style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:600;color:var(--hb-muted);margin-top:10px">eGFR 类属分档参考${Number.isFinite(latestEgfr) ? ` · 当前 ${latestEgfr}${egfrEstTag}` : ''}</div>
+          <div class="renal-list">
+            ${renalEval.bands.map((b, i) => `
+              <div class="renal-row ${b.cls} ${i === renalEval.bandIdx ? 'is-current' : ''}">
+                <span class="renal-badge">${bandMark(b.cls)} ${b.lbl}</span>
+                <span class="renal-desc">${HB.escapeHtml(b.desc)}</span>
+              </div>
+            `).join('')}
+          </div>
 
           <div style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:600;color:var(--hb-muted);margin-top:10px">特殊人群参考</div>
           <div class="renal-list">
@@ -3513,6 +3548,35 @@
         <div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin:10px 0 12px">目录来源：国家基本医疗保险药品目录（2026年版 · 依《中国药典》2025年版校名）。</div>
         <button class="primary-btn" id="btnNrdlToOrder" type="button" style="width:100%">+ 写入患者医嘱</button>
       `, (body) => {
+        const pickPtBtn = body.querySelector('#btnNrdlPickPt');
+        if (pickPtBtn) {
+          pickPtBtn.onclick = () => {
+            HB.openPatientPickerModal({
+              title: '选择联动患者（按 eGFR 预警）',
+              allowUnlink: true,
+              onSelect: () => {
+                HB.views.renderDrugs();
+                // 延迟重开本药弹窗以实时反映新联动患者的 eGFR
+                setTimeout(() => HB.views.renderDrugs() || undefined, 0);
+                setTimeout(() => {
+                  const row = document.querySelector(`[data-nrdl-id="${CSS.escape(nd.id)}"]`);
+                  if (row) row.click();
+                  else {
+                    HB.modal.close();
+                    HB.views.renderDrugs();
+                  }
+                }, 40);
+              },
+            });
+          };
+        }
+        const goEgfrBtn = body.querySelector('#btnNrdlGoEgfr');
+        if (goEgfrBtn) {
+          goEgfrBtn.onclick = () => {
+            HB.modal.close();
+            HB.navigate('#/tools?calc=egfr');
+          };
+        }
         body.querySelectorAll('[data-nrdl-jump-drug]').forEach((b) => {
           b.onclick = () => {
             HB.modal.close();
@@ -3540,11 +3604,15 @@
       const ybCls = nd.ybClass === '甲' ? 'pill-done' : nd.ybClass === '国谈' ? 'pill-danger' : nd.ybClass === '竞价' ? 'pill-todo' : 'pill-id';
       const { guide } = HB.resolveAtcClassGuide(nd);
       const { exactMatches } = HB.findRelatedCuratedDrugs(nd, guide);
-      const rf = guide?.renalFlag || 'ok';
-      const renalTag = Number.isFinite(latestEgfr) && latestEgfr < 60 && rf !== 'ok'
-        ? (rf === 'avoid_severe' && latestEgfr < 30
+      const renalEval = HB.evaluateDrugRenalRisk(nd, latestEgfr);
+      const renalTag = Number.isFinite(latestEgfr) && latestEgfr < 60
+        ? (renalEval.level === 'avoid'
           ? '<span class="pill pill-danger">✕ 肾损高危</span>'
-          : (rf === 'adjust' || rf === 'avoid_severe' ? '<span class="pill pill-todo">◆ 肾功调量</span>' : ''))
+          : renalEval.level === 'adjust'
+            ? '<span class="pill pill-todo">◆ 肾功调量</span>'
+            : (renalEval.level === 'caution' && latestEgfr < 45
+              ? '<span class="pill pill-todo">◆ 肾功关注</span>'
+              : ''))
         : '';
       const subLabel = [nd.atc, guide?.title || nd.category, (nd.forms || []).slice(0, 2).join('/')].filter(Boolean).join(' · ');
       return `
@@ -3798,15 +3866,66 @@
         const ddis = HB.ddiDoc?.interactions || [];
         const sad = HB.sadmansDoc?.mnemonic || [];
 
+        const nrdlAvoidGroups = new Map();
+        const nrdlAdjustGroups = new Map();
+        let nrdlAvoidCount = 0;
+        let nrdlAdjustCount = 0;
+        const nrdlById = new Map();
+        if (testEgfr < 60) {
+          for (const nd of officialDrugs) {
+            const ev = HB.evaluateDrugRenalRisk(nd, testEgfr);
+            if (ev.level !== 'avoid' && ev.level !== 'adjust') continue;
+            nrdlById.set(nd.id, nd);
+            const gKey = ev.matchedKey || nd.chapter || 'OTHER';
+            const targetMap = ev.level === 'avoid' ? nrdlAvoidGroups : nrdlAdjustGroups;
+            if (!targetMap.has(gKey)) targetMap.set(gKey, { key: gKey, title: ev.guideTitle || gKey, items: [] });
+            targetMap.get(gKey).items.push(nd);
+            if (ev.level === 'avoid') nrdlAvoidCount++;
+            else nrdlAdjustCount++;
+          }
+        }
+        const renderNrdlSafetyGroups = (groupsMap, isAvoid) => {
+          const arr = Array.from(groupsMap.values()).sort((a, b) => b.items.length - a.items.length);
+          if (!arr.length) return '<div style="font-size:calc(12px * var(--hb-font-scale,1));color:var(--hb-muted);margin-top:4px">当前 eGFR 分档无该类目录药</div>';
+          return arr.map((g) => `
+            <details class="safety-nrdl-group">
+              <summary>
+                <span class="safety-nrdl-sum-title">${isAvoid ? '✕' : '◆'} ${HB.escapeHtml(g.title)} <span style="color:var(--hb-muted);font-weight:500">(${HB.escapeHtml(g.key)})</span></span>
+                <span class="pill ${isAvoid ? 'pill-danger' : 'pill-todo'}">${g.items.length} 种</span>
+              </summary>
+              <div class="safety-nrdl-chips">
+                ${g.items.slice(0, 30).map((nd) => `<button class="pill ${isAvoid ? 'pill-danger' : 'pill-todo'}" data-safety-nrdl="${HB.escapeHtml(nd.id)}" type="button" style="cursor:pointer;border:none">${HB.escapeHtml(nd.name)}</button>`).join('')}
+                ${g.items.length > 30 ? `<span style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);align-self:center">另有 ${g.items.length - 30} 种（可回分类搜 ${HB.escapeHtml(g.key)}）</span>` : ''}
+              </div>
+            </details>
+          `).join('');
+        };
+
         bodyEl.innerHTML = `
           <div class="card">
-            <div style="font-weight:700;margin-bottom:8px">eGFR 肾损筛查 · ${testEgfr}</div>
+            <div style="font-weight:700;margin-bottom:8px">eGFR 肾损筛查 · ${testEgfr}${Number.isFinite(latestEgfr) && Math.abs(testEgfr - latestEgfr) <= 0.5 && egfrInfo.estimated ? '（估算）' : ''}</div>
             <div class="chip-row" style="margin:0 0 10px">
-              ${Number.isFinite(latestEgfr) ? `<button class="chip ${Math.abs(testEgfr - latestEgfr) <= 0.5 ? 'active' : ''}" data-segfr="${latestEgfr}" type="button">患者 ${latestEgfr}</button>` : ''}
+              ${Number.isFinite(latestEgfr) ? `<button class="chip ${Math.abs(testEgfr - latestEgfr) <= 0.5 ? 'active' : ''}" data-segfr="${latestEgfr}" type="button">患者 ${latestEgfr}${egfrInfo.estimated ? '*' : ''}</button>` : ''}
               ${[75, 50, 35, 22, 10].map((v) => `<button class="chip ${Math.abs(testEgfr - v) <= 6 && !(Number.isFinite(latestEgfr) && Math.abs(testEgfr - latestEgfr) <= 0.5) ? 'active' : ''}" data-segfr="${v}" type="button">${v}</button>`).join('')}
             </div>
+            <div style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:600;color:var(--hb-muted);margin-bottom:5px">精编专论（${allDrugs.length} 种）</div>
             <div style="font-size:calc(13px * var(--hb-font-scale,1));margin-bottom:6px"><strong style="color:var(--hb-danger-title)">✕ 禁用 · ${avoidDrugs.length}</strong><div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px">${avoidDrugs.map((d) => `<button class="pill pill-danger" data-safety-drug="${HB.escapeHtml(d.id)}" type="button" style="cursor:pointer;border:none">✕ ${HB.escapeHtml(d.name)}</button>`).join('') || '<span style="color:var(--hb-muted)">无</span>'}</div></div>
             <div style="font-size:calc(13px * var(--hb-font-scale,1));margin-top:8px"><strong style="color:var(--hb-warn-title)">◆ 减量 · ${adjustDrugs.length}</strong><div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px">${adjustDrugs.map((d) => `<button class="pill pill-todo" data-safety-drug="${HB.escapeHtml(d.id)}" type="button" style="cursor:pointer;border:none">◆ ${HB.escapeHtml(d.name)}</button>`).join('') || '<span style="color:var(--hb-muted)">无</span>'}</div></div>
+          </div>
+
+          <div class="card">
+            <div style="font-weight:700;margin-bottom:4px">2026 国家目录 · 类属肾功筛查（eGFR ${testEgfr}）</div>
+            <div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin-bottom:8px">基于 ATC 类属临床说明书聚合并联动当前 eGFR（共纳入 ${officialDrugs.length} 种目录西药，点击类属可展开单药）。</div>
+            ${testEgfr >= 60 ? '<div style="font-size:calc(12.5px * var(--hb-font-scale,1));color:var(--hb-ok-title, var(--hb-blue))">✓ 当前 eGFR ≥60，无类属肾损高危/强制调量筛查项。</div>' : `
+              <div style="font-size:calc(13px * var(--hb-font-scale,1));margin-bottom:8px">
+                <strong style="color:var(--hb-danger-title)">✕ 严重肾损高危类 · ${nrdlAvoidGroups.size} 类 / ${nrdlAvoidCount} 种</strong>
+                ${renderNrdlSafetyGroups(nrdlAvoidGroups, true)}
+              </div>
+              <div style="font-size:calc(13px * var(--hb-font-scale,1));margin-top:10px">
+                <strong style="color:var(--hb-warn-title)">◆ 肾损调量类 · ${nrdlAdjustGroups.size} 类 / ${nrdlAdjustCount} 种</strong>
+                ${renderNrdlSafetyGroups(nrdlAdjustGroups, false)}
+              </div>
+            `}
           </div>
 
           <div class="card card-accent-amber">
@@ -3832,6 +3951,12 @@
         });
         bodyEl.querySelectorAll('[data-safety-drug]').forEach((b) => {
           b.onclick = () => HB.openQuickDrugModal(b.dataset.safetyDrug);
+        });
+        bodyEl.querySelectorAll('[data-safety-nrdl]').forEach((b) => {
+          b.onclick = () => {
+            const nd = nrdlById.get(b.dataset.safetyNrdl);
+            if (nd) openNrdlDrugModal(nd);
+          };
         });
       }
       bindDrugActions(bodyEl);

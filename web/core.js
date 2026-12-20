@@ -1539,6 +1539,113 @@
       return { ddis, sadmans };
     },
 
+    getPatientLatestEgfr(pt) {
+      const labs = Array.isArray(pt?.labs) ? pt.labs : [];
+      for (const lab of labs) {
+        const raw = lab?.values?.egfr;
+        const val = Number.parseFloat(raw);
+        if (Number.isFinite(val) && val > 0) {
+          return { value: val, estimated: false, scr: null };
+        }
+      }
+      const age = Number.parseFloat(pt?.age);
+      const sexStr = String(pt?.sex || '');
+      if (Number.isFinite(age) && age > 0 && sexStr) {
+        const isFem = /女|female|^f$/i.test(sexStr.trim());
+        const kappa = isFem ? 0.7 : 0.9;
+        const alpha = isFem ? -0.241 : -0.302;
+        for (const lab of labs) {
+          const scr = Number.parseFloat(lab?.values?.scr);
+          if (Number.isFinite(scr) && scr > 0) {
+            const scrMg = scr / 88.4;
+            const egfr = 142 * (Math.min(scrMg / kappa, 1) ** alpha) * (Math.max(scrMg / kappa, 1) ** -1.2) * (0.9938 ** age) * (isFem ? 1.012 : 1);
+            if (Number.isFinite(egfr) && egfr > 0) {
+              return { value: Number(egfr.toFixed(1)), estimated: true, scr };
+            }
+          }
+        }
+      }
+      return { value: null, estimated: false, scr: null };
+    },
+
+    evaluateDrugRenalRisk(drugOrNrdl, egfr) {
+      const val = Number.parseFloat(egfr);
+      const hasEgfr = Number.isFinite(val) && val > 0;
+      const bandIdx = !hasEgfr ? -1 : val >= 60 ? 0 : val >= 45 ? 1 : val >= 30 ? 2 : val >= 15 ? 3 : 4;
+      const isCurated = Boolean(drugOrNrdl && !drugOrNrdl._officialCatalog && (drugOrNrdl.renalFlags || drugOrNrdl.renalBands));
+      if (isCurated) {
+        const bands = [
+          { k: 'g60', lbl: '≥60', cls: 'ok', desc: drugOrNrdl.renalBands?.g60 || '免调' },
+          { k: 'g45', lbl: '45–59', cls: drugOrNrdl.renalFlags?.lt60 || 'ok', desc: drugOrNrdl.renalBands?.g45 || '免调' },
+          { k: 'g30', lbl: '30–44', cls: drugOrNrdl.renalFlags?.lt45 || 'ok', desc: drugOrNrdl.renalBands?.g30 || '免调' },
+          { k: 'g15', lbl: '15–29', cls: drugOrNrdl.renalFlags?.lt30 || 'ok', desc: drugOrNrdl.renalBands?.g15 || '免调' },
+          { k: 'esrd', lbl: '<15', cls: drugOrNrdl.renalFlags?.lt15 || 'ok', desc: drugOrNrdl.renalBands?.esrd || '免调' },
+        ];
+        const cur = bandIdx >= 0 ? bands[bandIdx] : null;
+        const level = cur ? (cur.cls === 'avoid' ? 'avoid' : cur.cls === 'adjust' ? 'adjust' : 'ok') : 'unknown';
+        const label = level === 'avoid' ? '✕ 禁用/高危' : level === 'adjust' ? '◆ 减量/调量' : level === 'ok' ? '✓ 免调' : '待录肾功';
+        return { isCurated: true, bandIdx, level, label, detail: cur?.desc || '', bands, matchedKey: '', guideTitle: '' };
+      }
+
+      const { guide, matchedKey } = HB.resolveAtcClassGuide(drugOrNrdl);
+      const rf = guide?.renalFlag || 'ok';
+      const MAP = {
+        ok: {
+          cls: ['ok', 'ok', 'ok', 'ok', 'ok'],
+          desc: [
+            '类属常规多免调，具体以单药说明书为准',
+            '类属常规多免调，具体以单药说明书为准',
+            '类属常规多免调，具体以单药说明书为准',
+            '类属常规多免调，重度肾损仍建议复核说明书',
+            '类属常规多免调，透析/ESRD 复核单药说明书',
+          ],
+        },
+        caution: {
+          cls: ['ok', 'ok', 'adjust', 'adjust', 'adjust'],
+          desc: [
+            '类属常规多可用，留意个体合并症',
+            '肾功轻中度下降，建议复核单药说明',
+            '肾功下降谨慎评估，核对单药说明书',
+            '中重度肾损谨慎评估，防蓄积或加重 AKI',
+            'ESRD/透析谨慎评估，核对单药说明',
+          ],
+        },
+        adjust: {
+          cls: ['ok', 'adjust', 'adjust', 'adjust', 'avoid'],
+          desc: [
+            '常规肾功可按说明书使用',
+            '45–59 档核查单药是否需减量',
+            '30–44 档多需减量或延长给药间隔',
+            '15–29 档须按 eGFR 减量/延隔或监 TDM',
+            '<15 档高危严核，必要时避免或按透析方案',
+          ],
+        },
+        avoid_severe: {
+          cls: ['ok', 'adjust', 'adjust', 'avoid', 'avoid'],
+          desc: [
+            '常规肾功可按说明书使用',
+            '45–59 档核查单药减量与水化/电解质',
+            '30–44 档慎用减量，严防进展为 AKI',
+            '15–29 档高危，多数禁用或极重度蓄积',
+            '<15 档高危，原则避免或禁用（核单药说明）',
+          ],
+        },
+      };
+      const cfg = MAP[rf] || MAP.ok;
+      const lbls = ['≥60', '45–59', '30–44', '15–29', '<15'];
+      const keys = ['g60', 'g45', 'g30', 'g15', 'esrd'];
+      const bands = lbls.map((lbl, i) => ({ k: keys[i], lbl, cls: cfg.cls[i], desc: cfg.desc[i] }));
+      let level = 'unknown';
+      if (bandIdx >= 0) {
+        if (rf === 'ok') level = 'ok';
+        else if (rf === 'caution') level = bandIdx >= 2 ? 'caution' : 'ok';
+        else level = cfg.cls[bandIdx];
+      }
+      const label = level === 'avoid' ? '✕ 肾损高危' : level === 'adjust' ? '◆ 肾功调量' : level === 'caution' ? '◆ 肾功关注' : level === 'ok' ? '✓ 常规多免调' : '待录肾功';
+      const detail = guide?.renal || (bandIdx >= 0 ? cfg.desc[bandIdx] : '');
+      return { isCurated: false, renalFlag: rf, bandIdx, level, label, detail, bands, matchedKey, guideTitle: guide?.title || drugOrNrdl?.category || '' };
+    },
+
     resetMemoryCaches() {
       HB.appMeta = null; HB.evidenceSources = null; HB.specialtiesDoc = null; HB.pharmChaptersDoc = null;
       HB.crossLinksDoc = null; HB.icd10Doc = null; HB.icd10FullList = null; HB.icd10FullPromise = null; HB.nrdlDrugList = null; HB.nrdlDrugPromise = null; HB.nrdlRawDoc = null; HB.clinicalVocab = null; HB.textbookToc = null;
@@ -1627,7 +1734,8 @@
       HB.modal.open(opts.title || '切换联动患者', `
         <div class="ios-group" style="margin-bottom:8px">
           ${patients.map((p) => {
-            const egfr = p.labs?.[0]?.values?.egfr;
+            const egfrInfo = HB.getPatientLatestEgfr(p);
+            const egfrLbl = egfrInfo.value ? `eGFR ${egfrInfo.value}${egfrInfo.estimated ? '(估算)' : ''}` : '';
             const diag = HB.formatPatientMainDiag(p);
             const selected = p.id === curId;
             return `
@@ -1639,7 +1747,7 @@
                     <span>${HB.escapeHtml(p.name)}</span>
                     ${selected ? '<span class="pill pill-done">当前</span>' : ''}
                   </div>
-                  <div class="row-sub">${HB.escapeHtml([diag || '待录诊断', egfr ? `eGFR ${egfr}` : '', p.weight ? `${p.weight}kg` : ''].filter(Boolean).join(' · '))}</div>
+                  <div class="row-sub">${HB.escapeHtml([diag || '待录诊断', egfrLbl, p.weight ? `${p.weight}kg` : ''].filter(Boolean).join(' · '))}</div>
                 </div>
                 <span class="row-chev">${selected ? HB.ico('check', 16) : HB.ico('chevron', 16)}</span>
               </div>
@@ -1789,10 +1897,9 @@
           }
         }
       }
-      // 3. 根据最新化验 eGFR <60 自动附加 ckd 警戒
-      const latestLab = (patient.labs || [])[0];
-      const egfr = latestLab && latestLab.values ? parseFloat(latestLab.values.egfr) : NaN;
-      if (Number.isFinite(egfr) && egfr < 60) tags.add('ckd');
+      // 3. 根据最新化验 eGFR <60（无实测则基于肌酐估算）自动附加 ckd 警戒
+      const egfrInfo = HB.getPatientLatestEgfr(patient);
+      if (Number.isFinite(egfrInfo.value) && egfrInfo.value < 60) tags.add('ckd');
       if (Array.isArray(patient?.excludedClinicalTags)) {
         for (const ex of patient.excludedClinicalTags) tags.delete(ex);
       }
@@ -3738,6 +3845,55 @@
           const ddis = HB.detectOrderDDI(candOrders).filter((x) => draftContents.has(x.orderA) || draftContents.has(x.orderB));
           for (const d of ddis) {
             pushAlert(`▲ 相互作用冲突：${d.title}（${d.action}）`);
+          }
+          // 肾功（eGFR）自动预警：覆盖精编药与 2,153 种国家目录药
+          const egfrInfo = HB.getPatientLatestEgfr(pt);
+          if (Number.isFinite(egfrInfo.value) && egfrInfo.value < 60) {
+            const egfrTag = `eGFR ${egfrInfo.value}${egfrInfo.estimated ? ' 估算' : ''}`;
+            const curatedPool = HB.drugCatalog?.drugs || [];
+            const mergedPool = HB.getMergedDrugItems() || [];
+            const findDrugForDraft = (dItem, idx) => {
+              if (dItem.id === 'draft') {
+                const picked = itemCtrl?.getValue();
+                if (picked) {
+                  if (picked.monographId && HB.drugMap.get(picked.monographId)) return HB.drugMap.get(picked.monographId);
+                  if (HB.drugMap.get(picked.id)) return HB.drugMap.get(picked.id);
+                  if (picked._officialCatalog) return picked;
+                }
+              }
+              const rawName = String(dItem.itemName || dItem.content || '').trim();
+              if (!rawName) return null;
+              const normRaw = HB.normMedZh(rawName.split(/\s+/)[0]);
+              for (const cd of curatedPool) {
+                const names = HB.expandCuratedDrugNames(cd);
+                if (names.some((nm) => {
+                  const clean = nm.replace(/（[^）]*）/g, '').replace(/\([^)]*\)/g, '').trim();
+                  return clean.length >= 2 && (rawName.includes(clean) || (normRaw && HB.normMedZh(clean) === normRaw));
+                })) {
+                  return cd;
+                }
+              }
+              const offHit = mergedPool.find((m) => m._officialCatalog && m.name && (rawName.startsWith(m.name) || (normRaw && m._norm === normRaw)));
+              if (offHit) return offHit;
+              return null;
+            };
+            const checkedIds = new Set();
+            draftItems.forEach((dItem, idx) => {
+              const hit = findDrugForDraft(dItem, idx);
+              if (!hit) return;
+              const dedupKey = hit.id || hit.name;
+              if (checkedIds.has(dedupKey)) return;
+              checkedIds.add(dedupKey);
+              const res = HB.evaluateDrugRenalRisk(hit, egfrInfo.value);
+              const dispName = hit.name || dItem.itemName || '';
+              if (res.level === 'avoid') {
+                pushAlert(`▲ 肾功高危（${egfrTag}）：${dispName} — ${res.detail}`);
+              } else if (res.level === 'adjust') {
+                pushAlert(`◆ 肾功调量（${egfrTag}）：${dispName} — ${res.detail}`);
+              } else if (res.level === 'caution' && egfrInfo.value < 45) {
+                pushAlert(`◆ 肾功关注（${egfrTag}）：${dispName} — ${res.detail}`);
+              }
+            });
           }
           warnBox.innerHTML = alerts.length
             ? `<div class="ddi-banner" style="margin-bottom:8px">${alerts.map((a) => `<div>${HB.escapeHtml(a)}</div>`).join('')}</div>`
