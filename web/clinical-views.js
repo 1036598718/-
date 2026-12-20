@@ -3391,43 +3391,172 @@
 
     function openNrdlDrugModal(nd) {
       const reg = HB.parseDrugStartRegimen(nd);
+      const { guide, matchedKey } = HB.resolveAtcClassGuide(nd);
+      const { exactMatches, repMatches } = HB.findRelatedCuratedDrugs(nd, guide);
+      const { routeSummary, formTips } = HB.inferDrugRouteAndFormTips(nd);
+      const { ddis, sadmans } = HB.matchDrugSafetySignals(nd, guide);
+      const ybCls = nd.ybClass === '甲' ? 'pill-done' : nd.ybClass === '国谈' ? 'pill-danger' : nd.ybClass === '竞价' ? 'pill-todo' : 'pill-id';
+      const isTraditional = matchedKey === 'XV09G' || matchedKey === 'NONE';
+      const renalFlag = guide?.renalFlag || 'ok';
+      const showEgfrAlert = activePt && Number.isFinite(latestEgfr) && latestEgfr < 60 && renalFlag !== 'ok';
+      const egfrDanger = renalFlag === 'avoid_severe' && latestEgfr < 30;
+      const renalBadgeText = renalFlag === 'avoid_severe' ? '✕ 严重肾损高危' : renalFlag === 'adjust' ? '◆ 肾损多需调量' : renalFlag === 'caution' ? '◆ 肾损谨慎评估' : '✓ 常规多免调';
+      const renalRowCls = renalFlag === 'avoid_severe' ? 'avoid' : renalFlag === 'ok' ? 'ok' : 'adjust';
+
       HB.modal.open(nd.name, `
         <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">
-          ${nd.ybClass ? `<span class="pill ${nd.ybClass === '甲' ? 'pill-done' : nd.ybClass === '国谈' ? 'pill-danger' : 'pill-id'}">${HB.escapeHtml(nd.ybClass)}</span>` : ''}
+          ${nd.ybClass ? `<span class="pill ${ybCls}">${HB.escapeHtml(nd.ybClass)}</span>` : ''}
           ${nd.atc ? `<span class="pill pill-meta">${HB.escapeHtml(nd.atc)}</span>` : ''}
-          ${nd.category ? `<span class="pill pill-meta">${HB.escapeHtml(nd.category)}</span>` : ''}
+          <span class="pill ${isTraditional ? 'pill-todo' : 'pill-id'}">${isTraditional ? '中成药/民族药参考' : '类属说明书'}</span>
         </div>
+
+        ${exactMatches.length ? `
+          <div class="nrdl-curated-jump">
+            <div class="nrdl-curated-jump-title">✓ 已收录单药精编专论（含精确剂量、eGFR 5 档调量与医嘱模板）</div>
+            <div class="chip-row" style="margin:6px 0 0">
+              ${exactMatches.map((d) => `<button class="chip active" data-nrdl-jump-drug="${HB.escapeHtml(d.id)}" type="button">查看精编 · ${HB.escapeHtml(drugChipName(d))} ›</button>`).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${showEgfrAlert ? `
+          <div class="nrdl-egfr-alert ${egfrDanger ? 'is-danger' : ''}">
+            <strong>${egfrDanger ? '✕ 联动患者肾功高危提醒' : '◆ 联动患者肾功提醒'}</strong>：当前患者 ${HB.escapeHtml(activePt.bed)} ${HB.escapeHtml(activePt.name)} eGFR <strong>${latestEgfr}</strong> · ${HB.escapeHtml(renalBadgeText)}，开立前务必逐项核对单药法定说明书肾损阈值。
+          </div>
+        ` : ''}
+
         <div class="card">
-          <div style="font-size:calc(13px * var(--hb-font-scale,1));line-height:1.55">
-            <div><strong>剂型归类</strong>：${HB.escapeHtml((nd.forms || []).join('、') || '见说明书')}</div>
-            <div style="margin-top:4px"><strong>默认途径 / 频次</strong>：${HB.escapeHtml(reg.route)} · ${HB.escapeHtml(reg.freq)}</div>
-            ${nd.note ? `<div style="margin-top:6px;color:var(--hb-warn-title)"><strong>支付 / 使用限定</strong>：${HB.escapeHtml(nd.note)}</div>` : ''}
+          <div style="font-size:calc(13px * var(--hb-font-scale,1));line-height:1.58">
+            <div><strong>剂型归类</strong>：${HB.escapeHtml((nd.forms || []).join('、') || '见单药法定说明书')}</div>
+            <div style="margin-top:4px"><strong>常见给药途径</strong>：${HB.escapeHtml(routeSummary)}</div>
+            <div style="margin-top:4px;color:var(--hb-muted);font-size:calc(12px * var(--hb-font-scale,1))">具体剂量、规格与给药频次须以单药法定说明书核定（此处不显示统一占位频次）。</div>
+            ${formTips.length ? `<ul class="nrdl-form-tips">${formTips.map((t) => `<li>${HB.escapeHtml(t)}</li>`).join('')}</ul>` : ''}
+            ${nd.note ? `<div style="margin-top:7px;padding-top:6px;border-top:0.5px solid var(--hb-sep);color:var(--hb-warn-title)"><strong>医保支付 / 使用限定</strong>：${HB.escapeHtml(nd.note)}</div>` : ''}
           </div>
         </div>
-        <div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin:6px 0 12px">来源：国家基本医疗保险药品目录（2026年版 · 依《中国药典》2025年版校名）。具体用量请结合患者肾功与法定说明书核对。</div>
+
+        ${guide ? `
+          <div class="nrdl-scope-banner">
+            <div class="nrdl-scope-title">${isTraditional ? '分类临床参考' : 'ATC 类属参考'} · ${HB.escapeHtml(guide.title)}${matchedKey ? `（${HB.escapeHtml(matchedKey)}）` : ''}</div>
+            <div class="nrdl-scope-sub">${HB.escapeHtml(HB.atcClassGuides?.scopeNotice || '类属临床参考仅用于床旁核查框架与安全防雷，具体单药剂量请核对法定说明书。')}</div>
+          </div>
+
+          <div class="drug-kv-list">
+            <div class="drug-kv-row"><div class="drug-kv-k">药理机制</div><div class="drug-kv-v">${HB.escapeHtml(guide.mechanism)}</div></div>
+            <div class="drug-kv-row"><div class="drug-kv-k">核心适应症</div><div class="drug-kv-v">${HB.escapeHtml(guide.indications)}</div></div>
+            <div class="drug-kv-row"><div class="drug-kv-k">用法与给药要点</div><div class="drug-kv-v">${HB.escapeHtml(guide.usageTips)}</div></div>
+            <div class="drug-kv-row"><div class="drug-kv-k">不良反应与监测</div><div class="drug-kv-v">${HB.escapeHtml(guide.adverseReactions)}<div style="margin-top:3px;color:var(--hb-muted)"><strong>建议监测</strong>：${HB.escapeHtml(guide.monitoring)}</div></div></div>
+            <div class="drug-kv-row"><div class="drug-kv-k">药物相互作用</div><div class="drug-kv-v">${HB.escapeHtml(guide.interactions)}</div></div>
+          </div>
+
+          <div class="drug-note-danger"><strong>▲ 禁忌与警示</strong>：${HB.escapeHtml(guide.contraindications)}</div>
+
+          <div style="font-size:calc(12px * var(--hb-font-scale,1));font-weight:600;color:var(--hb-muted);margin-top:10px">特殊人群参考</div>
+          <div class="renal-list">
+            <div class="renal-row ${renalRowCls}">
+              <span class="renal-badge">${HB.escapeHtml(renalBadgeText.split(' ')[0])} 肾功能</span>
+              <span class="renal-desc">${HB.escapeHtml(guide.renal)}</span>
+            </div>
+            <div class="renal-row ok">
+              <span class="renal-badge">肝功能</span>
+              <span class="renal-desc">${HB.escapeHtml(guide.hepatic)}</span>
+            </div>
+            <div class="renal-row ok">
+              <span class="renal-badge">妊娠/哺乳</span>
+              <span class="renal-desc">${HB.escapeHtml(guide.pregnancy)}</span>
+            </div>
+          </div>
+        ` : ''}
+
+        ${sadmans.length ? `
+          <div class="drug-tpl-wrap">
+            <div class="drug-tpl-lbl">SADMANS 病假 / 围术期停药联动</div>
+            ${sadmans.map((m) => `
+              <div class="nrdl-safety-card is-warn">
+                <div class="nrdl-safety-title">◆ ${HB.escapeHtml(m.letter)} · ${HB.escapeHtml(m.class)}</div>
+                <div class="nrdl-safety-body">${HB.escapeHtml(m.action)}（风险：${HB.escapeHtml(m.risk)}）</div>
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+
+        ${ddis.length ? `
+          <div class="drug-tpl-wrap">
+            <div class="drug-tpl-lbl">关联高危药物相互作用 · ${ddis.length} 组</div>
+            ${ddis.map((x) => `
+              <div class="nrdl-safety-card ${x.severity === 'danger' ? 'is-danger' : 'is-warn'}">
+                <div class="nrdl-safety-title">${x.severity === 'danger' ? '▲ 禁用' : '◆ 谨慎'} · ${HB.escapeHtml(x.title)}</div>
+                <div class="nrdl-safety-body">风险：${HB.escapeHtml(x.risk)}<br>对策：${HB.escapeHtml(x.action)}</div>
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+
+        ${repMatches.length ? `
+          <div class="drug-tpl-wrap">
+            <div class="drug-tpl-lbl">同类精编代表药（可一键查看详细剂量与 eGFR 5 档）</div>
+            <div class="chip-row" style="margin:5px 0 0">
+              ${repMatches.map((d) => `<button class="chip drug-tpl-chip" data-nrdl-jump-drug="${HB.escapeHtml(d.id)}" type="button">${HB.escapeHtml(drugChipName(d))} ›</button>`).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${guide?.sources?.length ? `
+          <div class="drug-src-wrap">
+            <div class="drug-tpl-lbl">循证来源</div>
+            <div class="chip-row" style="margin:5px 0 0">
+              ${guide.sources.map((sid) => `<button class="source-pill drug-src-pill" data-nrdl-src="${HB.escapeHtml(sid)}" type="button">${HB.escapeHtml(HB.formatSourcePill(sid))}</button>`).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        <div style="font-size:calc(11.5px * var(--hb-font-scale,1));color:var(--hb-muted);margin:10px 0 12px">目录来源：国家基本医疗保险药品目录（2026年版 · 依《中国药典》2025年版校名）。</div>
         <button class="primary-btn" id="btnNrdlToOrder" type="button" style="width:100%">+ 写入患者医嘱</button>
-      `, () => {
-        document.getElementById('btnNrdlToOrder').onclick = () => {
-          HB.modal.close();
-          HB.openQuickOrderModal(nd.name, '参照国家医保目录/说明书', 'long', {
-            itemName: nd.name,
-            route: reg.route,
-            freq: reg.freq,
-          });
-        };
+      `, (body) => {
+        body.querySelectorAll('[data-nrdl-jump-drug]').forEach((b) => {
+          b.onclick = () => {
+            HB.modal.close();
+            HB.openQuickDrugModal(b.dataset.nrdlJumpDrug);
+          };
+        });
+        body.querySelectorAll('[data-nrdl-src]').forEach((b) => {
+          b.onclick = () => HB.openEvidenceModal(b.dataset.nrdlSrc, 1, nd.name);
+        });
+        const ordBtn = document.getElementById('btnNrdlToOrder');
+        if (ordBtn) {
+          ordBtn.onclick = () => {
+            HB.modal.close();
+            HB.openQuickOrderModal(nd.name, '核对单药法定说明书', 'long', {
+              itemName: nd.name,
+              route: reg.route,
+              freq: reg.freq,
+            });
+          };
+        }
       });
     }
 
     function renderNrdlRowHtml(nd) {
       const ybCls = nd.ybClass === '甲' ? 'pill-done' : nd.ybClass === '国谈' ? 'pill-danger' : nd.ybClass === '竞价' ? 'pill-todo' : 'pill-id';
+      const { guide } = HB.resolveAtcClassGuide(nd);
+      const { exactMatches } = HB.findRelatedCuratedDrugs(nd, guide);
+      const rf = guide?.renalFlag || 'ok';
+      const renalTag = Number.isFinite(latestEgfr) && latestEgfr < 60 && rf !== 'ok'
+        ? (rf === 'avoid_severe' && latestEgfr < 30
+          ? '<span class="pill pill-danger">✕ 肾损高危</span>'
+          : (rf === 'adjust' || rf === 'avoid_severe' ? '<span class="pill pill-todo">◆ 肾功调量</span>' : ''))
+        : '';
+      const subLabel = [nd.atc, guide?.title || nd.category, (nd.forms || []).slice(0, 2).join('/')].filter(Boolean).join(' · ');
       return `
         <div class="nrdl-row" data-nrdl-id="${HB.escapeHtml(nd.id)}">
           <div style="flex:1;min-width:0">
             <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
               <span class="nrdl-name">${HB.escapeHtml(nd.name)}</span>
               ${nd.ybClass ? `<span class="pill ${ybCls}">${HB.escapeHtml(nd.ybClass)}</span>` : ''}
+              ${exactMatches.length ? '<span class="pill pill-done">含精编</span>' : ''}
+              ${renalTag}
             </div>
-            <div class="nrdl-sub">${HB.escapeHtml([nd.atc, nd.category, (nd.forms || []).slice(0, 2).join('/')].filter(Boolean).join(' · '))}</div>
+            <div class="nrdl-sub">${HB.escapeHtml(subLabel)}</div>
           </div>
           <span class="row-chev">${HB.ico('chevron', 15)}</span>
         </div>

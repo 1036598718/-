@@ -125,6 +125,7 @@
     pumpsDoc: null,
     ddiDoc: null,
     sadmansDoc: null,
+    atcClassGuides: null,
     calcsDoc: null,
     criticalValues: null,
     emergencyIndex: null,
@@ -918,6 +919,7 @@
       if (!HB.pumpsDoc) HB.pumpsDoc = await HB.loadJson('pumpsDoc', './data/pumps.json');
       if (!HB.ddiDoc) HB.ddiDoc = await HB.loadJson('ddiDoc', './data/interactions.json');
       if (!HB.sadmansDoc) HB.sadmansDoc = await HB.loadJson('sadmansDoc', './data/sadmans-rules.json');
+      if (!HB.atcClassGuides) HB.atcClassGuides = await HB.loadJson('atcClassGuides', './data/atc-class-guides.json');
       if (!HB.calcsDoc) HB.calcsDoc = await HB.loadJson('calcsDoc', './data/calculators.json');
       if (!HB.criticalValues) HB.criticalValues = await HB.loadJson('criticalValues', './data/critical-values.json');
       if (!HB.emergencyIndex) HB.emergencyIndex = await HB.loadJson('emergencyIndex', './data/emergency-index.json');
@@ -1181,6 +1183,7 @@
         const norm = HB.normMedZh(nm.replace(/（.*?）|\(.*?\)/g, ''));
         if (norm && seenNorms.has(norm)) continue;
         if (norm) seenNorms.add(norm);
+        const guideHit = typeof HB.resolveAtcClassGuide === 'function' ? HB.resolveAtcClassGuide(nd) : null;
         out.push({
           id: nd.id,
           name: nm,
@@ -1194,7 +1197,7 @@
           note: nd.note || '',
           _officialCatalog: true,
           _norm: norm,
-          _lc: `${nm} ${nd.atc || ''} ${nd.subclass || ''} ${nd.ybClass || ''} ${(nd.forms || []).join(' ')}`.toLowerCase(),
+          _lc: `${nm} ${nd.atc || ''} ${nd.subclass || ''} ${guideHit?.guide?.title || ''} ${nd.ybClass || ''} ${(nd.forms || []).join(' ')} ${nd.note || ''}`.toLowerCase(),
         });
       }
       return out;
@@ -1386,12 +1389,162 @@
       return data;
     },
 
+    resolveAtcClassGuide(nd) {
+      const guides = HB.atcClassGuides?.guides || {};
+      const fallbacks = HB.atcClassGuides?.chapterFallbacks || {};
+      const code = String(nd?.atc || '').trim().toUpperCase();
+      if (!code) {
+        if (guides.NONE) return { guide: guides.NONE, matchedKey: 'NONE', matchLevel: 'none' };
+        return { guide: fallbacks[nd?.chapter] || null, matchedKey: nd?.chapter || '', matchLevel: 'chapter' };
+      }
+      if (guides[code]) return { guide: guides[code], matchedKey: code, matchLevel: 'exact' };
+      if (code.length >= 6 && guides[code.slice(0, 6)]) return { guide: guides[code.slice(0, 6)], matchedKey: code.slice(0, 6), matchLevel: 'atc6' };
+      if (code.length >= 5 && guides[code.slice(0, 5)]) return { guide: guides[code.slice(0, 5)], matchedKey: code.slice(0, 5), matchLevel: 'atc5' };
+      if (code.length >= 4 && guides[code.slice(0, 4)]) return { guide: guides[code.slice(0, 4)], matchedKey: code.slice(0, 4), matchLevel: 'atc4' };
+      return { guide: fallbacks[nd?.chapter] || null, matchedKey: nd?.chapter || '', matchLevel: 'chapter' };
+    },
+
+    findRelatedCuratedDrugs(nd, guide = null) {
+      const rawName = String(nd?.name || '').trim();
+      const stripNameForMatch = (s) => String(s || '')
+        .replace(/（[^）]*）/g, '')
+        .replace(/\([^)]*\)/g, '')
+        .replace(/\[[^\]]*\]/g, '')
+        .replace(/[ⅠⅡⅢⅣⅤⅥ]/g, '')
+        .replace(/注射用|注射液|冻干粉针|滴眼液|滴眼剂|滴耳剂|滴鼻剂|眼膏剂|眼用凝胶|眼用|软膏剂|乳膏剂|凝胶剂|贴剂|栓剂|吸入粉雾剂|吸入气雾剂|吸入用|吸入剂|雾化|喷雾剂|喷雾|肠溶缓释胶囊|肠溶缓释片|缓释控释剂型|缓释片|控释片|缓释胶囊|缓释混悬剂|缓释|肠溶片|肠溶胶囊|肠溶微丸|肠溶|分散片|咀嚼片|舌下片|口崩片|口腔崩解片|口服溶液|口服混悬液|口服液体剂|干混悬剂|混悬液|氯化钠|葡萄糖|糖浆|颗粒|胶囊|片剂|片|散剂|散|封管液|溶液剂|溶液|冲/g, '')
+        .replace(/\s+/g, '')
+        .replace(/(?:盐酸|硫酸|醋酸|甲磺酸|苯磺酸|酒石酸|马来酸|富马酸|琥珀酸|枸橼酸|草酸|氢溴酸|磷酸|硝酸|重酒石酸|葡萄糖酸|碳酸|溴化|钠|钾|钙)/g, '')
+        .trim();
+
+      const pureSolventSet = new Set(['氯化钠', '葡萄糖', '碳酸氢钠', '葡萄糖酸钙', '乳酸林格', '复方氯化钠', '0.9%氯化钠', '3%高渗盐', '10%葡萄糖酸钙', '氯化钾', '人血白蛋白']);
+      const normBaseRaw = HB.normMedZh(rawName.replace(/（[^）]*）/g, '').replace(/\([^)]*\)/g, '').replace(/[ⅠⅡⅢⅣⅤⅥ]/g, ''));
+      const cleanNrdl = stripNameForMatch(rawName);
+      const exactCandidates = [];
+      const seenExact = new Set();
+
+      for (const d of HB.drugCatalog?.drugs || []) {
+        const expanded = HB.expandCuratedDrugNames(d);
+        for (const nm of expanded) {
+          const cleanNm = nm.replace(/（[^）]*）/g, '').replace(/\([^)]*\)/g, '').trim();
+          const normNm = HB.normMedZh(cleanNm);
+          if (!normNm) continue;
+          const isPureSolvent = pureSolventSet.has(cleanNm) || pureSolventSet.has(normNm) || /^(氯化钠|葡萄糖|碳酸氢钠|乳酸林格)$/.test(cleanNm);
+          let matchedLen = 0;
+          if (isPureSolvent) {
+            if (nd?.chapter === d.chapter && (normBaseRaw === normNm || normBaseRaw === `${normNm}注射液`)) {
+              matchedLen = normNm.length;
+            }
+          } else {
+            const strippedCurated = stripNameForMatch(cleanNm);
+            const targetKey = strippedCurated.length >= 2 ? strippedCurated : (cleanNm.length >= 2 ? cleanNm : '');
+            if (!targetKey || targetKey.length < 2) continue;
+            // 至少 2 个汉字才能进行子串匹配，避免单字或短英文缩写误配
+            const zhLen = (targetKey.match(/[\u4e00-\u9fa5]/g) || []).length;
+            if (zhLen >= 2 && (cleanNrdl === targetKey || cleanNrdl.includes(targetKey))) {
+              matchedLen = targetKey.length;
+            } else if (normBaseRaw === normNm) {
+              matchedLen = normNm.length;
+            }
+          }
+          if (matchedLen > 0 && !seenExact.has(d.id)) {
+            seenExact.add(d.id);
+            exactCandidates.push({ drug: d, len: matchedLen });
+          }
+        }
+      }
+
+      exactCandidates.sort((a, b) => b.len - a.len);
+      const exactMatches = exactCandidates.slice(0, 3).map((x) => x.drug);
+      const exactIdSet = new Set(exactMatches.map((d) => d.id));
+      const repMatches = [];
+      for (const rid of guide?.repDrugs || []) {
+        if (exactIdSet.has(rid)) continue;
+        const hit = HB.drugMap.get(rid);
+        if (hit) repMatches.push(hit);
+      }
+      return { exactMatches, repMatches };
+    },
+
+    inferDrugRouteAndFormTips(nd) {
+      const forms = Array.isArray(nd?.forms) ? nd.forms.join(' ') : '';
+      const nm = String(nd?.name || '');
+      const hay = `${forms} ${nm}`;
+      const routes = [];
+      const addRoute = (lbl) => { if (!routes.includes(lbl)) routes.push(lbl); };
+      if (/汤散/.test(hay) && !/外用/.test(nm)) addRoute('口服 / 冲服 (po)');
+      if (/(口服|片|胶囊|颗粒|散剂|糖浆|口服液|混悬|丸|蜜膏|滴剂|咀嚼|分散)/.test(hay) && !/眼用|滴眼|滴耳|滴鼻|外用/.test(nm) && !/汤散/.test(hay)) addRoute('口服 (po)');
+      if (/缓释控释剂型/.test(hay) && !/(注射|植入|贴剂|栓|阴道|外用|滴眼|眼用|眼膏|滴耳|滴鼻|鼻喷|吸入)/.test(hay)) addRoute('口服 (po)');
+      if (/舌下/.test(hay)) addRoute('舌下含服 (sl)');
+      if (/(注射|冻干粉针|输液|静滴|封管液|玻璃体内)/.test(hay)) addRoute('注射/静滴 (iv/ivgtt/im/ih)');
+      if (/(吸入|雾化|粉雾|气雾)/.test(hay)) addRoute('吸入/雾化 (inh)');
+      if (/(滴眼|眼膏|眼用)/.test(hay)) addRoute('眼用局部');
+      if (/(滴耳)/.test(hay)) addRoute('耳用局部');
+      if (/(滴鼻|鼻喷)/.test(hay)) addRoute('鼻用局部');
+      if (/(软膏|乳膏|凝胶|贴剂|洗剂|搽剂|涂剂|外用|酊|漱口|含漱)/.test(hay)) addRoute('外用局部');
+      if (/(栓剂|阴道)/.test(hay)) addRoute('腔道给药 (栓/阴道)');
+      if (!routes.length) routes.push(nd?.route === 'ivgtt' ? '注射/静滴 (参照说明书)' : nd?.route === 'inh' ? '吸入/雾化 (参照说明书)' : nd?.route === 'ext' ? '外用局部 (参照说明书)' : '参照法定说明书');
+
+      const formTips = [];
+      if (/缓释|控释/.test(hay)) formTips.push('缓/控释制剂通常须整片（粒）吞服，严禁掰开、压碎或嚼碎（有刻痕标识且说明允许者除外）。');
+      if (/肠溶/.test(hay)) formTips.push('肠溶制剂须整片吞服，避免嚼碎破坏耐酸包衣导致胃刺激或药效失活。');
+      if (/舌下/.test(hay)) formTips.push('舌下制剂置于舌下自然溶化吸收，勿整片咽下；硝酸酯类须坐位或卧位使用防晕厥。');
+      if (/吸入|雾化|粉雾|气雾/.test(hay)) formTips.push('吸入制剂须核查患者操作手法；含激素 (ICS) 者吸入后务必清水彻底漱口吐出。');
+      if (/注射用|注射液|冻干粉针|封管液/.test(hay)) formTips.push('注射制剂核对溶媒相容性、避光要求、静脉滴速上限及外渗应急预案。');
+      if (/滴眼|眼膏|眼用/.test(hay)) formTips.push('瓶口勿触及眼睑睫毛防污染；多眼药联用间隔 ≥5–10 分钟（先液后膏）。');
+      if (/贴剂/.test(hay)) formTips.push('贴敷于清洁完整无毛皮肤，轮换部位防刺激；勿随意裁剪控释贴膜。');
+      if (/栓剂|阴道/.test(hay)) formTips.push('仅限对应腔道给药，严禁口服；油性基质可能削弱乳胶避孕套强度。');
+
+      return { routeSummary: routes.join(' / '), formTips: formTips.slice(0, 3) };
+    },
+
+    matchDrugSafetySignals(nd, guide = null) {
+      const nm = String(nd?.name || '');
+      const ddiList = HB.ddiDoc?.interactions || [];
+      const ddiMap = new Map(ddiList.map((x) => [x.id, x]));
+      const seenDdi = new Set();
+      const ddis = [];
+      const pushDdi = (x) => {
+        if (!x || seenDdi.has(x.id)) return;
+        seenDdi.add(x.id);
+        ddis.push(x);
+      };
+      for (const id of guide?.ddiIds || []) pushDdi(ddiMap.get(id));
+      for (const rule of ddiList) {
+        const kws = [...(rule.keywordsA || []), ...(rule.keywordsB || [])];
+        for (const kw of kws) {
+          const cleanKw = String(kw || '').trim();
+          if (cleanKw.length < 2) continue;
+          if (cleanKw === '钙') continue;
+          if (nm.includes(cleanKw)) {
+            pushDdi(rule);
+            break;
+          }
+        }
+      }
+      // 补钙/含钙液专项命中 ddi-04
+      if ((nd?.chapter === 'ch04' || nd?.chapter === 'ch06' || nd?.chapter === 'ch12') && /(葡萄糖酸钙|氯化钙|乳酸林格|复方氯化钠|卡文)/.test(nm)) {
+        pushDdi(ddiMap.get('ddi-04'));
+      }
+
+      const SAD_IDX = { sglt2_su: 0, acei: 1, diuretics: 2, metformin: 3, arb_arni: 4, nsaids: 5, renal_su: 6 };
+      const mnemonic = HB.sadmansDoc?.mnemonic || [];
+      const sadmans = [];
+      const seenSad = new Set();
+      for (const tg of guide?.sadmansTags || []) {
+        const idx = SAD_IDX[tg];
+        if (idx === undefined || seenSad.has(idx) || !mnemonic[idx]) continue;
+        seenSad.add(idx);
+        sadmans.push(mnemonic[idx]);
+      }
+      return { ddis, sadmans };
+    },
+
     resetMemoryCaches() {
       HB.appMeta = null; HB.evidenceSources = null; HB.specialtiesDoc = null; HB.pharmChaptersDoc = null;
       HB.crossLinksDoc = null; HB.icd10Doc = null; HB.icd10FullList = null; HB.icd10FullPromise = null; HB.nrdlDrugList = null; HB.nrdlDrugPromise = null; HB.nrdlRawDoc = null; HB.clinicalVocab = null; HB.textbookToc = null;
       HB.labCatalog = null; HB._labSearchIndex = null; HB.targetRules = null; HB.ocrAliases = null;
       HB.examTemplates = null; HB.drugCatalog = null; HB.pumpsDoc = null; HB.ddiDoc = null;
-      HB.sadmansDoc = null; HB.calcsDoc = null; HB.criticalValues = null; HB.emergencyIndex = null;
+      HB.sadmansDoc = null; HB.atcClassGuides = null; HB.calcsDoc = null; HB.criticalValues = null; HB.emergencyIndex = null;
       HB.deptTopicsIndex = null; HB.glossary = null; HB.flashcards = null; HB.searchIndex = null;
       HB.topicCache.clear();
     },

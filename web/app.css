@@ -4645,6 +4645,86 @@ html[data-theme="dark"] .topic-tool-dock {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+.nrdl-curated-jump {
+  margin-bottom: 10px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: var(--hb-ok-bg, var(--hb-blue-soft));
+  border: 0.5px solid var(--hb-blue);
+}
+.nrdl-curated-jump-title {
+  font-size: calc(12px * var(--hb-font-scale, 1));
+  font-weight: 700;
+  color: var(--hb-blue);
+}
+.nrdl-egfr-alert {
+  margin-bottom: 10px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  background: var(--hb-warn-bg);
+  color: var(--hb-warn-title);
+  border-left: 3px solid var(--hb-warn-title);
+  font-size: calc(12px * var(--hb-font-scale, 1));
+  line-height: 1.48;
+}
+.nrdl-egfr-alert.is-danger {
+  background: var(--hb-danger-bg);
+  color: var(--hb-danger-title);
+  border-left-color: var(--hb-danger-title);
+}
+.nrdl-form-tips {
+  margin: 7px 0 0;
+  padding-left: 16px;
+  font-size: calc(12px * var(--hb-font-scale, 1));
+  color: var(--hb-ink);
+  line-height: 1.5;
+}
+.nrdl-form-tips li { margin-bottom: 2px; }
+.nrdl-scope-banner {
+  margin: 10px 0 8px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  background: var(--hb-blue-soft);
+  border-left: 3px solid var(--hb-blue);
+}
+.nrdl-scope-title {
+  font-size: calc(13px * var(--hb-font-scale, 1));
+  font-weight: 700;
+  color: var(--hb-ink-strong);
+}
+.nrdl-scope-sub {
+  margin-top: 2px;
+  font-size: calc(11.5px * var(--hb-font-scale, 1));
+  color: var(--hb-muted);
+  line-height: 1.45;
+}
+.nrdl-safety-card {
+  margin-top: 6px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 0.5px solid var(--hb-border);
+  background: var(--hb-surface);
+  font-size: calc(12px * var(--hb-font-scale, 1));
+  line-height: 1.48;
+}
+.nrdl-safety-card.is-danger {
+  background: var(--hb-danger-bg);
+  border-left: 3px solid var(--hb-danger-title);
+}
+.nrdl-safety-card.is-warn {
+  background: var(--hb-warn-bg);
+  border-left: 3px solid var(--hb-warn-title);
+}
+.nrdl-safety-title {
+  font-weight: 700;
+  color: var(--hb-ink-strong);
+}
+.nrdl-safety-card.is-danger .nrdl-safety-title { color: var(--hb-danger-title); }
+.nrdl-safety-card.is-warn .nrdl-safety-title { color: var(--hb-warn-title); }
+.nrdl-safety-body {
+  margin-top: 2px;
+  color: var(--hb-ink);
 }/* 联动患者轻量条（药库 / 检验百科 / 计算器统一复用） */
 
 
